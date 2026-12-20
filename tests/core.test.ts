@@ -1,14 +1,16 @@
-import { expect, test } from 'vitest'
+import { expect, test, vi } from 'vitest'
 import dnd from '../src/data/dnd-5e-2014-hexaco.json'
 import instrument from '../src/data/ipip-hexaco.json'
 import riverward from '../public/mappings/riverward-hexaco.json'
 import schema from '../public/mappings/mapping.schema.json'
-import wow from '../examples/wow-wotlk-hexaco.json'
-import lineage from '../examples/lineage-2-c6-hexaco.json'
+import wow from '../src/data/wow-wotlk-hexaco.json'
+import lineage from '../src/data/lineage-2-c6-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
 import { match, rank } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, parseScore, profileSummary, traitSummary, type Profile } from '../src/core/traits'
+import { bundledMappings, defaultMappingId } from '../src/data/bundled'
+import { dataKey, fresh, start } from '../src/state'
 
 function validated(raw: unknown, bundled = false): Mapping {
   const result = validateMapping(raw, bundled)
@@ -76,9 +78,7 @@ test('catalogues rank independently with stable ties, absolute scores and arbitr
   expect(rank(summary, catalogue)).toHaveLength(118)
 })
 
-test('shared validation covers both models, optional imports and actionable error paths', () => {
-  expect(validated(wow).archetypes.length).toBeGreaterThan(0)
-  expect(validated(lineage).archetypes.length).toBeGreaterThan(0)
+test('shared validation covers both models and actionable error paths', () => {
   expect(schema.$defs.facets.required).toEqual(facets)
   expect(schema.$defs.domains.required).toEqual(domains)
   const sample = validated(structuredClone(riverward))
@@ -137,4 +137,37 @@ test('localized number entry preserves fractional scores and rejects invalid inp
   for (const raw of ['', '-1', '101', 'Infinity', '1e1', '0x50']) expect(parseScore(raw, 'en')).toBeUndefined()
   expect(parseScore('0', 'uk')).toBe(0)
   expect(parseScore('100', 'en')).toBe(100)
+})
+
+
+test('all game collections are bundled and rank independently', () => {
+  expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.archetypes.length]))
+    .toEqual([['dnd-5e-2014', 118], ['wow-wotlk', 30], ['lineage-2-c6', 31]])
+  expect(fresh()).toMatchObject({ imports: [], selected: [defaultMappingId] })
+  for (const mapping of bundledMappings.values()) {
+    expect(validated(mapping, true)).toBe(mapping)
+    expect(rank(summary, mapping)).toHaveLength(mapping.archetypes.length)
+  }
+})
+
+test('saved selections and custom imports survive the new built-in IDs', () => {
+  const custom = { ...validated(lineage), name: { en: 'Custom Lineage II' } }
+  const other = { ...validated(riverward), id: 'lineage-2-c6-imported' }
+  const saved = {
+    ...fresh(), profile: detailed, answers: { [items[0].id]: 4 },
+    imports: [validated(wow), custom, other], selected: [wow.id, custom.id, other.id],
+  }
+  vi.stubGlobal('localStorage', { getItem: (key: string) => key === dataKey ? JSON.stringify(saved) : null })
+  try {
+    expect(start()).toEqual({
+      saving: true,
+      data: {
+        ...saved,
+        imports: [{ ...custom, id: 'lineage-2-c6-imported-2' }, other],
+        selected: [wow.id, 'lineage-2-c6-imported-2', other.id],
+      },
+    })
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

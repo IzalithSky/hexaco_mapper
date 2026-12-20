@@ -5,12 +5,12 @@ import { Browse, Name, Results, browseHref, type BrowseDraft } from './component
 import { Manual, Quiz } from './components/Personality'
 import { profileSummary, type Profile } from './core/traits'
 import { translator, type Message } from './i18n'
-import { bundled, dataKey, fresh, languageKey, readMapping, start, startLanguage, type ImportResult, type PersonalData } from './state'
+import { bundledCatalogues, bundledMappings, defaultMappingId } from './data/bundled'
+import { dataKey, fresh, languageKey, readMapping, start, startLanguage, type ImportResult, type PersonalData } from './state'
 import './styles.css'
-import bundledDownload from './data/dnd-5e-2014-hexaco.json?url'
 
 const base = import.meta.env.BASE_URL
-const homeBrowse = browseHref(bundled.id)
+const homeBrowse = browseHref(defaultMappingId)
 type Method = 'quiz' | 'manual'
 type Target = { mapping: string; archetype: string }
 type Store = { data: PersonalData; notices: ImportResult[] }
@@ -38,9 +38,9 @@ function App() {
   const fileInput = useRef<HTMLInputElement>(null)
   const importGeneration = useRef(0)
   const i = translator(language)
-  const mappings = [bundled, ...data.imports]
+  const mappings = [...bundledMappings.values(), ...data.imports]
   const selected = mappings.filter(mapping => data.selected.includes(mapping.id))
-  const browseId = id || bundled.id
+  const browseId = id || defaultMappingId
   const onBrowse = page === 'browse'
   const collectionMethod = id === 'quiz' ? 'quiz' : id === 'manual' ? 'manual' : 'results'
   const titleKey: Message = onBrowse ? 'catalogue' : page === 'quiz' ? 'quiz' : page === 'manual' ? 'enter' :
@@ -108,7 +108,7 @@ function App() {
           continue
         }
         const { file, mapping } = result
-        if (mapping.id === bundled.id) next.push({ file, kind: 'protected', id: mapping.id })
+        if (bundledMappings.has(mapping.id)) next.push({ file, kind: 'protected', id: mapping.id })
         else if (imports.some(entry => entry.id === mapping.id)) {
           next.push({ file, kind: 'duplicate', id: mapping.id, candidate: mapping })
         } else {
@@ -169,7 +169,7 @@ function App() {
     </header>
     <main className="container" tabIndex={-1}>
       {onBrowse ? <Browse i={i} mappings={mappings} mappingId={browseId} archetypeId={archetype}
-        bundledId={bundled.id} draft={browseDrafts[browseId]} update={draft => setBrowseDrafts(previous => ({ ...previous, [browseId]: draft }))}
+        draft={browseDrafts[browseId]} update={draft => setBrowseDrafts(previous => ({ ...previous, [browseId]: draft }))}
         profile={data.profile} comparing={overlay?.mapping === browseId && overlay.archetype === archetype}
         compare={compare} alone={() => setOverlay(undefined)} request={method => begin(method, overlay)} importButton={openImport} /> :
       page === 'collections' ? <section className="panel picker">
@@ -231,7 +231,10 @@ function App() {
         {!!data.imports.length && <ul className="imports">{data.imports.map(mapping =>
           <li key={mapping.id}><button onClick={() => remove(mapping.id)}>{i.t('remove', { name: mapping.id })}</button></li>)}</ul>}
         <div className="actions downloads">
-          <a href={bundledDownload} download="dnd-5e-2014-hexaco.json">{i.t('export')}</a>
+          {bundledCatalogues.map(({ mapping, download }) =>
+            <a key={mapping.id} href={download} download={`${mapping.id}-hexaco.json`}>
+              {i.t('export', { name: mapping.name[i.language] })}
+            </a>)}
           <a href={`${base}mappings/riverward-hexaco.json`} download>{i.t('example')}</a>
           <a href={`${base}mappings/mapping.schema.json`} download>{i.t('schema')}</a>
         </div>

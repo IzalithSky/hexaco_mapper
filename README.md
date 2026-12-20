@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It ships with 118 subclasses from D&D 5e (2014), a 240-item IPIP–HEXACO questionnaire, and manual entry at six-domain or 24-facet resolution.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 D&D 5e (2014) subclasses, 30 World of Warcraft: Wrath of the Lich King talent trees, and 31 Lineage II: Interlude professions. Enter scores at six-domain or 24-facet resolution, or take the 240-item IPIP–HEXACO questionnaire.
 
 ## Run locally
 
@@ -16,22 +16,22 @@ npm run preview
 
 The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/browse/dnd-5e-2014/ranger-horizon-walker`.
 
-Browse without a profile, or create one and opt into the comparison overlay. Each selected collection gets its own ranking. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
+All three built-in collections are available in **Browse archetypes** and the collection picker. D&D is preselected for new profiles. Each selected collection gets its own ranking. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
 
 The site keeps the language preference in local storage. Answers, profiles, drafts, selections, and imported files stay in memory unless **Save progress on this device** is enabled. **Clear local data** clears both the current personality data and the locally saved copy. An imported deep link requires the relevant mapping on that browser.
 
 ## Add a mapping
 
-1. Download the [six-domain example](public/mappings/riverward-hexaco.json) or the [full D&D catalogue](src/data/dnd-5e-2014-hexaco.json) from the app.
+1. Download a built-in catalogue or the [six-domain example](public/mappings/riverward-hexaco.json) from the app.
 2. Give the copy a new mapping ID using lowercase ASCII letters, digits and single hyphens between segments. Give every archetype an ID unique within the file. The example intentionally shares an archetype ID with D&D to exercise independent ranking.
 3. Edit the locale dictionaries and trait pairs. Use `hexaco-6-v1` for the six domain keys or `ipip-hexaco-24-v1` for all 24 facet keys. Retain JSON number syntax and check the file against the [JSON Schema](public/mappings/mapping.schema.json). The runtime additionally checks mapping and archetype ID uniqueness.
 4. Click **Import mapping** and choose your JSON file. You can import several files together. Imported content can use a single language or additional locale keys.
 
-[Lineage II](examples/lineage-2-c6-hexaco.json) and [World of Warcraft](examples/wow-wotlk-hexaco.json) are optional import files. The supplied catalogue JSON files retain their original contents.
+Saved imports of the original [Lineage II](src/data/lineage-2-c6-hexaco.json) and [World of Warcraft](src/data/wow-wotlk-hexaco.json) files now use the built-in versions. Saved custom variants with either ID are kept under a distinct ID, with their selection carried over.
 
 ## Add a language
 
-Extend the language type and detection in `src/core/mapping.ts` and `src/state.ts`. Add the locale, translated UI strings, trait names and trait definitions in `src/i18n.ts`, and add the language option in `src/main.tsx`. Add translated statements under their existing IDs in `src/data/ipip-hexaco.json` and translated names and descriptions in the bundled mapping. Update bundled completeness validation and tests, and verify number formatting and decimal input for the new locale. Keep scoring metadata independent of language.
+Extend the language type and detection in `src/core/mapping.ts` and `src/state.ts`. Add the locale, translated UI strings, trait names and trait definitions in `src/i18n.ts`, and add the language option in `src/main.tsx`. Add translated statements under their existing IDs in `src/data/ipip-hexaco.json` and translated names and descriptions in each bundled mapping. Update bundled completeness validation and tests, and verify number formatting and decimal input for the new locale. Keep scoring metadata independent of language.
 
 ## Questionnaire provenance
 

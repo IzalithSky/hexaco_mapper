@@ -1,11 +1,8 @@
-import catalogue from './data/dnd-5e-2014-hexaco.json'
 import { validateMapping, type Issue, type Language, type Mapping } from './core/mapping'
 import { defaults, domainModel, facetModel, type Profile, type Scores } from './core/traits'
 import type { Answers } from './core/quiz'
+import { bundledMappings, defaultMappingId } from './data/bundled'
 
-const checked = validateMapping(catalogue, true)
-if (!checked.mapping) throw new Error(JSON.stringify(checked.issue))
-export const bundled = checked.mapping
 export const dataKey = 'hexaco-mapper:data:v1'
 export const languageKey = 'hexaco-mapper:language'
 export type ManualMode = 'manual6' | 'manual24'
@@ -20,17 +17,37 @@ export type PersonalData = {
   mode: ManualMode
 }
 export const fresh = (): PersonalData => ({
-  imports: [], selected: [bundled.id], answers: {}, quizPage: 0,
+  imports: [], selected: [defaultMappingId], answers: {}, quizPage: 0,
   drafts: { manual6: defaults(domainModel), manual24: defaults(facetModel) }, mode: 'manual6',
 })
+function restore(data: PersonalData): PersonalData {
+  const usedIds = new Set([...bundledMappings.keys(), ...data.imports.map(mapping => mapping.id)])
+  const renamed = new Map<string, string>()
+  const imports = data.imports.flatMap(mapping => {
+    const bundled = bundledMappings.get(mapping.id)
+    if (!bundled) return [mapping]
+    if (JSON.stringify(mapping) === JSON.stringify(bundled)) return []
+
+    // Keep customized imports under a free ID when their original ID becomes built-in.
+    const base = `${mapping.id}-imported`
+    let id = base
+    for (let suffix = 2; usedIds.has(id); suffix++) id = `${base}-${suffix}`
+    usedIds.add(id)
+    renamed.set(mapping.id, id)
+    return [{ ...mapping, id }]
+  })
+  const selected = data.selected.map(id => renamed.get(id) ?? id)
+  return { ...fresh(), ...data, imports, selected }
+}
+
 export function start(): { data: PersonalData; saving: boolean } {
   try {
     const raw = localStorage.getItem(dataKey)
     if (raw) {
       const data = JSON.parse(raw) as PersonalData
       if (Array.isArray(data.imports) && Array.isArray(data.selected) && data.drafts &&
-          data.imports.every(mapping => mapping.id !== bundled.id && validateMapping(mapping).mapping)) {
-        return { data: { ...fresh(), ...data }, saving: true }
+          data.imports.every(mapping => validateMapping(mapping).mapping)) {
+        return { data: restore(data), saving: true }
       }
     }
   } catch {

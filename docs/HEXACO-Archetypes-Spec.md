@@ -1,8 +1,8 @@
 # HEXACO Archetypes — implementation specification
 
-**Version 1.1 · D&D 5e (2014) · Ready for implementation**
+**Version 1.2**
 
-Use this specification with the companion file [dnd-5e-2014-hexaco.json](../src/data/dnd-5e-2014-hexaco.json). Bundle that file as the default mapping. This edition supersedes the earlier catalogue plan.
+Bundle [D&D 5e (2014)](../src/data/dnd-5e-2014-hexaco.json), [World of Warcraft: Wrath of the Lich King](../src/data/wow-wotlk-hexaco.json) and [Lineage II: Interlude](../src/data/lineage-2-c6-hexaco.json). Use D&D as the initial catalogue and scoring selection.
 
 Build a bilingual application that lets someone explore fantasy archetypes on their own or discover which archetypes resemble their everyday personality. A single profile can produce a different result in every selected setting. Someone should be able to add a new setting by importing a file without changing the application.
 
@@ -14,7 +14,7 @@ Build a bilingual application that lets someone explore fantasy archetypes on th
 | Languages | English (`en`) and Ukrainian (`uk`) throughout, including the questionnaire and bundled content. |
 | Personality input | Full public-domain IPIP–HEXACO questionnaire, six domain sliders or 24 facet sliders. |
 | Mapping format | Versioned UTF-8 JSON. One file represents one independently ranked collection of archetypes, called a **mapping**. |
-| Built-in content | 118 D&D 5e (2014) subclasses in 13 base classes, including **Ranger → Horizon Walker**. Support arbitrary imported collections such as World of Warcraft and Lineage II. |
+| Built-in content | 118 D&D 5e (2014) subclasses in 13 base classes, including **Ranger → Horizon Walker**. Also include 30 World of Warcraft talent trees and 31 Lineage II professions. Support arbitrary imported collections. |
 | Main visual | A six-spoke JRPG-style radar chart with a centre polygon and a shaded tolerance band. |
 | Interpretation | A creative similarity measure. An affinity of 80/100 is neither a probability nor a clinical assessment. |
 
@@ -134,7 +134,7 @@ Use JSON so a mapping can carry translations, metadata and all trait parameters 
 - Names and descriptions are plain-text locale dictionaries with at least one nonempty entry. Require both languages for bundled content. Allow other locale keys for imports. Reject missing required fields, unrecognised model versions, unsupported trait keys and invalid pairs. Never silently fill missing traits.
 - Allow selecting several local files at once. Validate each independently. A bad file must leave existing mappings, valid siblings and the current profile intact. Report the file, class, property path and corrective action in the selected language. Reject duplicate mapping IDs with an option to explicitly replace an imported mapping. Protect bundled mappings from replacement.
 - Treat all imported strings as untrusted plain text. Never evaluate scripts, inject HTML or fetch resources identified by the file. Allow removing an imported mapping without clearing the profile.
-- Export the bundled mapping as editable JSON. Document how to change IDs and edit a copy to create new settings. Imports require no build, server or code changes.
+- Export each bundled mapping as editable JSON. Document how to change IDs and edit a copy to create new settings. Imports require no build, server or code changes.
 
 ## 5. Affinity and explanation
 
@@ -203,7 +203,7 @@ For a quick test, the example Horizon Walker has domain centres **60, 31.25, 56.
 3. Add manual entry, independent multi-mapping results and the comparison overlay.
 4. Integrate the complete questionnaire, progress handling and local-save controls. Develop all views in both languages from the start.
 5. Load all 118 entries from `dnd-5e-2014-hexaco.json`. Display names verbatim as **Base class → Subclass** in the chosen locale. The base class groups results for browsing only. Never score it independently. Rank all subclasses directly, allowing multiple matches from one family. For this pack, split the localised name on the first literal ` → ` for the optional base class filter. The shared importer must also support arbitrary names without a separator.
-6. Validate the catalogue against the following roster totals. Keep D&D 5e (2014) as the only bundled setting. World of Warcraft and Lineage II are examples of optional user imports.
+6. Validate D&D 5e (2014) against the following roster totals. Load World of Warcraft and Lineage II on first launch alongside D&D and keep each collection independently ranked.
 
 | Base class | Count | Base class | Count |
 | --- | ---: | --- | ---: |

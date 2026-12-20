@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef } from 'react'
 import { localized, type Archetype, type Localized, type Mapping } from '../core/mapping'
 import { match, rank, type Match } from '../core/scoring'
 import { facetModel, profileSummary, traitSummary, type Profile } from '../core/traits'
+import { defaultMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
 import { Chart, TraitTable } from './Chart'
 import { Summary } from './Personality'
@@ -77,9 +78,9 @@ export type BrowseDraft = { search: string; group: string; scroll: number }
 const blank: BrowseDraft = { search: '', group: '', scroll: 0 }
 const baseClass = (entry: Archetype, lang: 'en' | 'uk') => entry.name[lang].split(' → ', 1)[0]
 
-export function Browse({ i, mappings, mappingId, archetypeId, bundledId, draft, update, profile, comparing,
+export function Browse({ i, mappings, mappingId, archetypeId, draft, update, profile, comparing,
   compare, alone, request, importButton }: {
-  i: I18n; mappings: Mapping[]; mappingId: string; archetypeId?: string; bundledId: string
+  i: I18n; mappings: Mapping[]; mappingId: string; archetypeId?: string
   draft?: BrowseDraft; update: (draft: BrowseDraft) => void; profile?: Profile; comparing: boolean
   compare: (mapping: string, archetype: string) => void; alone: () => void
   request: (method: 'quiz' | 'manual') => void; importButton: () => void
@@ -89,7 +90,7 @@ export function Browse({ i, mappings, mappingId, archetypeId, bundledId, draft, 
   const mapping = mappings.find(candidate => candidate.id === mappingId)
   const entry = archetypeId ? mapping?.archetypes.find(candidate => candidate.id === archetypeId) :
     mapping?.archetypes.find(candidate => candidate.id === 'ranger-horizon-walker') ?? mapping?.archetypes[0]
-  const groups = mapping?.id === bundledId ? [...new Set(mapping.archetypes.map(candidate => baseClass(candidate, 'en')))] : []
+  const groups = mapping?.id === defaultMappingId ? [...new Set(mapping.archetypes.map(candidate => baseClass(candidate, 'en')))] : []
   const search = current.search.trim().normalize('NFC').toLocaleLowerCase()
   const filtered = mapping?.archetypes.filter(candidate => {
     const inGroup = !current.group || baseClass(candidate, 'en') === current.group
