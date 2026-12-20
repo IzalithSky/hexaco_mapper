@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from 'react'
 import { items, pageCount, pageSize, quizProfile, type Answer, type Answers } from '../core/quiz'
-import { byDomain, domainModel, domains, parseScore, profileSummary, traitSummary, type Axis, type Model, type Profile, type Scores, type Traits } from '../core/traits'
+import { byDomain, domainModel, domains, parseScore, profileSummary, type Axis, type Model, type Profile, type Scores, type Traits } from '../core/traits'
 import type { I18n, Message } from '../i18n'
-import { Chart } from './Chart'
+import { ProfileChart } from './Chart'
 import { ScoreString } from './ScoreString'
 
 const anchors = [1, 2, 3, 4, 5] as const
@@ -121,7 +121,7 @@ export function Manual({ i, mode, setMode, scores, update, finish, back, quiz, c
       </form>
       <aside className="preview">
         <h2>{i.t('preview')}</h2>
-        <Chart i={i} traits={target && traitSummary(target.model, target.traits)} player={summary} draft />
+        <ProfileChart i={i} archetype={target} profile={draft} draft />
         {mode === 'manual24' && <>
           <Summary i={i} values={summary} />
           <button onClick={() => { setInvalid([]); setRevision(revision + 1); copySummary() }}>{i.t('copySummary')}</button>

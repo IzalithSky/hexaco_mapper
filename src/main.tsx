@@ -43,7 +43,7 @@ function App() {
       ? browseHref(saved) : homeBrowse
   })
   const [lastInput, setLastInput] = useState<Method>()
-  const [overlay, setOverlay] = useState<Target>()
+  const [comparing, setComparing] = useState(false)
   const [pending, setPending] = useState<Target>()
   const fileInput = useRef<HTMLInputElement>(null)
   const importGeneration = useRef(0)
@@ -102,7 +102,7 @@ function App() {
     location.hash = `#/collections/${method}`
   }
   function compare(mapping: string, archetype: string) {
-    setOverlay({ mapping, archetype })
+    setComparing(true)
     location.hash = browseHref(mapping, archetype)
   }
   function finish(profile: Profile) {
@@ -156,7 +156,7 @@ function App() {
     setSaving(false)
     setStore({ data: fresh(), notices: [] })
     setPending(undefined)
-    setOverlay(undefined)
+    setComparing(false)
     setBrowseDrafts({})
     setLastBrowse(homeBrowse)
     if (onBrowse) location.hash = homeBrowse
@@ -186,7 +186,7 @@ function App() {
           <span>{i.t('title')}<small>{i.t('subtitle')}</small></span>
         </a>
         <nav aria-label={i.t('nav')}>
-          <a href={lastBrowse} aria-current={onBrowse ? 'page' : undefined} onClick={() => setOverlay(undefined)}>{i.t('browse')}</a>
+          <a href={lastBrowse} aria-current={onBrowse ? 'page' : undefined}>{i.t('browse')}</a>
           {resume && <a href={`#/${resume}`} aria-current={page === resume ? 'page' : undefined}>
             {i.t(resume === 'quiz' ? 'quiz' : 'enter')}
           </a>}
@@ -205,8 +205,8 @@ function App() {
     <main className="container" tabIndex={-1}>
       {onBrowse ? <Browse i={i} mappings={mappings} mappingId={browseId} archetypeId={archetype}
         draft={browseDrafts[browseId]} update={draft => setBrowseDrafts(previous => ({ ...previous, [browseId]: draft }))}
-        profile={data.profile} comparing={overlay?.mapping === browseId && overlay.archetype === archetype}
-        compare={compare} alone={() => setOverlay(undefined)} request={method => begin(method, overlay)} importButton={openImport} /> :
+        profile={data.profile} comparing={comparing} compare={compare} alone={() => setComparing(false)}
+        request={(method, mapping, archetype) => begin(method, { mapping, archetype })} importButton={openImport} /> :
       page === 'collections' ? <section className="panel picker">
         <h1>{i.t('choose')}</h1>
         <div className="collections">{mappings.map(mapping => <label key={mapping.id}>
@@ -240,7 +240,7 @@ function App() {
         <div className="hero">
           <p className="eyebrow">{i.t('subtitle')}</p>
           <h1>{i.t('title')}</h1><p>{i.t('intro')}</p>
-          <a className="button primary" href={lastBrowse} onClick={() => setOverlay(undefined)}>{i.t('browse')}</a>
+          <a className="button primary" href={lastBrowse}>{i.t('browse')}</a>
         </div>
         <div className="start-grid">
           <article className="panel"><h2>{i.t('quiz')}</h2><p>{i.t('quizIntro')}</p><button onClick={() => begin('quiz')}>{i.t('quiz')}</button></article>

@@ -1,6 +1,6 @@
 # HEXACO Archetypes — implementation specification
 
-**Version 1.3**
+**Version 1.4**
 
 Bundle [D&D 5e (2014)](../src/data/dnd-5e-2014-hexaco.json), [World of Warcraft: Wrath of the Lich King](../src/data/wow-wotlk-hexaco.json) and [Lineage II: Interlude](../src/data/lineage-2-c6-hexaco.json). Use D&D as the initial catalogue and scoring selection.
 
@@ -15,7 +15,7 @@ Build a bilingual application that lets someone explore fantasy archetypes on th
 | Personality input | Full public-domain IPIP–HEXACO questionnaire, six domain sliders or 24 facet sliders. |
 | Mapping format | Versioned UTF-8 JSON. One file represents one independently ranked collection of archetypes, called a **mapping**. |
 | Built-in content | 118 D&D 5e (2014) subclasses in 13 base classes, including **Ranger → Horizon Walker**. Also include 30 World of Warcraft talent trees and 31 Lineage II professions. Support arbitrary imported collections. |
-| Main visual | A six-spoke JRPG-style radar chart with a centre polygon and a shaded tolerance band. |
+| Main visual | A JRPG-style radar chart with 24 facet spokes or six domain spokes, a centre polygon, and a shaded tolerance band. |
 | Interpretation | A creative similarity measure. An affinity of 80/100 is neither a probability nor a clinical assessment. |
 
 The personality questionnaire measures traits. The archetypes are authored interpretations of those traits. Do not claim the software predicts what someone will choose to play.
@@ -28,7 +28,7 @@ The personality questionnaire measures traits. The archetypes are authored inter
 2. Let the visitor choose a built-in or imported mapping, search names in either language, and select an archetype. Show its name, setting, short description, radar chart and numeric ranges immediately.
 3. Keep this view independent even if a profile already exists. The default chart contains only the archetype. Omit the player polygon, match score, ranking, personalised wording and player legend. Never create a neutral profile to make this screen work.
 4. Let visitors move between archetypes without losing search position. Give each one a stable route such as `#/browse/dnd-5e-2014/ranger-horizon-walker`. If an imported mapping is missing on opening a link, offer to load it by ID.
-5. Offer **Compare with me** as an explicit action. Reuse the existing profile or ask for an input method, then return to the selected archetype even if it ranks last. **View archetype alone** removes the overlay without deleting the profile.
+5. Offer **Compare with me** as an explicit action. Reuse the existing profile or ask for an input method, then return to the selected archetype even if it ranks last. Comparison stays on while switching archetypes or collections. **View archetype alone** turns it off without deleting the profile.
 
 ### B. Find matches
 
@@ -50,7 +50,7 @@ The personality questionnaire measures traits. The archetypes are authored inter
 
 ### Trait identifiers and order
 
-Use these exact, language-independent keys. Clockwise from the top, the chart always spells **H E X A C O**. Under each domain, the facet order is fixed.
+Use these exact, language-independent keys. Clockwise from the top, the chart follows **H E X A C O** domain order. Within each domain, the facet order is fixed.
 
 | Key | English | Українська | Facet keys in order |
 | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ affinity = 100 × exp(-0.5 × meanSquaredDeviation)
 - Display affinity out of 100 to one decimal. Retain full precision for ranking. Sort descending inside each mapping. For equal raw scores, show joint rank and use ascending ID for stable ordering. Locale changes cannot break ties.
 - The band has soft edges. Crossing it incurs no sudden penalty. A perfect match scores 100. Being one spread away on every axis scores about 60.65. Never rescale results to force a winner to 100.
 - Explain matches using the most distinctive aligned trait and largest absolute standardised difference. For the aligned trait, choose the smallest spread among axes within one spread, breaking ties by smallest absolute deviation and then canonical order. If none qualifies, report the closest trait. Suppress mismatch wording on a perfect match.
-- Display the exact trait, player value and class centre ± spread behind each explanation. In a 24-facet result, the six-spoke chart is a summary. Two identical summary shapes can have different facet scores.
+- Display the exact trait, player value and class centre ± spread behind each explanation. A 24-facet chart can distinguish profiles with identical domain averages. For comparisons across resolutions, offer a six-domain chart for both plotted layers and a facet chart for the layer with facet values.
 - Broad spreads can favour generalists. Before release, inspect the bundled catalogue for near-duplicate profiles and classes that dominate a diverse test set. Document any tuning. Do not imply empirical calibration.
 
 ## 6. Visual design
@@ -170,14 +170,14 @@ Make the radar chart the focal point of a readable fantasy character sheet. Use 
 
 | Element | Behaviour |
 | --- | --- |
-| Axes | H at 12 o’clock, then E, X, A, C and O clockwise. Centre 0, outer edge 100. Use fixed rings at 20-point intervals. Never rescale for a class. |
+| Axes | H or H1 at 12 o’clock, then the remaining domain or facet labels clockwise. Centre 0, outer edge 100. Use fixed rings at 20-point intervals. Never rescale for a class. |
 | Archetype | Dashed gold centre polygon. Shade the area between `max(0, centre − spread)` and `min(100, centre + spread)` on each spoke. Keep unclipped parameters in the details. |
 | Player | Solid teal polygon and circular markers, visible only in comparison mode. The legend reflects the visible layers. |
 | Details | Provide an accessible numeric table and horizontal range bars grouped by the six domains. Show all 24 facets when the mapping provides them. Omit unavailable player facets. A six-domain mapping only has six rows. |
 | Interaction | Hover, focus or tap an axis for its full translated label, centre, spread and available player score. Support manual editing through sliders and numeric fields. Dragging radar vertices is optional for six-domain entry only. |
-| Small screens | Keep chart proportions fixed. Use letters with an adjacent translated key when long labels would collide. Support keyboard and touch, visible focus, reduced motion and distinguishing marks beyond colour. |
+| Small screens | Keep chart proportions fixed. Use short labels with an adjacent translated key when long labels would collide. Support keyboard and touch, visible focus, reduced motion and distinguishing marks beyond colour. |
 
-For a quick test, the example Horizon Walker has domain centres **60, 31.25, 56.25, 57.5, 58.75, 82.5** in HEXACO order. Standalone and comparison views must draw exactly the same gold shape.
+For a quick test of the six-domain view, the example Horizon Walker has domain centres **60, 31.25, 56.25, 57.5, 58.75, 82.5** in HEXACO order. Standalone and comparison views must draw exactly the same gold shape.
 
 ## 7. Localisation and state
 
@@ -226,8 +226,8 @@ The bilingual descriptions and Ukrainian names are project interpretations. The 
 
 | ID | Reproducible check | Expected result |
 | --- | --- | --- |
-| A1 | Open Horizon Walker from a fresh session. | Six axes, class band and 24 facet rows appear. No player data, score or questionnaire prompt appears. |
-| A2 | Create a profile, browse a low-ranked class, compare, then return to standalone. | The class stays selected, the gold shape is unchanged and the player overlay disappears. No input is lost. |
+| A1 | Open Horizon Walker from a fresh session. | 24 axes, class band and 24 facet rows appear. No player data, score or questionnaire prompt appears. |
+| A2 | Create a profile, compare with a low-ranked class, switch archetypes and collections, then return to standalone. | Comparison stays on as you browse. Turning it off leaves the last class selected and removes the player overlay. No input is lost. |
 | A3 | Select D&D and an imported six-domain mapping with overlapping class IDs. | One ranking per mapping from one profile. Removing a mapping leaves the other ranking unchanged. |
 | A4 | Test the questionnaire key with all neutral responses, then with all keyed maxima and minima. | Every facet is 50, then 100, then 0. A single positive or reversed response changes only its own facet and parent domain. |
 | A5 | Leave one item unanswered, change language, navigate back and finish. | The missing item is identified. Existing answers, order, progress and scoring direction survive. |
@@ -238,7 +238,7 @@ The bilingual descriptions and Ukrainian names are project interpretations. The 
 | A10 | Load an English-only imported class in Ukrainian, then a class with markup in its name. | Fallback language is identified and markup displays as inert text. |
 | A11 | Test equal scores, a single-class mapping and a 120-class fixture. | Ties are stable, scores are absolute and every archetype is reachable. |
 | A12 | Reload during quiz and score entry, toggle saving imported files, then clear data. | The browser restores quiz progress, scores and collection choices. Imported JSON files persist when their local-save option is enabled. Clearing removes progress and imports. |
-| A13 | Give two detailed profiles identical domain means by swapping two different facet values in the same domain of the example. | Both draw the same player polygon. Only the unchanged profile is a perfect 24-facet match. |
+| A13 | Give two detailed profiles identical domain means by swapping two different facet values in the same domain of the example. | Their facet polygons differ even though their domain averages are identical. Only the unchanged profile is a perfect 24-facet match. |
 | A14 | Change the selected language while editing the manual profile. Select different mappings, then go back. | The active draft, mode and chosen mappings survive. New labels never change numeric values. |
 | A15 | Load the bundled file and search for “Horizon Walker” and “Мандрівник обріїв”. | Both searches open the same Ranger subclass. Exactly 118 subclasses are available across 13 groups, with no standalone base-class matches. |
 

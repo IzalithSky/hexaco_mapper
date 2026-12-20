@@ -1,10 +1,10 @@
 import { useLayoutEffect, useRef } from 'react'
 import { localized, type Archetype, type Localized, type Mapping } from '../core/mapping'
 import { match, rank, type Match } from '../core/scoring'
-import { facetModel, profileSummary, traitSummary, type Profile } from '../core/traits'
+import { facetModel, profileSummary, type Profile } from '../core/traits'
 import { defaultMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
-import { Chart, TraitTable } from './Chart'
+import { ProfileChart, TraitTable } from './Chart'
 import { Summary } from './Personality'
 import { ScoreString } from './ScoreString'
 
@@ -85,7 +85,7 @@ export function Browse({ i, mappings, mappingId, archetypeId, draft, update, pro
   i: I18n; mappings: Mapping[]; mappingId: string; archetypeId?: string
   draft?: BrowseDraft; update: (draft: BrowseDraft) => void; profile?: Profile; comparing: boolean
   compare: (mapping: string, archetype: string) => void; alone: () => void
-  request: (method: 'quiz' | 'manual') => void; importButton: () => void
+  request: (method: 'quiz' | 'manual', mapping: string, archetype: string) => void; importButton: () => void
 }) {
   const list = useRef<HTMLUListElement>(null)
   const current = draft ?? blank
@@ -109,7 +109,7 @@ export function Browse({ i, mappings, mappingId, archetypeId, draft, update, pro
     <div className="browse-grid">
       <aside className="panel index">
         <label htmlFor="catalogue-select">{i.t('collection')}</label>
-        <select id="catalogue-select" value={mappingId} onChange={event => { alone(); location.hash = browseHref(event.target.value) }}>
+        <select id="catalogue-select" value={mappingId} onChange={event => { location.hash = browseHref(event.target.value) }}>
           {!mapping && <option value={mappingId}>{mappingId}</option>}
           {mappings.map(candidate => {
             const name = localized(candidate.name, i.language)
@@ -133,8 +133,7 @@ export function Browse({ i, mappings, mappingId, archetypeId, draft, update, pro
             if (event.currentTarget.scrollTop !== current.scroll) update({ ...current, scroll: event.currentTarget.scrollTop })
           }}>
             {filtered.map(candidate => <li key={candidate.id}>
-              <a href={browseHref(mappingId, candidate.id)} aria-current={entry?.id === candidate.id ? 'page' : undefined}
-                onClick={event => { if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) alone() }}>
+              <a href={browseHref(mappingId, candidate.id)} aria-current={entry?.id === candidate.id ? 'page' : undefined}>
                 <Name i={i} text={candidate.name} />
               </a>
             </li>)}
@@ -149,22 +148,20 @@ export function Browse({ i, mappings, mappingId, archetypeId, draft, update, pro
               <h2><Name i={i} text={entry.name} /></h2>
               <p><Name i={i} text={entry.description} /></p>
               <div className="actions">
-                {player ? <button onClick={alone}>{i.t('alone')}</button> :
-                  <button className="primary" aria-expanded={!profile && comparing}
-                    onClick={() => compare(mapping.id, entry.id)}>{i.t('compare')}</button>}
+                {comparing ? <button onClick={alone}>{i.t('alone')}</button> :
+                  <button className="primary" onClick={() => compare(mapping.id, entry.id)}>{i.t('compare')}</button>}
               </div>
               {!profile && comparing && <div>
                 <p>{i.t('chooseMethod')}</p>
-                <div className="actions"><button onClick={() => request('quiz')}>{i.t('quiz')}</button>
-                  <button onClick={() => request('manual')}>{i.t('enter')}</button></div>
+                <div className="actions"><button onClick={() => request('quiz', mapping.id, entry.id)}>{i.t('quiz')}</button>
+                  <button onClick={() => request('manual', mapping.id, entry.id)}>{i.t('enter')}</button></div>
               </div>}
             </header>
-            <Chart key={entry.id} i={i} traits={traitSummary(mapping.model, entry.traits)} player={player && profileSummary(player)} />
+            <ProfileChart i={i} archetype={{ model: mapping.model, traits: entry.traits }} profile={player} />
             {result && <section className="comparison">
               <div className="affinity"><strong>{i.affinity(result.affinity)}</strong>
                 <span>{i.t('affinity')} · {i.t(result.resolution === facetModel ? 'manual24' : 'manual6')}</span></div>
               <Explanation i={i} entry={result} />
-              {result.resolution === facetModel && <p className="muted">{i.t('summaryChart')}</p>}
               <p className="muted">{i.t('interpretation')}</p>
             </section>}
             <TraitTable i={i} model={mapping.model} traits={entry.traits} profile={player} />
