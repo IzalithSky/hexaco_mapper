@@ -16,6 +16,7 @@ import { dataKey, fresh, languageKey, progressKey, saveProgress, start, startLan
 import { formatScoreString, parseScoreString } from '../src/core/score-string'
 import { startTheme, themeKey } from '../src/theme'
 import { translator } from '../src/i18n'
+import { shareResults } from '../src/share/results'
 
 function validated(raw: unknown, bundled = false): Mapping {
   const result = validateMapping(raw, bundled)
@@ -81,6 +82,25 @@ test('catalogues rank independently with stable ties, absolute scores and arbitr
   expect(scores[0].archetype.id).toBe('entry-000')
   expect(rank(summary, { ...mapping, archetypes: [archetypes[0]] })[0]).toMatchObject({ rank: 1, joint: false, affinity: scores[0].affinity })
   expect(rank(summary, catalogue)).toHaveLength(118)
+})
+
+test('share results keep five matches per enabled category with independent IDs and stable ties', () => {
+  const imported = validated(riverward)
+  const mappingSubset = [catalogue, imported]
+  const results = shareResults(detailed, mappingSubset)
+  expect(results.map(entry => entry.mapping.id)).toEqual(mappingSubset.map(entry => entry.id))
+  expect(results[0].matches).toEqual(rank(detailed, catalogue).slice(0, 5))
+  expect(results[0].matches[0].archetype.id).toBe(horizon.id)
+  expect(results[1].matches).toEqual(rank(detailed, imported).slice(0, 5))
+  expect(results[1].matches.length).toBeLessThan(5)
+  expect(results[1].matches[0].resolution).toBe(domainModel)
+  expect(shareResults(detailed, [])).toEqual([])
+  const tied = { ...imported, archetypes: Array.from({ length: 6 }, (_, n) => ({
+    ...imported.archetypes[0], id: `tied-${5 - n}`,
+  })) }
+  const matches = shareResults(detailed, [tied])[0].matches
+  expect(matches.map(entry => entry.archetype.id)).toEqual(['tied-0', 'tied-1', 'tied-2', 'tied-3', 'tied-4'])
+  expect(matches.every(entry => entry.rank === 1 && entry.joint)).toBe(true)
 })
 
 test('shared validation covers both models and actionable error paths', () => {

@@ -5,6 +5,7 @@ import { Catalogue, LocalizedName, matchesHref } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { MappingPrompt } from './components/MappingPrompt'
 import { ScoreSummary } from './components/ScoreSummary'
+import { ShareMatches } from './components/ShareMatches'
 import { localized } from './core/mapping'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
@@ -50,7 +51,7 @@ function App() {
   const importGeneration = useRef(0)
   const i = translator(language)
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
-  const visibleMappings = mappings.filter(mapping => !data.hiddenMappings.includes(mapping.id))
+  const visibleMappings = useMemo(() => mappings.filter(mapping => !data.hiddenMappings.includes(mapping.id)), [mappings, data.hiddenMappings])
   function findMapping(key?: string) {
     if (!key) return
     const replacement = bundledMappingAliases.get(key)
@@ -218,11 +219,14 @@ function App() {
       page === 'manual' ? <Manual key={resetCount} i={i} scores={data.manualDraft}
         update={(axis, value) => update(previous => ({ ...previous, manualDraft: { ...previous.manualDraft, [axis]: value } }))}
         finish={scores => saveScores('manual24', scores)} /> :
-      page === 'scores' ? <ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
+      page === 'scores' ? <><ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
         select={source => update(previous => ({ ...previous, source }))}
-        load={scores => saveScores('import', scores)} /> :
+        load={scores => saveScores('import', scores)} />
+        <ShareMatches i={i} mappings={visibleMappings} profile={profile} neutral={!savedScores} theme={theme} />
+      </> :
       <>
         <h1>{i.t('matches')}</h1>
+        <ShareMatches i={i} mappings={visibleMappings} profile={profile} neutral={!savedScores} theme={theme} />
         {missingMapping && <p className="muted" role="status">{i.t('missingMapping', { id: missingMapping })}</p>}
         {hiddenMapping && <p className="muted" role="status">
           {i.t('hiddenMapping', { name: localized(hiddenMapping.name, language).value })}
