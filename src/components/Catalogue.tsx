@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useRef, type KeyboardEvent } from 'react'
+import { useLayoutEffect, useMemo, useRef } from 'react'
 import { localized, type Localized, type Mapping } from '../core/mapping'
 import { rank } from '../core/scoring'
 import { domainModel, expandDomains, type Profile } from '../core/traits'
@@ -18,23 +18,12 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
   profile: Profile; neutral: boolean
 }) {
   const list = useRef<HTMLOListElement>(null)
-  const tabs = useRef<HTMLDivElement>(null)
   const candidates = useMemo(() => rank(profile, mapping), [profile, mapping])
   const selected = candidates.find(candidate => candidate.archetype.id === archetypeId) ?? candidates[0]
   const { archetype } = selected
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits
 
-  useLayoutEffect(() => {
-    const strip = tabs.current
-    const tab = strip?.querySelector('[aria-selected="true"]')
-    if (strip && tab) {
-      const viewport = strip.getBoundingClientRect()
-      const bounds = tab.getBoundingClientRect()
-      if (bounds.left < viewport.left) strip.scrollLeft += bounds.left - viewport.left
-      if (bounds.right > viewport.right) strip.scrollLeft += bounds.right - viewport.right
-    }
-  }, [mapping.id, i.language])
   useLayoutEffect(() => {
     const index = list.current
     const row = index?.querySelector('[aria-current]')
@@ -46,37 +35,15 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
     }
   }, [mapping.id, archetype.id, candidates])
 
-  function selectTab(event: KeyboardEvent<HTMLAnchorElement>, index: number) {
-    let next: number
-    switch (event.key) {
-      case 'ArrowRight': next = (index + 1) % mappings.length; break
-      case 'ArrowLeft': next = (index + mappings.length - 1) % mappings.length; break
-      case 'Home': next = 0; break
-      case 'End': next = mappings.length - 1; break
-      default: return
-    }
-    event.preventDefault()
-    const tab = tabs.current?.querySelectorAll('a')[next]
-    tab?.focus()
-    tab?.click()
-  }
-
   return <>
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
-    <div className="model-tabs" role="tablist" aria-label={i.t('collection')} ref={tabs}>
-      {mappings.map((candidate, index) => <a key={candidate.id} id={`tab-${candidate.id}`} role="tab"
-        aria-selected={candidate.id === mapping.id} aria-controls={candidate.id === mapping.id ? 'model-panel' : undefined}
-        tabIndex={candidate.id === mapping.id ? 0 : -1} href={matchesHref(candidate.id)}
-        onKeyDown={event => {
-          if (event.key === ' ') {
-            event.preventDefault()
-            event.currentTarget.click()
-          } else selectTab(event, index)
-        }}>
-        <LocalizedName i={i} text={candidate.name} />
+    <nav className="mapping-grid" aria-label={i.t('collection')}>
+      {mappings.map(candidate => <a key={candidate.id} id={`mapping-${candidate.id}`}
+        aria-current={candidate.id === mapping.id ? 'true' : undefined} href={matchesHref(candidate.id)}>
+        <span><LocalizedName i={i} text={candidate.name} /></span>
       </a>)}
-    </div>
-    <div className="browse-grid" id="model-panel" role="tabpanel" aria-labelledby={`tab-${mapping.id}`}>
+    </nav>
+    <section className="browse-grid" aria-labelledby={`mapping-${mapping.id}`}>
       <div className="panel index" key={mapping.id}>
         <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('affinity')}</span></div>
         <ol className="archetype-list" ref={list}>
@@ -96,6 +63,6 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
         </header>
         <ScoreChart i={i} scores={profile.values} traits={traits} />
       </article>
-    </div>
+    </section>
   </>
 }

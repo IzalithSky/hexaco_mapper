@@ -229,10 +229,10 @@ function App() {
         </p>}
         {mapping ? <Catalogue i={i} mappings={visibleMappings} mapping={mapping}
           archetypeId={mapping === requested ? archetype : undefined} profile={profile} neutral={!savedScores} /> :
-          <p className="muted" role="status">{i.t('noMappingTabs')}</p>}
+          <p className="muted" role="status">{i.t('noVisibleMappings')}</p>}
         <section className="workspace panel">
           <fieldset className="mapping-selector">
-            <legend>{i.t('mappingTabs')}</legend>
+            <legend>{i.t('availableMappings')}</legend>
             {mappings.map(option => <label key={option.id}>
               <input type="checkbox" checked={!data.hiddenMappings.includes(option.id)}
                 onChange={event => showMapping(option.id, event.target.checked)} />
