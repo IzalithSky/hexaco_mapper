@@ -2,7 +2,7 @@
 
 **Version 1.1 · D&D 5e (2014) · Ready for implementation**
 
-Use this specification with the companion file [dnd-5e-2014-hexaco.json](dnd-5e-2014-hexaco.json). Bundle that file as the default mapping. This edition supersedes the earlier catalogue plan.
+Use this specification with the companion file [dnd-5e-2014-hexaco.json](../src/data/dnd-5e-2014-hexaco.json). Bundle that file as the default mapping. This edition supersedes the earlier catalogue plan.
 
 Build a bilingual application that lets someone explore fantasy archetypes on their own or discover which archetypes resemble their everyday personality. A single profile can produce a different result in every selected setting. Someone should be able to add a new setting by importing a file without changing the application.
 

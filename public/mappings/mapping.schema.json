@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HEXACO Archetype Mapping v1",
+  "type": "object",
+  "$comment": "The application additionally checks that archetype IDs are unique within each file and that mapping IDs are unique across loaded files.",
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "model",
+    "archetypes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "name": {
+      "$ref": "#/$defs/localeText"
+    },
+    "model": {
+      "enum": [
+        "ipip-hexaco-24-v1",
+        "hexaco-6-v1"
+      ]
+    },
+    "archetypes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/archetype"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "ipip-hexaco-24-v1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "archetypes": {
+            "items": {
+              "properties": {
+                "traits": {
+                  "$ref": "#/$defs/facets"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "hexaco-6-v1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "archetypes": {
+            "items": {
+              "properties": {
+                "traits": {
+                  "$ref": "#/$defs/domains"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "localeText": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "pair": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "prefixItems": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        }
+      ],
+      "items": false
+    },
+    "archetype": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "traits"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/localeText"
+        },
+        "description": {
+          "$ref": "#/$defs/localeText"
+        },
+        "traits": {
+          "type": "object"
+        }
+      }
+    },
+    "facets": {
+      "type": "object",
+      "required": [
+        "sincerity",
+        "fairness",
+        "greedAvoidance",
+        "modesty",
+        "fearfulness",
+        "anxiety",
+        "dependence",
+        "sentimentality",
+        "expressiveness",
+        "socialBoldness",
+        "sociability",
+        "liveliness",
+        "forgiveness",
+        "gentleness",
+        "flexibility",
+        "patience",
+        "organisation",
+        "diligence",
+        "perfectionism",
+        "prudence",
+        "aestheticAppreciation",
+        "inquisitiveness",
+        "creativity",
+        "unconventionality"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sincerity": {
+          "$ref": "#/$defs/pair"
+        },
+        "fairness": {
+          "$ref": "#/$defs/pair"
+        },
+        "greedAvoidance": {
+          "$ref": "#/$defs/pair"
+        },
+        "modesty": {
+          "$ref": "#/$defs/pair"
+        },
+        "fearfulness": {
+          "$ref": "#/$defs/pair"
+        },
+        "anxiety": {
+          "$ref": "#/$defs/pair"
+        },
+        "dependence": {
+          "$ref": "#/$defs/pair"
+        },
+        "sentimentality": {
+          "$ref": "#/$defs/pair"
+        },
+        "expressiveness": {
+          "$ref": "#/$defs/pair"
+        },
+        "socialBoldness": {
+          "$ref": "#/$defs/pair"
+        },
+        "sociability": {
+          "$ref": "#/$defs/pair"
+        },
+        "liveliness": {
+          "$ref": "#/$defs/pair"
+        },
+        "forgiveness": {
+          "$ref": "#/$defs/pair"
+        },
+        "gentleness": {
+          "$ref": "#/$defs/pair"
+        },
+        "flexibility": {
+          "$ref": "#/$defs/pair"
+        },
+        "patience": {
+          "$ref": "#/$defs/pair"
+        },
+        "organisation": {
+          "$ref": "#/$defs/pair"
+        },
+        "diligence": {
+          "$ref": "#/$defs/pair"
+        },
+        "perfectionism": {
+          "$ref": "#/$defs/pair"
+        },
+        "prudence": {
+          "$ref": "#/$defs/pair"
+        },
+        "aestheticAppreciation": {
+          "$ref": "#/$defs/pair"
+        },
+        "inquisitiveness": {
+          "$ref": "#/$defs/pair"
+        },
+        "creativity": {
+          "$ref": "#/$defs/pair"
+        },
+        "unconventionality": {
+          "$ref": "#/$defs/pair"
+        }
+      }
+    },
+    "domains": {
+      "type": "object",
+      "required": [
+        "H",
+        "E",
+        "X",
+        "A",
+        "C",
+        "O"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "H": {
+          "$ref": "#/$defs/pair"
+        },
+        "E": {
+          "$ref": "#/$defs/pair"
+        },
+        "X": {
+          "$ref": "#/$defs/pair"
+        },
+        "A": {
+          "$ref": "#/$defs/pair"
+        },
+        "C": {
+          "$ref": "#/$defs/pair"
+        },
+        "O": {
+          "$ref": "#/$defs/pair"
+        }
+      }
+    }
+  }
+}

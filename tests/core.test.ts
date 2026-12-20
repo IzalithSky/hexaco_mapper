@@ -1,0 +1,140 @@
+import { expect, test } from 'vitest'
+import dnd from '../src/data/dnd-5e-2014-hexaco.json'
+import instrument from '../src/data/ipip-hexaco.json'
+import riverward from '../public/mappings/riverward-hexaco.json'
+import schema from '../public/mappings/mapping.schema.json'
+import wow from '../examples/wow-wotlk-hexaco.json'
+import lineage from '../examples/lineage-2-c6-hexaco.json'
+import { localized, validateMapping, type Mapping } from '../src/core/mapping'
+import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
+import { match, rank } from '../src/core/scoring'
+import { byDomain, defaults, domainModel, domains, facetModel, facets, parseScore, profileSummary, traitSummary, type Profile } from '../src/core/traits'
+
+function validated(raw: unknown, bundled = false): Mapping {
+  const result = validateMapping(raw, bundled)
+  if (!result.mapping) throw new Error(JSON.stringify(result.issue))
+  return result.mapping
+}
+const catalogue = validated(dnd, true)
+const horizon = catalogue.archetypes.find(entry => entry.id === 'ranger-horizon-walker')!
+const centres = Object.fromEntries(facets.map(facet => [facet, horizon.traits[facet][0]]))
+const detailed: Profile = { source: 'manual24', values: centres }
+const summary: Profile = { source: 'manual6', values: profileSummary(detailed) }
+
+test('bundled roster is bilingual with 118 subclasses in 13 base classes', () => {
+  const counts: Record<string, number> = {}
+  for (const entry of catalogue.archetypes) {
+    const [group, subclass] = entry.name.en.split(' → ')
+    expect(subclass).toBeTruthy()
+    counts[group] = (counts[group] ?? 0) + 1
+    expect(entry.name.uk.split(' → ')[1]).toBeTruthy()
+  }
+  expect(counts).toEqual({ Artificer: 4, Barbarian: 9, Bard: 8, Cleric: 14, Druid: 7, Fighter: 10, Monk: 10,
+    Paladin: 9, Ranger: 8, Rogue: 9, Sorcerer: 8, Warlock: 9, Wizard: 13 })
+  expect(catalogue.archetypes).toHaveLength(118)
+  for (const term of ['Horizon Walker', 'Мандрівник обріїв']) {
+    expect(catalogue.archetypes.filter(entry => Object.values(entry.name).some(name => name.includes(term))))
+      .toEqual([horizon])
+  }
+})
+
+test('Horizon Walker scores at the highest shared resolution', () => {
+  expect(Object.values(profileSummary(detailed))).toEqual([60, 31.25, 56.25, 57.5, 58.75, 82.5])
+  expect(domains.map(axis => traitSummary(facetModel, horizon.traits)[axis][0])).toEqual(Object.values(summary.values))
+  expect(match(detailed, facetModel, horizon).affinity).toBe(100)
+  expect(match(detailed, facetModel, horizon).mismatch).toBeUndefined()
+  expect(match(summary, facetModel, horizon)).toMatchObject({ affinity: 100, resolution: domainModel })
+  const moved: Profile = { ...detailed, values: { ...centres, inquisitiveness: 85 } }
+  const result = match(moved, facetModel, horizon)
+  expect(result.affinity).toBeCloseTo(97.9382, 3)
+  expect(result.mismatch?.axis).toBe('inquisitiveness')
+  const swapped: Profile = { ...detailed, values: { ...centres, inquisitiveness: 80, aestheticAppreciation: 95 } }
+  expect(profileSummary(swapped)).toEqual(profileSummary(detailed))
+  expect(match(swapped, facetModel, horizon).affinity).toBeLessThan(100)
+  const narrow = validated(riverward)
+  expect(match(detailed, narrow.model, narrow.archetypes[0])).toEqual(match(summary, narrow.model, narrow.archetypes[0]))
+})
+
+test('direction and canonical explanation rules are deterministic', () => {
+  const sample = validated(riverward).archetypes[0]
+  const oneSpread: Profile = { source: 'manual6', values: Object.fromEntries(domains.map(axis => [axis, sample.traits[axis][0] - sample.traits[axis][1]])) }
+  const result = match(oneSpread, domainModel, sample)
+  expect(result.affinity).toBeCloseTo(60.6531, 3)
+  expect(result.aligned.axis).toBe('O')
+  expect(result.mismatch?.axis).toBe('H')
+})
+
+test('catalogues rank independently with stable ties, absolute scores and arbitrary lengths', () => {
+  const mapping = validated(riverward)
+  expect(mapping.archetypes[0].id).toBe(horizon.id)
+  const archetypes = Array.from({ length: 120 }, (_, n) => ({ ...mapping.archetypes[0], id: `entry-${String(119 - n).padStart(3, '0')}` }))
+  const scores = rank(summary, { ...mapping, archetypes })
+  expect(scores).toHaveLength(120)
+  expect(scores.every(entry => entry.rank === 1 && entry.joint && entry.affinity < 100)).toBe(true)
+  expect(scores[0].archetype.id).toBe('entry-000')
+  expect(rank(summary, { ...mapping, archetypes: [archetypes[0]] })[0]).toMatchObject({ rank: 1, joint: false, affinity: scores[0].affinity })
+  expect(rank(summary, catalogue)).toHaveLength(118)
+})
+
+test('shared validation covers both models, optional imports and actionable error paths', () => {
+  expect(validated(wow).archetypes.length).toBeGreaterThan(0)
+  expect(validated(lineage).archetypes.length).toBeGreaterThan(0)
+  expect(schema.$defs.facets.required).toEqual(facets)
+  expect(schema.$defs.domains.required).toEqual(domains)
+  const sample = validated(structuredClone(riverward))
+  sample.archetypes[0].traits.unknown = [50, 20]
+  expect(validateMapping(sample).issue).toMatchObject({ code: 'unknownAxis', path: 'archetypes[0].traits["unknown"]' })
+  delete sample.archetypes[0].traits.unknown
+  sample.archetypes[0].traits.H = [50, 0]
+  expect(validateMapping(sample).issue).toMatchObject({ code: 'spread', path: 'archetypes[0].traits.H[1]' })
+  sample.archetypes[0].traits.H = [Infinity, 20]
+  expect(validateMapping(sample).issue?.code).toBe('centre')
+  delete sample.archetypes[0].traits.H
+  expect(validateMapping(sample).issue?.code).toBe('pair')
+  expect(validateMapping({ ...riverward, schemaVersion: 2 }).issue?.code).toBe('version')
+  expect(validateMapping({ ...riverward, model: 'unrecognised' }).issue?.code).toBe('model')
+  expect(validateMapping({ ...riverward, archetypes: Array(2).fill(riverward.archetypes[0]) }).issue?.code).toBe('duplicateClass')
+  expect(validateMapping({ ...riverward, name: { en: 'Plain' } }, true).issue?.code).toBe('locales')
+  expect(localized({ fr: 'Autre', en: '<tag>' }, 'uk')).toEqual({ locale: 'en', value: '<tag>' })
+  expect(localized({ fr: 'Autre' }, 'uk')).toEqual({ locale: 'fr', value: 'Autre' })
+})
+
+test('IPIP contains 240 uniquely identified translated items with balanced page size and the published key counts', () => {
+  const positives = [1, 5, 2, 4, 5, 5, 10, 5, 5, 5, 5, 8, 4, 4, 2, 5, 5, 5, 8, 3, 5, 6, 6, 5]
+  expect(instrument.items).toHaveLength(240)
+  expect(new Set(items.map(item => item.id)).size).toBe(240)
+  expect(items.every(item => item.text.en.trim() && item.text.uk.trim() && [1, -1].includes(item.direction))).toBe(true)
+  expect(facets.map(facet => items.filter(item => item.facet === facet).length)).toEqual(Array(24).fill(10))
+  expect(facets.map(facet => items.filter(item => item.facet === facet && item.direction === 1).length)).toEqual(positives)
+  expect(pageCount).toBe(20)
+  for (let offset = 0; offset < items.length; offset += pageSize) {
+    expect(new Set(items.slice(offset, offset + pageSize).map(item => item.facet)).size).toBe(pageSize)
+  }
+})
+
+test('quiz scores neutrals, keyed extremes, individual edits and incomplete answers', () => {
+  const neutral = Object.fromEntries(items.map(item => [item.id, 3 as Answer]))
+  const maximum = Object.fromEntries(items.map(item => [item.id, (item.direction === 1 ? 5 : 1) as Answer]))
+  const minimum = Object.fromEntries(items.map(item => [item.id, (item.direction === 1 ? 1 : 5) as Answer]))
+  expect(quizProfile(neutral)?.values).toEqual(defaults(facetModel))
+  expect(Object.values(quizProfile(maximum)!.values)).toEqual(Array(24).fill(100))
+  expect(Object.values(quizProfile(minimum)!.values)).toEqual(Array(24).fill(0))
+  for (const direction of [1, -1]) {
+    const item = items.find(candidate => candidate.direction === direction)!
+    const changed = quizProfile({ ...neutral, [item.id]: 4 })!
+    expect(changed.values).toEqual({ ...defaults(facetModel), [item.facet]: 50 + direction * 2.5 })
+    const parent = domains.find(domain => (byDomain[domain] as readonly string[]).includes(item.facet))!
+    expect(profileSummary(changed)).toEqual({ ...defaults(domainModel), [parent]: 50 + direction * .625 })
+  }
+  delete neutral[items[0].id]
+  expect(quizProfile(neutral)).toBeUndefined()
+})
+
+test('localized number entry preserves fractional scores and rejects invalid input', () => {
+  expect(parseScore('62,5', 'uk')).toBe(62.5)
+  expect(parseScore('62.5', 'en')).toBe(62.5)
+  expect(parseScore('62,5', 'en')).toBeUndefined()
+  for (const raw of ['', '-1', '101', 'Infinity', '1e1', '0x50']) expect(parseScore(raw, 'en')).toBeUndefined()
+  expect(parseScore('0', 'uk')).toBe(0)
+  expect(parseScore('100', 'en')).toBe(100)
+})

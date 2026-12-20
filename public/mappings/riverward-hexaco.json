@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "riverward",
+  "name": {
+    "en": "Riverward · Guild expedition",
+    "uk": "Надріччя · Експедиція гільдії"
+  },
+  "model": "hexaco-6-v1",
+  "archetypes": [
+    {
+      "id": "ranger-horizon-walker",
+      "name": {
+        "en": "Marsh Wayfinder",
+        "uk": "Болотний провідник"
+      },
+      "description": {
+        "en": "Reads reed beds and follows the changing channels to guide supply crews upriver.",
+        "uk": "Читає очеретяні зарості й стежить за мінливими протоками, щоб вести команди постачання вгору річкою."
+      },
+      "traits": {
+        "H": [
+          60,
+          25
+        ],
+        "E": [
+          30,
+          20
+        ],
+        "X": [
+          50,
+          35
+        ],
+        "A": [
+          55,
+          25
+        ],
+        "C": [
+          65,
+          25
+        ],
+        "O": [
+          90,
+          10
+        ]
+      }
+    },
+    {
+      "id": "ferrymaster",
+      "name": {
+        "en": "Ferrymaster",
+        "uk": "Очільник переправи"
+      },
+      "description": {
+        "en": "Keeps crossings orderly and settles quarrels before the last boat leaves.",
+        "uk": "Пильнує порядок на переправі й залагоджує суперечки до відходу останнього човна."
+      },
+      "traits": {
+        "H": [
+          75,
+          18
+        ],
+        "E": [
+          51,
+          28
+        ],
+        "X": [
+          72,
+          24
+        ],
+        "A": [
+          78,
+          18
+        ],
+        "C": [
+          82,
+          17
+        ],
+        "O": [
+          35,
+          25
+        ]
+      }
+    }
+  ]
+}

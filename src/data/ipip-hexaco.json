@@ -1,0 +1,2168 @@
+{
+  "version": "ipip-hexaco-24-v1",
+  "instrument": "Preliminary IPIP scales for HEXACO-PI (Ashton, Lee & Goldberg, 2007)",
+  "source": "https://ipip.ori.org/newHEXACO_PI_key.htm",
+  "retrieved": "2026-12-20",
+  "items": [
+    {
+      "id": "sincerity-01",
+      "facet": "sincerity",
+      "direction": 1,
+      "text": {
+        "en": "Don't pretend to be more than I am.",
+        "uk": "Не вдаю, ніби я визначніша людина, ніж є насправді."
+      }
+    },
+    {
+      "id": "sincerity-02",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Use flattery to get ahead.",
+        "uk": "Лестощами прокладаю собі шлях уперед."
+      }
+    },
+    {
+      "id": "sincerity-03",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Tell other people what they want to hear so that they will do what I want them to do.",
+        "uk": "Кажу людям те, що вони хочуть почути, аби вони зробили те, чого я хочу."
+      }
+    },
+    {
+      "id": "sincerity-04",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Put on a show to impress people.",
+        "uk": "Влаштовую виставу, щоб справити враження на людей."
+      }
+    },
+    {
+      "id": "sincerity-05",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Switch my loyalties when I feel like it.",
+        "uk": "Змінюю свої прихильності, коли мені заманеться."
+      }
+    },
+    {
+      "id": "sincerity-06",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Play a role in order to impress people.",
+        "uk": "Граю роль, щоб справити враження на людей."
+      }
+    },
+    {
+      "id": "sincerity-07",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Pretend to be concerned for others.",
+        "uk": "Вдаю, що переймаюся іншими."
+      }
+    },
+    {
+      "id": "sincerity-08",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Act like different people in different situations.",
+        "uk": "У різних ситуаціях поводжуся так, ніби я різні люди."
+      }
+    },
+    {
+      "id": "sincerity-09",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Find it necessary to please the people who have power.",
+        "uk": "Вважаю за потрібне догоджати тим, хто має владу."
+      }
+    },
+    {
+      "id": "sincerity-10",
+      "facet": "sincerity",
+      "direction": -1,
+      "text": {
+        "en": "Let people push me around to help them feel important.",
+        "uk": "Дозволяю людям мною попихати, щоб вони почувалися важливими."
+      }
+    },
+    {
+      "id": "fairness-01",
+      "facet": "fairness",
+      "direction": 1,
+      "text": {
+        "en": "Would never take things that aren't mine.",
+        "uk": "Ніколи не беру чужого."
+      }
+    },
+    {
+      "id": "fairness-02",
+      "facet": "fairness",
+      "direction": 1,
+      "text": {
+        "en": "Would never cheat on my taxes.",
+        "uk": "За жодних обставин не обманюю з податками."
+      }
+    },
+    {
+      "id": "fairness-03",
+      "facet": "fairness",
+      "direction": 1,
+      "text": {
+        "en": "Return extra change when a cashier makes a mistake.",
+        "uk": "Повертаю зайву решту, коли касир помиляється."
+      }
+    },
+    {
+      "id": "fairness-04",
+      "facet": "fairness",
+      "direction": 1,
+      "text": {
+        "en": "Would feel very badly for a long time if I were to steal from someone.",
+        "uk": "Мене довго мучило б сумління, якби я щось у когось украла чи вкрав."
+      }
+    },
+    {
+      "id": "fairness-05",
+      "facet": "fairness",
+      "direction": 1,
+      "text": {
+        "en": "Try to follow the rules.",
+        "uk": "Намагаюся дотримуватися правил."
+      }
+    },
+    {
+      "id": "fairness-06",
+      "facet": "fairness",
+      "direction": -1,
+      "text": {
+        "en": "Admire a really clever scam.",
+        "uk": "Захоплююся справді хитрою аферою."
+      }
+    },
+    {
+      "id": "fairness-07",
+      "facet": "fairness",
+      "direction": -1,
+      "text": {
+        "en": "Cheat to get ahead.",
+        "uk": "Вдаюся до обману, щоб досягти успіху."
+      }
+    },
+    {
+      "id": "fairness-08",
+      "facet": "fairness",
+      "direction": -1,
+      "text": {
+        "en": "Steal things.",
+        "uk": "Краду речі."
+      }
+    },
+    {
+      "id": "fairness-09",
+      "facet": "fairness",
+      "direction": -1,
+      "text": {
+        "en": "Cheat on people who have trusted me.",
+        "uk": "Обманюю людей, які мені довірилися."
+      }
+    },
+    {
+      "id": "fairness-10",
+      "facet": "fairness",
+      "direction": -1,
+      "text": {
+        "en": "Would not regret my behavior if I were to take advantage of someone impulsively.",
+        "uk": "Мене не мучило б сумління, якби я зопалу скористалася чи скористався кимось."
+      }
+    },
+    {
+      "id": "greed-avoidance-01",
+      "facet": "greedAvoidance",
+      "direction": 1,
+      "text": {
+        "en": "Would not enjoy being a famous celebrity.",
+        "uk": "Мені не сподобалося б бути знаменитістю."
+      }
+    },
+    {
+      "id": "greed-avoidance-02",
+      "facet": "greedAvoidance",
+      "direction": 1,
+      "text": {
+        "en": "Don't strive for elegance in my appearance.",
+        "uk": "Не прагну елегантності у своєму зовнішньому вигляді."
+      }
+    },
+    {
+      "id": "greed-avoidance-03",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Love luxury.",
+        "uk": "Люблю розкіш."
+      }
+    },
+    {
+      "id": "greed-avoidance-04",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Have a strong need for power.",
+        "uk": "Відчуваю сильну потребу у владі."
+      }
+    },
+    {
+      "id": "greed-avoidance-05",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Seek status.",
+        "uk": "Прагну високого статусу."
+      }
+    },
+    {
+      "id": "greed-avoidance-06",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Am mainly interested in money.",
+        "uk": "Мене передусім цікавлять гроші."
+      }
+    },
+    {
+      "id": "greed-avoidance-07",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Wish to stay young forever.",
+        "uk": "Хочу залишатися молодою людиною назавжди."
+      }
+    },
+    {
+      "id": "greed-avoidance-08",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Try to impress others.",
+        "uk": "Намагаюся справити враження на інших."
+      }
+    },
+    {
+      "id": "greed-avoidance-09",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Prefer to eat at expensive restaurants.",
+        "uk": "Віддаю перевагу дорогим ресторанам."
+      }
+    },
+    {
+      "id": "greed-avoidance-10",
+      "facet": "greedAvoidance",
+      "direction": -1,
+      "text": {
+        "en": "Am out for my own personal gain.",
+        "uk": "Дбаю про власну вигоду."
+      }
+    },
+    {
+      "id": "modesty-01",
+      "facet": "modesty",
+      "direction": 1,
+      "text": {
+        "en": "Don't think that I'm better than other people.",
+        "uk": "Не вважаю себе кращою людиною за інших."
+      }
+    },
+    {
+      "id": "modesty-02",
+      "facet": "modesty",
+      "direction": 1,
+      "text": {
+        "en": "See myself as an average person.",
+        "uk": "Бачу себе пересічною людиною."
+      }
+    },
+    {
+      "id": "modesty-03",
+      "facet": "modesty",
+      "direction": 1,
+      "text": {
+        "en": "Am just an ordinary person.",
+        "uk": "Я просто звичайна людина."
+      }
+    },
+    {
+      "id": "modesty-04",
+      "facet": "modesty",
+      "direction": 1,
+      "text": {
+        "en": "Consider myself an average person.",
+        "uk": "Вважаю себе пересічною людиною."
+      }
+    },
+    {
+      "id": "modesty-05",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Would like to have more power than other people.",
+        "uk": "Мені хотілося б мати більше влади, ніж інші."
+      }
+    },
+    {
+      "id": "modesty-06",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Believe that I am better than others.",
+        "uk": "Вважаю себе кращою людиною за інших."
+      }
+    },
+    {
+      "id": "modesty-07",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Like to attract attention.",
+        "uk": "Люблю привертати увагу."
+      }
+    },
+    {
+      "id": "modesty-08",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Am more capable than most others.",
+        "uk": "Маю більше здібностей, ніж більшість людей."
+      }
+    },
+    {
+      "id": "modesty-09",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Am likely to show off if I get the chance.",
+        "uk": "Якщо випаде нагода, найімовірніше, похизуюся."
+      }
+    },
+    {
+      "id": "modesty-10",
+      "facet": "modesty",
+      "direction": -1,
+      "text": {
+        "en": "Boast about my virtues.",
+        "uk": "Вихваляюся своїми чеснотами."
+      }
+    },
+    {
+      "id": "fearfulness-01",
+      "facet": "fearfulness",
+      "direction": 1,
+      "text": {
+        "en": "Am a physical coward.",
+        "uk": "Боюся фізичної небезпеки."
+      }
+    },
+    {
+      "id": "fearfulness-02",
+      "facet": "fearfulness",
+      "direction": 1,
+      "text": {
+        "en": "Begin to panic when there is danger.",
+        "uk": "Починаю панікувати, коли виникає небезпека."
+      }
+    },
+    {
+      "id": "fearfulness-03",
+      "facet": "fearfulness",
+      "direction": 1,
+      "text": {
+        "en": "Would fear walking in a high-crime part of a city.",
+        "uk": "Мені було б страшно йти районом міста з високим рівнем злочинності."
+      }
+    },
+    {
+      "id": "fearfulness-04",
+      "facet": "fearfulness",
+      "direction": 1,
+      "text": {
+        "en": "Tremble in dangerous situations.",
+        "uk": "Тремчу в небезпечних ситуаціях."
+      }
+    },
+    {
+      "id": "fearfulness-05",
+      "facet": "fearfulness",
+      "direction": 1,
+      "text": {
+        "en": "Would never go riding down a stretch of rapids in a canoe.",
+        "uk": "За жодних обставин не пливу на каное через річкові пороги."
+      }
+    },
+    {
+      "id": "fearfulness-06",
+      "facet": "fearfulness",
+      "direction": -1,
+      "text": {
+        "en": "Like to do frightening things.",
+        "uk": "Люблю робити те, що лякає."
+      }
+    },
+    {
+      "id": "fearfulness-07",
+      "facet": "fearfulness",
+      "direction": -1,
+      "text": {
+        "en": "Face danger confidently.",
+        "uk": "Упевнено зустрічаю небезпеку."
+      }
+    },
+    {
+      "id": "fearfulness-08",
+      "facet": "fearfulness",
+      "direction": -1,
+      "text": {
+        "en": "Love dangerous situations.",
+        "uk": "Обожнюю небезпечні ситуації."
+      }
+    },
+    {
+      "id": "fearfulness-09",
+      "facet": "fearfulness",
+      "direction": -1,
+      "text": {
+        "en": "Would be good at rescuing people from a burning building.",
+        "uk": "Мені добре вдалося б рятувати людей із палаючої будівлі."
+      }
+    },
+    {
+      "id": "fearfulness-10",
+      "facet": "fearfulness",
+      "direction": -1,
+      "text": {
+        "en": "Am willing to take risks.",
+        "uk": "Готовий чи готова ризикувати."
+      }
+    },
+    {
+      "id": "anxiety-01",
+      "facet": "anxiety",
+      "direction": 1,
+      "text": {
+        "en": "Often worry about things that turn out to be unimportant.",
+        "uk": "Часто хвилююся через речі, які зрештою виявляються неважливими."
+      }
+    },
+    {
+      "id": "anxiety-02",
+      "facet": "anxiety",
+      "direction": 1,
+      "text": {
+        "en": "Worry about things.",
+        "uk": "Хвилююся через різні речі."
+      }
+    },
+    {
+      "id": "anxiety-03",
+      "facet": "anxiety",
+      "direction": 1,
+      "text": {
+        "en": "Get stressed out easily.",
+        "uk": "Легко піддаюся стресу."
+      }
+    },
+    {
+      "id": "anxiety-04",
+      "facet": "anxiety",
+      "direction": 1,
+      "text": {
+        "en": "Get upset by unpleasant thoughts that come into my mind.",
+        "uk": "Неприємні думки, що спадають мені на думку, засмучують мене."
+      }
+    },
+    {
+      "id": "anxiety-05",
+      "facet": "anxiety",
+      "direction": 1,
+      "text": {
+        "en": "Panic easily.",
+        "uk": "Легко впадаю в паніку."
+      }
+    },
+    {
+      "id": "anxiety-06",
+      "facet": "anxiety",
+      "direction": -1,
+      "text": {
+        "en": "Rarely worry.",
+        "uk": "Рідко хвилююся."
+      }
+    },
+    {
+      "id": "anxiety-07",
+      "facet": "anxiety",
+      "direction": -1,
+      "text": {
+        "en": "Rarely feel depressed.",
+        "uk": "Рідко відчуваю пригніченість."
+      }
+    },
+    {
+      "id": "anxiety-08",
+      "facet": "anxiety",
+      "direction": -1,
+      "text": {
+        "en": "Am not easily disturbed by events.",
+        "uk": "Подіям нелегко вибити мене з рівноваги."
+      }
+    },
+    {
+      "id": "anxiety-09",
+      "facet": "anxiety",
+      "direction": -1,
+      "text": {
+        "en": "Remain calm under pressure.",
+        "uk": "Зберігаю спокій під тиском."
+      }
+    },
+    {
+      "id": "anxiety-10",
+      "facet": "anxiety",
+      "direction": -1,
+      "text": {
+        "en": "Don't worry about things that have already happened.",
+        "uk": "Не хвилююся через те, що вже сталося."
+      }
+    },
+    {
+      "id": "dependence-01",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Need reassurance.",
+        "uk": "Потребую, щоб мене заспокоїли."
+      }
+    },
+    {
+      "id": "dependence-02",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Let myself be influenced by others.",
+        "uk": "Дозволяю іншим впливати на мене."
+      }
+    },
+    {
+      "id": "dependence-03",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Need the approval of others.",
+        "uk": "Потребую схвалення інших."
+      }
+    },
+    {
+      "id": "dependence-04",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Need protection.",
+        "uk": "Потребую захисту."
+      }
+    },
+    {
+      "id": "dependence-05",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Often need help.",
+        "uk": "Часто потребую допомоги."
+      }
+    },
+    {
+      "id": "dependence-06",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Show my sadness.",
+        "uk": "Показую свій смуток."
+      }
+    },
+    {
+      "id": "dependence-07",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Suspect that my facial expressions give me away when I feel sad.",
+        "uk": "Підозрюю, що вираз мого обличчя видає мій смуток."
+      }
+    },
+    {
+      "id": "dependence-08",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Seek support.",
+        "uk": "Шукаю підтримки."
+      }
+    },
+    {
+      "id": "dependence-09",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Can't do without the company of others.",
+        "uk": "Не можу обходитися без компанії інших."
+      }
+    },
+    {
+      "id": "dependence-10",
+      "facet": "dependence",
+      "direction": 1,
+      "text": {
+        "en": "Want to be liked.",
+        "uk": "Хочу подобатися людям."
+      }
+    },
+    {
+      "id": "sentimentality-01",
+      "facet": "sentimentality",
+      "direction": 1,
+      "text": {
+        "en": "Feel others' emotions.",
+        "uk": "Відчуваю емоції інших."
+      }
+    },
+    {
+      "id": "sentimentality-02",
+      "facet": "sentimentality",
+      "direction": 1,
+      "text": {
+        "en": "Immediately feel sad when hearing of an unhappy event.",
+        "uk": "Одразу сумую, коли чую про нещасливу подію."
+      }
+    },
+    {
+      "id": "sentimentality-03",
+      "facet": "sentimentality",
+      "direction": 1,
+      "text": {
+        "en": "Cry during movies.",
+        "uk": "Плачу під час перегляду фільмів."
+      }
+    },
+    {
+      "id": "sentimentality-04",
+      "facet": "sentimentality",
+      "direction": 1,
+      "text": {
+        "en": "Am sensitive to the needs of others.",
+        "uk": "Чуйно ставлюся до потреб інших."
+      }
+    },
+    {
+      "id": "sentimentality-05",
+      "facet": "sentimentality",
+      "direction": 1,
+      "text": {
+        "en": "Am deeply moved by others' misfortunes.",
+        "uk": "Мене глибоко зворушують чужі нещастя."
+      }
+    },
+    {
+      "id": "sentimentality-06",
+      "facet": "sentimentality",
+      "direction": -1,
+      "text": {
+        "en": "Rarely cry during sad movies.",
+        "uk": "Рідко плачу під час сумних фільмів."
+      }
+    },
+    {
+      "id": "sentimentality-07",
+      "facet": "sentimentality",
+      "direction": -1,
+      "text": {
+        "en": "Seldom feel weepy while reading the sad part of a story.",
+        "uk": "Мені рідко хочеться плакати, коли читаю сумний уривок історії."
+      }
+    },
+    {
+      "id": "sentimentality-08",
+      "facet": "sentimentality",
+      "direction": -1,
+      "text": {
+        "en": "Am seldom bothered by the apparent suffering of strangers.",
+        "uk": "Мене рідко непокоять очевидні страждання незнайомців."
+      }
+    },
+    {
+      "id": "sentimentality-09",
+      "facet": "sentimentality",
+      "direction": -1,
+      "text": {
+        "en": "Don't understand people who get emotional.",
+        "uk": "Не розумію людей, яких захоплюють емоції."
+      }
+    },
+    {
+      "id": "sentimentality-10",
+      "facet": "sentimentality",
+      "direction": -1,
+      "text": {
+        "en": "Seldom get emotional.",
+        "uk": "Рідко піддаюся емоціям."
+      }
+    },
+    {
+      "id": "expressiveness-01",
+      "facet": "expressiveness",
+      "direction": 1,
+      "text": {
+        "en": "Talk a lot.",
+        "uk": "Багато розмовляю."
+      }
+    },
+    {
+      "id": "expressiveness-02",
+      "facet": "expressiveness",
+      "direction": 1,
+      "text": {
+        "en": "Am never at a loss for words.",
+        "uk": "Завжди знаходжу, що сказати."
+      }
+    },
+    {
+      "id": "expressiveness-03",
+      "facet": "expressiveness",
+      "direction": 1,
+      "text": {
+        "en": "Am the life of the party.",
+        "uk": "Я душа компанії."
+      }
+    },
+    {
+      "id": "expressiveness-04",
+      "facet": "expressiveness",
+      "direction": 1,
+      "text": {
+        "en": "Tell people about it when I'm irritated.",
+        "uk": "Кажу людям, коли мене щось дратує."
+      }
+    },
+    {
+      "id": "expressiveness-05",
+      "facet": "expressiveness",
+      "direction": 1,
+      "text": {
+        "en": "Have an intense, boisterous laugh.",
+        "uk": "Сміюся голосно й нестримно."
+      }
+    },
+    {
+      "id": "expressiveness-06",
+      "facet": "expressiveness",
+      "direction": -1,
+      "text": {
+        "en": "Don't talk a lot.",
+        "uk": "Розмовляю небагато."
+      }
+    },
+    {
+      "id": "expressiveness-07",
+      "facet": "expressiveness",
+      "direction": -1,
+      "text": {
+        "en": "Don't like to draw attention to myself.",
+        "uk": "Не люблю привертати до себе увагу."
+      }
+    },
+    {
+      "id": "expressiveness-08",
+      "facet": "expressiveness",
+      "direction": -1,
+      "text": {
+        "en": "Say little.",
+        "uk": "Мало кажу."
+      }
+    },
+    {
+      "id": "expressiveness-09",
+      "facet": "expressiveness",
+      "direction": -1,
+      "text": {
+        "en": "Bottle up my feelings.",
+        "uk": "Тримаю почуття в собі."
+      }
+    },
+    {
+      "id": "expressiveness-10",
+      "facet": "expressiveness",
+      "direction": -1,
+      "text": {
+        "en": "Speak softly.",
+        "uk": "Говорю тихо."
+      }
+    },
+    {
+      "id": "social-boldness-01",
+      "facet": "socialBoldness",
+      "direction": 1,
+      "text": {
+        "en": "Am good at making impromptu speeches.",
+        "uk": "Добре виголошую промови без підготовки."
+      }
+    },
+    {
+      "id": "social-boldness-02",
+      "facet": "socialBoldness",
+      "direction": 1,
+      "text": {
+        "en": "Don't mind being the center of attention.",
+        "uk": "Не заперечую проти того, щоб бути в центрі уваги."
+      }
+    },
+    {
+      "id": "social-boldness-03",
+      "facet": "socialBoldness",
+      "direction": 1,
+      "text": {
+        "en": "Feel comfortable around people.",
+        "uk": "Мені комфортно серед людей."
+      }
+    },
+    {
+      "id": "social-boldness-04",
+      "facet": "socialBoldness",
+      "direction": 1,
+      "text": {
+        "en": "Have leadership abilities.",
+        "uk": "Маю лідерські здібності."
+      }
+    },
+    {
+      "id": "social-boldness-05",
+      "facet": "socialBoldness",
+      "direction": 1,
+      "text": {
+        "en": "Have a strong personality.",
+        "uk": "Маю сильний характер."
+      }
+    },
+    {
+      "id": "social-boldness-06",
+      "facet": "socialBoldness",
+      "direction": -1,
+      "text": {
+        "en": "Would be afraid to give a speech in public.",
+        "uk": "Мені було б страшно виступити перед публікою."
+      }
+    },
+    {
+      "id": "social-boldness-07",
+      "facet": "socialBoldness",
+      "direction": -1,
+      "text": {
+        "en": "Keep in the background.",
+        "uk": "Тримаюся на задньому плані."
+      }
+    },
+    {
+      "id": "social-boldness-08",
+      "facet": "socialBoldness",
+      "direction": -1,
+      "text": {
+        "en": "Find it difficult to approach others.",
+        "uk": "Мені важко підійти до інших людей."
+      }
+    },
+    {
+      "id": "social-boldness-09",
+      "facet": "socialBoldness",
+      "direction": -1,
+      "text": {
+        "en": "Hate being the center of attention.",
+        "uk": "Ненавиджу бути в центрі уваги."
+      }
+    },
+    {
+      "id": "social-boldness-10",
+      "facet": "socialBoldness",
+      "direction": -1,
+      "text": {
+        "en": "Have little to say.",
+        "uk": "Мені мало що є сказати."
+      }
+    },
+    {
+      "id": "sociability-01",
+      "facet": "sociability",
+      "direction": 1,
+      "text": {
+        "en": "Usually like to spend my free time with people.",
+        "uk": "Зазвичай люблю проводити вільний час з людьми."
+      }
+    },
+    {
+      "id": "sociability-02",
+      "facet": "sociability",
+      "direction": 1,
+      "text": {
+        "en": "Talk to a lot of different people at parties.",
+        "uk": "На вечірках розмовляю з багатьма різними людьми."
+      }
+    },
+    {
+      "id": "sociability-03",
+      "facet": "sociability",
+      "direction": 1,
+      "text": {
+        "en": "Love to chat.",
+        "uk": "Люблю потеревенити."
+      }
+    },
+    {
+      "id": "sociability-04",
+      "facet": "sociability",
+      "direction": 1,
+      "text": {
+        "en": "Make friends easily.",
+        "uk": "Легко знаходжу друзів."
+      }
+    },
+    {
+      "id": "sociability-05",
+      "facet": "sociability",
+      "direction": 1,
+      "text": {
+        "en": "Enjoy being part of a group.",
+        "uk": "Мені подобається бути частиною групи."
+      }
+    },
+    {
+      "id": "sociability-06",
+      "facet": "sociability",
+      "direction": -1,
+      "text": {
+        "en": "Seem to derive less enjoyment from interacting with people than others do.",
+        "uk": "Здається, спілкування приносить мені менше задоволення, ніж іншим."
+      }
+    },
+    {
+      "id": "sociability-07",
+      "facet": "sociability",
+      "direction": -1,
+      "text": {
+        "en": "Rarely enjoy being with people.",
+        "uk": "Мені рідко подобається бути в компанії."
+      }
+    },
+    {
+      "id": "sociability-08",
+      "facet": "sociability",
+      "direction": -1,
+      "text": {
+        "en": "Would not enjoy a job that involves a lot of social interaction.",
+        "uk": "Мені не сподобалася б робота, що потребує багато спілкування."
+      }
+    },
+    {
+      "id": "sociability-09",
+      "facet": "sociability",
+      "direction": -1,
+      "text": {
+        "en": "Am hard to get to know.",
+        "uk": "Мене важко пізнати ближче."
+      }
+    },
+    {
+      "id": "sociability-10",
+      "facet": "sociability",
+      "direction": -1,
+      "text": {
+        "en": "Keep others at a distance.",
+        "uk": "Тримаю інших на відстані."
+      }
+    },
+    {
+      "id": "liveliness-01",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Maintain high energy throughout the day.",
+        "uk": "Зберігаю енергійність упродовж дня."
+      }
+    },
+    {
+      "id": "liveliness-02",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Have great stamina.",
+        "uk": "Маю велику витривалість."
+      }
+    },
+    {
+      "id": "liveliness-03",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Am usually active and full of energy.",
+        "uk": "Зазвичай веду активне життя та маю багато енергії."
+      }
+    },
+    {
+      "id": "liveliness-04",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Smile a lot.",
+        "uk": "Багато усміхаюся."
+      }
+    },
+    {
+      "id": "liveliness-05",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Feel healthy and vibrant most of the time.",
+        "uk": "Здебільшого відчуваю здоров'я і приплив сил."
+      }
+    },
+    {
+      "id": "liveliness-06",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Laugh a lot.",
+        "uk": "Багато сміюся."
+      }
+    },
+    {
+      "id": "liveliness-07",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Feel that I have a lot of inner strength.",
+        "uk": "Відчуваю в собі багато внутрішньої сили."
+      }
+    },
+    {
+      "id": "liveliness-08",
+      "facet": "liveliness",
+      "direction": 1,
+      "text": {
+        "en": "Have a lot of fun.",
+        "uk": "Багато розважаюся."
+      }
+    },
+    {
+      "id": "liveliness-09",
+      "facet": "liveliness",
+      "direction": -1,
+      "text": {
+        "en": "Tire out quickly.",
+        "uk": "Швидко втомлююся."
+      }
+    },
+    {
+      "id": "liveliness-10",
+      "facet": "liveliness",
+      "direction": -1,
+      "text": {
+        "en": "Often feel blue.",
+        "uk": "Часто сумую."
+      }
+    },
+    {
+      "id": "forgiveness-01",
+      "facet": "forgiveness",
+      "direction": 1,
+      "text": {
+        "en": "Love my enemies.",
+        "uk": "Люблю своїх ворогів."
+      }
+    },
+    {
+      "id": "forgiveness-02",
+      "facet": "forgiveness",
+      "direction": 1,
+      "text": {
+        "en": "Try to forgive and forget.",
+        "uk": "Намагаюся прощати й забувати образи."
+      }
+    },
+    {
+      "id": "forgiveness-03",
+      "facet": "forgiveness",
+      "direction": 1,
+      "text": {
+        "en": "Am inclined to forgive others.",
+        "uk": "Маю схильність прощати інших."
+      }
+    },
+    {
+      "id": "forgiveness-04",
+      "facet": "forgiveness",
+      "direction": 1,
+      "text": {
+        "en": "Am nice to people I should be angry at.",
+        "uk": "Добре ставлюся до людей, на яких начебто слід сердитися."
+      }
+    },
+    {
+      "id": "forgiveness-05",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Find it hard to forgive others.",
+        "uk": "Мені важко прощати інших."
+      }
+    },
+    {
+      "id": "forgiveness-06",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Hold a grudge.",
+        "uk": "Довго пам'ятаю образу."
+      }
+    },
+    {
+      "id": "forgiveness-07",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Get back at people who insult me.",
+        "uk": "Мщуся людям, які мене ображають."
+      }
+    },
+    {
+      "id": "forgiveness-08",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Get even with others.",
+        "uk": "Зводжу рахунки з іншими."
+      }
+    },
+    {
+      "id": "forgiveness-09",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Distrust people.",
+        "uk": "Не довіряю людям."
+      }
+    },
+    {
+      "id": "forgiveness-10",
+      "facet": "forgiveness",
+      "direction": -1,
+      "text": {
+        "en": "Feel that most people can't be trusted.",
+        "uk": "Вважаю, що більшості людей не можна довіряти."
+      }
+    },
+    {
+      "id": "gentleness-01",
+      "facet": "gentleness",
+      "direction": 1,
+      "text": {
+        "en": "Rarely complain.",
+        "uk": "Рідко скаржуся."
+      }
+    },
+    {
+      "id": "gentleness-02",
+      "facet": "gentleness",
+      "direction": 1,
+      "text": {
+        "en": "Take things as they come.",
+        "uk": "Сприймаю події такими, як вони є."
+      }
+    },
+    {
+      "id": "gentleness-03",
+      "facet": "gentleness",
+      "direction": 1,
+      "text": {
+        "en": "Accept people as they are.",
+        "uk": "Приймаю людей такими, якими вони є."
+      }
+    },
+    {
+      "id": "gentleness-04",
+      "facet": "gentleness",
+      "direction": 1,
+      "text": {
+        "en": "Have a good word for everyone.",
+        "uk": "Маю добре слово для кожного."
+      }
+    },
+    {
+      "id": "gentleness-05",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Become frustrated and angry with people when they don't live up to my expectations.",
+        "uk": "Розчаровуюся й серджуся на людей, коли вони не виправдовують моїх очікувань."
+      }
+    },
+    {
+      "id": "gentleness-06",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Am quick to judge others.",
+        "uk": "Швидко берусь судити інших."
+      }
+    },
+    {
+      "id": "gentleness-07",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Find fault with everything.",
+        "uk": "До всього прискіпуюся."
+      }
+    },
+    {
+      "id": "gentleness-08",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Speak ill of others.",
+        "uk": "Погано відгукуюся про інших."
+      }
+    },
+    {
+      "id": "gentleness-09",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Have a sharp tongue.",
+        "uk": "Маю гострий язик."
+      }
+    },
+    {
+      "id": "gentleness-10",
+      "facet": "gentleness",
+      "direction": -1,
+      "text": {
+        "en": "Criticize others' shortcomings.",
+        "uk": "Критикую чужі недоліки."
+      }
+    },
+    {
+      "id": "flexibility-01",
+      "facet": "flexibility",
+      "direction": 1,
+      "text": {
+        "en": "Adjust easily.",
+        "uk": "Легко пристосовуюся."
+      }
+    },
+    {
+      "id": "flexibility-02",
+      "facet": "flexibility",
+      "direction": 1,
+      "text": {
+        "en": "Am good at taking advice.",
+        "uk": "Умію прислухатися до порад."
+      }
+    },
+    {
+      "id": "flexibility-03",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "When interacting with a group of people, am often bothered by at least one of them.",
+        "uk": "Коли спілкуюся з групою людей, часто дратуюся через когось із них."
+      }
+    },
+    {
+      "id": "flexibility-04",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "React strongly to criticism.",
+        "uk": "Бурхливо реагую на критику."
+      }
+    },
+    {
+      "id": "flexibility-05",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Get upset if others change the way that I have arranged things.",
+        "uk": "Засмучуюся, коли інші змінюють заведений мною порядок."
+      }
+    },
+    {
+      "id": "flexibility-06",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Am hard to convince.",
+        "uk": "Мене важко переконати."
+      }
+    },
+    {
+      "id": "flexibility-07",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Am annoyed by others' mistakes.",
+        "uk": "Мене дратують помилки інших."
+      }
+    },
+    {
+      "id": "flexibility-08",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Can't stand being contradicted.",
+        "uk": "Не терплю, коли мені заперечують."
+      }
+    },
+    {
+      "id": "flexibility-09",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Am hard to satisfy.",
+        "uk": "Мені важко догодити."
+      }
+    },
+    {
+      "id": "flexibility-10",
+      "facet": "flexibility",
+      "direction": -1,
+      "text": {
+        "en": "Am hard to reason with.",
+        "uk": "Зі мною важко домовитися за допомогою аргументів."
+      }
+    },
+    {
+      "id": "patience-01",
+      "facet": "patience",
+      "direction": 1,
+      "text": {
+        "en": "Find that it takes a lot to make me feel angry at someone.",
+        "uk": "Потрібно чимало, щоб я на когось розсердилася чи розсердився."
+      }
+    },
+    {
+      "id": "patience-02",
+      "facet": "patience",
+      "direction": 1,
+      "text": {
+        "en": "Rarely feel angry with people.",
+        "uk": "Рідко серджуся на людей."
+      }
+    },
+    {
+      "id": "patience-03",
+      "facet": "patience",
+      "direction": 1,
+      "text": {
+        "en": "Am usually a patient person.",
+        "uk": "Зазвичай мені вистачає терпіння."
+      }
+    },
+    {
+      "id": "patience-04",
+      "facet": "patience",
+      "direction": 1,
+      "text": {
+        "en": "Rarely get irritated.",
+        "uk": "Рідко дратуюся."
+      }
+    },
+    {
+      "id": "patience-05",
+      "facet": "patience",
+      "direction": 1,
+      "text": {
+        "en": "Seldom get mad.",
+        "uk": "Рідко гніваюся."
+      }
+    },
+    {
+      "id": "patience-06",
+      "facet": "patience",
+      "direction": -1,
+      "text": {
+        "en": "Am easily annoyed.",
+        "uk": "Мене легко роздратувати."
+      }
+    },
+    {
+      "id": "patience-07",
+      "facet": "patience",
+      "direction": -1,
+      "text": {
+        "en": "Get angry easily.",
+        "uk": "Легко серджуся."
+      }
+    },
+    {
+      "id": "patience-08",
+      "facet": "patience",
+      "direction": -1,
+      "text": {
+        "en": "Get irritated easily.",
+        "uk": "Легко дратуюся."
+      }
+    },
+    {
+      "id": "patience-09",
+      "facet": "patience",
+      "direction": -1,
+      "text": {
+        "en": "Lose my temper.",
+        "uk": "Виходжу з себе."
+      }
+    },
+    {
+      "id": "patience-10",
+      "facet": "patience",
+      "direction": -1,
+      "text": {
+        "en": "Get upset easily.",
+        "uk": "Легко засмучуюся."
+      }
+    },
+    {
+      "id": "organization-01",
+      "facet": "organisation",
+      "direction": 1,
+      "text": {
+        "en": "Keep things tidy.",
+        "uk": "Тримаю речі в порядку."
+      }
+    },
+    {
+      "id": "organization-02",
+      "facet": "organisation",
+      "direction": 1,
+      "text": {
+        "en": "Get chores done right away.",
+        "uk": "Одразу виконую хатні справи."
+      }
+    },
+    {
+      "id": "organization-03",
+      "facet": "organisation",
+      "direction": 1,
+      "text": {
+        "en": "Like order.",
+        "uk": "Люблю порядок."
+      }
+    },
+    {
+      "id": "organization-04",
+      "facet": "organisation",
+      "direction": 1,
+      "text": {
+        "en": "Like to tidy up.",
+        "uk": "Люблю прибирати."
+      }
+    },
+    {
+      "id": "organization-05",
+      "facet": "organisation",
+      "direction": 1,
+      "text": {
+        "en": "Want everything to be \"just right.\"",
+        "uk": "Хочу, щоб усе було «як слід»."
+      }
+    },
+    {
+      "id": "organization-06",
+      "facet": "organisation",
+      "direction": -1,
+      "text": {
+        "en": "Leave a mess in my room.",
+        "uk": "Залишаю безлад у своїй кімнаті."
+      }
+    },
+    {
+      "id": "organization-07",
+      "facet": "organisation",
+      "direction": -1,
+      "text": {
+        "en": "Leave my belongings around.",
+        "uk": "Розкидаю свої речі."
+      }
+    },
+    {
+      "id": "organization-08",
+      "facet": "organisation",
+      "direction": -1,
+      "text": {
+        "en": "Don't finish the things that I start.",
+        "uk": "Не доводжу до кінця розпочате."
+      }
+    },
+    {
+      "id": "organization-09",
+      "facet": "organisation",
+      "direction": -1,
+      "text": {
+        "en": "Often forget to put things back in their proper place.",
+        "uk": "Часто забуваю класти речі на їхнє місце."
+      }
+    },
+    {
+      "id": "organization-10",
+      "facet": "organisation",
+      "direction": -1,
+      "text": {
+        "en": "Am not bothered by disorder.",
+        "uk": "Мене не турбує безлад."
+      }
+    },
+    {
+      "id": "diligence-01",
+      "facet": "diligence",
+      "direction": 1,
+      "text": {
+        "en": "Push myself very hard to succeed.",
+        "uk": "Дуже наполегливо працюю над собою, щоб досягти успіху."
+      }
+    },
+    {
+      "id": "diligence-02",
+      "facet": "diligence",
+      "direction": 1,
+      "text": {
+        "en": "Get started quickly on doing a job.",
+        "uk": "Швидко беруся до роботи."
+      }
+    },
+    {
+      "id": "diligence-03",
+      "facet": "diligence",
+      "direction": 1,
+      "text": {
+        "en": "Am exacting in my work.",
+        "uk": "Вимогливо ставлюся до своєї роботи."
+      }
+    },
+    {
+      "id": "diligence-04",
+      "facet": "diligence",
+      "direction": 1,
+      "text": {
+        "en": "Work hard.",
+        "uk": "Працюю старанно."
+      }
+    },
+    {
+      "id": "diligence-05",
+      "facet": "diligence",
+      "direction": 1,
+      "text": {
+        "en": "Complete tasks successfully.",
+        "uk": "Успішно виконую завдання."
+      }
+    },
+    {
+      "id": "diligence-06",
+      "facet": "diligence",
+      "direction": -1,
+      "text": {
+        "en": "Do just enough work to get by.",
+        "uk": "Працюю лише стільки, скільки потрібно, щоб якось обійтися."
+      }
+    },
+    {
+      "id": "diligence-07",
+      "facet": "diligence",
+      "direction": -1,
+      "text": {
+        "en": "Stop when work becomes too difficult.",
+        "uk": "Зупиняюся, коли робота стає надто важкою."
+      }
+    },
+    {
+      "id": "diligence-08",
+      "facet": "diligence",
+      "direction": -1,
+      "text": {
+        "en": "Do too little work.",
+        "uk": "Працюю замало."
+      }
+    },
+    {
+      "id": "diligence-09",
+      "facet": "diligence",
+      "direction": -1,
+      "text": {
+        "en": "Hang around doing nothing.",
+        "uk": "Вештаюся без діла."
+      }
+    },
+    {
+      "id": "diligence-10",
+      "facet": "diligence",
+      "direction": -1,
+      "text": {
+        "en": "Quickly lose interest in the tasks I start.",
+        "uk": "Швидко втрачаю інтерес до завдань, які починаю."
+      }
+    },
+    {
+      "id": "perfectionism-01",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Pay attention to details.",
+        "uk": "Звертаю увагу на деталі."
+      }
+    },
+    {
+      "id": "perfectionism-02",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Continue until everything is perfect.",
+        "uk": "Продовжую, доки все не стане досконалим."
+      }
+    },
+    {
+      "id": "perfectionism-03",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Have an eye for detail.",
+        "uk": "Помічаю дрібні деталі."
+      }
+    },
+    {
+      "id": "perfectionism-04",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Want every detail taken care of.",
+        "uk": "Хочу, щоб про кожну деталь подбали."
+      }
+    },
+    {
+      "id": "perfectionism-05",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Dislike imperfect work.",
+        "uk": "Не люблю недосконало виконаної роботи."
+      }
+    },
+    {
+      "id": "perfectionism-06",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Want everything to add up perfectly.",
+        "uk": "Хочу, щоб усе сходилося до дрібниць."
+      }
+    },
+    {
+      "id": "perfectionism-07",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Detect mistakes.",
+        "uk": "Помічаю помилки."
+      }
+    },
+    {
+      "id": "perfectionism-08",
+      "facet": "perfectionism",
+      "direction": 1,
+      "text": {
+        "en": "Demand quality.",
+        "uk": "Вимагаю якості."
+      }
+    },
+    {
+      "id": "perfectionism-09",
+      "facet": "perfectionism",
+      "direction": -1,
+      "text": {
+        "en": "Pay too little attention to details.",
+        "uk": "Звертаю замало уваги на деталі."
+      }
+    },
+    {
+      "id": "perfectionism-10",
+      "facet": "perfectionism",
+      "direction": -1,
+      "text": {
+        "en": "Prefer to just let things happen.",
+        "uk": "Волію просто дозволити подіям іти своїм ходом."
+      }
+    },
+    {
+      "id": "prudence-01",
+      "facet": "prudence",
+      "direction": 1,
+      "text": {
+        "en": "Avoid mistakes.",
+        "uk": "Уникаю помилок."
+      }
+    },
+    {
+      "id": "prudence-02",
+      "facet": "prudence",
+      "direction": 1,
+      "text": {
+        "en": "Make plans and stick to them.",
+        "uk": "Складаю плани й дотримуюся їх."
+      }
+    },
+    {
+      "id": "prudence-03",
+      "facet": "prudence",
+      "direction": 1,
+      "text": {
+        "en": "Do things according to a plan.",
+        "uk": "Роблю справи за планом."
+      }
+    },
+    {
+      "id": "prudence-04",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Jump into things without thinking.",
+        "uk": "Кидаюся в справи, не подумавши."
+      }
+    },
+    {
+      "id": "prudence-05",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Do things without thinking of the consequences.",
+        "uk": "Роблю щось, не замислюючись над наслідками."
+      }
+    },
+    {
+      "id": "prudence-06",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Make rash decisions.",
+        "uk": "Ухвалюю поспішні рішення."
+      }
+    },
+    {
+      "id": "prudence-07",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Act impulsively when something is bothering me.",
+        "uk": "Дію імпульсивно, коли мене щось непокоїть."
+      }
+    },
+    {
+      "id": "prudence-08",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Make careless mistakes.",
+        "uk": "Припускаюся помилок через неуважність."
+      }
+    },
+    {
+      "id": "prudence-09",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Don't know why I do some of the things I do.",
+        "uk": "Не знаю, чому роблю деякі речі."
+      }
+    },
+    {
+      "id": "prudence-10",
+      "facet": "prudence",
+      "direction": -1,
+      "text": {
+        "en": "Make a fool of myself.",
+        "uk": "Ставлю себе в дурне становище."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-01",
+      "facet": "aestheticAppreciation",
+      "direction": 1,
+      "text": {
+        "en": "Believe in the importance of art.",
+        "uk": "Вірю у важливість мистецтва."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-02",
+      "facet": "aestheticAppreciation",
+      "direction": 1,
+      "text": {
+        "en": "Get deeply immersed in music.",
+        "uk": "Глибоко занурююся в музику."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-03",
+      "facet": "aestheticAppreciation",
+      "direction": 1,
+      "text": {
+        "en": "See beauty in things that others might not notice.",
+        "uk": "Бачу красу в речах, яких інші можуть не помітити."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-04",
+      "facet": "aestheticAppreciation",
+      "direction": 1,
+      "text": {
+        "en": "Enjoy feeling \"close to the earth.\"",
+        "uk": "Люблю почуватися близько до землі."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-05",
+      "facet": "aestheticAppreciation",
+      "direction": 1,
+      "text": {
+        "en": "Have read the great literary classics.",
+        "uk": "Знайомий чи знайома з великими творами літературної класики завдяки читанню."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-06",
+      "facet": "aestheticAppreciation",
+      "direction": -1,
+      "text": {
+        "en": "Do not like art.",
+        "uk": "Не люблю мистецтва."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-07",
+      "facet": "aestheticAppreciation",
+      "direction": -1,
+      "text": {
+        "en": "Seldom notice the emotional aspects of paintings and pictures.",
+        "uk": "Рідко помічаю емоційний бік картин і зображень."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-08",
+      "facet": "aestheticAppreciation",
+      "direction": -1,
+      "text": {
+        "en": "Do not like poetry.",
+        "uk": "Не люблю поезії."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-09",
+      "facet": "aestheticAppreciation",
+      "direction": -1,
+      "text": {
+        "en": "Do not like concerts.",
+        "uk": "Не люблю концертів."
+      }
+    },
+    {
+      "id": "aesthetic-appreciation-10",
+      "facet": "aestheticAppreciation",
+      "direction": -1,
+      "text": {
+        "en": "Do not enjoy watching dance performances.",
+        "uk": "Не люблю дивитися танцювальні виступи."
+      }
+    },
+    {
+      "id": "inquisitiveness-01",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Am interested in science.",
+        "uk": "Цікавлюся наукою."
+      }
+    },
+    {
+      "id": "inquisitiveness-02",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Would love to explore strange places.",
+        "uk": "З радістю досліджую незвичні місця."
+      }
+    },
+    {
+      "id": "inquisitiveness-03",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Enjoy intellectual games.",
+        "uk": "Люблю інтелектуальні ігри."
+      }
+    },
+    {
+      "id": "inquisitiveness-04",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Love to read challenging material.",
+        "uk": "Люблю читати складні тексти."
+      }
+    },
+    {
+      "id": "inquisitiveness-05",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Find political discussions interesting.",
+        "uk": "Мене цікавлять політичні дискусії."
+      }
+    },
+    {
+      "id": "inquisitiveness-06",
+      "facet": "inquisitiveness",
+      "direction": 1,
+      "text": {
+        "en": "Have a rich vocabulary.",
+        "uk": "Маю багатий словниковий запас."
+      }
+    },
+    {
+      "id": "inquisitiveness-07",
+      "facet": "inquisitiveness",
+      "direction": -1,
+      "text": {
+        "en": "Don't know much about history.",
+        "uk": "Мало знаю про історію."
+      }
+    },
+    {
+      "id": "inquisitiveness-08",
+      "facet": "inquisitiveness",
+      "direction": -1,
+      "text": {
+        "en": "Avoid difficult reading material.",
+        "uk": "Уникаю складних текстів."
+      }
+    },
+    {
+      "id": "inquisitiveness-09",
+      "facet": "inquisitiveness",
+      "direction": -1,
+      "text": {
+        "en": "Don't bother worrying about political and social problems.",
+        "uk": "Не переймаюся політичними й соціальними проблемами."
+      }
+    },
+    {
+      "id": "inquisitiveness-10",
+      "facet": "inquisitiveness",
+      "direction": -1,
+      "text": {
+        "en": "Will not probe deeply into a subject.",
+        "uk": "Не заглиблююся в тему."
+      }
+    },
+    {
+      "id": "creativity-01",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Have a vivid imagination.",
+        "uk": "Маю живу уяву."
+      }
+    },
+    {
+      "id": "creativity-02",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Come up with something new.",
+        "uk": "Вигадую щось нове."
+      }
+    },
+    {
+      "id": "creativity-03",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Carry the conversation to a higher level.",
+        "uk": "Виводжу розмову на глибший рівень."
+      }
+    },
+    {
+      "id": "creativity-04",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Am full of ideas.",
+        "uk": "Маю багато ідей."
+      }
+    },
+    {
+      "id": "creativity-05",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Love to think up new ways of doing things.",
+        "uk": "Люблю вигадувати нові способи робити щось."
+      }
+    },
+    {
+      "id": "creativity-06",
+      "facet": "creativity",
+      "direction": 1,
+      "text": {
+        "en": "Have excellent ideas.",
+        "uk": "Маю чудові ідеї."
+      }
+    },
+    {
+      "id": "creativity-07",
+      "facet": "creativity",
+      "direction": -1,
+      "text": {
+        "en": "Do not have a good imagination.",
+        "uk": "Не маю доброї уяви."
+      }
+    },
+    {
+      "id": "creativity-08",
+      "facet": "creativity",
+      "direction": -1,
+      "text": {
+        "en": "Have difficulty imagining things.",
+        "uk": "Мені важко уявляти різні речі."
+      }
+    },
+    {
+      "id": "creativity-09",
+      "facet": "creativity",
+      "direction": -1,
+      "text": {
+        "en": "Have trouble guessing how others will react.",
+        "uk": "Мені важко вгадати, як відреагують інші."
+      }
+    },
+    {
+      "id": "creativity-10",
+      "facet": "creativity",
+      "direction": -1,
+      "text": {
+        "en": "Seldom experience sudden intuitive insights.",
+        "uk": "Рідко маю раптові інтуїтивні осяяння."
+      }
+    },
+    {
+      "id": "unconventionality-01",
+      "facet": "unconventionality",
+      "direction": 1,
+      "text": {
+        "en": "Am considered to be kind of eccentric.",
+        "uk": "Мене вважають дещо ексцентричною людиною."
+      }
+    },
+    {
+      "id": "unconventionality-02",
+      "facet": "unconventionality",
+      "direction": 1,
+      "text": {
+        "en": "Know that my ideas sometimes surprise people.",
+        "uk": "Знаю, що мої ідеї іноді дивують людей."
+      }
+    },
+    {
+      "id": "unconventionality-03",
+      "facet": "unconventionality",
+      "direction": 1,
+      "text": {
+        "en": "Do things that others find strange.",
+        "uk": "Роблю те, що іншим видається дивним."
+      }
+    },
+    {
+      "id": "unconventionality-04",
+      "facet": "unconventionality",
+      "direction": 1,
+      "text": {
+        "en": "Rebel against authority.",
+        "uk": "Бунтую проти авторитетів."
+      }
+    },
+    {
+      "id": "unconventionality-05",
+      "facet": "unconventionality",
+      "direction": 1,
+      "text": {
+        "en": "Swim against the current.",
+        "uk": "Пливу проти течії."
+      }
+    },
+    {
+      "id": "unconventionality-06",
+      "facet": "unconventionality",
+      "direction": -1,
+      "text": {
+        "en": "Would hate to be considered odd or strange.",
+        "uk": "Мені було б дуже неприємно, якби мене вважали дивакуватою людиною."
+      }
+    },
+    {
+      "id": "unconventionality-07",
+      "facet": "unconventionality",
+      "direction": -1,
+      "text": {
+        "en": "Enjoy being thought of as a normal \"mainstream\" person.",
+        "uk": "Мені подобається, коли мене вважають звичайною людиною, яка поділяє погляди більшості."
+      }
+    },
+    {
+      "id": "unconventionality-08",
+      "facet": "unconventionality",
+      "direction": -1,
+      "text": {
+        "en": "Like to be viewed as proper and conventional.",
+        "uk": "Мені подобається, коли вважають, що я поводжуся належно й дотримуюся загальноприйнятих норм."
+      }
+    },
+    {
+      "id": "unconventionality-09",
+      "facet": "unconventionality",
+      "direction": -1,
+      "text": {
+        "en": "Like to be thought of as a normal kind of person.",
+        "uk": "Люблю, коли мене вважають звичайною людиною."
+      }
+    },
+    {
+      "id": "unconventionality-10",
+      "facet": "unconventionality",
+      "direction": -1,
+      "text": {
+        "en": "Try to avoid complex people.",
+        "uk": "Намагаюся уникати складних людей."
+      }
+    }
+  ]
+}
