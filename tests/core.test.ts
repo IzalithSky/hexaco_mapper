@@ -145,7 +145,10 @@ test('localized number entry preserves fractional scores and rejects invalid inp
 
 test('all game collections are bundled and rank independently', () => {
   expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.archetypes.length]))
-    .toEqual([['dnd-5e-2014', 118], ['wow-wotlk', 30], ['lineage-2-c6', 31]])
+    .toEqual([
+      ['dnd-5e-2014', 118], ['wow-wotlk', 30], ['lineage-2-c6', 31],
+      ['dnd-5e-2014-unbalanced', 118], ['wow-wotlk-unbalanced', 30], ['lineage-2-c6-unbalanced', 31],
+    ])
   expect(fresh()).toMatchObject({ imports: [], selected: [defaultMappingId] })
   for (const mapping of bundledMappings.values()) {
     expect(validated(mapping, true)).toBe(mapping)

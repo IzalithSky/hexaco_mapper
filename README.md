@@ -16,7 +16,7 @@ npm run preview
 
 The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/browse/dnd-5e-2014/ranger-horizon-walker`.
 
-All three built-in collections are available in **Browse archetypes** and the collection picker. D&D is preselected for new profiles. Each selected collection gets its own ranking. Radar charts show the 24 facets where available, with a six-domain view for comparisons that mix the two resolutions. **Compare with me** stays on as you browse other archetypes and collections until you choose **View archetype alone**. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
+The six built-in collections are available in **Browse archetypes** and the collection picker. Each game has its original collection and a separate **Unbalanced** variant. D&D is preselected for new profiles. Each selected collection gets its own ranking. Radar charts show the 24 facets where available, with a six-domain view for comparisons that mix the two resolutions. **Compare with me** stays on as you browse other archetypes and collections until you choose **View archetype alone**. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
 
 The app saves language, theme and collection choices in cookies. Quiz answers, progress and scores are saved in browser storage on the same device. Enable **Keep imported mappings on this device** to retain the imported JSON files in browser storage. **Clear local data** clears scores, answers, imports and collection choices while keeping your language and theme.
 

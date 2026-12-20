@@ -92,7 +92,8 @@ export function Browse({ i, mappings, mappingId, archetypeId, draft, update, pro
   const mapping = mappings.find(candidate => candidate.id === mappingId)
   const entry = archetypeId ? mapping?.archetypes.find(candidate => candidate.id === archetypeId) :
     mapping?.archetypes.find(candidate => candidate.id === 'ranger-horizon-walker') ?? mapping?.archetypes[0]
-  const groups = mapping?.id === defaultMappingId ? [...new Set(mapping.archetypes.map(candidate => baseClass(candidate, 'en')))] : []
+  const groups = mapping && (mapping.id === defaultMappingId || mapping.id === `${defaultMappingId}-unbalanced`)
+    ? [...new Set(mapping.archetypes.map(candidate => baseClass(candidate, 'en')))] : []
   const search = current.search.trim().normalize('NFC').toLocaleLowerCase()
   const filtered = mapping?.archetypes.filter(candidate => {
     const inGroup = !current.group || baseClass(candidate, 'en') === current.group
