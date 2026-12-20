@@ -14,6 +14,7 @@ import middleEarth from './middle-earth-tolkien-hexaco.json'
 import firearms from './firearms-hexaco.json'
 import ukrainianCulture from './ukrainian-culture-characters-v2-hexaco.json'
 import militaryHardware from './military-hardware-hexaco.json'
+import pokemon from './all-pokemon-national-dex-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage-2-interlude-hexaco.json?url'
@@ -29,6 +30,7 @@ import middleEarthDownload from './middle-earth-tolkien-hexaco.json?url'
 import firearmsDownload from './firearms-hexaco.json?url'
 import ukrainianCultureDownload from './ukrainian-culture-characters-v2-hexaco.json?url'
 import militaryHardwareDownload from './military-hardware-hexaco.json?url'
+import pokemonDownload from './all-pokemon-national-dex-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const bundledCatalogues = [
@@ -47,6 +49,7 @@ export const bundledCatalogues = [
   { source: firearms, download: firearmsDownload, legacyIds: [] },
   { source: ukrainianCulture, download: ukrainianCultureDownload, legacyIds: [] },
   { source: militaryHardware, download: militaryHardwareDownload, legacyIds: [] },
+  { source: pokemon, download: pokemonDownload, legacyIds: [] },
 ].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)

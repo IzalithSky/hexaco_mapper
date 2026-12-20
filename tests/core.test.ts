@@ -174,6 +174,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['firearms-stereotypes', 'Iconic Firearms Archetypes', 146],
       ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters', 294],
       ['military-hardware', 'Military Hardware & Combat Vehicles', 322],
+      ['all-pokemon-national-dex', 'Pokémon National Pokédex', 1025],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
