@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": 1,
+  "id": "sandbox-coop-games",
+  "name": {
+    "en": "Sandbox & Co-op Games",
+    "uk": "Пісочниці та кооперативні ігри"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "vintage-story",
+      "name": {
+        "en": "Vintage Story",
+        "uk": "Vintage Story"
+      },
+      "description": {
+        "en": "You shape each clay crock by hand and fill the cellar before the first frost. When the snow comes, you know exactly how long the stores will last.",
+        "uk": "Ти власноруч ліпиш кожен глиняний горщик і наповнюєш льох до перших морозів. Коли випадає сніг, ти точно знаєш, на скільки вистачить запасів."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [80, 24],
+        "modesty": [70, 27],
+        "fearfulness": [60, 31],
+        "anxiety": [60, 31],
+        "dependence": [30, 27],
+        "sentimentality": [60, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [90, 15],
+        "organisation": [80, 24],
+        "diligence": [80, 17],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [80, 24],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "helldivers",
+      "name": {
+        "en": "Helldivers",
+        "uk": "Helldivers"
+      },
+      "description": {
+        "en": "You call out every supply drop, especially the one about to land on a friend. A sincere apology and another rescue usually follow.",
+        "uk": "Ти вголос оголошуєш кожне скидання припасів, особливо коли ящик летить просто на друга. Далі зазвичай ідуть щирі вибачення й чергова рятувальна операція."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [20, 17],
+        "anxiety": [30, 27],
+        "dependence": [50, 36],
+        "sentimentality": [60, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 17],
+        "sociability": [70, 27],
+        "liveliness": [80, 17],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [50, 36],
+        "creativity": [50, 36],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "helldivers-2",
+      "name": {
+        "en": "Helldivers 2",
+        "uk": "Helldivers 2"
+      },
+      "description": {
+        "en": "The shuttle is waiting, but someone is still out there with the samples. You turn back, announcing your heroic intentions to the entire squad.",
+        "uk": "Шатл уже чекає, а хтось іще біжить зі зразками. Ти повертаєшся по товариша, урочисто сповістивши весь загін про свій подвиг."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [80, 24],
+        "greedAvoidance": [60, 31],
+        "modesty": [40, 31],
+        "fearfulness": [10, 15],
+        "anxiety": [20, 24],
+        "dependence": [50, 36],
+        "sentimentality": [80, 17],
+        "expressiveness": [80, 24],
+        "socialBoldness": [90, 15],
+        "sociability": [80, 24],
+        "liveliness": [90, 21],
+        "forgiveness": [70, 27],
+        "gentleness": [60, 31],
+        "flexibility": [70, 27],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [70, 27],
+        "perfectionism": [40, 31],
+        "prudence": [20, 17],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "minecraft",
+      "name": {
+        "en": "Minecraft",
+        "uk": "Minecraft"
+      },
+      "description": {
+        "en": "You dig a shelter for the night. A week later it has a stained-glass roof, a working railway and a room for every friend who might visit.",
+        "uk": "Ти викопуєш прихисток на ніч. За тиждень у нього вже є вітражний дах, залізниця й кімната для кожного друга, який може завітати."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [60, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [60, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [60, 31],
+        "flexibility": [70, 27],
+        "patience": [70, 27],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "terraria",
+      "name": {
+        "en": "Terraria",
+        "uk": "Terraria"
+      },
+      "description": {
+        "en": "A strange trinket sends you tunnelling across the map to see what it combines with. You come home carrying half a dozen new projects.",
+        "uk": "Через дивну дрібничку ти прокопуєш тунель через пів світу, щоб дізнатися, з чим її можна поєднати. Додому приносиш ще пів десятка задумів."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [80, 17],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [60, 31],
+        "organisation": [70, 27],
+        "diligence": [80, 17],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 20],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "valheim",
+      "name": {
+        "en": "Valheim",
+        "uk": "Valheim"
+      },
+      "description": {
+        "en": "You brave rough seas for rare ore, then spend the evening carving a great hall where the whole crew can eat by the fire.",
+        "uk": "Ти долаєш бурхливе море заради рідкісної руди, а ввечері оздоблюєш велику залу, де вся команда збереться на вечерю біля вогню."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [30, 27],
+        "dependence": [50, 36],
+        "sentimentality": [80, 17],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [80, 17],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [70, 27],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "deep-rock-galactic",
+      "name": {
+        "en": "Deep Rock Galactic",
+        "uk": "Deep Rock Galactic"
+      },
+      "description": {
+        "en": "You light up a cavern for the new recruit and save a seat at the bar. You count helmets twice before the last lift goes up.",
+        "uk": "Ти освітлюєш печеру для новачка й займаєш йому місце за барною стійкою. Перед останнім підйомом двічі перераховуєш каски."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [80, 17],
+        "greedAvoidance": [60, 31],
+        "modesty": [70, 27],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [50, 36],
+        "sentimentality": [80, 24],
+        "expressiveness": [80, 24],
+        "socialBoldness": [80, 24],
+        "sociability": [90, 15],
+        "liveliness": [90, 15],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [80, 24],
+        "patience": [60, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "factorio",
+      "name": {
+        "en": "Factorio",
+        "uk": "Factorio"
+      },
+      "description": {
+        "en": "One idle furnace bothers you more than a whole field of empty land. You follow the belt upstream until every machine has a steady supply.",
+        "uk": "Одна піч, що простоює, турбує тебе більше за ціле порожнє поле. Ти йдеш уздовж конвеєра, доки кожна машина не запрацює без перебоїв."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 24],
+        "liveliness": [40, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [40, 31],
+        "patience": [80, 24],
+        "organisation": [90, 15],
+        "diligence": [90, 21],
+        "perfectionism": [90, 15],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "satisfactory",
+      "name": {
+        "en": "Satisfactory",
+        "uk": "Satisfactory"
+      },
+      "description": {
+        "en": "Your factory hit its quota hours ago. You are still there lining up the pipes so the sunset shines through the gaps.",
+        "uk": "Фабрика виконала норму кілька годин тому. А ти досі вирівнюєш труби так, щоб між ними пробивалося призахідне сонце."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [40, 31],
+        "liveliness": [60, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [80, 17],
+        "diligence": [90, 21],
+        "perfectionism": [80, 24],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "rimworld",
+      "name": {
+        "en": "RimWorld",
+        "uk": "RimWorld"
+      },
+      "description": {
+        "en": "You ration medicine with a cool head until the colony pet falls ill. Suddenly the whole settlement has a new priority.",
+        "uk": "Ти холоднокровно розподіляєш ліки, аж поки не занедужає улюбленець колонії. Тоді в цілого поселення раптом змінюються пріоритети."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [50, 36],
+        "anxiety": [50, 36],
+        "dependence": [40, 31],
+        "sentimentality": [70, 27],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [60, 31],
+        "patience": [60, 31],
+        "organisation": [80, 17],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [80, 17]
+      }
+    },
+    {
+      "id": "dwarf-fortress",
+      "name": {
+        "en": "Dwarf Fortress",
+        "uk": "Dwarf Fortress"
+      },
+      "description": {
+        "en": "You can trace a feud back through three generations of engravings. Even a flooded fortress deserves a carefully written history.",
+        "uk": "Ти простежуєш історію ворожнечі за гравюрами трьох поколінь. Навіть затоплена фортеця заслуговує на докладний літопис."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [60, 31],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [20, 24],
+        "sentimentality": [50, 36],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 24],
+        "liveliness": [40, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [50, 36],
+        "flexibility": [40, 31],
+        "patience": [90, 15],
+        "organisation": [80, 24],
+        "diligence": [90, 21],
+        "perfectionism": [80, 24],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 21],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "project-zomboid",
+      "name": {
+        "en": "Project Zomboid",
+        "uk": "Project Zomboid"
+      },
+      "description": {
+        "en": "You draw an escape route on the map before looking for groceries. A quiet street makes you stop and listen a little longer.",
+        "uk": "Перш ніж іти по харчі, ти креслиш на мапі шлях відступу. На тихій вулиці зупиняєшся й прислухаєшся ще трохи."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [60, 31],
+        "modesty": [70, 27],
+        "fearfulness": [80, 17],
+        "anxiety": [80, 24],
+        "dependence": [20, 24],
+        "sentimentality": [50, 36],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 24],
+        "sociability": [20, 24],
+        "liveliness": [30, 27],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [80, 24],
+        "organisation": [80, 17],
+        "diligence": [90, 21],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [40, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "the-long-dark",
+      "name": {
+        "en": "The Long Dark",
+        "uk": "The Long Dark"
+      },
+      "description": {
+        "en": "You know the comfort of a dry pair of socks. When the wind turns, you are happy to spend another day reading by the stove.",
+        "uk": "Ти знаєш, скільки радості приносить пара сухих шкарпеток. Коли вітер змінюється, залюбки проводиш ще день із книжкою біля печі."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [80, 24],
+        "modesty": [80, 24],
+        "fearfulness": [60, 31],
+        "anxiety": [70, 27],
+        "dependence": [20, 24],
+        "sentimentality": [60, 31],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 24],
+        "sociability": [20, 17],
+        "liveliness": [30, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [50, 36],
+        "patience": [90, 15],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [60, 31],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [70, 27],
+        "creativity": [40, 31],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "subnautica",
+      "name": {
+        "en": "Subnautica",
+        "uk": "Subnautica"
+      },
+      "description": {
+        "en": "You promise yourself you will stay near the surface. Then a flicker of blue below the reef has you checking the oxygen gauge and diving deeper.",
+        "uk": "Ти обіцяєш собі триматися біля поверхні. Тоді під рифом мерехтить щось блакитне, і ти перевіряєш запас кисню та пірнаєш глибше."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [70, 20],
+        "anxiety": [60, 31],
+        "dependence": [20, 24],
+        "sentimentality": [60, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [20, 24],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [90, 15],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "no-mans-sky",
+      "name": {
+        "en": "No Man's Sky",
+        "uk": "No Man's Sky"
+      },
+      "description": {
+        "en": "You change course for an unusual sky and spend an hour naming plants on a planet you meant to visit for fuel.",
+        "uk": "Ти змінюєш курс заради незвичного неба й цілу годину даєш назви рослинам на планеті, куди летиш лише по пальне."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [60, 31],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [80, 17],
+        "patience": [80, 24],
+        "organisation": [40, 31],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "kerbal-space-program",
+      "name": {
+        "en": "Kerbal Space Program",
+        "uk": "Kerbal Space Program"
+      },
+      "description": {
+        "en": "You happily watch a rocket cartwheel into the sea, replay the flight frame by frame and go straight back to the drawing board.",
+        "uk": "Ти з усмішкою дивишся, як ракета шкереберть летить у море, переглядаєш політ кадр за кадром і знову сідаєш за креслення."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [80, 24],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 15],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "space-engineers",
+      "name": {
+        "en": "Space Engineers",
+        "uk": "Space Engineers"
+      },
+      "description": {
+        "en": "You design a rescue tug small enough to fit through the hangar door, then build a spare in case the first one needs rescuing.",
+        "uk": "Ти проєктуєш рятувальний буксир, що пройде крізь двері ангара, і будуєш запасний на випадок, якщо доведеться рятувати перший."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [50, 36],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [70, 27],
+        "patience": [70, 27],
+        "organisation": [80, 17],
+        "diligence": [90, 21],
+        "perfectionism": [80, 17],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [80, 17],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "garrys-mod",
+      "name": {
+        "en": "Garry's Mod",
+        "uk": "Garry's Mod"
+      },
+      "description": {
+        "en": "Someone asks for a lift. You weld a bathtub to a handful of balloons and invite the whole server to the maiden flight.",
+        "uk": "Хтось просить підвезти. Ти чіпляєш ванну до оберемка повітряних кульок і запрошуєш увесь сервер на перший політ."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [40, 31],
+        "sentimentality": [40, 31],
+        "expressiveness": [80, 24],
+        "socialBoldness": [70, 27],
+        "sociability": [80, 24],
+        "liveliness": [90, 21],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [80, 24],
+        "patience": [40, 31],
+        "organisation": [20, 17],
+        "diligence": [40, 31],
+        "perfectionism": [30, 27],
+        "prudence": [20, 24],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [90, 15],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "teardown",
+      "name": {
+        "en": "Teardown",
+        "uk": "Teardown"
+      },
+      "description": {
+        "en": "You spend a quiet afternoon arranging an elaborate shortcut through three buildings. The noisy part takes seconds.",
+        "uk": "Ти проводиш тихий день, прокладаючи хитромудрий короткий шлях крізь три будівлі. Галаслива частина триває лічені секунди."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [30, 20],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [30, 27],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [40, 31],
+        "liveliness": [70, 27],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [80, 17],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "cities-skylines",
+      "name": {
+        "en": "Cities: Skylines",
+        "uk": "Cities: Skylines"
+      },
+      "description": {
+        "en": "You follow one commuter all the way home before moving a bus stop. A city feels right when the little journeys make sense.",
+        "uk": "Перш ніж перенести зупинку, ти простежуєш шлях одного пасажира аж до дому. Місто тішить тебе, коли в ньому зручно долати щоденні маршрути."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [50, 36],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [40, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [90, 15],
+        "diligence": [70, 27],
+        "perfectionism": [80, 24],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [70, 20],
+        "inquisitiveness": [80, 24],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "the-sims-4",
+      "name": {
+        "en": "The Sims 4",
+        "uk": "The Sims 4"
+      },
+      "description": {
+        "en": "You choose wallpaper to match a couple’s first date, then invite both their exes to dinner just to see how it goes.",
+        "uk": "Ти добираєш шпалери в кольорах першого побачення пари, а потім кличеш на вечерю обох колишніх. Цікаво ж, що буде."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [80, 17],
+        "expressiveness": [70, 20],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 27],
+        "liveliness": [70, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [60, 31],
+        "creativity": [90, 15],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "stardew-valley",
+      "name": {
+        "en": "Stardew Valley",
+        "uk": "Stardew Valley"
+      },
+      "description": {
+        "en": "You know which neighbour likes a particular flower. Even on the busiest harvest day you take the long way home to deliver it.",
+        "uk": "Ти пам’ятаєш, хто із сусідів любить саме цю квітку. Навіть у розпал жнив ідеш додому в обхід, щоб її подарувати."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [80, 24],
+        "greedAvoidance": [80, 24],
+        "modesty": [70, 27],
+        "fearfulness": [50, 36],
+        "anxiety": [50, 36],
+        "dependence": [60, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [70, 27],
+        "liveliness": [60, 31],
+        "forgiveness": [80, 24],
+        "gentleness": [80, 17],
+        "flexibility": [80, 24],
+        "patience": [80, 24],
+        "organisation": [70, 27],
+        "diligence": [80, 17],
+        "perfectionism": [60, 31],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "animal-crossing-new-horizons",
+      "name": {
+        "en": "Animal Crossing: New Horizons",
+        "uk": "Animal Crossing: New Horizons"
+      },
+      "description": {
+        "en": "You leave a present on a neighbour’s doorstep and spend the rest of the morning finding the perfect bend for a garden path.",
+        "uk": "Ти залишаєш подарунок біля сусідських дверей, а решту ранку шукаєш ідеальний вигин для садової стежки."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [80, 24],
+        "modesty": [70, 27],
+        "fearfulness": [50, 36],
+        "anxiety": [50, 36],
+        "dependence": [60, 31],
+        "sentimentality": [80, 24],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 27],
+        "liveliness": [70, 27],
+        "forgiveness": [80, 24],
+        "gentleness": [80, 17],
+        "flexibility": [70, 27],
+        "patience": [80, 17],
+        "organisation": [70, 27],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "dont-starve-together",
+      "name": {
+        "en": "Don't Starve Together",
+        "uk": "Don't Starve Together"
+      },
+      "description": {
+        "en": "You remind everyone how few days remain before winter. When a friend eats the emergency rations, you quietly start a second stash.",
+        "uk": "Ти нагадуєш усім, скільки днів лишилося до зими. Коли друг з’їдає недоторканний запас, ти тихенько заводиш другий."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [70, 27],
+        "anxiety": [70, 20],
+        "dependence": [60, 31],
+        "sentimentality": [70, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [60, 31],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [80, 17]
+      }
+    },
+    {
+      "id": "sea-of-thieves",
+      "name": {
+        "en": "Sea of Thieves",
+        "uk": "Sea of Thieves"
+      },
+      "description": {
+        "en": "You hail a rival ship with a song and a very generous offer. Your crew knows to listen for the little pause before you name the price.",
+        "uk": "Ти вітаєш чужий корабель піснею і вельми щедрою пропозицією. Твоя команда вже знає ту коротку паузу, перш ніж ти назвеш ціну."
+      },
+      "traits": {
+        "sincerity": [30, 20],
+        "fairness": [30, 27],
+        "greedAvoidance": [30, 27],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [80, 24],
+        "socialBoldness": [90, 15],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [30, 27],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "raft",
+      "name": {
+        "en": "Raft",
+        "uk": "Raft"
+      },
+      "description": {
+        "en": "You trade your last plank for a bigger water purifier. Everyone gets a full cup before you start work on your own cabin.",
+        "uk": "Ти віддаєш останню дошку на більший очищувач води. Спершу по повному кухлю кожному, а вже тоді можна братися за власну каюту."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [60, 31],
+        "anxiety": [50, 36],
+        "dependence": [60, 31],
+        "sentimentality": [80, 24],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [80, 17],
+        "liveliness": [60, 31],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [80, 17],
+        "patience": [70, 27],
+        "organisation": [70, 20],
+        "diligence": [80, 24],
+        "perfectionism": [60, 31],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "astroneer",
+      "name": {
+        "en": "Astroneer",
+        "uk": "Astroneer"
+      },
+      "description": {
+        "en": "You leave a bright trail of tethers for the next explorer. Half the joy of finding a cavern is bringing a friend back to see it.",
+        "uk": "Ти залишаєш барвистий ланцюжок кисневих опор для наступного дослідника. Половина радості від знахідки — привести друга й показати йому печеру."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [60, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [70, 27],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 20],
+        "flexibility": [80, 24],
+        "patience": [80, 24],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [80, 17],
+        "creativity": [80, 17],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "oxygen-not-included",
+      "name": {
+        "en": "Oxygen Not Included",
+        "uk": "Oxygen Not Included"
+      },
+      "description": {
+        "en": "A warm patch behind the kitchen keeps you awake. You sketch a new cooling loop before the first plant has time to wilt.",
+        "uk": "Тепла пляма за кухнею не дає тобі заснути. Ти креслиш новий контур охолодження, поки ще жодна рослина не зів’яла."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [50, 36],
+        "anxiety": [70, 27],
+        "dependence": [20, 24],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 24],
+        "liveliness": [40, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [50, 36],
+        "patience": [80, 24],
+        "organisation": [90, 15],
+        "diligence": [90, 21],
+        "perfectionism": [90, 21],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "kenshi",
+      "name": {
+        "en": "Kenshi",
+        "uk": "Kenshi"
+      },
+      "description": {
+        "en": "You start with a rusty blade and a terrible limp. Every defeat gives you another reason to build a home far from anyone’s flag.",
+        "uk": "На початку в тебе іржавий клинок і важка кульгавість. Кожна поразка додає рішучості звести дім подалі від чужих прапорів."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [30, 27],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [20, 17],
+        "sentimentality": [40, 31],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 27],
+        "liveliness": [30, 27],
+        "forgiveness": [20, 17],
+        "gentleness": [30, 27],
+        "flexibility": [50, 36],
+        "patience": [80, 24],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [50, 36],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "mount-blade-ii-bannerlord",
+      "name": {
+        "en": "Mount & Blade II: Bannerlord",
+        "uk": "Mount & Blade II: Bannerlord"
+      },
+      "description": {
+        "en": "You know when to toast a rival and when to ride away from a bad bargain. A borrowed banner will only do for so long.",
+        "uk": "Ти знаєш, коли підняти келих за суперника, а коли відмовитися від невигідної угоди й поїхати геть. Під чужим стягом довго не пробудеш."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [30, 27],
+        "modesty": [30, 20],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [80, 17],
+        "sociability": [70, 27],
+        "liveliness": [70, 27],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [50, 36],
+        "organisation": [70, 27],
+        "diligence": [70, 20],
+        "perfectionism": [60, 31],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "snowrunner",
+      "name": {
+        "en": "SnowRunner",
+        "uk": "SnowRunner"
+      },
+      "description": {
+        "en": "You study the mud, take the long route and come back with a winch for the driver who tried the shortcut.",
+        "uk": "Ти придивляєшся до багнюки, їдеш в об’їзд і повертаєшся з лебідкою по водія, який вирішив зрізати шлях."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [90, 15],
+        "organisation": [80, 24],
+        "diligence": [80, 17],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "euro-truck-simulator-2",
+      "name": {
+        "en": "Euro Truck Simulator 2",
+        "uk": "Euro Truck Simulator 2"
+      },
+      "description": {
+        "en": "You find a steady rhythm in lane changes and late-night radio. Arriving with a spotless trailer makes a long, uneventful shift feel complete.",
+        "uk": "Ти вловлюєш розмірений ритм нічного радіо й зміни смуг. Після довгої спокійної зміни особливо приємно здати причіп без жодної подряпини."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [70, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [20, 24],
+        "sentimentality": [50, 36],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 20],
+        "liveliness": [40, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [90, 15],
+        "organisation": [80, 17],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [60, 31],
+        "creativity": [40, 31],
+        "unconventionality": [30, 27]
+      }
+    },
+    {
+      "id": "planet-zoo",
+      "name": {
+        "en": "Planet Zoo",
+        "uk": "Planet Zoo"
+      },
+      "description": {
+        "en": "You hide the viewing window behind ferns so a shy animal can retreat. The visitors can wait for a glimpse.",
+        "uk": "Ти ховаєш оглядове вікно за папороттю, щоб полохлива тварина могла усамітнитися. Відвідувачі можуть і зачекати."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [80, 24],
+        "modesty": [60, 31],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [90, 15],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [60, 31],
+        "liveliness": [60, 31],
+        "forgiveness": [70, 27],
+        "gentleness": [80, 24],
+        "flexibility": [70, 27],
+        "patience": [80, 24],
+        "organisation": [80, 24],
+        "diligence": [80, 24],
+        "perfectionism": [80, 17],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [80, 24],
+        "creativity": [80, 24],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "farming-simulator-22",
+      "name": {
+        "en": "Farming Simulator 22",
+        "uk": "Farming Simulator 22"
+      },
+      "description": {
+        "en": "You line up tomorrow’s implements before parking the tractor. There is quiet satisfaction in seeing the last row meet the fence exactly.",
+        "uk": "Ти готуєш знаряддя на завтра й лише тоді ставиш трактор у гараж. Приємно бачити, як останній рядок точно збігається з межею поля."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [80, 24],
+        "organisation": [80, 17],
+        "diligence": [80, 17],
+        "perfectionism": [60, 31],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [40, 31],
+        "unconventionality": [30, 20]
+      }
+    },
+    {
+      "id": "overcooked-2",
+      "name": {
+        "en": "Overcooked! 2",
+        "uk": "Overcooked! 2"
+      },
+      "description": {
+        "en": "You shout the next three orders over a moving kitchen, catch a flying onion and still find time to laugh about the burning soup.",
+        "uk": "Ти вигукуєш три наступні замовлення посеред рухомої кухні, ловиш цибулину в польоті й ще встигаєш посміятися з підгорілого супу."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [60, 31],
+        "dependence": [60, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [80, 17],
+        "socialBoldness": [90, 21],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [70, 27],
+        "patience": [30, 20],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "lethal-company",
+      "name": {
+        "en": "Lethal Company",
+        "uk": "Lethal Company"
+      },
+      "description": {
+        "en": "You are terrified of the noise down the corridor. You go back anyway because your friends deserve to hear what made it over the radio.",
+        "uk": "Тебе лякає звук у кінці коридору. Та ти все одно повертаєшся, бо друзі мають почути по рації, що ж там таке."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [30, 27],
+        "greedAvoidance": [40, 31],
+        "modesty": [50, 36],
+        "fearfulness": [80, 17],
+        "anxiety": [80, 24],
+        "dependence": [50, 36],
+        "sentimentality": [60, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [70, 27],
+        "liveliness": [80, 24],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [40, 31],
+        "organisation": [30, 27],
+        "diligence": [40, 31],
+        "perfectionism": [40, 31],
+        "prudence": [20, 17],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "phasmophobia",
+      "name": {
+        "en": "Phasmophobia",
+        "uk": "Phasmophobia"
+      },
+      "description": {
+        "en": "You hear a door creak and ask for a moment of silence. A good scare is even better when you can match it to the evidence in your journal.",
+        "uk": "Коли риплять двері, ти просиш усіх на мить стихнути. Страшно й цікаво вдвічі, якщо можна звірити почуте з доказами в журналі."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [70, 20],
+        "anxiety": [70, 27],
+        "dependence": [50, 36],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [50, 36],
+        "sociability": [70, 27],
+        "liveliness": [50, 36],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [70, 27],
+        "patience": [70, 27],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [80, 17],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [90, 15],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "terratech",
+      "name": {
+        "en": "TerraTech",
+        "uk": "TerraTech"
+      },
+      "description": {
+        "en": "You salvage odd wheels and spare blocks, then take your latest lopsided rover up a hill just to see which part falls off first.",
+        "uk": "Ти підбираєш різні колеса й зайві блоки, а тоді женеш новий перекошений всюдихід угору, щоб побачити, яка деталь відпаде першою."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [40, 31],
+        "liveliness": [70, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [60, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 17],
+        "creativity": [90, 15],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "scrap-mechanic",
+      "name": {
+        "en": "Scrap Mechanic",
+        "uk": "Scrap Mechanic"
+      },
+      "description": {
+        "en": "You promise a simple farm gate and return with a contraption that waters the crops every time a visitor comes through.",
+        "uk": "Ти обіцяєш просту хвіртку для ферми, а повертаєшся з механізмом, що поливає город щоразу, як заходить гість."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [60, 31],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [80, 24],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [80, 24],
+        "patience": [70, 20],
+        "organisation": [40, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "the-legend-of-zelda-tears-of-the-kingdom",
+      "name": {
+        "en": "The Legend of Zelda: Tears of the Kingdom",
+        "uk": "The Legend of Zelda: Tears of the Kingdom"
+      },
+      "description": {
+        "en": "You could climb to the next ridge. Instead you spend the afternoon testing whether a fan, a plank and a wild idea can carry you there.",
+        "uk": "На сусідній хребет можна просто вилізти. Та ти весь день перевіряєш, чи долетиш туди завдяки вентилятору, дошці й шаленій ідеї."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [70, 27],
+        "fearfulness": [20, 17],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [70, 27],
+        "expressiveness": [40, 31],
+        "socialBoldness": [40, 31],
+        "sociability": [50, 36],
+        "liveliness": [70, 27],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [40, 31],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 15],
+        "unconventionality": [90, 21]
+      }
+    }
+  ]
+}

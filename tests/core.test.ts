@@ -176,6 +176,11 @@ test('the bundled collections have clear names and rank independently', () => {
       ['firearms-stereotypes', 'Iconic Firearms Archetypes', 146],
       ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters', 294],
       ['military-hardware', 'Military Hardware & Combat Vehicles', 322],
+      ['sandbox-coop-games', 'Sandbox & Co-op Games', 40],
+      ['pvp-games', 'PvP Games', 40],
+      ['story-driven-games', 'Story-Driven Games', 40],
+      ['feature-films', 'Feature Films & Anime', 40],
+      ['tv-series', 'TV & Anime Series', 40],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

@@ -2,6 +2,8 @@
 
 A client-side English and Ukrainian application for browsing archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, Naruto: Shippuden, Anime, Scientists, Philosophers & Inventors, Historical Political Figures, World Religions & Mythology, SCP Foundation Universe, Harry Potter and Fantastic Beasts, Middle-earth, Iconic Firearms, and Ukrainian Culture Characters. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string. See the [supplied catalogue notes](docs/supplied-mappings.md) for counts and how missing facets were completed.
 
+Five more catalogues match your profile to individual titles. **Sandbox & Co-op Games**, **PvP Games** and **Story-Driven Games** describe ways to play. **Feature Films & Anime** and **TV & Anime Series** draw on the choices and themes in each story. Each catalogue has 40 entries with English and Ukrainian descriptions and all 24 facets.
+
 ## Run locally
 
 Use Node.js 20.19+ or 22.12+ with npm.

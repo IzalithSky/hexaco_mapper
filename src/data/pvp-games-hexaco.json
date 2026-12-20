@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": 1,
+  "id": "pvp-games",
+  "name": {
+    "en": "PvP Games",
+    "uk": "PvP-ігри"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "counter-strike-2",
+      "name": {
+        "en": "Counter-Strike 2",
+        "uk": "Counter-Strike 2"
+      },
+      "description": {
+        "en": "Your voice stays calm when the clock turns red. A whole evening spent rehearsing one precise move feels worthwhile when all five of you move as one.",
+        "uk": "Твій голос спокійний, навіть коли таймер червоніє. Вечір репетицій одного точного руху того вартий, коли вся п’ятірка діє злагоджено."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [70, 20],
+        "organisation": [80, 24],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [50, 36],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "valorant",
+      "name": {
+        "en": "Valorant",
+        "uk": "Valorant"
+      },
+      "description": {
+        "en": "You draw up a clever team play and give the quietest teammate the starring role. Then you wait for their signal.",
+        "uk": "Ти вигадуєш хитрий командний маневр і віддаєш головну роль найтихішому гравцеві. А тоді чекаєш його сигналу."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [50, 36],
+        "dependence": [40, 31],
+        "sentimentality": [50, 36],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 20],
+        "liveliness": [70, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [60, 31],
+        "organisation": [70, 20],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 20],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "dota-2",
+      "name": {
+        "en": "Dota 2",
+        "uk": "Dota 2"
+      },
+      "description": {
+        "en": "You remember an obscure interaction from a match years ago. Now you have forty minutes to convince four sceptics that the whole game hinges on it.",
+        "uk": "Ти пригадуєш рідкісну взаємодію здібностей із давнього матчу. Тепер є сорок хвилин, щоб переконати чотирьох скептиків, що саме вона вирішить долю гри."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [50, 36],
+        "dependence": [20, 24],
+        "sentimentality": [40, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [50, 36],
+        "forgiveness": [30, 27],
+        "gentleness": [20, 24],
+        "flexibility": [30, 20],
+        "patience": [60, 31],
+        "organisation": [70, 27],
+        "diligence": [80, 17],
+        "perfectionism": [70, 27],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "league-of-legends",
+      "name": {
+        "en": "League of Legends",
+        "uk": "League of Legends"
+      },
+      "description": {
+        "en": "You keep an eye on every lane, even while trading blows in your own. One good call can turn a bickering group into a team again.",
+        "uk": "Навіть у розпалі власного двобою ти стежиш за всіма лініями. Одне вдале рішення здатне знову згуртувати команду після сварки."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [50, 36],
+        "dependence": [50, 36],
+        "sentimentality": [50, 36],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 20],
+        "liveliness": [70, 27],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [50, 36],
+        "patience": [40, 24],
+        "organisation": [70, 27],
+        "diligence": [70, 20],
+        "perfectionism": [70, 27],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "rocket-league",
+      "name": {
+        "en": "Rocket League",
+        "uk": "Rocket League"
+      },
+      "description": {
+        "en": "You practise a single aerial until the angle feels natural. In the match, the best touch is often a gentle pass to someone else.",
+        "uk": "Ти повторюєш повітряний маневр, доки тіло не запам’ятає кут. У матчі найкращим дотиком часто стає м’яка передача партнерові."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [60, 31],
+        "liveliness": [90, 15],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [60, 31],
+        "organisation": [40, 31],
+        "diligence": [80, 17],
+        "perfectionism": [90, 15],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "overwatch-2",
+      "name": {
+        "en": "Overwatch 2",
+        "uk": "Overwatch 2"
+      },
+      "description": {
+        "en": "You notice when the team is losing heart, switch roles and get everyone moving together with one cheerful countdown.",
+        "uk": "Ти помічаєш, коли команда падає духом, змінюєш роль і бадьорим зворотним відліком спонукаєш усіх знову діяти разом."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [50, 36],
+        "sentimentality": [70, 27],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 17],
+        "liveliness": [80, 17],
+        "forgiveness": [60, 31],
+        "gentleness": [70, 27],
+        "flexibility": [80, 17],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "apex-legends",
+      "name": {
+        "en": "Apex Legends",
+        "uk": "Apex Legends"
+      },
+      "description": {
+        "en": "You are already sprinting toward the next ridge while explaining the idea. You will also double back for a squadmate without a second thought.",
+        "uk": "Ти вже біжиш до наступного хребта й дорогою пояснюєш задум. І так само без вагань повернешся по товариша."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [20, 17],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [80, 17],
+        "sociability": [70, 27],
+        "liveliness": [90, 15],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "fortnite",
+      "name": {
+        "en": "Fortnite",
+        "uk": "Fortnite"
+      },
+      "description": {
+        "en": "You build a tower under pressure and save a dance for the rooftop. Half the thrill is having an audience for the finish.",
+        "uk": "Ти зводиш вежу під тиском і бережеш танець для даху. Половина задоволення — коли хтось бачить ефектний фінал."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [30, 20],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [50, 36],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [70, 27],
+        "creativity": [90, 15],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "pubg-battlegrounds",
+      "name": {
+        "en": "PUBG: Battlegrounds",
+        "uk": "PUBG: Battlegrounds"
+      },
+      "description": {
+        "en": "You are quite content to spend ten quiet minutes watching a field. A single open door is enough to make you reconsider the route.",
+        "uk": "Ти спокійно спостерігаєш за полем десять хвилин поспіль. Одних відчинених дверей вистачає, щоб переглянути маршрут."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [60, 31],
+        "anxiety": [60, 31],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 20],
+        "liveliness": [30, 27],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [40, 31],
+        "patience": [90, 15],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "hunt-showdown-1896",
+      "name": {
+        "en": "Hunt: Showdown 1896",
+        "uk": "Hunt: Showdown 1896"
+      },
+      "description": {
+        "en": "You can spend a whole match listening to the bayou. Every distant splash goes into the private theory you are building about the other teams.",
+        "uk": "Ти можеш цілий матч слухати звуки боліт. Кожен далекий сплеск доповнює твою теорію про задуми інших команд."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [30, 27],
+        "greedAvoidance": [40, 31],
+        "modesty": [50, 36],
+        "fearfulness": [60, 31],
+        "anxiety": [70, 27],
+        "dependence": [20, 17],
+        "sentimentality": [40, 31],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [40, 31],
+        "liveliness": [30, 27],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [90, 15],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [70, 27],
+        "creativity": [50, 36],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "escape-from-tarkov",
+      "name": {
+        "en": "Escape from Tarkov",
+        "uk": "Escape from Tarkov"
+      },
+      "description": {
+        "en": "You keep a meticulous inventory and a very short list of people you trust. Getting home with what you found is victory enough.",
+        "uk": "Ти ведеш ретельний облік майна й дуже короткий список тих, кому довіряєш. Повернутися додому зі знахідками — уже перемога."
+      },
+      "traits": {
+        "sincerity": [30, 27],
+        "fairness": [30, 27],
+        "greedAvoidance": [30, 27],
+        "modesty": [50, 36],
+        "fearfulness": [70, 27],
+        "anxiety": [70, 27],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 24],
+        "sociability": [30, 27],
+        "liveliness": [30, 27],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [40, 31],
+        "patience": [70, 27],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "rainbow-six-siege",
+      "name": {
+        "en": "Rainbow Six Siege",
+        "uk": "Rainbow Six Siege"
+      },
+      "description": {
+        "en": "You draw the room from memory and invite a teammate to find the flaw in your plan before the round begins.",
+        "uk": "Ти з пам’яті креслиш кімнату й просиш товариша знайти слабке місце у твоєму плані ще до початку раунду."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [40, 31],
+        "patience": [70, 27],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "team-fortress-2",
+      "name": {
+        "en": "Team Fortress 2",
+        "uk": "Team Fortress 2"
+      },
+      "description": {
+        "en": "You put on a ridiculous hat, commit completely to the joke and somehow end up holding the team together while everyone laughs.",
+        "uk": "Ти вдягаєш безглуздого капелюха, до кінця тримаєшся своєї ролі й примудряєшся гуртувати команду, поки всі регочуть."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [80, 17],
+        "socialBoldness": [80, 24],
+        "sociability": [70, 27],
+        "liveliness": [90, 15],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [30, 27],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "the-finals",
+      "name": {
+        "en": "The Finals",
+        "uk": "The Finals"
+      },
+      "description": {
+        "en": "You see a team guarding the prize upstairs and wonder whether the whole room could come down to meet you.",
+        "uk": "Коли суперники охороняють приз нагорі, тобі спадає на думку, що вся кімната могла б спуститися до тебе."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [30, 27],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [70, 27],
+        "liveliness": [90, 21],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [30, 20],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "quake-iii-arena",
+      "name": {
+        "en": "Quake III Arena",
+        "uk": "Quake III Arena"
+      },
+      "description": {
+        "en": "You read an arena like a piece of music. One missed beat sends you back to practise the same jump a hundred more times.",
+        "uk": "Ти читаєш арену як музичну партитуру. Збиваєшся з ритму раз — і повертаєшся відпрацьовувати той самий стрибок ще сотню разів."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [30, 27],
+        "fearfulness": [10, 15],
+        "anxiety": [20, 24],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [90, 15],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "halo-infinite",
+      "name": {
+        "en": "Halo Infinite",
+        "uk": "Halo Infinite"
+      },
+      "description": {
+        "en": "You happily give up the best seat in the vehicle if it means the whole crew can pull off a glorious flag run.",
+        "uk": "Ти залюбки поступишся найкращим місцем у машині, якщо так уся команда зможе ефектно захопити прапор."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 24],
+        "greedAvoidance": [60, 31],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [60, 31],
+        "liveliness": [80, 17],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [70, 20],
+        "patience": [60, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "splatoon-3",
+      "name": {
+        "en": "Splatoon 3",
+        "uk": "Splatoon 3"
+      },
+      "description": {
+        "en": "You take pride in a perfectly timed comeback and an outfit to match. Even a quick glance at the colours tells you where friends need help.",
+        "uk": "Ти пишаєшся і вчасним переломом у грі, і вдало дібраним вбранням. Одного погляду на кольори вистачає, щоб зрозуміти, де друзям потрібна допомога."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [70, 27],
+        "sociability": [80, 17],
+        "liveliness": [90, 21],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [80, 17],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 17],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "street-fighter-6",
+      "name": {
+        "en": "Street Fighter 6",
+        "uk": "Street Fighter 6"
+      },
+      "description": {
+        "en": "You shake off a loss, ask for another round and watch for the tiny hesitation that gave your opponent an opening last time.",
+        "uk": "Ти оговтуєшся після поразки, просиш реваншу й стежиш за тією миттю вагання, якою минулого разу скористався суперник."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [60, 31],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [20, 24],
+        "sentimentality": [40, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [40, 31],
+        "liveliness": [70, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [40, 31],
+        "patience": [80, 17],
+        "organisation": [60, 31],
+        "diligence": [80, 17],
+        "perfectionism": [90, 15],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "tekken-8",
+      "name": {
+        "en": "Tekken 8",
+        "uk": "Tekken 8"
+      },
+      "description": {
+        "en": "You know how much practice sits behind a spectacular comeback. You also keep a mental list of every rival who still owes you a rematch.",
+        "uk": "Ти знаєш, скільки тренувань стоїть за ефектним поверненням у бій. І чудово пам’ятаєш кожного, хто ще винен тобі реванш."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [40, 31],
+        "modesty": [30, 20],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [20, 24],
+        "sentimentality": [40, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [50, 36],
+        "sociability": [40, 31],
+        "liveliness": [80, 24],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [30, 27],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [80, 17],
+        "perfectionism": [90, 15],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "guilty-gear-strive",
+      "name": {
+        "en": "Guilty Gear Strive",
+        "uk": "Guilty Gear Strive"
+      },
+      "description": {
+        "en": "You pick the fighter whose theme you could play all night. Then you turn a risky string of moves into a personal signature.",
+        "uk": "Ти обираєш бійця, чию музичну тему можна слухати всю ніч. А тоді перетворюєш ризиковану комбінацію на власний фірмовий прийом."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [30, 27],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [80, 17],
+        "socialBoldness": [70, 27],
+        "sociability": [50, 36],
+        "liveliness": [90, 21],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [80, 24],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "super-smash-bros-ultimate",
+      "name": {
+        "en": "Super Smash Bros. Ultimate",
+        "uk": "Super Smash Bros. Ultimate"
+      },
+      "description": {
+        "en": "You like a crowded sofa, improbable recoveries and a roomful of witnesses when the newest player sends the favourite flying.",
+        "uk": "Тобі до душі тісний диван, неймовірні порятунки й ціла кімната свідків того, як новачок відправляє фаворита в політ."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 17],
+        "liveliness": [90, 15],
+        "forgiveness": [70, 20],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [40, 31],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "mortal-kombat-1",
+      "name": {
+        "en": "Mortal Kombat 1",
+        "uk": "Mortal Kombat 1"
+      },
+      "description": {
+        "en": "You like your rivalries theatrical and your timing exact. You practise the finish long after you have learnt how to win.",
+        "uk": "Тобі до вподоби театральне суперництво й точність до частки секунди. Ти відточуєш фінал, навіть коли вже вмієш перемагати."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [30, 27],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [30, 27],
+        "expressiveness": [70, 20],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [80, 24],
+        "forgiveness": [30, 27],
+        "gentleness": [20, 17],
+        "flexibility": [30, 27],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [80, 17],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "starcraft-ii",
+      "name": {
+        "en": "StarCraft II",
+        "uk": "StarCraft II"
+      },
+      "description": {
+        "en": "You review the replay to find the first wasted second. The decisive mistake often happened while the battlefield still looked empty.",
+        "uk": "Ти переглядаєш запис, шукаючи першу змарновану секунду. Вирішальна помилка часто стається, коли поле бою ще порожнє."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 24],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [70, 27],
+        "organisation": [90, 15],
+        "diligence": [90, 15],
+        "perfectionism": [90, 15],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "age-of-empires-ii-definitive-edition",
+      "name": {
+        "en": "Age of Empires II: Definitive Edition",
+        "uk": "Age of Empires II: Definitive Edition"
+      },
+      "description": {
+        "en": "You keep the town working through a crisis and quietly prepare for the next age. You take a particular pride in a well-timed recovery.",
+        "uk": "Ти підтримуєш життя міста під час кризи й тихо готуєшся до наступної епохи. Найбільше пишаєшся тим, як вчасно вдалося оговтатися."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [40, 31],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [50, 36],
+        "patience": [80, 17],
+        "organisation": [80, 17],
+        "diligence": [80, 17],
+        "perfectionism": [80, 24],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [60, 31],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "civilization-vi",
+      "name": {
+        "en": "Civilization VI",
+        "uk": "Civilization VI"
+      },
+      "description": {
+        "en": "You remember a neighbour’s broken promise for centuries. You still invite them to trade while you plan a victory through culture.",
+        "uk": "Ти століттями пам’ятаєш порушену сусідом обіцянку. І все ж пропонуєш йому торгувати, поки готуєш перемогу завдяки культурі."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [30, 27],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [40, 31],
+        "liveliness": [40, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [80, 17],
+        "organisation": [80, 24],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [80, 17],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "chess-ultra",
+      "name": {
+        "en": "Chess Ultra",
+        "uk": "Chess Ultra"
+      },
+      "description": {
+        "en": "You let the clock tick while you try to disprove your favourite move. Finding a quiet defence can be more satisfying than delivering mate.",
+        "uk": "Ти даєш годиннику цокати, поки шукаєш спростування улюбленого ходу. Знайти тихий захист часом приємніше, ніж поставити мат."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 24],
+        "liveliness": [40, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [40, 31],
+        "patience": [80, 17],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 24],
+        "creativity": [60, 31],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "hearthstone",
+      "name": {
+        "en": "Hearthstone",
+        "uk": "Hearthstone"
+      },
+      "description": {
+        "en": "You keep an unlikely card in the deck for weeks. When its moment finally comes, you hope the opponent enjoys the surprise too.",
+        "uk": "Ти тижнями тримаєш у колоді дивакувату карту. Коли її мить нарешті настає, сподіваєшся, що сюрприз потішить і суперника."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [40, 31],
+        "sentimentality": [50, 36],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [60, 24],
+        "patience": [60, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [80, 17],
+        "unconventionality": [80, 17]
+      }
+    },
+    {
+      "id": "magic-the-gathering-arena",
+      "name": {
+        "en": "Magic: The Gathering Arena",
+        "uk": "Magic: The Gathering Arena"
+      },
+      "description": {
+        "en": "You read the small print on every card and build a deck around two sentences that were clearly meant to meet.",
+        "uk": "Ти вчитуєшся в дрібний шрифт на кожній карті й збираєш колоду навколо двох речень, що ніби створені одне для одного."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [50, 36],
+        "flexibility": [50, 36],
+        "patience": [70, 27],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [80, 17],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 17],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "marvel-snap",
+      "name": {
+        "en": "Marvel Snap",
+        "uk": "Marvel Snap"
+      },
+      "description": {
+        "en": "You know the delight of raising the stakes with a weak hand. Sometimes the best move is recognising the same grin across the table.",
+        "uk": "Ти знаєш, як приємно підняти ставки зі слабкими картами. Часом найкращий хід — вчасно помітити таку саму усмішку навпроти."
+      },
+      "traits": {
+        "sincerity": [30, 20],
+        "fairness": [30, 27],
+        "greedAvoidance": [40, 31],
+        "modesty": [40, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [80, 17],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [40, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "teamfight-tactics",
+      "name": {
+        "en": "Teamfight Tactics",
+        "uk": "Teamfight Tactics"
+      },
+      "description": {
+        "en": "You save carefully for a plan you are perfectly willing to abandon. A lucky shop can change the shape of your entire board.",
+        "uk": "Ти дбайливо збираєш золото для плану, від якого легко відмовишся. Одна вдала пропозиція крамниці може змінити всю розстановку."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [40, 31],
+        "sentimentality": [40, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [50, 36],
+        "gentleness": [60, 31],
+        "flexibility": [70, 20],
+        "patience": [80, 17],
+        "organisation": [70, 27],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "among-us",
+      "name": {
+        "en": "Among Us",
+        "uk": "Among Us"
+      },
+      "description": {
+        "en": "You can make a room doubt a perfectly good alibi. When someone catches you in a contradiction, you are the first to applaud.",
+        "uk": "Ти здатен змусити всіх засумніватися в бездоганному алібі. Коли хтось ловить тебе на суперечності, ти першим аплодуєш."
+      },
+      "traits": {
+        "sincerity": [20, 17],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [50, 36],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 17],
+        "sociability": [80, 17],
+        "liveliness": [70, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [40, 31],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "dead-by-daylight",
+      "name": {
+        "en": "Dead by Daylight",
+        "uk": "Dead by Daylight"
+      },
+      "description": {
+        "en": "The exit is open and your pulse is racing. A teammate is still on the hook, so you turn around for one last rescue.",
+        "uk": "Вихід відчинено, серце калатає. Товариш досі на гаку, і ти повертаєшся заради останньої спроби його врятувати."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [70, 20],
+        "anxiety": [70, 20],
+        "dependence": [40, 31],
+        "sentimentality": [70, 20],
+        "expressiveness": [50, 36],
+        "socialBoldness": [50, 36],
+        "sociability": [60, 31],
+        "liveliness": [60, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [40, 31],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "rust",
+      "name": {
+        "en": "Rust",
+        "uk": "Rust"
+      },
+      "description": {
+        "en": "You negotiate through a locked door and keep the valuables somewhere else. You can name every neighbour who has ever crossed you.",
+        "uk": "Ти ведеш переговори крізь замкнені двері, а цінності тримаєш деінде. Пам’ятаєш ім’я кожного сусіда, який колись тебе підвів."
+      },
+      "traits": {
+        "sincerity": [20, 17],
+        "fairness": [20, 24],
+        "greedAvoidance": [20, 17],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [40, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [30, 27],
+        "patience": [40, 31],
+        "organisation": [60, 31],
+        "diligence": [80, 24],
+        "perfectionism": [60, 31],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "eve-online",
+      "name": {
+        "en": "EVE Online",
+        "uk": "EVE Online"
+      },
+      "description": {
+        "en": "You spend months earning a seat at the negotiating table. A trade agreement, a grudge and an inconvenient spreadsheet all figure in your next move.",
+        "uk": "Ти місяцями здобуваєш місце за столом переговорів. На твоє наступне рішення впливають торгова угода, давня образа й незручні цифри в таблиці."
+      },
+      "traits": {
+        "sincerity": [30, 20],
+        "fairness": [20, 24],
+        "greedAvoidance": [30, 27],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 27],
+        "liveliness": [50, 36],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [50, 36],
+        "patience": [80, 24],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "world-of-tanks",
+      "name": {
+        "en": "World of Tanks",
+        "uk": "World of Tanks"
+      },
+      "description": {
+        "en": "You know the value of holding a position while the rest of the team grows restless. You measure a good round by who made it through with you.",
+        "uk": "Ти вмієш утримувати позицію, коли решта команди вже нетерпляче рветься вперед. Вдалий раунд оцінюєш за тим, хто дійшов до кінця разом із тобою."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [40, 31],
+        "patience": [70, 20],
+        "organisation": [70, 20],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [40, 31]
+      }
+    },
+    {
+      "id": "war-thunder",
+      "name": {
+        "en": "War Thunder",
+        "uk": "War Thunder"
+      },
+      "description": {
+        "en": "You can lose an evening comparing two nearly identical aircraft. A subtle difference in how they turn makes the whole experiment worthwhile.",
+        "uk": "Ти можеш витратити вечір на порівняння двох майже однакових літаків. Ледь помітна різниця на віражі варта всього експерименту."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [60, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [40, 31],
+        "patience": [70, 27],
+        "organisation": [60, 31],
+        "diligence": [80, 17],
+        "perfectionism": [90, 15],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 17],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "trackmania",
+      "name": {
+        "en": "Trackmania",
+        "uk": "Trackmania"
+      },
+      "description": {
+        "en": "You restart before anyone else spots the mistake. Beating your own ghost by a hundredth is enough to keep you smiling all morning.",
+        "uk": "Ти перезапускаєш заїзд, поки інші ще не помітили помилки. Випередити власну тінь на соту секунди — і усмішки вистачить на весь ранок."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [70, 27],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [20, 24],
+        "sentimentality": [40, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [50, 36],
+        "patience": [80, 17],
+        "organisation": [60, 31],
+        "diligence": [90, 15],
+        "perfectionism": [90, 15],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "mario-kart-8-deluxe",
+      "name": {
+        "en": "Mario Kart 8 Deluxe",
+        "uk": "Mario Kart 8 Deluxe"
+      },
+      "description": {
+        "en": "You remember exactly who threw that shell. By the next race you are laughing with them and plotting an equally ridiculous reply.",
+        "uk": "Ти точно пам’ятаєш, хто кинув той панцир. Уже в наступному заїзді ви смієтеся разом, а ти готуєш таку ж кумедну відповідь."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [40, 31],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [80, 24],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 17],
+        "liveliness": [90, 15],
+        "forgiveness": [70, 20],
+        "gentleness": [40, 31],
+        "flexibility": [70, 27],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "fall-guys",
+      "name": {
+        "en": "Fall Guys",
+        "uk": "Fall Guys"
+      },
+      "description": {
+        "en": "A spectacular tumble is nearly as good as a crown, especially if the friends who knocked you over go down with you.",
+        "uk": "Ефектно перекинутися майже так само приємно, як здобути корону, особливо коли друзі, що збили тебе з ніг, падають слідом."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [70, 20],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [40, 31],
+        "sentimentality": [60, 31],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [80, 17],
+        "gentleness": [80, 24],
+        "flexibility": [80, 24],
+        "patience": [60, 31],
+        "organisation": [30, 27],
+        "diligence": [40, 31],
+        "perfectionism": [40, 31],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "for-honor",
+      "name": {
+        "en": "For Honor",
+        "uk": "For Honor"
+      },
+      "description": {
+        "en": "You bow before the duel and study the rhythm of every feint. A narrow defeat against a skilful rival earns an immediate rematch.",
+        "uk": "Ти вклоняєшся перед двобоєм і вивчаєш ритм кожного обманного руху. Після мінімальної поразки від вправного суперника відразу просиш реваншу."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [70, 20],
+        "greedAvoidance": [60, 31],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [50, 36],
+        "socialBoldness": [50, 36],
+        "sociability": [30, 27],
+        "liveliness": [60, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [70, 20],
+        "organisation": [60, 31],
+        "diligence": [80, 24],
+        "perfectionism": [80, 17],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    }
+  ]
+}

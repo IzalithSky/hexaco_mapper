@@ -16,6 +16,11 @@ import middleEarth from './middle-earth-tolkien-hexaco.json'
 import firearms from './firearms-hexaco.json'
 import ukrainianCulture from './ukrainian-culture-characters-v2-hexaco.json'
 import militaryHardware from './military-hardware-hexaco.json'
+import sandboxGames from './sandbox-coop-games-hexaco.json'
+import pvpGames from './pvp-games-hexaco.json'
+import storyGames from './story-driven-games-hexaco.json'
+import films from './feature-films-hexaco.json'
+import series from './tv-series-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage-2-interlude-hexaco.json?url'
@@ -33,6 +38,11 @@ import middleEarthDownload from './middle-earth-tolkien-hexaco.json?url'
 import firearmsDownload from './firearms-hexaco.json?url'
 import ukrainianCultureDownload from './ukrainian-culture-characters-v2-hexaco.json?url'
 import militaryHardwareDownload from './military-hardware-hexaco.json?url'
+import sandboxGamesDownload from './sandbox-coop-games-hexaco.json?url'
+import pvpGamesDownload from './pvp-games-hexaco.json?url'
+import storyGamesDownload from './story-driven-games-hexaco.json?url'
+import filmsDownload from './feature-films-hexaco.json?url'
+import seriesDownload from './tv-series-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const bundledCatalogues = [
@@ -53,6 +63,11 @@ export const bundledCatalogues = [
   { source: firearms, download: firearmsDownload, legacyIds: [] },
   { source: ukrainianCulture, download: ukrainianCultureDownload, legacyIds: [] },
   { source: militaryHardware, download: militaryHardwareDownload, legacyIds: [] },
+  { source: sandboxGames, download: sandboxGamesDownload, legacyIds: [] },
+  { source: pvpGames, download: pvpGamesDownload, legacyIds: [] },
+  { source: storyGames, download: storyGamesDownload, legacyIds: [] },
+  { source: films, download: filmsDownload, legacyIds: [] },
+  { source: series, download: seriesDownload, legacyIds: [] },
 ].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)

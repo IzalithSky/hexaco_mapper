@@ -5,6 +5,15 @@ import { domainModel, expandDomains, type Profile } from '../core/traits'
 import type { I18n } from '../i18n'
 import { ScoreChart } from './Chart'
 
+// A title can have both a screen adaptation and a game with the same name.
+const titleSearchTerms = new Map([
+  ['sandbox-coop-games', 'video game'],
+  ['pvp-games', 'video game'],
+  ['story-driven-games', 'video game'],
+  ['feature-films', 'film'],
+  ['tv-series', 'TV series'],
+])
+
 export function LocalizedName({ i, text }: { i: I18n; text: Localized }) {
   const { value, locale } = localized(text, i.language)
   return <><span lang={locale}>{value}</span>{locale !== i.language && <small className="muted"> ({locale})</small>}</>
@@ -24,7 +33,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
   const { archetype } = selected
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits
-  const englishMapping = mapping.name.en?.trim()
+  const englishMapping = titleSearchTerms.get(mapping.id) ?? mapping.name.en?.trim()
     .replace(/\s+(?:v\d+\s+)?\(\d+\s+(?:archetypes?|characters?|entries|guns?|leaders?|thinkers?)\)$/i, '')
   const englishArchetype = archetype.name.en?.trim().replace(/\s*→\s*/g, ' ')
   const googleSearch = englishMapping && englishArchetype && new URLSearchParams({

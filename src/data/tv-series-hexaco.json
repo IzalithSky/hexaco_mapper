@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": 1,
+  "id": "tv-series",
+  "name": {
+    "en": "TV & Anime Series",
+    "uk": "Серіали й аніме-серіали"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "the-walking-dead",
+      "name": {
+        "en": "The Walking Dead",
+        "uk": "Ходячі мерці"
+      },
+      "description": {
+        "en": "You take the late watch and keep a mental list of everyone missing from the table. Each new arrival has to earn a place in your circle.",
+        "uk": "Ти береш нічне чергування й подумки рахуєш усіх, кого бракує за столом. Кожен новачок має заслужити місце у твоєму колі."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [30, 27],
+        "sentimentality": [90, 15],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [40, 31],
+        "forgiveness": [30, 20],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [60, 31],
+        "organisation": [70, 27],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "breaking-bad",
+      "name": {
+        "en": "Breaking Bad",
+        "uk": "Пуститися берега"
+      },
+      "description": {
+        "en": "You insist the work speaks for itself, then bristle when someone else gets the credit. Pride can turn a small technical challenge into an obsession.",
+        "uk": "Ти кажеш, що робота говорить сама за себе, та обурюєшся, коли лаври дістаються іншому. Гордість здатна перетворити дрібну технічну задачу на одержимість."
+      },
+      "traits": {
+        "sincerity": [20, 17],
+        "fairness": [20, 24],
+        "greedAvoidance": [20, 24],
+        "modesty": [10, 15],
+        "fearfulness": [30, 27],
+        "anxiety": [70, 27],
+        "dependence": [20, 24],
+        "sentimentality": [50, 36],
+        "expressiveness": [40, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [20, 24],
+        "gentleness": [20, 24],
+        "flexibility": [20, 24],
+        "patience": [30, 27],
+        "organisation": [80, 24],
+        "diligence": [90, 21],
+        "perfectionism": [90, 15],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [90, 21],
+        "creativity": [80, 24],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "better-call-saul",
+      "name": {
+        "en": "Better Call Saul",
+        "uk": "Краще подзвоніть Солу"
+      },
+      "description": {
+        "en": "You can talk your way past a closed door and make the guard laugh. A single word of approval from the right person is much harder to win.",
+        "uk": "Ти заговориш охоронця так, що він зі сміхом відчинить замкнені двері. Здобути одне схвальне слово від близької людини значно важче."
+      },
+      "traits": {
+        "sincerity": [20, 17],
+        "fairness": [30, 27],
+        "greedAvoidance": [40, 31],
+        "modesty": [30, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [70, 27],
+        "dependence": [50, 36],
+        "sentimentality": [80, 24],
+        "expressiveness": [80, 24],
+        "socialBoldness": [90, 15],
+        "sociability": [80, 24],
+        "liveliness": [80, 24],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [70, 27],
+        "perfectionism": [80, 24],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 15],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "the-wire",
+      "name": {
+        "en": "The Wire",
+        "uk": "Дроти"
+      },
+      "description": {
+        "en": "You follow a small discrepancy from a street corner to a city office. You want to know who benefits when the numbers look good.",
+        "uk": "Ти простежуєш одну невідповідність від вуличного перехрестя до міського кабінету. Тобі цікаво, кому вигідно, щоб цифри гарно виглядали."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [70, 20],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [60, 31],
+        "expressiveness": [40, 31],
+        "socialBoldness": [50, 36],
+        "sociability": [50, 36],
+        "liveliness": [40, 31],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [50, 36],
+        "patience": [70, 20],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [80, 24],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [80, 17],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "the-sopranos",
+      "name": {
+        "en": "The Sopranos",
+        "uk": "Клан Сопрано"
+      },
+      "description": {
+        "en": "You can command a crowded room, yet one comment over Sunday dinner can undo your composure. You keep returning to the question of what family owes you.",
+        "uk": "Ти вмієш підкорити собі цілу залу, та одна репліка за недільним обідом здатна вивести тебе з рівноваги. Ти знову й знову міркуєш, що тобі винна родина."
+      },
+      "traits": {
+        "sincerity": [20, 24],
+        "fairness": [20, 24],
+        "greedAvoidance": [30, 27],
+        "modesty": [20, 24],
+        "fearfulness": [40, 31],
+        "anxiety": [80, 17],
+        "dependence": [30, 27],
+        "sentimentality": [80, 24],
+        "expressiveness": [70, 27],
+        "socialBoldness": [80, 24],
+        "sociability": [60, 31],
+        "liveliness": [40, 31],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [20, 24],
+        "patience": [20, 17],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [50, 36],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "succession",
+      "name": {
+        "en": "Succession",
+        "uk": "Спадкоємці"
+      },
+      "description": {
+        "en": "You hear a succession plan in the seating arrangements at lunch. You want the top job almost as much as you want someone to say you deserve it.",
+        "uk": "У розсадженні гостей за обідом ти вбачаєш план передачі влади. Найвищої посади хочеться майже так само сильно, як і почути, що ти на неї заслуговуєш."
+      },
+      "traits": {
+        "sincerity": [20, 24],
+        "fairness": [20, 24],
+        "greedAvoidance": [10, 15],
+        "modesty": [10, 15],
+        "fearfulness": [50, 36],
+        "anxiety": [80, 24],
+        "dependence": [50, 36],
+        "sentimentality": [60, 31],
+        "expressiveness": [60, 31],
+        "socialBoldness": [80, 24],
+        "sociability": [60, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [20, 24],
+        "patience": [30, 27],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "game-of-thrones",
+      "name": {
+        "en": "Game of Thrones",
+        "uk": "Гра престолів"
+      },
+      "description": {
+        "en": "You count alliances before you count soldiers. An invitation to a family celebration deserves as much thought as a declaration of war.",
+        "uk": "Ти рахуєш союзників раніше, ніж вояків. Запрошення на родинне свято варто обміркувати так само ретельно, як оголошення війни."
+      },
+      "traits": {
+        "sincerity": [30, 20],
+        "fairness": [30, 27],
+        "greedAvoidance": [30, 27],
+        "modesty": [30, 27],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [30, 27],
+        "sentimentality": [70, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [70, 27],
+        "sociability": [40, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [40, 31],
+        "patience": [60, 31],
+        "organisation": [70, 27],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [50, 36],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "the-expanse",
+      "name": {
+        "en": "The Expanse",
+        "uk": "Простір"
+      },
+      "description": {
+        "en": "You check the air supply before debating politics. Sharing a cramped ship teaches you how differently the same decision lands on three worlds.",
+        "uk": "Перш ніж сперечатися про політику, ти перевіряєш запаси повітря. На тісному кораблі добре видно, як по-різному одне рішення впливає на три світи."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [70, 20],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [40, 31],
+        "sentimentality": [80, 17],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [50, 36],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [70, 27],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [80, 17],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "star-trek-the-next-generation",
+      "name": {
+        "en": "Star Trek: The Next Generation",
+        "uk": "Зоряний шлях: Наступне покоління"
+      },
+      "description": {
+        "en": "You call a meeting when an unfamiliar signal reaches the bridge. Even the most junior voice might recognise a greeting everyone else missed.",
+        "uk": "Отримавши незнайомий сигнал на містку, ти скликаєш нараду. Навіть наймолодший член екіпажу може впізнати привітання, яке прогледіли інші."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [90, 15],
+        "greedAvoidance": [90, 21],
+        "modesty": [70, 27],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [40, 31],
+        "sentimentality": [70, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [70, 27],
+        "sociability": [70, 27],
+        "liveliness": [60, 31],
+        "forgiveness": [80, 24],
+        "gentleness": [80, 24],
+        "flexibility": [80, 24],
+        "patience": [90, 15],
+        "organisation": [80, 24],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "doctor-who",
+      "name": {
+        "en": "Doctor Who",
+        "uk": "Доктор Хто"
+      },
+      "description": {
+        "en": "You run toward a baffling noise with an enormous grin. In a universe full of wonders, you still make time to ask a frightened stranger their name.",
+        "uk": "З широкою усмішкою ти біжиш на незбагненний звук. У всесвіті, повному див, завжди знаходиш час спитати ім’я наляканого незнайомця."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [80, 24],
+        "modesty": [40, 31],
+        "fearfulness": [10, 21],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 21],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [30, 27],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [20, 24],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 15],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "dark",
+      "name": {
+        "en": "Dark",
+        "uk": "Пітьма"
+      },
+      "description": {
+        "en": "You cover a wall with family trees and dates, looking for the one choice that might interrupt a pattern passed down for generations.",
+        "uk": "Ти завішуєш стіну родоводами й датами, шукаючи те єдине рішення, яке зможе розірвати коло, успадковане від багатьох поколінь."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [70, 27],
+        "anxiety": [80, 17],
+        "dependence": [30, 27],
+        "sentimentality": [90, 21],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 24],
+        "sociability": [20, 24],
+        "liveliness": [20, 24],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [80, 24],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [90, 21],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "severance",
+      "name": {
+        "en": "Severance",
+        "uk": "Розрив"
+      },
+      "description": {
+        "en": "You follow the office routine to the minute and quietly collect clues about the life that begins on the other side of the lift doors.",
+        "uk": "Ти до хвилини дотримуєшся офісного розпорядку й потай збираєш підказки про життя по той бік дверей ліфта."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [70, 27],
+        "fearfulness": [60, 31],
+        "anxiety": [70, 27],
+        "dependence": [30, 27],
+        "sentimentality": [60, 31],
+        "expressiveness": [30, 27],
+        "socialBoldness": [30, 27],
+        "sociability": [30, 27],
+        "liveliness": [30, 27],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [70, 27],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [80, 17],
+        "creativity": [70, 27],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "black-mirror",
+      "name": {
+        "en": "Black Mirror",
+        "uk": "Чорне дзеркало"
+      },
+      "description": {
+        "en": "You are curious enough to try a new device and suspicious enough to read every permission it asks for. You imagine the social consequences first.",
+        "uk": "Тобі цікаво випробувати новий пристрій, а підозріливість змушує перечитати кожен запит на доступ. Насамперед уявляєш, як зміняться стосунки між людьми."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [70, 27],
+        "anxiety": [70, 20],
+        "dependence": [30, 27],
+        "sentimentality": [50, 36],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [30, 27],
+        "forgiveness": [30, 27],
+        "gentleness": [30, 27],
+        "flexibility": [50, 36],
+        "patience": [60, 31],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "stranger-things",
+      "name": {
+        "en": "Stranger Things",
+        "uk": "Дивні дива"
+      },
+      "description": {
+        "en": "You bring a walkie-talkie, a bicycle and an elaborate theory to a search for a missing friend. Nobody gets to investigate the scary part alone.",
+        "uk": "На пошуки зниклого друга ти береш рацію, велосипед і вигадливу теорію. Найстрашніше місце ніхто не піде перевіряти сам."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [70, 27],
+        "greedAvoidance": [60, 31],
+        "modesty": [60, 31],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [60, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [70, 27],
+        "socialBoldness": [70, 27],
+        "sociability": [80, 17],
+        "liveliness": [80, 24],
+        "forgiveness": [70, 27],
+        "gentleness": [60, 31],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [80, 24],
+        "creativity": [80, 17],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "twin-peaks",
+      "name": {
+        "en": "Twin Peaks",
+        "uk": "Твін Пікс"
+      },
+      "description": {
+        "en": "You take dreams seriously and give a slice of cherry pie your full attention. Small-town courtesies and unsettling mysteries make equal claims on your curiosity.",
+        "uk": "Ти серйозно ставишся до снів і приділяєш усю увагу шматку вишневого пирога. Містечкові звичаї цікавлять тебе так само, як моторошні таємниці."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [50, 36],
+        "dependence": [40, 31],
+        "sentimentality": [70, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [50, 36],
+        "forgiveness": [60, 31],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [80, 24],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 21],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "sherlock",
+      "name": {
+        "en": "Sherlock",
+        "uk": "Шерлок"
+      },
+      "description": {
+        "en": "You notice the cuff, the ash and the tiny change in a story. Remembering to let the person finish speaking takes conscious effort.",
+        "uk": "Ти помічаєш манжету, попіл і ледь змінену деталь розповіді. Щоб дати співрозмовникові договорити, доводиться свідомо стримуватися."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [20, 24],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [20, 24],
+        "sentimentality": [30, 27],
+        "expressiveness": [30, 27],
+        "socialBoldness": [60, 31],
+        "sociability": [30, 27],
+        "liveliness": [50, 36],
+        "forgiveness": [30, 27],
+        "gentleness": [20, 17],
+        "flexibility": [30, 27],
+        "patience": [40, 31],
+        "organisation": [60, 31],
+        "diligence": [80, 24],
+        "perfectionism": [90, 15],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 21],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "house",
+      "name": {
+        "en": "House",
+        "uk": "Доктор Хаус"
+      },
+      "description": {
+        "en": "You poke holes in every elegant explanation, including your own. A baffling case gets you out of bed faster than a plea to be polite.",
+        "uk": "Ти знаходиш прогалини в кожному витонченому поясненні, навіть у власному. Загадковий випадок підніме тебе з ліжка швидше, ніж прохання бути чемним."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [30, 27],
+        "greedAvoidance": [50, 36],
+        "modesty": [20, 24],
+        "fearfulness": [20, 24],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [40, 31],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [20, 24],
+        "gentleness": [20, 17],
+        "flexibility": [20, 17],
+        "patience": [30, 27],
+        "organisation": [40, 31],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 21],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "the-bear",
+      "name": {
+        "en": "The Bear",
+        "uk": "Ведмідь"
+      },
+      "description": {
+        "en": "You want every plate to honour the people who taught you. When the kitchen gets loud, the hardest skill is asking someone to take over for a minute.",
+        "uk": "Ти хочеш кожною стравою віддати шану тим, хто тебе навчав. Коли на кухні здіймається галас, найважче попросити когось на хвилину тебе підмінити."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [60, 31],
+        "greedAvoidance": [60, 31],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [80, 17],
+        "dependence": [30, 27],
+        "sentimentality": [90, 21],
+        "expressiveness": [60, 31],
+        "socialBoldness": [40, 31],
+        "sociability": [40, 31],
+        "liveliness": [30, 27],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [30, 27],
+        "patience": [20, 17],
+        "organisation": [90, 21],
+        "diligence": [90, 21],
+        "perfectionism": [90, 15],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "ted-lasso",
+      "name": {
+        "en": "Ted Lasso",
+        "uk": "Тед Лассо"
+      },
+      "description": {
+        "en": "You learn the kit manager’s name on day one. You will gladly spend a whole practice helping a discouraged player enjoy the game again.",
+        "uk": "У перший день ти запам’ятовуєш ім’я відповідального за форму. Залюбки присвятиш ціле тренування тому, щоб зневірений гравець знову відчув радість гри."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [80, 24],
+        "greedAvoidance": [80, 24],
+        "modesty": [80, 24],
+        "fearfulness": [40, 31],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 21],
+        "socialBoldness": [90, 21],
+        "sociability": [80, 17],
+        "liveliness": [90, 21],
+        "forgiveness": [90, 15],
+        "gentleness": [90, 15],
+        "flexibility": [90, 21],
+        "patience": [80, 24],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [60, 31],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "the-office",
+      "name": {
+        "en": "The Office",
+        "uk": "Офіс"
+      },
+      "description": {
+        "en": "You can turn a slow afternoon at a paper company into an awards ceremony. An approving glance across the room makes the whole production worthwhile.",
+        "uk": "Ти можеш перетворити нудний день у паперовій компанії на церемонію нагородження. Один схвальний погляд з іншого кінця кімнати вартий усіх зусиль."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [70, 27],
+        "expressiveness": [70, 20],
+        "socialBoldness": [80, 24],
+        "sociability": [70, 20],
+        "liveliness": [60, 31],
+        "forgiveness": [60, 31],
+        "gentleness": [60, 31],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [40, 31],
+        "diligence": [50, 36],
+        "perfectionism": [40, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 20],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "friends",
+      "name": {
+        "en": "Friends",
+        "uk": "Друзі"
+      },
+      "description": {
+        "en": "You save the same spot on the sofa for whoever needs it. A change of job, a breakup or an especially good sandwich all deserve a group discussion.",
+        "uk": "Ти бережеш місце на дивані для того, кому воно сьогодні потрібне. Зміна роботи, розрив стосунків чи особливо смачний бутерброд однаково варті спільного обговорення."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [60, 31],
+        "dependence": [70, 27],
+        "sentimentality": [90, 15],
+        "expressiveness": [80, 17],
+        "socialBoldness": [80, 24],
+        "sociability": [90, 15],
+        "liveliness": [80, 24],
+        "forgiveness": [80, 24],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [50, 36],
+        "organisation": [40, 31],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "fleabag",
+      "name": {
+        "en": "Fleabag",
+        "uk": "Погань"
+      },
+      "description": {
+        "en": "You turn a mortifying moment into a perfect aside. A roomful of strangers can hear the joke long before a close friend hears what hurt.",
+        "uk": "З найсоромнішої миті ти робиш влучний жарт для публіки. Ціла зала незнайомців почує його задовго до того, як близький друг дізнається, що тебе ранило."
+      },
+      "traits": {
+        "sincerity": [40, 31],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [40, 31],
+        "anxiety": [80, 24],
+        "dependence": [40, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [80, 17],
+        "socialBoldness": [80, 24],
+        "sociability": [50, 36],
+        "liveliness": [50, 36],
+        "forgiveness": [40, 31],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [30, 27],
+        "organisation": [30, 27],
+        "diligence": [40, 31],
+        "perfectionism": [30, 27],
+        "prudence": [20, 17],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "chernobyl",
+      "name": {
+        "en": "Chernobyl",
+        "uk": "Чорнобиль"
+      },
+      "description": {
+        "en": "You check the figures again because people are relying on them. You would put your position at risk to say aloud what the report leaves out.",
+        "uk": "Ти ще раз перевіряєш цифри, бо від них залежать люди. Заради правди, яку оминули у звіті, ти готовий ризикнути посадою."
+      },
+      "traits": {
+        "sincerity": [80, 17],
+        "fairness": [90, 15],
+        "greedAvoidance": [80, 24],
+        "modesty": [80, 24],
+        "fearfulness": [60, 31],
+        "anxiety": [70, 27],
+        "dependence": [30, 27],
+        "sentimentality": [70, 27],
+        "expressiveness": [30, 27],
+        "socialBoldness": [50, 36],
+        "sociability": [40, 31],
+        "liveliness": [30, 27],
+        "forgiveness": [40, 31],
+        "gentleness": [30, 27],
+        "flexibility": [40, 31],
+        "patience": [70, 27],
+        "organisation": [80, 24],
+        "diligence": [90, 15],
+        "perfectionism": [90, 21],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [90, 21],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "the-last-kingdom",
+      "name": {
+        "en": "The Last Kingdom",
+        "uk": "Останнє королівство"
+      },
+      "description": {
+        "en": "You feel at home on both sides of a border and answer to a code of your own. You remember the exact words of a promise made years ago.",
+        "uk": "Ти почуваєшся вдома по обидва боки кордону й живеш за власним кодексом. Дослівно пам’ятаєш обіцянку, дану багато років тому."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [30, 27],
+        "fearfulness": [20, 17],
+        "anxiety": [20, 24],
+        "dependence": [30, 27],
+        "sentimentality": [80, 24],
+        "expressiveness": [70, 27],
+        "socialBoldness": [70, 20],
+        "sociability": [50, 36],
+        "liveliness": [80, 24],
+        "forgiveness": [30, 20],
+        "gentleness": [20, 24],
+        "flexibility": [40, 31],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [70, 27],
+        "perfectionism": [50, 36],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "to-catch-the-kaidash",
+      "name": {
+        "en": "To Catch the Kaidash",
+        "uk": "Спіймати Кайдаша"
+      },
+      "description": {
+        "en": "You know every branch of the family tree and exactly whose turn it is to help in the yard. One pear tree can reopen a lifetime of arguments.",
+        "uk": "Ти пам’ятаєш кожну гілку родоводу й точно знаєш, чия черга поратися на подвір’ї. Однієї груші вистачить, щоб згадати суперечки за ціле життя."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [40, 31],
+        "anxiety": [70, 27],
+        "dependence": [50, 36],
+        "sentimentality": [80, 17],
+        "expressiveness": [80, 17],
+        "socialBoldness": [70, 27],
+        "sociability": [60, 31],
+        "liveliness": [60, 31],
+        "forgiveness": [30, 27],
+        "gentleness": [20, 24],
+        "flexibility": [30, 27],
+        "patience": [20, 17],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [50, 36],
+        "unconventionality": [50, 36]
+      }
+    },
+    {
+      "id": "cowboy-bebop",
+      "name": {
+        "en": "Cowboy Bebop",
+        "uk": "Ковбой Бібоп"
+      },
+      "description": {
+        "en": "You drift from one odd job to another with jazz on the speakers. You act as though you travel light, but a piece of the past comes everywhere with you.",
+        "uk": "Під джаз із динаміків ти мандруєш від одного випадкового заробітку до іншого. Вдаєш, що подорожуєш без нічого, та частинку минулого всюди береш із собою."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [40, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [50, 36],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [20, 17],
+        "sentimentality": [80, 24],
+        "expressiveness": [40, 31],
+        "socialBoldness": [30, 27],
+        "sociability": [40, 31],
+        "liveliness": [40, 31],
+        "forgiveness": [50, 36],
+        "gentleness": [40, 31],
+        "flexibility": [50, 36],
+        "patience": [60, 31],
+        "organisation": [30, 27],
+        "diligence": [50, 36],
+        "perfectionism": [50, 36],
+        "prudence": [30, 20],
+        "aestheticAppreciation": [90, 15],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "fullmetal-alchemist-brotherhood",
+      "name": {
+        "en": "Fullmetal Alchemist: Brotherhood",
+        "uk": "Сталевий алхімік: Братерство"
+      },
+      "description": {
+        "en": "You study every rule of a difficult science and argue fiercely about the price of using it. You would cross a country to put right a mistake shared with family.",
+        "uk": "Ти вивчаєш усі закони складної науки й палко сперечаєшся про ціну її застосування. Заради виправлення спільної з рідними помилки перетнеш цілу країну."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [80, 17],
+        "greedAvoidance": [70, 27],
+        "modesty": [50, 36],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [70, 27],
+        "socialBoldness": [60, 31],
+        "sociability": [50, 36],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [40, 31],
+        "organisation": [70, 27],
+        "diligence": [90, 15],
+        "perfectionism": [80, 24],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [90, 21],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "death-note",
+      "name": {
+        "en": "Death Note",
+        "uk": "Зошит смерті"
+      },
+      "description": {
+        "en": "You rehearse both sides of a conversation before entering the room. The most dangerous assumption in your plan is that you alone can judge everyone fairly.",
+        "uk": "Перш ніж увійти до кімнати, ти репетируєш обидві сторони розмови. Найнебезпечніше у твоєму плані — переконання, що лише ти здатен справедливо судити всіх."
+      },
+      "traits": {
+        "sincerity": [20, 17],
+        "fairness": [10, 21],
+        "greedAvoidance": [40, 31],
+        "modesty": [10, 15],
+        "fearfulness": [30, 27],
+        "anxiety": [40, 31],
+        "dependence": [20, 24],
+        "sentimentality": [20, 24],
+        "expressiveness": [30, 27],
+        "socialBoldness": [60, 31],
+        "sociability": [40, 31],
+        "liveliness": [40, 31],
+        "forgiveness": [10, 21],
+        "gentleness": [10, 21],
+        "flexibility": [20, 24],
+        "patience": [50, 36],
+        "organisation": [90, 21],
+        "diligence": [90, 21],
+        "perfectionism": [90, 21],
+        "prudence": [90, 15],
+        "aestheticAppreciation": [40, 31],
+        "inquisitiveness": [90, 21],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "attack-on-titan",
+      "name": {
+        "en": "Attack on Titan",
+        "uk": "Атака титанів"
+      },
+      "description": {
+        "en": "You remember exactly what the walls cost the people inside. A fierce hunger for freedom makes it hard to hear a friend asking you to slow down.",
+        "uk": "Ти добре пам’ятаєш, чого коштували мури людям усередині. Через несамовиту жагу свободи важко почути друга, який просить тебе спинитися."
+      },
+      "traits": {
+        "sincerity": [50, 36],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [40, 31],
+        "fearfulness": [20, 17],
+        "anxiety": [70, 27],
+        "dependence": [30, 27],
+        "sentimentality": [90, 15],
+        "expressiveness": [60, 31],
+        "socialBoldness": [70, 27],
+        "sociability": [50, 36],
+        "liveliness": [60, 31],
+        "forgiveness": [20, 17],
+        "gentleness": [20, 24],
+        "flexibility": [30, 27],
+        "patience": [30, 27],
+        "organisation": [60, 31],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [40, 31],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [70, 27],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "one-piece",
+      "name": {
+        "en": "One Piece",
+        "uk": "Ван Піс"
+      },
+      "description": {
+        "en": "You invite a fascinating stranger aboard before asking where they are headed. You will happily pick a fight with the world to keep that promise of friendship.",
+        "uk": "Ти запрошуєш цікавого незнайомця на борт, перш ніж спитати, куди він прямує. Заради обіцяної дружби залюбки кинеш виклик цілому світові."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [30, 27],
+        "fearfulness": [10, 15],
+        "anxiety": [20, 24],
+        "dependence": [40, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [90, 21],
+        "socialBoldness": [90, 21],
+        "sociability": [80, 24],
+        "liveliness": [90, 15],
+        "forgiveness": [80, 24],
+        "gentleness": [50, 36],
+        "flexibility": [80, 24],
+        "patience": [40, 31],
+        "organisation": [30, 27],
+        "diligence": [80, 24],
+        "perfectionism": [30, 27],
+        "prudence": [10, 21],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [80, 24],
+        "creativity": [90, 21],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "naruto-shippuden",
+      "name": {
+        "en": "Naruto: Shippuden",
+        "uk": "Наруто: Шіппуден"
+      },
+      "description": {
+        "en": "You announce an impossible ambition at full volume and train until people start to believe it. You keep a place open for the friend who walked away.",
+        "uk": "Ти на весь голос оголошуєш неймовірну мету й тренуєшся, доки інші не почнуть у неї вірити. Для друга, який пішов, завжди бережеш місце."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [40, 31],
+        "fearfulness": [20, 24],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 15],
+        "socialBoldness": [90, 21],
+        "sociability": [80, 24],
+        "liveliness": [90, 21],
+        "forgiveness": [90, 15],
+        "gentleness": [70, 27],
+        "flexibility": [40, 31],
+        "patience": [40, 31],
+        "organisation": [40, 31],
+        "diligence": [90, 15],
+        "perfectionism": [30, 27],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "neon-genesis-evangelion",
+      "name": {
+        "en": "Neon Genesis Evangelion",
+        "uk": "Євангеліон"
+      },
+      "description": {
+        "en": "You crave reassurance and find it painful to ask for it. After an overwhelming day, a familiar song on repeat can make the world feel manageable.",
+        "uk": "Тобі потрібна підтримка, та попросити про неї боляче. Після виснажливого дня знайома пісня на повторі допомагає знову відчути під ногами землю."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [70, 27],
+        "fearfulness": [80, 24],
+        "anxiety": [90, 15],
+        "dependence": [80, 17],
+        "sentimentality": [90, 21],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 17],
+        "sociability": [20, 24],
+        "liveliness": [20, 24],
+        "forgiveness": [50, 36],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [40, 31],
+        "organisation": [50, 36],
+        "diligence": [60, 31],
+        "perfectionism": [60, 31],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [80, 24],
+        "inquisitiveness": [80, 24],
+        "creativity": [70, 27],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "frieren-beyond-journeys-end",
+      "name": {
+        "en": "Frieren: Beyond Journey's End",
+        "uk": "Фрірен: Після кінця пригоди"
+      },
+      "description": {
+        "en": "You will travel for months to learn a spell that makes flowers bloom. Years later you understand why someone once wanted to show you that field.",
+        "uk": "Ти можеш місяцями мандрувати заради закляття, від якого розквітають квіти. Через роки розумієш, чому комусь так хотілося показати тобі те поле."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [70, 27],
+        "greedAvoidance": [80, 24],
+        "modesty": [80, 24],
+        "fearfulness": [20, 24],
+        "anxiety": [20, 24],
+        "dependence": [20, 24],
+        "sentimentality": [90, 15],
+        "expressiveness": [20, 24],
+        "socialBoldness": [20, 24],
+        "sociability": [20, 24],
+        "liveliness": [30, 27],
+        "forgiveness": [80, 24],
+        "gentleness": [80, 24],
+        "flexibility": [70, 27],
+        "patience": [90, 15],
+        "organisation": [40, 31],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [90, 21],
+        "inquisitiveness": [90, 15],
+        "creativity": [80, 24],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "delicious-in-dungeon",
+      "name": {
+        "en": "Delicious in Dungeon",
+        "uk": "Підземелля смакоти"
+      },
+      "description": {
+        "en": "Your friends see a frightening creature and you wonder what it eats. A sketchbook, a cooking pot and patient curiosity keep everyone going.",
+        "uk": "Друзі бачать страшну істоту, а ти замислюєшся, чим вона харчується. Альбом для замальовок, казанок і терпляча допитливість підтримують сили загону."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [60, 31],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [30, 27],
+        "sentimentality": [70, 27],
+        "expressiveness": [50, 36],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [80, 24],
+        "organisation": [60, 31],
+        "diligence": [80, 24],
+        "perfectionism": [70, 27],
+        "prudence": [60, 31],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [90, 15],
+        "creativity": [90, 15],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "haikyu",
+      "name": {
+        "en": "Haikyu!!",
+        "uk": "Волейбол!!"
+      },
+      "description": {
+        "en": "You practise the same jump after everyone has gone home. On match day, a teammate’s perfect set makes you feel twice as tall.",
+        "uk": "Ти відпрацьовуєш той самий стрибок, коли всі вже розійшлися. У день матчу завдяки бездоганній передачі товариша ніби виростаєш удвічі."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [70, 27],
+        "greedAvoidance": [70, 27],
+        "modesty": [60, 31],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [40, 31],
+        "sentimentality": [80, 24],
+        "expressiveness": [80, 24],
+        "socialBoldness": [80, 24],
+        "sociability": [80, 17],
+        "liveliness": [90, 15],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [70, 27],
+        "patience": [60, 31],
+        "organisation": [60, 31],
+        "diligence": [90, 15],
+        "perfectionism": [90, 21],
+        "prudence": [50, 36],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [60, 31],
+        "creativity": [60, 31],
+        "unconventionality": [60, 31]
+      }
+    },
+    {
+      "id": "mob-psycho-100",
+      "name": {
+        "en": "Mob Psycho 100",
+        "uk": "Моб Психо 100"
+      },
+      "description": {
+        "en": "You would trade public awe for steady progress at the gym. Keeping a gentle heart matters deeply to you when your feelings threaten to spill over.",
+        "uk": "Захоплення публіки ти залюбки обміняєш на поступ у спортзалі. Коли почуття ось-ось вихлюпнуться через край, тобі особливо важливо зберегти доброту."
+      },
+      "traits": {
+        "sincerity": [80, 24],
+        "fairness": [90, 21],
+        "greedAvoidance": [80, 24],
+        "modesty": [90, 15],
+        "fearfulness": [50, 36],
+        "anxiety": [60, 31],
+        "dependence": [50, 36],
+        "sentimentality": [90, 21],
+        "expressiveness": [20, 17],
+        "socialBoldness": [20, 24],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [90, 21],
+        "gentleness": [90, 15],
+        "flexibility": [80, 24],
+        "patience": [90, 21],
+        "organisation": [50, 36],
+        "diligence": [80, 24],
+        "perfectionism": [60, 31],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [60, 31],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "spy-x-family",
+      "name": {
+        "en": "Spy x Family",
+        "uk": "Сім’я шпигуна"
+      },
+      "description": {
+        "en": "You can plan a convincing cover story down to the minute. A child’s school interview leaves you far more nervous than any secret assignment.",
+        "uk": "Ти можеш розписати переконливу легенду до хвилини. А от шкільна співбесіда дитини хвилює тебе значно сильніше за будь-яке таємне доручення."
+      },
+      "traits": {
+        "sincerity": [30, 20],
+        "fairness": [60, 31],
+        "greedAvoidance": [50, 36],
+        "modesty": [60, 31],
+        "fearfulness": [50, 36],
+        "anxiety": [70, 27],
+        "dependence": [60, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [60, 31],
+        "socialBoldness": [60, 31],
+        "sociability": [60, 31],
+        "liveliness": [70, 27],
+        "forgiveness": [70, 27],
+        "gentleness": [70, 27],
+        "flexibility": [80, 24],
+        "patience": [50, 36],
+        "organisation": [80, 17],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [70, 27],
+        "creativity": [80, 24],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "mushishi",
+      "name": {
+        "en": "Mushishi",
+        "uk": "Мушіші"
+      },
+      "description": {
+        "en": "You walk alone between villages and sit quietly beside people with inexplicable troubles. Sometimes the kindest remedy starts with watching the seasons change.",
+        "uk": "Ти наодинці ходиш від села до села й тихо сидиш поруч із людьми, чиї біди годі пояснити. Часом шлях до полегшення починається зі спостереження за зміною пір року."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [80, 24],
+        "greedAvoidance": [80, 24],
+        "modesty": [90, 21],
+        "fearfulness": [30, 27],
+        "anxiety": [30, 27],
+        "dependence": [20, 24],
+        "sentimentality": [70, 27],
+        "expressiveness": [20, 24],
+        "socialBoldness": [30, 27],
+        "sociability": [20, 17],
+        "liveliness": [30, 27],
+        "forgiveness": [80, 24],
+        "gentleness": [90, 21],
+        "flexibility": [80, 24],
+        "patience": [90, 15],
+        "organisation": [60, 31],
+        "diligence": [70, 27],
+        "perfectionism": [70, 27],
+        "prudence": [80, 24],
+        "aestheticAppreciation": [90, 21],
+        "inquisitiveness": [90, 15],
+        "creativity": [70, 27],
+        "unconventionality": [80, 24]
+      }
+    },
+    {
+      "id": "steins-gate",
+      "name": {
+        "en": "Steins;Gate",
+        "uk": "Брама Штейна"
+      },
+      "description": {
+        "en": "You give every improvised experiment an extravagant name. Behind the performance is a stubborn determination to find a future where your friends are safe.",
+        "uk": "Кожному імпровізованому досліду ти даєш пишномовну назву. За цією виставою ховається вперте бажання знайти майбутнє, у якому твої друзі будуть у безпеці."
+      },
+      "traits": {
+        "sincerity": [60, 31],
+        "fairness": [50, 36],
+        "greedAvoidance": [50, 36],
+        "modesty": [30, 27],
+        "fearfulness": [30, 27],
+        "anxiety": [80, 24],
+        "dependence": [40, 31],
+        "sentimentality": [90, 15],
+        "expressiveness": [80, 24],
+        "socialBoldness": [80, 24],
+        "sociability": [70, 27],
+        "liveliness": [70, 27],
+        "forgiveness": [60, 31],
+        "gentleness": [40, 31],
+        "flexibility": [60, 31],
+        "patience": [50, 36],
+        "organisation": [50, 36],
+        "diligence": [80, 24],
+        "perfectionism": [80, 24],
+        "prudence": [30, 27],
+        "aestheticAppreciation": [60, 31],
+        "inquisitiveness": [90, 21],
+        "creativity": [90, 15],
+        "unconventionality": [90, 15]
+      }
+    },
+    {
+      "id": "vinland-saga",
+      "name": {
+        "en": "Vinland Saga",
+        "uk": "Сага про Вінланд"
+      },
+      "description": {
+        "en": "You know how long a grudge can keep someone moving. Now you put that same endurance into the slow work of making a place where people can live in peace.",
+        "uk": "Ти знаєш, як довго людину може вести образа. Тепер ту саму витривалість вкладаєш у повільну працю заради місця, де люди зможуть жити в мирі."
+      },
+      "traits": {
+        "sincerity": [70, 27],
+        "fairness": [80, 24],
+        "greedAvoidance": [80, 24],
+        "modesty": [70, 27],
+        "fearfulness": [20, 24],
+        "anxiety": [40, 31],
+        "dependence": [30, 27],
+        "sentimentality": [90, 15],
+        "expressiveness": [30, 27],
+        "socialBoldness": [40, 31],
+        "sociability": [30, 27],
+        "liveliness": [40, 31],
+        "forgiveness": [80, 17],
+        "gentleness": [50, 36],
+        "flexibility": [60, 31],
+        "patience": [80, 24],
+        "organisation": [70, 27],
+        "diligence": [80, 17],
+        "perfectionism": [70, 27],
+        "prudence": [70, 27],
+        "aestheticAppreciation": [70, 27],
+        "inquisitiveness": [70, 27],
+        "creativity": [60, 31],
+        "unconventionality": [70, 27]
+      }
+    }
+  ]
+}
