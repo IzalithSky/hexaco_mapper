@@ -38,6 +38,8 @@ export function mappingPrompt(i: I18n) {
 
 У traits кожного архетипу вкажи всі 24 ключі нижче без додаткових ключів. Значення кожної грані — два числа [центр, допуск]. Центр має бути від 0 до 100 включно, а допуск — більше 0 і не більше 100. Наприклад, [80, 15] задає ціль 80 і діапазон 65–95. Більший допуск охоплює ширший діапазон. Спирайся на описану поведінку й використовуй 50 та ширший допуск, якщо даних бракує. Значення мають передавати інтерпретацію архетипу.
 
+Не підлаштовуй центри чи допуски заради рівномірного статистичного розподілу збігів між архетипами. Немає правила, що кожному архетипу має відповідати однакова кількість людей або що кожним класом у грі має грати однакова кількість гравців. Деякі архетипи можуть відповідати більшій кількості профілів, інші — меншій. Спирайся на характерні риси й поведінку, а не на однакову частоту збігів, симетрію чи штучне покриття простору рис.
+
 Ключі граней та їхні значення
 
 ${facetGuide}
@@ -56,6 +58,8 @@ ${json}
 Use schemaVersion 1, model "${facetModel}", a new id, a name object and a nonempty archetypes array. Each archetype needs id, name, description and traits. IDs use lowercase ASCII letters and digits with single hyphens between groups. Use a new mapping ID and a unique archetype ID for each entry in the file. Use locale dictionaries with nonempty strings for names and descriptions, as shown with en and uk below.
 
 For every archetype, include exactly the 24 facet keys listed below. Each value is a numeric pair [centre, tolerance]. Centre ranges from 0 to 100 inclusive. Tolerance is greater than 0 and at most 100. For example, [80, 15] gives a target of 80 and a tolerance band from 65 to 95. A larger tolerance accepts a wider range. Ground the values in the described behaviour. Use 50 and a wider tolerance when there is little evidence about a facet. Treat the values as interpretations of the archetypes.
+
+Do not adjust centres or tolerances to force an equal statistical distribution of matches across archetypes. There is no rule that equal numbers of people belong to each archetype or that equal numbers of players play each class in a game. Some archetypes may match more profiles and others fewer. Base the mapping on characteristic traits and behaviour, rather than equal match frequencies, symmetry or artificial coverage of the trait space.
 
 Facet keys and meanings
 

@@ -186,7 +186,7 @@ fieldset { min-width: 0; }
 .score-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .12rem .5rem; align-items: center; padding: .35rem 0; }
 .score-field output { color: var(--teal); text-align: right; font-variant-numeric: tabular-nums; }
 .score-field input { grid-column: 1 / -1; width: 100%; min-height: 1.75rem; margin: 0; }
-.score-field small { grid-column: 1 / -1; }
+.score-field small { grid-column: 1 / -1; line-height: 1.6; }
 .score-string, .copyable-text { display: grid; gap: .4rem; margin: .85rem 0; }
 :is(.score-string, .copyable-text) textarea { width: 100%; resize: vertical; overflow-wrap: anywhere; font-family: ui-monospace, monospace; }
 .score-string button { justify-self: start; }
