@@ -167,8 +167,6 @@ test('the bundled collections have clear names and rank independently', () => {
       ['league-of-legends', 'League of Legends', 173],
       ['naruto', 'Naruto: Shippuden', 64],
       ['iconic-anime-characters', 'Anime', 178],
-      ['scientists-philosophers-inventors', 'Scientists, Philosophers & Inventors', 300],
-      ['historical-political-figures', 'Historical Political Figures', 501],
       ['world-religions-mythology', 'World Religions & Mythology', 130],
       ['scp-foundation-universe-v2', 'SCP Foundation Universe', 206],
       ['harry-potter-wizarding-world', 'Harry Potter & Fantastic Beasts', 123],
@@ -176,11 +174,6 @@ test('the bundled collections have clear names and rank independently', () => {
       ['firearms-stereotypes', 'Iconic Firearms Archetypes', 146],
       ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters', 294],
       ['military-hardware', 'Military Hardware & Combat Vehicles', 322],
-      ['sandbox-coop-games', 'Sandbox & Co-op Games', 40],
-      ['pvp-games', 'PvP Games', 40],
-      ['story-driven-games', 'Story-Driven Games', 40],
-      ['feature-films', 'Feature Films & Anime', 40],
-      ['tv-series', 'TV & Anime Series', 40],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

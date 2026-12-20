@@ -11,7 +11,7 @@ Added catalogues:
 | World Religions & Mythology | 130 | 24 |
 | SCP Foundation Universe | 206 | 14 |
 
-The Thinkers, Political Figures and SCP Foundation files omit ten facets per entry. The omitted facets vary by entry in the SCP file. Missing facets use `[50, 40]`, which sets a neutral centre and broad tolerance. Every supplied centre, tolerance, ID, name and description is preserved. The downloadable built-in files include the completed 24 facets so they can be imported again.
+The Thinkers, Political Figures and SCP Foundation files omit ten facets per entry. The omitted facets vary by entry in the SCP file. Missing facets use `[50, 40]`, which sets a neutral centre and broad tolerance. The completed Thinkers and Political Figures files are available for manual import from `src/data`. SCP Foundation is bundled with the app.
 
 Missing facets in Scientists, Philosophers & Inventors: fairness, greedAvoidance, modesty, anxiety, expressiveness, socialBoldness, liveliness, patience, organisation, perfectionism.
 
