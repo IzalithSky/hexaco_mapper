@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-14-jobs",
+  "name": {
+    "en": "Final Fantasy XIV Jobs",
+    "uk": "Професії Final Fantasy XIV"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "paladin",
+      "name": {
+        "en": "Paladin",
+        "uk": "Паладин"
+      },
+      "description": {
+        "en": "Treats a promise of protection as binding long after the person who asked for it has forgotten. Always leaves room behind the shield for one more.",
+        "uk": "Дотримується обіцянки захищати когось, навіть коли про неї давно забули. За його щитом завжди знайдеться місце ще для однієї людини."
+      },
+      "traits": {
+        "sincerity": [90, 16],
+        "fairness": [90, 14],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [20, 19],
+        "anxiety": [30, 29],
+        "dependence": [40, 32],
+        "sentimentality": [80, 23],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [60, 32],
+        "liveliness": [60, 32],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [40, 32],
+        "patience": [70, 29],
+        "organisation": [80, 26],
+        "diligence": [80, 21],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "warrior",
+      "name": {
+        "en": "Warrior",
+        "uk": "Воїн"
+      },
+      "description": {
+        "en": "Feels anger rising and puts it to work. When the group is exhausted, a roar and a stubborn grin buy everyone a second wind.",
+        "uk": "Відчуває, як наростає гнів, і спрямовує його в дію. Коли гурт уже знесилений, його рев та вперта усмішка відкривають усім друге дихання."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [10, 14],
+        "anxiety": [20, 26],
+        "dependence": [30, 29],
+        "sentimentality": [70, 29],
+        "expressiveness": [80, 21],
+        "socialBoldness": [80, 26],
+        "sociability": [70, 29],
+        "liveliness": [90, 16],
+        "forgiveness": [50, 35],
+        "gentleness": [40, 32],
+        "flexibility": [30, 29],
+        "patience": [30, 29],
+        "organisation": [40, 32],
+        "diligence": [80, 19],
+        "perfectionism": [40, 32],
+        "prudence": [30, 23],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [40, 32],
+        "creativity": [30, 29],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "dark-knight",
+      "name": {
+        "en": "Dark Knight",
+        "uk": "Темний лицар"
+      },
+      "description": {
+        "en": "Will break a law to protect someone it failed. Has a much harder time extending that same compassion inward.",
+        "uk": "Порушить закон заради людини, яку цей закон не захистив. Набагато важче йому виявити таке саме співчуття до себе."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [90, 14],
+        "greedAvoidance": [60, 32],
+        "modesty": [70, 29],
+        "fearfulness": [10, 23],
+        "anxiety": [60, 32],
+        "dependence": [30, 23],
+        "sentimentality": [90, 16],
+        "expressiveness": [30, 29],
+        "socialBoldness": [40, 32],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [20, 21],
+        "gentleness": [20, 26],
+        "flexibility": [20, 26],
+        "patience": [30, 29],
+        "organisation": [50, 35],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [90, 19]
+      }
+    },
+    {
+      "id": "gunbreaker",
+      "name": {
+        "en": "Gunbreaker",
+        "uk": "Стрілець із ганблейдом"
+      },
+      "description": {
+        "en": "Checks the exits and the cartridges out of habit. The instant a threat appears, the bodyguard is already moving to intercept it.",
+        "uk": "За звичкою перевіряє виходи й набої. Щойно виникає загроза, охоронець уже рухається їй навперейми."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [20, 14],
+        "anxiety": [20, 26],
+        "dependence": [20, 16],
+        "sentimentality": [70, 29],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [80, 21],
+        "forgiveness": [40, 32],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [60, 32],
+        "organisation": [70, 23],
+        "diligence": [80, 19],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "white-mage",
+      "name": {
+        "en": "White Mage",
+        "uk": "Білий маг"
+      },
+      "description": {
+        "en": "Feels the distress of a wounded stranger as keenly as a blight in a familiar wood. Stays until the first signs of recovery appear.",
+        "uk": "Так само гостро відчуває біль пораненого незнайомця, як і хворобу рідного лісу. Залишається до перших ознак одужання."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 21],
+        "modesty": [80, 26],
+        "fearfulness": [50, 35],
+        "anxiety": [60, 32],
+        "dependence": [60, 32],
+        "sentimentality": [90, 14],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [60, 32],
+        "liveliness": [60, 32],
+        "forgiveness": [80, 23],
+        "gentleness": [90, 16],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [80, 19],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "scholar",
+      "name": {
+        "en": "Scholar",
+        "uk": "Науковець"
+      },
+      "description": {
+        "en": "Reconstructs a failed expedition from its field notes, then plans the next one around the exact moment the first went wrong.",
+        "uk": "За польовими записами відтворює перебіг невдалої експедиції. Плануючи наступну, особливу увагу приділяє миті, коли все пішло шкереберть."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [40, 32],
+        "sentimentality": [70, 29],
+        "expressiveness": [40, 32],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [50, 35],
+        "forgiveness": [50, 35],
+        "gentleness": [60, 32],
+        "flexibility": [60, 32],
+        "patience": [80, 23],
+        "organisation": [90, 14],
+        "diligence": [90, 23],
+        "perfectionism": [80, 21],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 16],
+        "creativity": [70, 29],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "astrologian",
+      "name": {
+        "en": "Astrologian",
+        "uk": "Астролог"
+      },
+      "description": {
+        "en": "Finds patterns in the night sky and the people around the table. Knows which friend could use a timely word of encouragement.",
+        "uk": "Бачить закономірності в зоряному небі та у взаєминах за спільним столом. Знає, кого з друзів саме час підбадьорити."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [50, 35],
+        "anxiety": [50, 35],
+        "dependence": [50, 35],
+        "sentimentality": [80, 23],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [70, 29],
+        "liveliness": [60, 32],
+        "forgiveness": [70, 29],
+        "gentleness": [80, 26],
+        "flexibility": [80, 19],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [90, 14],
+        "creativity": [80, 26],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "sage",
+      "name": {
+        "en": "Sage",
+        "uk": "Мудрець"
+      },
+      "description": {
+        "en": "Treats a difficult case as a puzzle in motion. Adjusts a precise intervention while keeping a close eye on the person it is meant to help.",
+        "uk": "Сприймає складний випадок як задачу, умови якої весь час змінюються. Точно коригує лікування, уважно стежачи за станом пацієнта."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 21],
+        "dependence": [30, 29],
+        "sentimentality": [60, 32],
+        "expressiveness": [50, 35],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [60, 32],
+        "forgiveness": [50, 35],
+        "gentleness": [50, 35],
+        "flexibility": [40, 32],
+        "patience": [70, 29],
+        "organisation": [80, 26],
+        "diligence": [80, 19],
+        "perfectionism": [90, 14],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 16],
+        "creativity": [80, 23],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "monk",
+      "name": {
+        "en": "Monk",
+        "uk": "Монах"
+      },
+      "description": {
+        "en": "Counts progress in breaths and footfalls. Can spend a whole morning repeating one sequence to make a single movement feel natural.",
+        "uk": "Вимірює поступ вдихами й кроками. Може весь ранок повторювати одну послідовність, щоб єдиний рух став природним."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [70, 29],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [20, 16],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [60, 32],
+        "expressiveness": [40, 32],
+        "socialBoldness": [50, 35],
+        "sociability": [50, 35],
+        "liveliness": [80, 23],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [50, 35],
+        "patience": [80, 19],
+        "organisation": [70, 29],
+        "diligence": [90, 14],
+        "perfectionism": [80, 21],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [40, 32],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "dragoon",
+      "name": {
+        "en": "Dragoon",
+        "uk": "Драгун"
+      },
+      "description": {
+        "en": "Chooses the highest vantage point and commits to the leap. Pride draws this lancer back to the one rival capable of striking back.",
+        "uk": "Обирає найвищу точку й наважується на стрибок. Гордість раз у раз повертає списника до єдиного суперника, здатного дати відсіч."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [30, 21],
+        "fearfulness": [10, 14],
+        "anxiety": [20, 26],
+        "dependence": [20, 26],
+        "sentimentality": [70, 29],
+        "expressiveness": [50, 35],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [80, 26],
+        "forgiveness": [30, 29],
+        "gentleness": [20, 26],
+        "flexibility": [20, 19],
+        "patience": [40, 32],
+        "organisation": [70, 29],
+        "diligence": [90, 16],
+        "perfectionism": [80, 23],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ninja",
+      "name": {
+        "en": "Ninja",
+        "uk": "Ніндзя"
+      },
+      "description": {
+        "en": "Can wait unseen for hours, then abandon a flawless plan in favour of a better opening that lasts only a second.",
+        "uk": "Годинами чекає в укритті, а тоді відмовляється від бездоганного плану заради кращої нагоди, що триватиме лише секунду."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [20, 19],
+        "sentimentality": [50, 35],
+        "expressiveness": [20, 14],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 26],
+        "liveliness": [50, 35],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [70, 23],
+        "patience": [80, 26],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [90, 16],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 21],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "samurai",
+      "name": {
+        "en": "Samurai",
+        "uk": "Самурай"
+      },
+      "description": {
+        "en": "Keeps a private code even on a road where nobody knows their name. Judges a duel by the quality of the one decisive cut.",
+        "uk": "Дотримується власного кодексу навіть там, де ніхто не знає його імені. Оцінює двобій за майстерністю одного вирішального удару."
+      },
+      "traits": {
+        "sincerity": [80, 19],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [20, 21],
+        "sentimentality": [50, 35],
+        "expressiveness": [30, 29],
+        "socialBoldness": [50, 35],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [30, 29],
+        "patience": [90, 16],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 14],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [80, 23],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "reaper",
+      "name": {
+        "en": "Reaper",
+        "uk": "Жнець"
+      },
+      "description": {
+        "en": "Will bargain with something frightening to keep a community alive. Understands exactly why the neighbours keep their distance afterwards.",
+        "uk": "Заради виживання громади укладе угоду з моторошною істотою. Чудово розуміє, чому сусіди потім тримаються осторонь."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [60, 32],
+        "fearfulness": [20, 16],
+        "anxiety": [30, 29],
+        "dependence": [20, 19],
+        "sentimentality": [70, 29],
+        "expressiveness": [30, 29],
+        "socialBoldness": [30, 29],
+        "sociability": [30, 29],
+        "liveliness": [50, 35],
+        "forgiveness": [30, 21],
+        "gentleness": [20, 26],
+        "flexibility": [40, 32],
+        "patience": [60, 32],
+        "organisation": [60, 32],
+        "diligence": [80, 23],
+        "perfectionism": [60, 32],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [70, 29],
+        "unconventionality": [90, 14]
+      }
+    },
+    {
+      "id": "viper",
+      "name": {
+        "en": "Viper",
+        "uk": "Гадюка"
+      },
+      "description": {
+        "en": "Travels light and learns a quarry’s habits on the move. Changes the rhythm of the hunt as readily as the grip on a blade.",
+        "uk": "Мандрує без зайвого вантажу й на ходу вивчає звички здобичі. Змінює ритм полювання так само легко, як і хват клинка."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [10, 21],
+        "anxiety": [20, 26],
+        "dependence": [20, 16],
+        "sentimentality": [50, 35],
+        "expressiveness": [40, 32],
+        "socialBoldness": [30, 29],
+        "sociability": [40, 32],
+        "liveliness": [90, 14],
+        "forgiveness": [40, 32],
+        "gentleness": [50, 35],
+        "flexibility": [70, 19],
+        "patience": [50, 35],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [80, 23],
+        "creativity": [60, 32],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "beastmaster",
+      "name": {
+        "en": "Beastmaster",
+        "uk": "Повелитель звірів"
+      },
+      "description": {
+        "en": "Reads a twitch of the ears before giving a command. The proudest moment is when a wary animal approaches of its own accord.",
+        "uk": "Перш ніж віддати команду, помічає ледь вловимий рух вух. Найбільше пишається миттю, коли полохлива тварина підходить сама."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [80, 26],
+        "fearfulness": [30, 29],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [90, 16],
+        "expressiveness": [40, 32],
+        "socialBoldness": [30, 29],
+        "sociability": [40, 23],
+        "liveliness": [70, 29],
+        "forgiveness": [70, 29],
+        "gentleness": [80, 21],
+        "flexibility": [80, 26],
+        "patience": [90, 14],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 19],
+        "creativity": [50, 35],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "bard",
+      "name": {
+        "en": "Bard",
+        "uk": "Бард"
+      },
+      "description": {
+        "en": "Remembers the names behind a victory and gives the quietest member of the company a verse everyone will sing.",
+        "uk": "Пам’ятає імена тих, хто здобув перемогу, і присвячує найтихішому товаришеві куплет, який співатимуть усі."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [50, 35],
+        "sentimentality": [90, 16],
+        "expressiveness": [90, 14],
+        "socialBoldness": [80, 26],
+        "sociability": [80, 21],
+        "liveliness": [80, 26],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [70, 29],
+        "patience": [60, 32],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [90, 19],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 23],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "machinist",
+      "name": {
+        "en": "Machinist",
+        "uk": "Машиніст"
+      },
+      "description": {
+        "en": "Hears that a skill takes a lifetime to master and starts designing a tool an apprentice could use by Friday.",
+        "uk": "Чує, що на опанування ремесла потрібне ціле життя, й береться проєктувати інструмент, з яким учень упорається вже до п’ятниці."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [50, 35],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [70, 29],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [60, 32],
+        "patience": [50, 35],
+        "organisation": [70, 29],
+        "diligence": [80, 23],
+        "perfectionism": [90, 19],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 16],
+        "creativity": [90, 14],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "dancer",
+      "name": {
+        "en": "Dancer",
+        "uk": "Танцівник"
+      },
+      "description": {
+        "en": "Matches a nervous partner’s first hesitant step. By the end of the dance, the partner is leading.",
+        "uk": "Підлаштовується під перший несміливий крок партнера. Наприкінці танцю вже партнер веде."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [50, 35],
+        "dependence": [60, 32],
+        "sentimentality": [90, 23],
+        "expressiveness": [90, 21],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 14],
+        "liveliness": [90, 23],
+        "forgiveness": [80, 26],
+        "gentleness": [90, 23],
+        "flexibility": [80, 19],
+        "patience": [70, 29],
+        "organisation": [60, 32],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 26],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "black-mage",
+      "name": {
+        "en": "Black Mage",
+        "uk": "Чорний маг"
+      },
+      "description": {
+        "en": "Studies a forbidden technique until every fluctuation is predictable. Then tests just how much power a single instant can hold.",
+        "uk": "Вивчає заборонену техніку, доки кожне коливання не стає передбачуваним. Тоді перевіряє, скільки сили можна вмістити в одну мить."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [40, 32],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 23],
+        "sentimentality": [40, 32],
+        "expressiveness": [30, 29],
+        "socialBoldness": [30, 29],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [30, 29],
+        "gentleness": [20, 26],
+        "flexibility": [30, 29],
+        "patience": [70, 29],
+        "organisation": [70, 29],
+        "diligence": [90, 19],
+        "perfectionism": [90, 16],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 14],
+        "creativity": [80, 26],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "summoner",
+      "name": {
+        "en": "Summoner",
+        "uk": "Заклинач"
+      },
+      "description": {
+        "en": "Returns to the scene of an overwhelming encounter to understand it well enough to call an echo of that power into being.",
+        "uk": "Повертається на місце приголомшливої зустрічі, щоб осягнути побачене й навчитися викликати відлуння тієї сили."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [40, 32],
+        "sentimentality": [70, 29],
+        "expressiveness": [40, 32],
+        "socialBoldness": [40, 32],
+        "sociability": [50, 35],
+        "liveliness": [60, 32],
+        "forgiveness": [50, 35],
+        "gentleness": [60, 32],
+        "flexibility": [60, 32],
+        "patience": [80, 23],
+        "organisation": [70, 29],
+        "diligence": [80, 21],
+        "perfectionism": [80, 26],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [90, 14],
+        "creativity": [80, 19],
+        "unconventionality": [90, 16]
+      }
+    },
+    {
+      "id": "red-mage",
+      "name": {
+        "en": "Red Mage",
+        "uk": "Червоний маг"
+      },
+      "description": {
+        "en": "Enjoys a perfectly timed flourish but will cut it short the moment a fallen companion needs a hand.",
+        "uk": "Любить ефектні рухи, виконані в слушну мить, але перерве виступ, щойно треба буде підняти полеглого товариша."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [40, 32],
+        "fearfulness": [20, 21],
+        "anxiety": [30, 29],
+        "dependence": [40, 32],
+        "sentimentality": [80, 23],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 16],
+        "sociability": [70, 29],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [80, 14],
+        "patience": [60, 32],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [80, 19],
+        "inquisitiveness": [80, 26],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "pictomancer",
+      "name": {
+        "en": "Pictomancer",
+        "uk": "Маляр-чарівник"
+      },
+      "description": {
+        "en": "Sees a creature in an accidental splash of colour and spends the afternoon giving it a personality of its own.",
+        "uk": "Бачить у випадковій плямі фарби істоту й присвячує решту дня тому, щоб наділити її власним характером."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [50, 35],
+        "sentimentality": [80, 23],
+        "expressiveness": [60, 32],
+        "socialBoldness": [50, 35],
+        "sociability": [50, 35],
+        "liveliness": [70, 29],
+        "forgiveness": [70, 29],
+        "gentleness": [80, 26],
+        "flexibility": [80, 26],
+        "patience": [60, 32],
+        "organisation": [40, 32],
+        "diligence": [70, 29],
+        "perfectionism": [80, 21],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [80, 26],
+        "creativity": [90, 14],
+        "unconventionality": [90, 19]
+      }
+    },
+    {
+      "id": "blue-mage",
+      "name": {
+        "en": "Blue Mage",
+        "uk": "Синій маг"
+      },
+      "description": {
+        "en": "Will travel across the world to see a monster perform one peculiar trick, then try it out in front of an audience.",
+        "uk": "Перетне весь світ, щоб побачити один дивовижний прийом чудовиська, а тоді випробує його перед публікою."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [40, 32],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [50, 35],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 23],
+        "sociability": [70, 29],
+        "liveliness": [90, 23],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [80, 26],
+        "patience": [50, 35],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [60, 32],
+        "prudence": [30, 21],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 14],
+        "creativity": [90, 19],
+        "unconventionality": [90, 16]
+      }
+    }
+  ]
+}

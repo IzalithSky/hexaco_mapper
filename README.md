@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 Dungeons and Dragons 5e subclasses, 30 World of Warcraft talent trees, and 31 Lineage 2 Interlude professions. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, and Naruto. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
 
 ## Run locally
 
@@ -39,7 +39,7 @@ To edit a mapping by hand
 3. Edit the locale dictionaries and trait pairs. Use `hexaco-6-v1` for the six domain keys or `ipip-hexaco-24-v1` for all 24 facet keys. Retain JSON number syntax and check the file against the [JSON Schema](public/mappings/mapping.schema.json). The runtime additionally checks mapping and archetype ID uniqueness.
 4. Open **Manage mappings** on **Archetypes**. Click **Import mapping** and choose your JSON file. You can import several files together. Imported content can use a single language or additional locale keys.
 
-The three built-in mappings use the trait values from the former unbalanced editions. Links using the former mapping IDs also open the corresponding game.
+The built-in mappings use the trait values from the supplied unbalanced editions. Links using the former mapping IDs also open the corresponding mapping.
 
 ## Add a language
 

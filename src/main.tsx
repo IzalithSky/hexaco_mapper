@@ -188,9 +188,16 @@ function App() {
           </a>)}
         </nav>
         <div className="preferences">
-          <select aria-label={i.t('language')} value={language} onChange={event => setLanguage(event.target.value === 'uk' ? 'uk' : 'en')}>
-            <option value="en" lang="en">English</option><option value="uk" lang="uk">Українська</option>
-          </select>
+          <div className="language-buttons" role="group" aria-label={i.t('language')}>
+            <button type="button" lang="uk" aria-label="Українська" title="Українська"
+              aria-pressed={language === 'uk'} onClick={() => setLanguage('uk')}>
+              <span className="flag flag-ua" aria-hidden="true" />
+            </button>
+            <button type="button" lang="en" aria-label="English" title="English"
+              aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>
+              <span className="flag flag-gb" aria-hidden="true" />
+            </button>
+          </div>
           <select aria-label={i.t('theme')} value={theme} onChange={event => setTheme(parseTheme(event.target.value))}>
             {Object.entries(themeLabels).map(([value, label]) => <option key={value} value={value}>{i.t(label)}</option>)}
           </select>
@@ -198,8 +205,11 @@ function App() {
       </div>
     </header>
     <main className="container" tabIndex={-1}>
-      {page === 'home' ? <div className="home-actions">
-        {navigation.map(([path, label]) => <a key={path} className="button" href={`#/${path}`}>{i.t(label)}</a>)}
+      {page === 'home' ? <div className="home">
+        <p className="home-description">{i.t('homeDescription')}</p>
+        <div className="home-actions">
+          {navigation.map(([path, label]) => <a key={path} className="button" href={`#/${path}`}>{i.t(label)}</a>)}
+        </div>
       </div> :
       page === 'quiz' ? <Quiz key={resetCount} i={i} answers={data.answers} page={data.quizPage}
         setPage={quizPage => update(previous => ({ ...previous, quizPage }))}

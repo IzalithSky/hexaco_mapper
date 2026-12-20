@@ -2,22 +2,32 @@ import { validateMapping } from '../core/mapping'
 import dnd from './dungeons-and-dragons-5e-hexaco.json'
 import wow from './world-of-warcraft-hexaco.json'
 import lineage from './lineage-2-interlude-hexaco.json'
+import finalFantasyJobs from './final-fantasy-14-jobs-hexaco.json'
+import finalFantasyCharacters from './final-fantasy-characters-hexaco.json'
+import leagueOfLegends from './league-of-legends-hexaco.json'
+import naruto from './naruto-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage-2-interlude-hexaco.json?url'
+import finalFantasyJobsDownload from './final-fantasy-14-jobs-hexaco.json?url'
+import finalFantasyCharactersDownload from './final-fantasy-characters-hexaco.json?url'
+import leagueOfLegendsDownload from './league-of-legends-hexaco.json?url'
+import narutoDownload from './naruto-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const bundledCatalogues = [
-  { source: dnd, download: dndDownload, legacyId: 'dnd-5e-2014' },
-  { source: wow, download: wowDownload, legacyId: 'wow-wotlk' },
-  { source: lineage, download: lineageDownload, legacyId: 'lineage-2-c6' },
-].map(({ source, download, legacyId }) => {
+  { source: dnd, download: dndDownload, legacyIds: ['dnd-5e-2014', 'dnd-5e-2014-unbalanced'] },
+  { source: wow, download: wowDownload, legacyIds: ['wow-wotlk', 'wow-wotlk-unbalanced'] },
+  { source: lineage, download: lineageDownload, legacyIds: ['lineage-2-c6', 'lineage-2-c6-unbalanced'] },
+  { source: finalFantasyJobs, download: finalFantasyJobsDownload, legacyIds: ['ffxiv-jobs-unbalanced'] },
+  { source: finalFantasyCharacters, download: finalFantasyCharactersDownload, legacyIds: ['final-fantasy-characters-unbalanced'] },
+  { source: leagueOfLegends, download: leagueOfLegendsDownload, legacyIds: ['league-of-legends-unbalanced'] },
+  { source: naruto, download: narutoDownload, legacyIds: ['naruto-unbalanced'] },
+].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)
-  return { mapping, download, legacyId }
+  return { mapping, download, legacyIds }
 })
 export const bundledMappings = new Map(bundledCatalogues.map(({ mapping }) => [mapping.id, mapping]))
-export const bundledMappingAliases = new Map(bundledCatalogues.flatMap(({ mapping, legacyId }) => [
-  [legacyId, mapping.id],
-  [`${legacyId}-unbalanced`, mapping.id],
-] as const))
+export const bundledMappingAliases = new Map(bundledCatalogues.flatMap(({ mapping, legacyIds }) =>
+  legacyIds.map(id => [id, mapping.id] as const)))

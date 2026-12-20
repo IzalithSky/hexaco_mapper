@@ -1,0 +1,1565 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-characters",
+  "name": {
+    "en": "Final Fantasy Characters",
+    "uk": "Персонажі Final Fantasy"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "ffvi-terra-branford",
+      "name": {
+        "en": "FFVI → Terra Branford",
+        "uk": "FFVI → Терра Бренфорд"
+      },
+      "description": {
+        "en": "Struggles to name her feelings until someone needs looking after. With children counting on her, she finds the courage to make her own choices.",
+        "uk": "Їй важко зрозуміти власні почуття, аж поки не з’являється хтось, про кого треба дбати. Коли на неї покладаються діти, знаходить сміливість вирішувати самостійно."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [90, 23],
+        "modesty": [90, 23],
+        "fearfulness": [70, 29],
+        "anxiety": [80, 21],
+        "dependence": [70, 29],
+        "sentimentality": [90, 14],
+        "expressiveness": [30, 29],
+        "socialBoldness": [20, 19],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [80, 26],
+        "gentleness": [90, 16],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [40, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [70, 29],
+        "creativity": [60, 32],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvi-locke-cole",
+      "name": {
+        "en": "FFVI → Locke Cole",
+        "uk": "FFVI → Лок Коул"
+      },
+      "description": {
+        "en": "Insists on being called a treasure hunter. The moment someone is left behind, he will risk the whole plan to go back for them.",
+        "uk": "Наполягає, щоб його називали шукачем скарбів. Щойно хтось відстає, готовий поставити під загрозу весь задум і повернутися по нього."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [40, 23],
+        "greedAvoidance": [50, 35],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [60, 32],
+        "dependence": [40, 32],
+        "sentimentality": [90, 14],
+        "expressiveness": [70, 29],
+        "socialBoldness": [80, 21],
+        "sociability": [80, 26],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [50, 35],
+        "patience": [40, 32],
+        "organisation": [30, 29],
+        "diligence": [70, 29],
+        "perfectionism": [50, 35],
+        "prudence": [30, 16],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [80, 19],
+        "creativity": [80, 26],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvi-edgar-roni-figaro",
+      "name": {
+        "en": "FFVI → Edgar Roni Figaro",
+        "uk": "FFVI → Едгар Роні Фіґаро"
+      },
+      "description": {
+        "en": "Can flirt his way through a tense audience while quietly arranging an escape. Delights in clever machinery and lets others underestimate his sense of duty.",
+        "uk": "Фліртує під час напруженої аудієнції й водночас потай готує втечу. Обожнює хитромудрі механізми й охоче дозволяє іншим недооцінювати його почуття обов’язку."
+      },
+      "traits": {
+        "sincerity": [40, 19],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [30, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [30, 29],
+        "sentimentality": [70, 29],
+        "expressiveness": [70, 29],
+        "socialBoldness": [90, 16],
+        "sociability": [80, 23],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [70, 29],
+        "patience": [70, 29],
+        "organisation": [80, 21],
+        "diligence": [70, 29],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 26],
+        "creativity": [90, 14],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "ffvi-sabin-rene-figaro",
+      "name": {
+        "en": "FFVI → Sabin Rene Figaro",
+        "uk": "FFVI → Сабін Рене Фіґаро"
+      },
+      "description": {
+        "en": "Gladly trades a claim to the throne for the freedom to train. Shows affection with bear hugs and volunteers for the heaviest end of whatever needs lifting.",
+        "uk": "Залюбки міняє право на трон на свободу тренуватися. Виявляє ніжність міцними обіймами й завжди береться за важчий край ноші."
+      },
+      "traits": {
+        "sincerity": [90, 21],
+        "fairness": [80, 26],
+        "greedAvoidance": [90, 14],
+        "modesty": [70, 29],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 26],
+        "dependence": [30, 29],
+        "sentimentality": [80, 26],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 26],
+        "sociability": [80, 26],
+        "liveliness": [90, 16],
+        "forgiveness": [80, 26],
+        "gentleness": [60, 32],
+        "flexibility": [60, 32],
+        "patience": [50, 35],
+        "organisation": [50, 35],
+        "diligence": [90, 19],
+        "perfectionism": [70, 29],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "ffvi-shadow",
+      "name": {
+        "en": "FFVI → Shadow",
+        "uk": "FFVI → Шедоу"
+      },
+      "description": {
+        "en": "Sets a price and leaves before anyone can grow attached. His dog gets the tenderness he works so hard to keep out of sight.",
+        "uk": "Називає ціну й зникає, перш ніж хтось устигне до нього прив’язатися. Своєму псові дарує всю ніжність, яку так старанно приховує від людей."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [40, 32],
+        "greedAvoidance": [30, 29],
+        "modesty": [60, 32],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 26],
+        "dependence": [10, 16],
+        "sentimentality": [40, 32],
+        "expressiveness": [10, 19],
+        "socialBoldness": [20, 26],
+        "sociability": [10, 14],
+        "liveliness": [20, 26],
+        "forgiveness": [30, 29],
+        "gentleness": [30, 29],
+        "flexibility": [40, 32],
+        "patience": [80, 23],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvi-cyan-garamonde",
+      "name": {
+        "en": "FFVI → Cyan Garamonde",
+        "uk": "FFVI → Сайан Ґарамонд"
+      },
+      "description": {
+        "en": "Measures himself against a knight’s code even in private. Struggles to forgive a wrong, yet will spend hours composing a letter to spare a stranger pain.",
+        "uk": "Звіряє свої вчинки з лицарським кодексом навіть наодинці. Важко пробачає кривду, але годинами добирає слова в листі, щоб уберегти незнайому людину від болю."
+      },
+      "traits": {
+        "sincerity": [90, 21],
+        "fairness": [90, 14],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [20, 26],
+        "sentimentality": [90, 19],
+        "expressiveness": [50, 35],
+        "socialBoldness": [40, 32],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [30, 29],
+        "gentleness": [50, 35],
+        "flexibility": [20, 16],
+        "patience": [60, 32],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [30, 29],
+        "creativity": [40, 32],
+        "unconventionality": [20, 23]
+      }
+    },
+    {
+      "id": "ffvi-celes-chere",
+      "name": {
+        "en": "FFVI → Celes Chere",
+        "uk": "FFVI → Селес Шер"
+      },
+      "description": {
+        "en": "Keeps her composure under orders until her conscience demands open defiance. Trust comes slowly, and a friend’s doubts cut deep.",
+        "uk": "Зберігає витримку, виконуючи накази, аж поки сумління не змушує відкрито виступити проти них. Довго вчиться довіряти, а сумніви друзів боляче її ранять."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [90, 16],
+        "greedAvoidance": [80, 26],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [60, 32],
+        "dependence": [20, 23],
+        "sentimentality": [80, 26],
+        "expressiveness": [30, 19],
+        "socialBoldness": [60, 32],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [40, 32],
+        "flexibility": [40, 32],
+        "patience": [70, 29],
+        "organisation": [90, 14],
+        "diligence": [90, 21],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [40, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffvi-setzer-gabbiani",
+      "name": {
+        "en": "FFVI → Setzer Gabbiani",
+        "uk": "FFVI → Сетцер Ґаббіані"
+      },
+      "description": {
+        "en": "Loves a grand entrance and a wager with terrible odds. Behind the showmanship, he keeps a remarkably tender memory of an old rival.",
+        "uk": "Любить ефектні появи й парі з мізерними шансами на виграш. За показною бравадою ховає напрочуд ніжні спогади про давню суперницю."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [40, 32],
+        "greedAvoidance": [40, 32],
+        "modesty": [20, 26],
+        "fearfulness": [10, 19],
+        "anxiety": [10, 23],
+        "dependence": [20, 26],
+        "sentimentality": [70, 29],
+        "expressiveness": [70, 29],
+        "socialBoldness": [90, 21],
+        "sociability": [70, 29],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [50, 35],
+        "flexibility": [80, 26],
+        "patience": [60, 32],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [60, 32],
+        "prudence": [10, 14],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [60, 32],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "ffvi-gau",
+      "name": {
+        "en": "FFVI → Gau",
+        "uk": "FFVI → Ґау"
+      },
+      "description": {
+        "en": "Gets close enough to a wild creature to learn its habits by imitation. Greets new friends with the same noisy enthusiasm, even when they have no idea what he wants.",
+        "uk": "Підкрадається до диких звірів і переймає їхні звички, наслідуючи кожен рух. Так само завзято й галасливо вітає нових друзів, навіть коли вони гадки не мають, чого він хоче."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [50, 35],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [70, 29],
+        "sentimentality": [80, 26],
+        "expressiveness": [90, 16],
+        "socialBoldness": [50, 35],
+        "sociability": [70, 29],
+        "liveliness": [90, 21],
+        "forgiveness": [80, 26],
+        "gentleness": [60, 32],
+        "flexibility": [80, 26],
+        "patience": [30, 29],
+        "organisation": [10, 19],
+        "diligence": [50, 35],
+        "perfectionism": [40, 32],
+        "prudence": [20, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 14],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "ffvi-strago-magus",
+      "name": {
+        "en": "FFVI → Strago Magus",
+        "uk": "FFVI → Страґо Маґус"
+      },
+      "description": {
+        "en": "Can turn any monster sighting into a lengthy lesson. Bristles at being treated as too old for adventure and worries himself sick over Relm.",
+        "uk": "З будь-якої зустрічі з чудовиськом може зробити цілу лекцію. Обурюється, коли йому кажуть, що він уже застарий для пригод, і страшенно хвилюється за Релм."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [40, 32],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [30, 29],
+        "sentimentality": [80, 16],
+        "expressiveness": [70, 21],
+        "socialBoldness": [60, 32],
+        "sociability": [70, 29],
+        "liveliness": [60, 32],
+        "forgiveness": [60, 32],
+        "gentleness": [40, 32],
+        "flexibility": [60, 32],
+        "patience": [40, 23],
+        "organisation": [60, 32],
+        "diligence": [80, 19],
+        "perfectionism": [80, 26],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 14],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvi-relm-arrowny",
+      "name": {
+        "en": "FFVI → Relm Arrowny",
+        "uk": "FFVI → Релм Ерроуні"
+      },
+      "description": {
+        "en": "Spots exactly what makes a face memorable and puts it on paper. Has a wicked tongue and sees little reason to spare an adult’s pride.",
+        "uk": "Миттю вловлює, чим запам’ятовується обличчя, і переносить це на папір. Гостра на язик і не бачить особливого сенсу берегти самолюбство дорослих."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [20, 23],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [50, 35],
+        "sentimentality": [70, 29],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 16],
+        "sociability": [70, 29],
+        "liveliness": [80, 26],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 29],
+        "flexibility": [50, 35],
+        "patience": [20, 19],
+        "organisation": [30, 29],
+        "diligence": [70, 29],
+        "perfectionism": [80, 26],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [90, 21],
+        "inquisitiveness": [70, 29],
+        "creativity": [90, 14],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "ffvi-mog",
+      "name": {
+        "en": "FFVI → Mog",
+        "uk": "FFVI → Моґ"
+      },
+      "description": {
+        "en": "Picks up a dance wherever he goes. Gives orders with breezy confidence, especially to friends several times his size.",
+        "uk": "Хоч куди потрапить, усюди вчиться нового танцю. Невимушено роздає накази, особливо друзям, які в кілька разів більші за нього."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [40, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [30, 29],
+        "dependence": [40, 32],
+        "sentimentality": [70, 29],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 19],
+        "sociability": [80, 23],
+        "liveliness": [90, 14],
+        "forgiveness": [70, 29],
+        "gentleness": [60, 32],
+        "flexibility": [70, 29],
+        "patience": [50, 35],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [80, 16],
+        "inquisitiveness": [70, 29],
+        "creativity": [90, 21],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvi-gogo",
+      "name": {
+        "en": "FFVI → Gogo",
+        "uk": "FFVI → Ґоґо"
+      },
+      "description": {
+        "en": "Watches what someone else does, then reproduces it with uncanny precision. Will happily take on a new role at a stranger’s suggestion.",
+        "uk": "Спостерігає за чужими діями й відтворює їх із дивовижною точністю. Охоче приміряє нову роль за порадою незнайомця."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [50, 35],
+        "anxiety": [50, 35],
+        "dependence": [50, 35],
+        "sentimentality": [50, 35],
+        "expressiveness": [30, 29],
+        "socialBoldness": [40, 32],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [50, 35],
+        "gentleness": [50, 35],
+        "flexibility": [90, 14],
+        "patience": [50, 35],
+        "organisation": [50, 35],
+        "diligence": [50, 35],
+        "perfectionism": [80, 19],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [70, 29],
+        "unconventionality": [90, 16]
+      }
+    },
+    {
+      "id": "ffvi-umaro",
+      "name": {
+        "en": "FFVI → Umaro",
+        "uk": "FFVI → Умаро"
+      },
+      "description": {
+        "en": "When trouble starts, he reaches for the nearest thing he can throw. Sometimes that happens to be a teammate. Mog can usually get through to him.",
+        "uk": "Щойно починається бійка, хапає перше, що можна жбурнути. Іноді під руку потрапляє товариш. Моґ зазвичай знає, як із ним порозумітися."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [20, 19],
+        "anxiety": [50, 35],
+        "dependence": [40, 32],
+        "sentimentality": [50, 35],
+        "expressiveness": [70, 29],
+        "socialBoldness": [40, 32],
+        "sociability": [30, 29],
+        "liveliness": [80, 21],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 29],
+        "flexibility": [40, 32],
+        "patience": [20, 16],
+        "organisation": [30, 29],
+        "diligence": [50, 35],
+        "perfectionism": [30, 29],
+        "prudence": [10, 14],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffvii-cloud-strife",
+      "name": {
+        "en": "FFVII → Cloud Strife",
+        "uk": "FFVII → Клауд Страйф"
+      },
+      "description": {
+        "en": "Plays the cool professional and makes sure everyone knows his fee. When a friend needs help, he is often already on his way before he can think of something reassuring to say.",
+        "uk": "Удає незворушного професіонала й одразу називає ціну. Коли друг потребує допомоги, часто вже поспішає до нього, ще не встигнувши дібрати слів розради."
+      },
+      "traits": {
+        "sincerity": [40, 23],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [70, 16],
+        "dependence": [20, 21],
+        "sentimentality": [70, 29],
+        "expressiveness": [20, 14],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 19],
+        "liveliness": [30, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [40, 32],
+        "flexibility": [50, 35],
+        "patience": [40, 32],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [40, 32],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffvii-tifa-lockhart",
+      "name": {
+        "en": "FFVII → Tifa Lockhart",
+        "uk": "FFVII → Тіфа Локгарт"
+      },
+      "description": {
+        "en": "Notices who has gone quiet and makes room for them at the bar. Can put off a painful conversation for far too long out of fear of hurting someone.",
+        "uk": "Помічає, хто притих, і звільняє для цієї людини місце за барною стійкою. Зі страху завдати комусь болю може надто довго відкладати важливу розмову."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [40, 32],
+        "anxiety": [70, 23],
+        "dependence": [70, 29],
+        "sentimentality": [90, 14],
+        "expressiveness": [40, 32],
+        "socialBoldness": [50, 35],
+        "sociability": [70, 29],
+        "liveliness": [60, 32],
+        "forgiveness": [80, 26],
+        "gentleness": [80, 16],
+        "flexibility": [70, 29],
+        "patience": [80, 19],
+        "organisation": [80, 26],
+        "diligence": [80, 21],
+        "perfectionism": [80, 26],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffvii-aerith-gainsborough",
+      "name": {
+        "en": "FFVII → Aerith Gainsborough",
+        "uk": "FFVII → Аеріт Ґейнсборо"
+      },
+      "description": {
+        "en": "Teases people out of their shells and takes their fears seriously when they finally open up. Treats a forbidden path as an invitation to explore.",
+        "uk": "Жартами допомагає людям розкритися, а коли ті нарешті діляться страхами, слухає їх уважно. Заборонена стежка для неї — запрошення до пригод."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [40, 32],
+        "sentimentality": [90, 16],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 14],
+        "sociability": [80, 26],
+        "liveliness": [90, 21],
+        "forgiveness": [80, 26],
+        "gentleness": [80, 26],
+        "flexibility": [80, 23],
+        "patience": [70, 29],
+        "organisation": [50, 35],
+        "diligence": [60, 32],
+        "perfectionism": [60, 32],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [80, 26],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 26],
+        "unconventionality": [90, 19]
+      }
+    },
+    {
+      "id": "ffvii-barret-wallace",
+      "name": {
+        "en": "FFVII → Barret Wallace",
+        "uk": "FFVII → Баррет Воллес"
+      },
+      "description": {
+        "en": "Turns anger into a speech and a speech into a mission. His voice softens at the mention of Marlene, and doubts about the cost of his choices stay with him.",
+        "uk": "Перетворює гнів на промову, а промову — на план дій. За згадки про Марлін його голос лагіднішає, а думки про ціну власних рішень довго не дають йому спокою."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [50, 35],
+        "greedAvoidance": [80, 26],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [90, 19],
+        "expressiveness": [90, 16],
+        "socialBoldness": [90, 23],
+        "sociability": [80, 26],
+        "liveliness": [70, 29],
+        "forgiveness": [20, 26],
+        "gentleness": [20, 26],
+        "flexibility": [30, 21],
+        "patience": [10, 14],
+        "organisation": [50, 35],
+        "diligence": [80, 26],
+        "perfectionism": [40, 32],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [30, 29],
+        "creativity": [40, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffvii-red-xiii",
+      "name": {
+        "en": "FFVII → Red XIII",
+        "uk": "FFVII → Ред XIII"
+      },
+      "description": {
+        "en": "Chooses his words to sound older and wiser. A long-held grievance can colour his judgement, but he will revise it when he learns the whole story.",
+        "uk": "Добирає слова так, щоб здаватися старшим і мудрішим. Давня образа впливає на його судження, проте він готовий їх переглянути, дізнавшись усю історію."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [80, 26],
+        "modesty": [40, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [50, 35],
+        "dependence": [40, 32],
+        "sentimentality": [80, 19],
+        "expressiveness": [30, 21],
+        "socialBoldness": [40, 32],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [40, 23],
+        "gentleness": [50, 35],
+        "flexibility": [60, 32],
+        "patience": [70, 29],
+        "organisation": [70, 29],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [80, 16],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 14],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffvii-cait-sith",
+      "name": {
+        "en": "FFVII → Cait Sith",
+        "uk": "FFVII → Кайт Сіт"
+      },
+      "description": {
+        "en": "Uses jokes and fortunes to win a place in the group. Can keep two sides talking while hiding his own interests, until his conscience makes that bargain uncomfortable.",
+        "uk": "Жартами й ворожінням здобуває прихильність гурту. Уміє підтримувати діалог між двома сторонами й приховувати власні інтереси, поки не озветься сумління."
+      },
+      "traits": {
+        "sincerity": [30, 14],
+        "fairness": [30, 19],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [50, 35],
+        "dependence": [40, 32],
+        "sentimentality": [70, 29],
+        "expressiveness": [80, 16],
+        "socialBoldness": [80, 26],
+        "sociability": [80, 26],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [80, 21],
+        "patience": [60, 32],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 23],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffvii-yuffie-kisaragi",
+      "name": {
+        "en": "FFVII → Yuffie Kisaragi",
+        "uk": "FFVII → Юффі Кісараґі"
+      },
+      "description": {
+        "en": "Boasts about her skill, pockets the materia and improvises an excuse on the run. Beneath the bluster is a fierce wish to see Wutai stand tall again.",
+        "uk": "Хвалиться своєю вправністю, ховає матерію до кишені й на бігу вигадує виправдання. За бравадою криється палке бажання повернути Вутаю колишню велич."
+      },
+      "traits": {
+        "sincerity": [30, 29],
+        "fairness": [20, 14],
+        "greedAvoidance": [20, 16],
+        "modesty": [20, 23],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [60, 32],
+        "sentimentality": [60, 32],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 19],
+        "sociability": [80, 26],
+        "liveliness": [90, 23],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 29],
+        "flexibility": [50, 35],
+        "patience": [20, 26],
+        "organisation": [20, 26],
+        "diligence": [60, 32],
+        "perfectionism": [40, 32],
+        "prudence": [20, 21],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "ffvii-vincent-valentine",
+      "name": {
+        "en": "FFVII → Vincent Valentine",
+        "uk": "FFVII → Вінсент Валентайн"
+      },
+      "description": {
+        "en": "Carries an old remorse as though solitude could settle the debt. Rarely volunteers his own story, yet stays close when someone else must face theirs.",
+        "uk": "Носить у собі давню провину, наче самотністю можна спокутувати минуле. Рідко розповідає власну історію, але залишається поруч, коли комусь доводиться зазирнути у своє минуле."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [10, 23],
+        "anxiety": [60, 32],
+        "dependence": [10, 19],
+        "sentimentality": [90, 21],
+        "expressiveness": [10, 23],
+        "socialBoldness": [20, 26],
+        "sociability": [10, 14],
+        "liveliness": [10, 16],
+        "forgiveness": [40, 32],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [40, 32],
+        "creativity": [50, 35],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "ffvii-cid-highwind",
+      "name": {
+        "en": "FFVII → Cid Highwind",
+        "uk": "FFVII → Сід Гайвінд"
+      },
+      "description": {
+        "en": "Will spend years trying to reach the stars and lose his temper in seconds over a setback. Takes his frustration out on the people who keep his dream alive.",
+        "uk": "Роками торує шлях до зірок, а через невдачу закипає за лічені секунди. Зривається на тих, завдяки кому його мрія досі жива."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [30, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [60, 32],
+        "expressiveness": [90, 21],
+        "socialBoldness": [80, 26],
+        "sociability": [60, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [20, 26],
+        "gentleness": [10, 16],
+        "flexibility": [20, 26],
+        "patience": [10, 14],
+        "organisation": [50, 35],
+        "diligence": [90, 19],
+        "perfectionism": [80, 26],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [80, 23],
+        "creativity": [70, 29],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "ffix-zidane-tribal",
+      "name": {
+        "en": "FFIX → Zidane Tribal",
+        "uk": "FFIX → Зідан Трайбал"
+      },
+      "description": {
+        "en": "Flirts shamelessly and lends a hand before asking whose side someone is on. When he is the one in trouble, accepting that same kindness feels almost impossible.",
+        "uk": "Безсоромно фліртує й простягає руку допомоги, ще не спитавши, на чиєму людина боці. Коли сам потрапляє в біду, прийняти таку ж доброту йому напрочуд важко."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [40, 32],
+        "greedAvoidance": [70, 29],
+        "modesty": [30, 29],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 26],
+        "dependence": [30, 29],
+        "sentimentality": [90, 23],
+        "expressiveness": [80, 26],
+        "socialBoldness": [90, 16],
+        "sociability": [90, 14],
+        "liveliness": [90, 23],
+        "forgiveness": [80, 26],
+        "gentleness": [70, 29],
+        "flexibility": [90, 19],
+        "patience": [50, 35],
+        "organisation": [30, 29],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [20, 21],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "ffix-vivi-ornitier",
+      "name": {
+        "en": "FFIX → Vivi Ornitier",
+        "uk": "FFIX → Віві Орнітьє"
+      },
+      "description": {
+        "en": "Apologises for getting in the way, then quietly asks the question everyone else is afraid to voice. Wants to understand what it means to be alive, even when the answer scares him.",
+        "uk": "Перепрошує, що заважає, а тоді тихо запитує те, про що інші бояться заговорити. Хоче зрозуміти, що означає жити, навіть коли відповідь його лякає."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [90, 23],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 23],
+        "fearfulness": [80, 26],
+        "anxiety": [90, 16],
+        "dependence": [70, 29],
+        "sentimentality": [90, 23],
+        "expressiveness": [30, 29],
+        "socialBoldness": [10, 14],
+        "sociability": [40, 32],
+        "liveliness": [30, 29],
+        "forgiveness": [80, 26],
+        "gentleness": [90, 21],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 19],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffix-garnet-til-alexandros-xvii",
+      "name": {
+        "en": "FFIX → Garnet Til Alexandros XVII",
+        "uk": "FFIX → Ґарнет Тіл Александрос XVII"
+      },
+      "description": {
+        "en": "Plans her own kidnapping, then practises sounding like an ordinary traveller. Listens closely to the people she hopes to govern and changes course when they teach her something.",
+        "uk": "Планує власне викрадення, а тоді вчиться говорити як звичайна мандрівниця. Уважно слухає тих, ким має правити, і змінює рішення, коли дізнається від них щось нове."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [50, 35],
+        "sentimentality": [90, 16],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [80, 21],
+        "patience": [70, 29],
+        "organisation": [80, 26],
+        "diligence": [80, 19],
+        "perfectionism": [80, 26],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [80, 23],
+        "inquisitiveness": [90, 14],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffix-adelbert-steiner",
+      "name": {
+        "en": "FFIX → Adelbert Steiner",
+        "uk": "FFIX → Адальберт Штайнер"
+      },
+      "description": {
+        "en": "Objects to every breach of protocol at full volume. Once convinced that duty requires him to change sides, he defends his former adversaries just as fiercely.",
+        "uk": "На повен голос обурюється кожним порушенням протоколу. Коли переконується, що обов’язок вимагає змінити бік, так само завзято захищає колишніх супротивників."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [90, 23],
+        "greedAvoidance": [90, 23],
+        "modesty": [40, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [70, 29],
+        "dependence": [40, 32],
+        "sentimentality": [80, 26],
+        "expressiveness": [90, 21],
+        "socialBoldness": [70, 29],
+        "sociability": [40, 32],
+        "liveliness": [60, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [10, 14],
+        "patience": [20, 26],
+        "organisation": [90, 23],
+        "diligence": [90, 19],
+        "perfectionism": [80, 26],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [30, 29],
+        "creativity": [30, 29],
+        "unconventionality": [10, 16]
+      }
+    },
+    {
+      "id": "ffix-freya-crescent",
+      "name": {
+        "en": "FFIX → Freya Crescent",
+        "uk": "FFIX → Фрея Кресент"
+      },
+      "description": {
+        "en": "Can spend years searching for one person without asking anyone to share the burden. Grief makes her quieter, yet she still notices when a companion is hurting.",
+        "uk": "Роками шукає одну людину, нікого не просячи розділити цей тягар. У горі стає мовчазнішою, але й тоді помічає чужий біль."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [50, 35],
+        "dependence": [20, 19],
+        "sentimentality": [90, 16],
+        "expressiveness": [30, 23],
+        "socialBoldness": [50, 35],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [60, 32],
+        "gentleness": [50, 35],
+        "flexibility": [60, 32],
+        "patience": [80, 21],
+        "organisation": [70, 29],
+        "diligence": [90, 14],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffix-quina-quen",
+      "name": {
+        "en": "FFIX → Quina Quen",
+        "uk": "FFIX → Квіна Квен"
+      },
+      "description": {
+        "en": "Judges an unfamiliar place by what there is to eat. Will wander off mid-conversation to taste something new and return with an unexpectedly good piece of advice.",
+        "uk": "Оцінює незнайоме місце за тим, що там можна з’їсти. Може посеред розмови піти куштувати щось нове й повернутися з несподівано слушною порадою."
+      },
+      "traits": {
+        "sincerity": [90, 21],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [30, 29],
+        "sentimentality": [40, 32],
+        "expressiveness": [80, 26],
+        "socialBoldness": [70, 29],
+        "sociability": [60, 32],
+        "liveliness": [90, 23],
+        "forgiveness": [80, 26],
+        "gentleness": [60, 32],
+        "flexibility": [90, 23],
+        "patience": [40, 32],
+        "organisation": [20, 26],
+        "diligence": [70, 29],
+        "perfectionism": [40, 32],
+        "prudence": [10, 16],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [90, 14],
+        "creativity": [80, 26],
+        "unconventionality": [90, 19]
+      }
+    },
+    {
+      "id": "ffix-eiko-carol",
+      "name": {
+        "en": "FFIX → Eiko Carol",
+        "uk": "FFIX → Ейко Керол"
+      },
+      "description": {
+        "en": "Plans a romantic conquest with absolute confidence, then frets over whether there will be enough food for her guests. Hates the thought of an empty house.",
+        "uk": "Самовпевнено планує, як підкорити чуже серце, а тоді хвилюється, чи вистачить їжі всім гостям. Не зносить самої думки про порожню домівку."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [20, 26],
+        "fearfulness": [40, 32],
+        "anxiety": [70, 29],
+        "dependence": [90, 14],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 16],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 19],
+        "liveliness": [90, 23],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [50, 35],
+        "patience": [20, 23],
+        "organisation": [50, 35],
+        "diligence": [60, 32],
+        "perfectionism": [70, 29],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "ffix-amarant-coral",
+      "name": {
+        "en": "FFIX → Amarant Coral",
+        "uk": "FFIX → Амарант Корал"
+      },
+      "description": {
+        "en": "Treats a fight as the cleanest way to settle a question. Can shrug off a defeat more easily than he can explain why the winner would spare him.",
+        "uk": "Вважає двобій найпростішим способом з’ясувати, хто має рацію. Легше мириться з поразкою, ніж із тим, що переможець його пощадив."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [20, 19],
+        "fearfulness": [10, 23],
+        "anxiety": [10, 23],
+        "dependence": [10, 14],
+        "sentimentality": [30, 29],
+        "expressiveness": [20, 26],
+        "socialBoldness": [50, 35],
+        "sociability": [10, 16],
+        "liveliness": [30, 29],
+        "forgiveness": [20, 26],
+        "gentleness": [20, 21],
+        "flexibility": [30, 29],
+        "patience": [40, 32],
+        "organisation": [50, 35],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [40, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffx-tidus",
+      "name": {
+        "en": "FFX → Tidus",
+        "uk": "FFX → Тідус"
+      },
+      "description": {
+        "en": "Talks through every frustration and expects the team to rally. When everyone accepts a cruel rule, he keeps asking why until somebody imagines another way.",
+        "uk": "Уголос висловлює кожне невдоволення й чекає, що команда згуртується. Коли всі миряться з жорстоким правилом, запитує «чому?» доти, доки хтось не вигадає іншого виходу."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [30, 29],
+        "fearfulness": [50, 35],
+        "anxiety": [60, 32],
+        "dependence": [60, 32],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 14],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 23],
+        "liveliness": [90, 16],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [80, 23],
+        "patience": [30, 29],
+        "organisation": [30, 29],
+        "diligence": [80, 26],
+        "perfectionism": [30, 29],
+        "prudence": [20, 19],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ffx-yuna",
+      "name": {
+        "en": "FFX → Yuna",
+        "uk": "FFX → Юна"
+      },
+      "description": {
+        "en": "Makes time for a stranger’s grief even when a whole crowd is waiting. Smiles to put her friends at ease and keeps the hardest part of a decision to herself.",
+        "uk": "Знаходить час вислухати чужу біду, навіть коли на неї чекає цілий натовп. Усміхається, щоб заспокоїти друзів, й тримає при собі те, що дається їй найважче."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [90, 23],
+        "greedAvoidance": [90, 14],
+        "modesty": [90, 23],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [40, 32],
+        "sentimentality": [90, 21],
+        "expressiveness": [30, 29],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [90, 23],
+        "gentleness": [90, 16],
+        "flexibility": [70, 29],
+        "patience": [90, 23],
+        "organisation": [80, 26],
+        "diligence": [90, 19],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffx-wakka",
+      "name": {
+        "en": "FFX → Wakka",
+        "uk": "FFX → Вакка"
+      },
+      "description": {
+        "en": "Welcomes a new teammate like family. When someone challenges the beliefs he grew up with, that easy warmth can turn to suspicion in an instant.",
+        "uk": "Приймає новачка в команді як рідного. Та варто комусь поставити під сумнів переконання, з якими він виріс, і приязнь миттю змінюється підозрою."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [50, 35],
+        "greedAvoidance": [70, 29],
+        "modesty": [50, 35],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [60, 32],
+        "sentimentality": [80, 21],
+        "expressiveness": [80, 23],
+        "socialBoldness": [80, 26],
+        "sociability": [90, 14],
+        "liveliness": [80, 26],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [20, 19],
+        "patience": [30, 29],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [30, 29],
+        "creativity": [30, 29],
+        "unconventionality": [10, 16]
+      }
+    },
+    {
+      "id": "ffx-lulu",
+      "name": {
+        "en": "FFX → Lulu",
+        "uk": "FFX → Лулу"
+      },
+      "description": {
+        "en": "Explains a dangerous custom in a level voice and expects you to remember it. Her sharpest corrections often come when she is most afraid for someone.",
+        "uk": "Рівним голосом пояснює небезпечний звичай і очікує, що ти все запам’ятаєш. Найрізкіші зауваження робить саме тоді, коли найбільше за когось боїться."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [70, 29],
+        "greedAvoidance": [80, 26],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [50, 35],
+        "dependence": [20, 23],
+        "sentimentality": [80, 26],
+        "expressiveness": [30, 19],
+        "socialBoldness": [40, 32],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 16],
+        "flexibility": [50, 35],
+        "patience": [80, 21],
+        "organisation": [80, 26],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [90, 14],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffx-kimahri-ronso",
+      "name": {
+        "en": "FFX → Kimahri Ronso",
+        "uk": "FFX → Кімарі Ронсо"
+      },
+      "description": {
+        "en": "Says little, watches Yuna closely and steps between her and danger. A slight to his pride can linger for years, as can a promise to protect someone.",
+        "uk": "Мало говорить, не спускає очей з Юни й заступає її собою в небезпеці. Роками пам’ятає і удар по своїй гордості, і обіцянку когось захищати."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [70, 29],
+        "fearfulness": [10, 21],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [90, 16],
+        "expressiveness": [10, 14],
+        "socialBoldness": [20, 26],
+        "sociability": [10, 19],
+        "liveliness": [30, 29],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [50, 35],
+        "patience": [80, 26],
+        "organisation": [70, 29],
+        "diligence": [80, 23],
+        "perfectionism": [60, 32],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffx-auron",
+      "name": {
+        "en": "FFX → Auron",
+        "uk": "FFX → Аурон"
+      },
+      "description": {
+        "en": "Lets an awkward silence stretch until someone makes their own decision. Knows when to withhold an answer and when to challenge an entire tradition.",
+        "uk": "Не квапиться порушувати ніякову тишу, даючи іншим змогу самим ухвалити рішення. Знає, коли притримати відповідь, а коли кинути виклик цілій традиції."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [60, 32],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 26],
+        "dependence": [10, 16],
+        "sentimentality": [60, 32],
+        "expressiveness": [20, 21],
+        "socialBoldness": [60, 32],
+        "sociability": [20, 26],
+        "liveliness": [20, 26],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [50, 35],
+        "patience": [90, 14],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [80, 26],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [80, 23]
+      }
+    },
+    {
+      "id": "ffx-rikku",
+      "name": {
+        "en": "FFX → Rikku",
+        "uk": "FFX → Рікку"
+      },
+      "description": {
+        "en": "Can panic at the first crack of thunder and still take a machine apart to find a way out. Keeps inventing alternatives when her friends say a sacrifice is inevitable.",
+        "uk": "Може запанікувати від першого гуркоту грому й усе ж розібрати механізм у пошуках виходу. Вигадує один спосіб за іншим, коли друзі кажуть, що жертва неминуча."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [70, 19],
+        "anxiety": [70, 29],
+        "dependence": [60, 32],
+        "sentimentality": [90, 23],
+        "expressiveness": [90, 23],
+        "socialBoldness": [80, 26],
+        "sociability": [90, 23],
+        "liveliness": [90, 16],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [80, 26],
+        "patience": [40, 32],
+        "organisation": [40, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 23],
+        "creativity": [90, 14],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "ffxv-noctis-lucis-caelum",
+      "name": {
+        "en": "FFXV → Noctis Lucis Caelum",
+        "uk": "FFXV → Ноктіс Люціс Келум"
+      },
+      "description": {
+        "en": "Would happily put off a royal engagement for another hour of fishing. Finds it much easier to spend a whole day beside his friends than to tell them how much they mean to him.",
+        "uk": "Залюбки відклав би королівський прийом заради ще однієї години риболовлі. Йому значно легше провести цілий день поруч із друзями, ніж сказати їм, як багато вони для нього важать."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [70, 21],
+        "sentimentality": [90, 16],
+        "expressiveness": [30, 14],
+        "socialBoldness": [30, 23],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [60, 32],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [40, 32],
+        "organisation": [30, 19],
+        "diligence": [50, 35],
+        "perfectionism": [50, 35],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "ffxv-gladiolus-amicitia",
+      "name": {
+        "en": "FFXV → Gladiolus Amicitia",
+        "uk": "FFXV → Ґладіолус Аміцитія"
+      },
+      "description": {
+        "en": "Shows care by making sure a friend can take the next hit. Pushes hardest when he senses someone withdrawing, sometimes well past the point where they need a rest.",
+        "uk": "Дбає про друга, навчаючи його тримати удар. Найдужче тисне, коли відчуває, що той замикається в собі, навіть коли тому вже давно час перепочити."
+      },
+      "traits": {
+        "sincerity": [90, 21],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [40, 32],
+        "fearfulness": [10, 14],
+        "anxiety": [20, 26],
+        "dependence": [20, 26],
+        "sentimentality": [70, 29],
+        "expressiveness": [80, 26],
+        "socialBoldness": [80, 26],
+        "sociability": [70, 29],
+        "liveliness": [80, 26],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 16],
+        "flexibility": [20, 23],
+        "patience": [30, 29],
+        "organisation": [70, 29],
+        "diligence": [90, 19],
+        "perfectionism": [70, 29],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [70, 29],
+        "creativity": [50, 35],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "ffxv-ignis-scientia",
+      "name": {
+        "en": "FFXV → Ignis Scientia",
+        "uk": "FFXV → Іґніс Сцієнтія"
+      },
+      "description": {
+        "en": "Plans the route, notices who skipped breakfast and works out how to recreate a dish after one taste. Even under pressure he leaves room for a dry joke.",
+        "uk": "Планує маршрут, помічає, хто не поснідав, і з першого шматочка розгадує рецепт страви. Навіть у напружену мить знаходить нагоду для влучного жарту."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [20, 26],
+        "sentimentality": [80, 26],
+        "expressiveness": [30, 29],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [70, 29],
+        "patience": [90, 21],
+        "organisation": [90, 14],
+        "diligence": [90, 23],
+        "perfectionism": [90, 16],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [80, 26],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 23],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "ffxv-prompto-argentum",
+      "name": {
+        "en": "FFXV → Prompto Argentum",
+        "uk": "FFXV → Промпто Арґентум"
+      },
+      "description": {
+        "en": "Photographs the ordinary moments everyone else forgets to save. Fills a tense silence with a joke, then quietly wonders whether he really belongs in the picture.",
+        "uk": "Фотографує буденні миті, які інші забувають зберегти. Розряджає напружену тишу жартом, а потім подумки запитує себе, чи є йому місце на цьому фото."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [70, 29],
+        "anxiety": [80, 16],
+        "dependence": [80, 23],
+        "sentimentality": [90, 23],
+        "expressiveness": [90, 23],
+        "socialBoldness": [60, 32],
+        "sociability": [90, 21],
+        "liveliness": [90, 14],
+        "forgiveness": [80, 26],
+        "gentleness": [80, 26],
+        "flexibility": [70, 29],
+        "patience": [60, 32],
+        "organisation": [40, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [90, 19],
+        "inquisitiveness": [80, 26],
+        "creativity": [70, 29],
+        "unconventionality": [80, 26]
+      }
+    }
+  ]
+}

@@ -135,12 +135,16 @@ test('quiz scores neutrals, keyed extremes, individual edits and incomplete answ
   expect(quizProfile(neutral)).toBeUndefined()
 })
 
-test('the three game collections have simple names and rank independently', () => {
+test('the bundled collections have clear names and rank independently', () => {
   expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.name.en, mapping.archetypes.length]))
     .toEqual([
       ['dungeons-and-dragons-5e', 'Dungeons and Dragons 5e', 118],
-      ['world-of-warcraft', 'World of Warcraft', 30],
+      ['world-of-warcraft', 'World of Warcraft: Wrath of the Lich King', 30],
       ['lineage-2-interlude', 'Lineage 2 Interlude', 31],
+      ['final-fantasy-14-jobs', 'Final Fantasy XIV Jobs', 23],
+      ['final-fantasy-characters', 'Final Fantasy Characters', 42],
+      ['league-of-legends', 'League of Legends', 173],
+      ['naruto', 'Naruto', 64],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

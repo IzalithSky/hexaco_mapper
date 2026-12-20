@@ -1,0 +1,2379 @@
+{
+  "schemaVersion": 1,
+  "id": "naruto",
+  "name": {
+    "en": "Naruto",
+    "uk": "Наруто"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "naruto-uzumaki",
+      "name": {
+        "en": "Naruto Uzumaki",
+        "uk": "Наруто Узумакі"
+      },
+      "description": {
+        "en": "Will make a fool of himself to get a room’s attention. Once he has it, he speaks up for the one person nobody wanted to hear.",
+        "uk": "Залюбки виставить себе на посміховисько, щоб усі звернули на нього увагу. А тоді заступиться за того, кого ніхто не хотів слухати."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [60, 32],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 19],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 23],
+        "liveliness": [90, 23],
+        "forgiveness": [90, 14],
+        "gentleness": [70, 29],
+        "flexibility": [30, 29],
+        "patience": [40, 32],
+        "organisation": [30, 29],
+        "diligence": [90, 16],
+        "perfectionism": [50, 35],
+        "prudence": [20, 23],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "sasuke-uchiha",
+      "name": {
+        "en": "Sasuke Uchiha",
+        "uk": "Саске Учіха"
+      },
+      "description": {
+        "en": "Can spend years perfecting a skill for a purpose he refuses to explain. An old hurt has a long claim on his attention.",
+        "uk": "Роками відточує майстерність заради мети, про яку воліє мовчати. Давня кривда ще довго не дає йому спокою."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [40, 32],
+        "greedAvoidance": [40, 32],
+        "modesty": [20, 26],
+        "fearfulness": [10, 23],
+        "anxiety": [40, 32],
+        "dependence": [10, 16],
+        "sentimentality": [70, 29],
+        "expressiveness": [10, 23],
+        "socialBoldness": [60, 32],
+        "sociability": [10, 21],
+        "liveliness": [30, 29],
+        "forgiveness": [10, 14],
+        "gentleness": [10, 23],
+        "flexibility": [20, 23],
+        "patience": [30, 29],
+        "organisation": [70, 29],
+        "diligence": [90, 19],
+        "perfectionism": [80, 26],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "sakura-haruno",
+      "name": {
+        "en": "Sakura Haruno",
+        "uk": "Сакура Харуно"
+      },
+      "description": {
+        "en": "A friend’s injury brings out her steadiest hands. The lecture about taking foolish risks comes afterwards.",
+        "uk": "Коли друга поранено, її руки не тремтять. Лекцію про безглуздий ризик вона прочитає потім."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [50, 35],
+        "sentimentality": [80, 21],
+        "expressiveness": [70, 23],
+        "socialBoldness": [70, 29],
+        "sociability": [60, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [50, 35],
+        "flexibility": [30, 29],
+        "patience": [20, 19],
+        "organisation": [80, 26],
+        "diligence": [90, 16],
+        "perfectionism": [90, 14],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "kakashi-hatake",
+      "name": {
+        "en": "Kakashi Hatake",
+        "uk": "Какаші Хатаке"
+      },
+      "description": {
+        "en": "Looks distracted right up to the moment he names the detail everyone missed. He quietly changes the plan to bring everyone home.",
+        "uk": "Здається неуважним, аж поки не вкаже на деталь, яку всі проґавили. Тихо змінює план, щоб усі повернулися додому."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [70, 29],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [10, 23],
+        "anxiety": [30, 29],
+        "dependence": [10, 19],
+        "sentimentality": [80, 23],
+        "expressiveness": [30, 29],
+        "socialBoldness": [40, 32],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [70, 29],
+        "patience": [90, 16],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [80, 26],
+        "prudence": [90, 14],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 21],
+        "creativity": [80, 26],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "sai",
+      "name": {
+        "en": "Sai",
+        "uk": "Сай"
+      },
+      "description": {
+        "en": "Approaches friendship with a sketchbook and a set of rules. When words come out wrong, a drawing usually gets the feeling across.",
+        "uk": "Пізнає дружбу з альбомом і набором правил. Коли слова підводять, малюнок зазвичай передає почуття."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [50, 35],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [20, 21],
+        "sentimentality": [40, 32],
+        "expressiveness": [10, 14],
+        "socialBoldness": [60, 32],
+        "sociability": [20, 26],
+        "liveliness": [40, 32],
+        "forgiveness": [50, 35],
+        "gentleness": [40, 32],
+        "flexibility": [70, 29],
+        "patience": [80, 23],
+        "organisation": [80, 19],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 26],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "yamato",
+      "name": {
+        "en": "Yamato",
+        "uk": "Ямато"
+      },
+      "description": {
+        "en": "Has the campsite built and a backup plan ready before the team has finished arguing over who is in charge.",
+        "uk": "Встигає облаштувати табір і підготувати запасний план, поки команда ще сперечається, хто головний."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 19],
+        "fearfulness": [30, 29],
+        "anxiety": [60, 23],
+        "dependence": [40, 32],
+        "sentimentality": [60, 32],
+        "expressiveness": [40, 32],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [50, 35],
+        "forgiveness": [50, 35],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [70, 29],
+        "organisation": [90, 14],
+        "diligence": [80, 21],
+        "perfectionism": [60, 32],
+        "prudence": [90, 16],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [70, 29],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "shikamaru-nara",
+      "name": {
+        "en": "Shikamaru Nara",
+        "uk": "Шікамару Нара"
+      },
+      "description": {
+        "en": "Will spend an hour finding a way to save ten minutes of work. Give him responsibility for a friend and he thinks ten moves ahead.",
+        "uk": "Витратить годину, щоб заощадити десять хвилин роботи. Доручіть йому безпеку друга, і він прорахує все на десять ходів уперед."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [80, 26],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [30, 29],
+        "sentimentality": [80, 26],
+        "expressiveness": [30, 29],
+        "socialBoldness": [50, 35],
+        "sociability": [40, 32],
+        "liveliness": [20, 14],
+        "forgiveness": [50, 35],
+        "gentleness": [60, 32],
+        "flexibility": [60, 32],
+        "patience": [90, 21],
+        "organisation": [60, 32],
+        "diligence": [30, 23],
+        "perfectionism": [50, 35],
+        "prudence": [90, 16],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 26],
+        "creativity": [90, 19],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "ino-yamanaka",
+      "name": {
+        "en": "Ino Yamanaka",
+        "uk": "Іно Яманака"
+      },
+      "description": {
+        "en": "Spots a change in a friend’s mood as quickly as a change of hairstyle and has the nerve to ask about either.",
+        "uk": "Так само швидко помічає зміну настрою подруги, як і нову зачіску, й не соромиться спитати про обидві."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [30, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [60, 32],
+        "sentimentality": [80, 21],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 16],
+        "sociability": [90, 14],
+        "liveliness": [80, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [30, 23],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [80, 19],
+        "inquisitiveness": [50, 35],
+        "creativity": [60, 32],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "choji-akimichi",
+      "name": {
+        "en": "Choji Akimichi",
+        "uk": "Чоджі Акімічі"
+      },
+      "description": {
+        "en": "Saves the last bite for a friend. A gentle nature and a deep fear of letting people down make him surprisingly hard to move.",
+        "uk": "Залишає останній шматочок другові. Лагідна вдача й страх підвести близьких надають йому несподіваної стійкості."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 19],
+        "fearfulness": [60, 32],
+        "anxiety": [70, 29],
+        "dependence": [80, 21],
+        "sentimentality": [90, 16],
+        "expressiveness": [50, 35],
+        "socialBoldness": [40, 32],
+        "sociability": [70, 29],
+        "liveliness": [50, 35],
+        "forgiveness": [80, 23],
+        "gentleness": [90, 14],
+        "flexibility": [80, 26],
+        "patience": [70, 29],
+        "organisation": [40, 32],
+        "diligence": [50, 35],
+        "perfectionism": [40, 32],
+        "prudence": [50, 35],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "asuma-sarutobi",
+      "name": {
+        "en": "Asuma Sarutobi",
+        "uk": "Асума Сарутобі"
+      },
+      "description": {
+        "en": "Lets a student work through a difficult position over a board game, asking just enough questions for the lesson to stick.",
+        "uk": "Дає учневі самому розібратися зі складною позицією на дошці й ставить рівно стільки запитань, щоб урок запам’ятався."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [20, 21],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [80, 16],
+        "expressiveness": [50, 35],
+        "socialBoldness": [70, 29],
+        "sociability": [70, 19],
+        "liveliness": [50, 35],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [70, 23],
+        "patience": [80, 14],
+        "organisation": [50, 35],
+        "diligence": [60, 32],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [40, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "hinata-hyuga",
+      "name": {
+        "en": "Hinata Hyuga",
+        "uk": "Хіната Х’юґа"
+      },
+      "description": {
+        "en": "Rehearses a greeting a dozen times. When someone she loves is in danger, she steps forward before anyone asks.",
+        "uk": "Десяток разів подумки репетирує привітання. Коли близькій людині загрожує небезпека, першою виходить уперед."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [90, 23],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 23],
+        "fearfulness": [70, 29],
+        "anxiety": [90, 16],
+        "dependence": [80, 26],
+        "sentimentality": [90, 21],
+        "expressiveness": [10, 23],
+        "socialBoldness": [10, 14],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [90, 23],
+        "gentleness": [90, 19],
+        "flexibility": [80, 26],
+        "patience": [90, 23],
+        "organisation": [60, 32],
+        "diligence": [80, 23],
+        "perfectionism": [70, 29],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "kiba-inuzuka",
+      "name": {
+        "en": "Kiba Inuzuka",
+        "uk": "Кіба Інузука"
+      },
+      "description": {
+        "en": "Turns the walk home into a race and still doubles back to check on his canine partner.",
+        "uk": "Перетворює дорогу додому на перегони й усе ж повертається перевірити, як там його чотирилапий напарник."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [30, 23],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [40, 32],
+        "sentimentality": [90, 19],
+        "expressiveness": [90, 16],
+        "socialBoldness": [90, 23],
+        "sociability": [80, 26],
+        "liveliness": [90, 14],
+        "forgiveness": [50, 35],
+        "gentleness": [40, 32],
+        "flexibility": [30, 29],
+        "patience": [20, 26],
+        "organisation": [30, 29],
+        "diligence": [60, 32],
+        "perfectionism": [40, 32],
+        "prudence": [20, 21],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "shino-aburame",
+      "name": {
+        "en": "Shino Aburame",
+        "uk": "Шіно Абураме"
+      },
+      "description": {
+        "en": "Can watch a colony of insects for hours. He notices equally small changes in a group of friends, especially who forgot to invite him.",
+        "uk": "Годинами спостерігає за колонією комах. Так само помічає дрібні зміни в колі друзів, особливо хто забув його запросити."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [60, 32],
+        "expressiveness": [10, 14],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 23],
+        "liveliness": [30, 29],
+        "forgiveness": [40, 32],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [90, 16],
+        "organisation": [80, 26],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 19],
+        "creativity": [80, 26],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "kurenai-yuhi",
+      "name": {
+        "en": "Kurenai Yuhi",
+        "uk": "Куренай Юхі"
+      },
+      "description": {
+        "en": "Notices when a quiet pupil is holding back and sets a challenge that lets them discover their own nerve.",
+        "uk": "Бачить, коли тихій дитині бракує рішучості, й добирає завдання, що допоможе їй відчути власну сміливість."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [60, 32],
+        "dependence": [50, 35],
+        "sentimentality": [80, 16],
+        "expressiveness": [50, 35],
+        "socialBoldness": [50, 35],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [70, 29],
+        "gentleness": [80, 14],
+        "flexibility": [60, 32],
+        "patience": [80, 19],
+        "organisation": [70, 29],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [80, 23],
+        "aestheticAppreciation": [80, 21],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "rock-lee",
+      "name": {
+        "en": "Rock Lee",
+        "uk": "Рок Лі"
+      },
+      "description": {
+        "en": "Treats a failed attempt as an opportunity to invent an even harder training routine. Cheers just as loudly for a rival.",
+        "uk": "Після невдалої спроби вигадує ще важче тренування. За суперника вболіває так само завзято."
+      },
+      "traits": {
+        "sincerity": [90, 16],
+        "fairness": [90, 23],
+        "greedAvoidance": [90, 23],
+        "modesty": [70, 29],
+        "fearfulness": [10, 23],
+        "anxiety": [40, 32],
+        "dependence": [60, 32],
+        "sentimentality": [90, 23],
+        "expressiveness": [90, 23],
+        "socialBoldness": [80, 26],
+        "sociability": [80, 26],
+        "liveliness": [90, 19],
+        "forgiveness": [80, 26],
+        "gentleness": [70, 29],
+        "flexibility": [20, 21],
+        "patience": [60, 32],
+        "organisation": [70, 29],
+        "diligence": [90, 14],
+        "perfectionism": [90, 23],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "neji-hyuga",
+      "name": {
+        "en": "Neji Hyuga",
+        "uk": "Неджі Х’юґа"
+      },
+      "description": {
+        "en": "Sees the weak point in a technique almost instantly. Changing his mind about a person takes considerably longer.",
+        "uk": "Майже миттєво бачить слабке місце в техніці. Щоб змінити думку про людину, йому потрібно значно більше часу."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [60, 32],
+        "expressiveness": [20, 19],
+        "socialBoldness": [50, 35],
+        "sociability": [20, 26],
+        "liveliness": [40, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [30, 16],
+        "patience": [80, 26],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 14],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [40, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "tenten",
+      "name": {
+        "en": "Tenten",
+        "uk": "Тентен"
+      },
+      "description": {
+        "en": "Tests every tool herself and packs the obscure one that ends up saving the day.",
+        "uk": "Власноруч випробовує кожне знаряддя й бере із собою саме ту рідкісну річ, яка зрештою всіх виручає."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [30, 23],
+        "sentimentality": [60, 32],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [70, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [50, 35],
+        "flexibility": [50, 35],
+        "patience": [60, 32],
+        "organisation": [80, 14],
+        "diligence": [80, 19],
+        "perfectionism": [90, 16],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [70, 21],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "might-guy",
+      "name": {
+        "en": "Might Guy",
+        "uk": "Майто Ґай"
+      },
+      "description": {
+        "en": "Makes an outrageous public pledge, keeps it down to the last push-up and persuades a discouraged student to try again.",
+        "uk": "Привселюдно дає неймовірну обіцянку, виконує її до останнього відтискання й надихає зневіреного учня спробувати ще раз."
+      },
+      "traits": {
+        "sincerity": [90, 23],
+        "fairness": [90, 23],
+        "greedAvoidance": [80, 26],
+        "modesty": [50, 35],
+        "fearfulness": [10, 23],
+        "anxiety": [30, 29],
+        "dependence": [50, 35],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 19],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 23],
+        "liveliness": [90, 14],
+        "forgiveness": [80, 26],
+        "gentleness": [80, 26],
+        "flexibility": [40, 32],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [90, 16],
+        "perfectionism": [80, 26],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [70, 29],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "gaara",
+      "name": {
+        "en": "Gaara",
+        "uk": "Ґаара"
+      },
+      "description": {
+        "en": "Recognises loneliness before anyone speaks. He uses the authority he once feared to give outsiders a place at the table.",
+        "uk": "Впізнає самотність без слів. Завдяки своєму впливу знаходить місце за спільним столом для тих, кого колись відкидали."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 21],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [90, 19],
+        "expressiveness": [20, 16],
+        "socialBoldness": [60, 32],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [80, 14],
+        "gentleness": [70, 29],
+        "flexibility": [60, 32],
+        "patience": [90, 23],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [60, 32],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "temari",
+      "name": {
+        "en": "Temari",
+        "uk": "Темарі"
+      },
+      "description": {
+        "en": "Cuts a rambling discussion short with one blunt question, then takes on the awkward negotiation herself.",
+        "uk": "Одним прямим запитанням обриває затягнуту дискусію, а тоді сама береться за незручні переговори."
+      },
+      "traits": {
+        "sincerity": [80, 19],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [60, 32],
+        "expressiveness": [70, 29],
+        "socialBoldness": [80, 14],
+        "sociability": [40, 32],
+        "liveliness": [60, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 21],
+        "flexibility": [30, 29],
+        "patience": [40, 32],
+        "organisation": [80, 23],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [80, 16],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "kankuro",
+      "name": {
+        "en": "Kankuro",
+        "uk": "Канкуро"
+      },
+      "description": {
+        "en": "Loves the moment a hidden mechanism surprises an audience. Spends the evening backstage fixing it for the next show.",
+        "uk": "Любить мить, коли прихований механізм дивує публіку. Вечір проводить за лаштунками, лагодячи його до наступної вистави."
+      },
+      "traits": {
+        "sincerity": [50, 23],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [50, 35],
+        "dependence": [30, 29],
+        "sentimentality": [70, 21],
+        "expressiveness": [60, 32],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [60, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [50, 35],
+        "patience": [50, 35],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [80, 16],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [80, 19],
+        "inquisitiveness": [60, 32],
+        "creativity": [80, 14],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "chiyo",
+      "name": {
+        "en": "Chiyo",
+        "uk": "Чійо"
+      },
+      "description": {
+        "en": "Hides a sharp eye behind a mischievous joke. When an old mistake catches up with her, she takes the cost of repairing it upon herself.",
+        "uk": "За пустотливим жартом ховає гостру спостережливість. Коли давня помилка дається взнаки, сама платить за її виправлення."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [60, 32],
+        "greedAvoidance": [70, 29],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [20, 14],
+        "sentimentality": [80, 19],
+        "expressiveness": [50, 35],
+        "socialBoldness": [50, 35],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [40, 32],
+        "patience": [80, 23],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [80, 16],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 21],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "jiraiya",
+      "name": {
+        "en": "Jiraiya",
+        "uk": "Джірайя"
+      },
+      "description": {
+        "en": "Wanders into a town for a story, leaves with a new pupil and pretends the farewell means very little.",
+        "uk": "Заходить у містечко в пошуках сюжету, знаходить нового учня й удає, ніби прощання нічого для нього не важить."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [60, 32],
+        "greedAvoidance": [40, 32],
+        "modesty": [40, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [90, 23],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 19],
+        "liveliness": [90, 23],
+        "forgiveness": [70, 29],
+        "gentleness": [60, 32],
+        "flexibility": [70, 29],
+        "patience": [60, 32],
+        "organisation": [30, 23],
+        "diligence": [70, 29],
+        "perfectionism": [50, 35],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [80, 26],
+        "inquisitiveness": [90, 14],
+        "creativity": [90, 16],
+        "unconventionality": [90, 21]
+      }
+    },
+    {
+      "id": "tsunade",
+      "name": {
+        "en": "Tsunade",
+        "uk": "Цунаде"
+      },
+      "description": {
+        "en": "Takes wild chances with her own money. With a patient on the table, she insists on absolute precision.",
+        "uk": "Легко ризикує власними грошима. Коли на операційному столі пацієнт, вимагає бездоганної точності."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [70, 29],
+        "greedAvoidance": [50, 35],
+        "modesty": [40, 32],
+        "fearfulness": [50, 35],
+        "anxiety": [60, 32],
+        "dependence": [30, 29],
+        "sentimentality": [90, 14],
+        "expressiveness": [90, 23],
+        "socialBoldness": [80, 19],
+        "sociability": [60, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [50, 35],
+        "gentleness": [30, 29],
+        "flexibility": [20, 26],
+        "patience": [20, 21],
+        "organisation": [50, 35],
+        "diligence": [80, 26],
+        "perfectionism": [90, 16],
+        "prudence": [30, 23],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "orochimaru",
+      "name": {
+        "en": "Orochimaru",
+        "uk": "Орочімару"
+      },
+      "description": {
+        "en": "Can devote decades to a forbidden question. The people close to the experiment may discover how little their objections count.",
+        "uk": "Може присвятити десятиліття забороненому питанню. Учасники досліду швидко з’ясовують, як мало важать їхні заперечення."
+      },
+      "traits": {
+        "sincerity": [20, 26],
+        "fairness": [10, 19],
+        "greedAvoidance": [30, 29],
+        "modesty": [10, 23],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [20, 26],
+        "sentimentality": [10, 21],
+        "expressiveness": [40, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [20, 26],
+        "liveliness": [40, 32],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 23],
+        "flexibility": [30, 29],
+        "patience": [90, 23],
+        "organisation": [70, 29],
+        "diligence": [90, 23],
+        "perfectionism": [90, 23],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [90, 14],
+        "creativity": [90, 23],
+        "unconventionality": [90, 16]
+      }
+    },
+    {
+      "id": "kabuto-yakushi",
+      "name": {
+        "en": "Kabuto Yakushi",
+        "uk": "Кабуто Якуші"
+      },
+      "description": {
+        "en": "Reads a room, becomes exactly the person it needs and later wonders which parts of the performance were his own.",
+        "uk": "Зчитує настрій присутніх, стає саме тим, хто їм потрібен, а згодом гадає, що в цій ролі було його власним."
+      },
+      "traits": {
+        "sincerity": [20, 14],
+        "fairness": [30, 29],
+        "greedAvoidance": [30, 29],
+        "modesty": [30, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [70, 23],
+        "dependence": [40, 32],
+        "sentimentality": [50, 35],
+        "expressiveness": [40, 32],
+        "socialBoldness": [60, 32],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [30, 29],
+        "gentleness": [30, 29],
+        "flexibility": [60, 21],
+        "patience": [80, 26],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 16],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [90, 19],
+        "creativity": [80, 26],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "shizune",
+      "name": {
+        "en": "Shizune",
+        "uk": "Шідзуне"
+      },
+      "description": {
+        "en": "Has the paperwork, medicine and emergency funds ready. She can usually predict which one her boss will need first.",
+        "uk": "Тримає напоготові документи, ліки й гроші на чорний день. Зазвичай вгадує, що з цього найперше знадобиться начальниці."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 23],
+        "fearfulness": [70, 29],
+        "anxiety": [80, 16],
+        "dependence": [60, 32],
+        "sentimentality": [80, 26],
+        "expressiveness": [50, 35],
+        "socialBoldness": [50, 35],
+        "sociability": [50, 35],
+        "liveliness": [50, 35],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [60, 32],
+        "patience": [60, 32],
+        "organisation": [90, 14],
+        "diligence": [90, 21],
+        "perfectionism": [80, 26],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [30, 29]
+      }
+    },
+    {
+      "id": "iruka-umino",
+      "name": {
+        "en": "Iruka Umino",
+        "uk": "Ірука Уміно"
+      },
+      "description": {
+        "en": "Scolds a child for disrupting the lesson and buys them dinner because he knows why they wanted attention.",
+        "uk": "Сварить дитину за зірваний урок, а потім пригощає вечерею, бо розуміє, чому їй так бракує уваги."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [90, 19],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [50, 35],
+        "anxiety": [70, 29],
+        "dependence": [60, 32],
+        "sentimentality": [90, 14],
+        "expressiveness": [70, 29],
+        "socialBoldness": [70, 29],
+        "sociability": [80, 21],
+        "liveliness": [60, 32],
+        "forgiveness": [80, 16],
+        "gentleness": [80, 23],
+        "flexibility": [60, 32],
+        "patience": [50, 35],
+        "organisation": [70, 29],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "anko-mitarashi",
+      "name": {
+        "en": "Anko Mitarashi",
+        "uk": "Анко Мітараші"
+      },
+      "description": {
+        "en": "Likes testing people with a sudden scare and has a sharp instinct for who is hiding a dangerous secret.",
+        "uk": "Любить перевіряти людей раптовим переляком і тонко відчуває, хто приховує небезпечну таємницю."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [40, 32],
+        "fearfulness": [20, 19],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [60, 32],
+        "expressiveness": [90, 21],
+        "socialBoldness": [80, 14],
+        "sociability": [60, 32],
+        "liveliness": [90, 23],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [30, 29],
+        "patience": [20, 26],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [40, 32],
+        "prudence": [30, 23],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [90, 16]
+      }
+    },
+    {
+      "id": "ibiki-morino",
+      "name": {
+        "en": "Ibiki Morino",
+        "uk": "Ібікі Моріно"
+      },
+      "description": {
+        "en": "Asks one carefully chosen question and lets the other person decide how much silence they can bear.",
+        "uk": "Ставить одне ретельно дібране запитання й чекає, скільки мовчання витримає співрозмовник."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [60, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [30, 23],
+        "expressiveness": [30, 29],
+        "socialBoldness": [70, 21],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [30, 29],
+        "gentleness": [20, 19],
+        "flexibility": [30, 29],
+        "patience": [90, 14],
+        "organisation": [80, 26],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [90, 16],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [80, 26],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "konohamaru-sarutobi",
+      "name": {
+        "en": "Konohamaru Sarutobi",
+        "uk": "Конохамару Сарутобі"
+      },
+      "description": {
+        "en": "Wants to earn a name of his own and puts a cheeky new twist on every trick his hero teaches him.",
+        "uk": "Хоче сам здобути собі ім’я й додає власну зухвалу вигадку до кожного прийому свого кумира."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [40, 19],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [50, 35],
+        "sentimentality": [80, 26],
+        "expressiveness": [90, 23],
+        "socialBoldness": [80, 14],
+        "sociability": [70, 29],
+        "liveliness": [90, 23],
+        "forgiveness": [60, 32],
+        "gentleness": [60, 32],
+        "flexibility": [40, 32],
+        "patience": [40, 32],
+        "organisation": [40, 32],
+        "diligence": [80, 16],
+        "perfectionism": [60, 32],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 21],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "teuchi",
+      "name": {
+        "en": "Teuchi",
+        "uk": "Теучі"
+      },
+      "description": {
+        "en": "Remembers a regular’s favourite order and makes a place at the counter for the kid the village avoids.",
+        "uk": "Пам’ятає улюблені замовлення постійних гостей і знаходить місце за стійкою для хлопчини, якого уникає все село."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 21],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [50, 35],
+        "sentimentality": [80, 26],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [80, 19],
+        "liveliness": [70, 29],
+        "forgiveness": [80, 26],
+        "gentleness": [90, 14],
+        "flexibility": [80, 26],
+        "patience": [90, 16],
+        "organisation": [80, 26],
+        "diligence": [80, 23],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "itachi-uchiha",
+      "name": {
+        "en": "Itachi Uchiha",
+        "uk": "Ітачі Учіха"
+      },
+      "description": {
+        "en": "Will let someone he loves think the worst of him if he believes it will keep them safe. He plans years ahead in silence.",
+        "uk": "Дозволить близькій людині думати про нього найгірше, якщо вірить, що так її вбереже. Мовчки планує на роки вперед."
+      },
+      "traits": {
+        "sincerity": [30, 14],
+        "fairness": [60, 32],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 23],
+        "fearfulness": [10, 23],
+        "anxiety": [40, 32],
+        "dependence": [20, 26],
+        "sentimentality": [90, 16],
+        "expressiveness": [10, 21],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 26],
+        "liveliness": [20, 26],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [40, 32],
+        "patience": [90, 23],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 23],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [80, 26],
+        "creativity": [50, 35],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "kisame-hoshigaki",
+      "name": {
+        "en": "Kisame Hoshigaki",
+        "uk": "Кісаме Хошіґакі"
+      },
+      "description": {
+        "en": "Has a surprisingly cordial way of speaking to an opponent and a brutal standard of loyalty for himself.",
+        "uk": "На диво ґречно розмовляє із супротивником і вимагає від себе безжальної вірності."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [40, 32],
+        "greedAvoidance": [60, 32],
+        "modesty": [60, 32],
+        "fearfulness": [10, 14],
+        "anxiety": [20, 26],
+        "dependence": [20, 19],
+        "sentimentality": [50, 35],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [40, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [30, 29],
+        "gentleness": [20, 21],
+        "flexibility": [20, 16],
+        "patience": [70, 29],
+        "organisation": [50, 35],
+        "diligence": [80, 23],
+        "perfectionism": [60, 32],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "deidara",
+      "name": {
+        "en": "Deidara",
+        "uk": "Дейдара"
+      },
+      "description": {
+        "en": "Spends days shaping something beautiful for a single spectacular second. An indifferent audience is the one outcome he cannot bear.",
+        "uk": "Днями створює щось прекрасне заради однієї видовищної секунди. Єдине, чого не зносить, це байдужість публіки."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [30, 29],
+        "modesty": [10, 19],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [40, 32],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 23],
+        "sociability": [60, 32],
+        "liveliness": [90, 23],
+        "forgiveness": [20, 26],
+        "gentleness": [10, 23],
+        "flexibility": [20, 26],
+        "patience": [10, 21],
+        "organisation": [40, 32],
+        "diligence": [70, 29],
+        "perfectionism": [90, 23],
+        "prudence": [20, 23],
+        "aestheticAppreciation": [90, 14],
+        "inquisitiveness": [60, 32],
+        "creativity": [90, 16],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "sasori",
+      "name": {
+        "en": "Sasori",
+        "uk": "Сасорі"
+      },
+      "description": {
+        "en": "Wants a work of art to outlast its maker. He has endless time for minute adjustments and very little for people who arrive late.",
+        "uk": "Прагне, щоб мистецький твір пережив свого творця. Має безліч часу на дрібні поправки й обмаль терпіння до тих, хто запізнюється."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [30, 29],
+        "greedAvoidance": [30, 29],
+        "modesty": [20, 26],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [50, 35],
+        "expressiveness": [10, 23],
+        "socialBoldness": [20, 26],
+        "sociability": [20, 19],
+        "liveliness": [20, 26],
+        "forgiveness": [20, 26],
+        "gentleness": [10, 23],
+        "flexibility": [20, 26],
+        "patience": [20, 21],
+        "organisation": [90, 23],
+        "diligence": [90, 23],
+        "perfectionism": [90, 14],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "hidan",
+      "name": {
+        "en": "Hidan",
+        "uk": "Хідан"
+      },
+      "description": {
+        "en": "Announces every grievance at full volume. He will interrupt a fight to observe a ritual and complain if anyone else delays him.",
+        "uk": "Про кожну образу заявляє на повний голос. Перерве бій заради ритуалу й обуриться, якщо хтось інший його затримає."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [20, 26],
+        "greedAvoidance": [40, 32],
+        "modesty": [20, 26],
+        "fearfulness": [10, 14],
+        "anxiety": [10, 23],
+        "dependence": [10, 23],
+        "sentimentality": [20, 26],
+        "expressiveness": [90, 21],
+        "socialBoldness": [90, 23],
+        "sociability": [70, 29],
+        "liveliness": [90, 23],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 19],
+        "flexibility": [10, 23],
+        "patience": [10, 16],
+        "organisation": [30, 29],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [10, 23],
+        "aestheticAppreciation": [20, 26],
+        "inquisitiveness": [20, 26],
+        "creativity": [30, 29],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "kakuzu",
+      "name": {
+        "en": "Kakuzu",
+        "uk": "Какудзу"
+      },
+      "description": {
+        "en": "Knows the price of every detour and can turn a grudge into an itemised bill.",
+        "uk": "Знає ціну кожного обхідного шляху й здатен перетворити давню образу на докладний рахунок."
+      },
+      "traits": {
+        "sincerity": [30, 29],
+        "fairness": [20, 26],
+        "greedAvoidance": [10, 14],
+        "modesty": [30, 29],
+        "fearfulness": [30, 29],
+        "anxiety": [30, 29],
+        "dependence": [20, 26],
+        "sentimentality": [10, 16],
+        "expressiveness": [20, 26],
+        "socialBoldness": [40, 32],
+        "sociability": [30, 29],
+        "liveliness": [30, 29],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 23],
+        "flexibility": [20, 26],
+        "patience": [20, 21],
+        "organisation": [90, 19],
+        "diligence": [80, 26],
+        "perfectionism": [70, 29],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [20, 26],
+        "inquisitiveness": [40, 32],
+        "creativity": [30, 29],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "nagato-pain",
+      "name": {
+        "en": "Nagato (Pain)",
+        "uk": "Наґато (Пейн)"
+      },
+      "description": {
+        "en": "Builds a theory of peace around a deeply personal loss and becomes frighteningly certain that everyone must learn the same lesson.",
+        "uk": "З особистої втрати вибудовує теорію миру й доходить до моторошної впевненості, що всі мають засвоїти той самий урок."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [60, 32],
+        "modesty": [30, 29],
+        "fearfulness": [10, 23],
+        "anxiety": [70, 29],
+        "dependence": [40, 32],
+        "sentimentality": [90, 16],
+        "expressiveness": [30, 29],
+        "socialBoldness": [80, 26],
+        "sociability": [30, 29],
+        "liveliness": [20, 26],
+        "forgiveness": [20, 19],
+        "gentleness": [10, 23],
+        "flexibility": [10, 14],
+        "patience": [80, 26],
+        "organisation": [80, 26],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [80, 21],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [60, 32],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "konan",
+      "name": {
+        "en": "Konan",
+        "uk": "Конан"
+      },
+      "description": {
+        "en": "Turns a delicate craft into a formidable contingency plan. Quiet loyalty shows in the years of preparation nobody sees.",
+        "uk": "Перетворює тонке ремесло на грізний запасний план. Її тиха відданість виявляється в роках підготовки, яких ніхто не бачить."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [80, 26],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [90, 19],
+        "expressiveness": [20, 26],
+        "socialBoldness": [40, 32],
+        "sociability": [20, 26],
+        "liveliness": [30, 29],
+        "forgiveness": [40, 32],
+        "gentleness": [40, 32],
+        "flexibility": [40, 32],
+        "patience": [90, 21],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 16],
+        "prudence": [90, 14],
+        "aestheticAppreciation": [90, 23],
+        "inquisitiveness": [50, 35],
+        "creativity": [80, 26],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "yahiko",
+      "name": {
+        "en": "Yahiko",
+        "uk": "Яхіко"
+      },
+      "description": {
+        "en": "Can persuade a handful of hungry friends that together they could change the fate of a country.",
+        "uk": "Здатен переконати жменьку голодних друзів, що разом вони змінять долю цілої країни."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 19],
+        "greedAvoidance": [80, 26],
+        "modesty": [50, 35],
+        "fearfulness": [20, 26],
+        "anxiety": [30, 29],
+        "dependence": [60, 32],
+        "sentimentality": [90, 21],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 14],
+        "sociability": [80, 26],
+        "liveliness": [90, 16],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [50, 35],
+        "patience": [50, 35],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [80, 23]
+      }
+    },
+    {
+      "id": "obito-uchiha",
+      "name": {
+        "en": "Obito Uchiha",
+        "uk": "Обіто Учіха"
+      },
+      "description": {
+        "en": "Hides behind a succession of masks while a single memory keeps deciding what the future ought to look like.",
+        "uk": "Ховається за низкою масок, а один спогад і далі визначає, яким має бути майбутнє."
+      },
+      "traits": {
+        "sincerity": [20, 16],
+        "fairness": [20, 26],
+        "greedAvoidance": [40, 32],
+        "modesty": [30, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [70, 29],
+        "dependence": [30, 29],
+        "sentimentality": [90, 14],
+        "expressiveness": [50, 35],
+        "socialBoldness": [80, 26],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [20, 19],
+        "gentleness": [10, 23],
+        "flexibility": [20, 21],
+        "patience": [60, 32],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "black-zetsu",
+      "name": {
+        "en": "Black Zetsu",
+        "uk": "Чорний Зецу"
+      },
+      "description": {
+        "en": "Is content to spend generations planting suggestions and letting powerful people believe the ideas were their own.",
+        "uk": "Готовий поколіннями підкидати підказки й дозволяти можновладцям вважати чужі задуми власними."
+      },
+      "traits": {
+        "sincerity": [10, 14],
+        "fairness": [10, 23],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [30, 29],
+        "dependence": [10, 21],
+        "sentimentality": [30, 29],
+        "expressiveness": [10, 23],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 26],
+        "liveliness": [20, 26],
+        "forgiveness": [20, 26],
+        "gentleness": [20, 26],
+        "flexibility": [50, 35],
+        "patience": [90, 16],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [90, 23],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [80, 26],
+        "creativity": [70, 29],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "madara-uchiha",
+      "name": {
+        "en": "Madara Uchiha",
+        "uk": "Мадара Учіха"
+      },
+      "description": {
+        "en": "Longs for a rival strong enough to surprise him. Given a free hand, he would redesign the world without asking its inhabitants.",
+        "uk": "Мріє про суперника, здатного його здивувати. Дати йому волю, і він перекроїть світ, не спитавши його мешканців."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [40, 32],
+        "greedAvoidance": [30, 29],
+        "modesty": [10, 14],
+        "fearfulness": [10, 19],
+        "anxiety": [10, 23],
+        "dependence": [10, 23],
+        "sentimentality": [50, 35],
+        "expressiveness": [70, 29],
+        "socialBoldness": [90, 21],
+        "sociability": [30, 29],
+        "liveliness": [70, 29],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 23],
+        "flexibility": [10, 16],
+        "patience": [60, 32],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [80, 26],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "hashirama-senju",
+      "name": {
+        "en": "Hashirama Senju",
+        "uk": "Хашірама Сенджу"
+      },
+      "description": {
+        "en": "Invites a lifelong rival to build something together and is genuinely wounded when the invitation is refused.",
+        "uk": "Запрошує давнього суперника разом створити щось нове й щиро переживає відмову."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [70, 29],
+        "modesty": [70, 29],
+        "fearfulness": [20, 26],
+        "anxiety": [20, 26],
+        "dependence": [60, 32],
+        "sentimentality": [90, 19],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 16],
+        "liveliness": [90, 23],
+        "forgiveness": [90, 14],
+        "gentleness": [90, 23],
+        "flexibility": [80, 21],
+        "patience": [60, 32],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [50, 35],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [70, 29],
+        "creativity": [80, 26],
+        "unconventionality": [90, 23]
+      }
+    },
+    {
+      "id": "tobirama-senju",
+      "name": {
+        "en": "Tobirama Senju",
+        "uk": "Тобірама Сенджу"
+      },
+      "description": {
+        "en": "Sees a recurring dispute and designs an institution to handle it. Spends his spare time inventing techniques nobody else would attempt.",
+        "uk": "Помічає повторювану суперечку й створює установу для її розв’язання. На дозвіллі винаходить техніки, за які інші не взялися б."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [70, 29],
+        "modesty": [60, 32],
+        "fearfulness": [20, 26],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [50, 35],
+        "expressiveness": [30, 29],
+        "socialBoldness": [60, 32],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [30, 29],
+        "gentleness": [20, 26],
+        "flexibility": [20, 21],
+        "patience": [60, 32],
+        "organisation": [90, 14],
+        "diligence": [90, 23],
+        "perfectionism": [90, 23],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [90, 23],
+        "creativity": [90, 16],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "hiruzen-sarutobi",
+      "name": {
+        "en": "Hiruzen Sarutobi",
+        "uk": "Хірузен Сарутобі"
+      },
+      "description": {
+        "en": "Can see the child he once taught in a dangerous adult. That tenderness sometimes delays a decision everyone else is waiting for.",
+        "uk": "У небезпечному дорослому досі бачить дитину, яку колись навчав. Через цю ніжність часом відкладає рішення, на яке всі чекають."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [80, 26],
+        "fearfulness": [30, 29],
+        "anxiety": [60, 32],
+        "dependence": [50, 35],
+        "sentimentality": [90, 16],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [60, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [90, 14],
+        "gentleness": [80, 26],
+        "flexibility": [80, 23],
+        "patience": [90, 19],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [80, 21],
+        "creativity": [60, 32],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "minato-namikaze",
+      "name": {
+        "en": "Minato Namikaze",
+        "uk": "Мінато Намікадзе"
+      },
+      "description": {
+        "en": "Places a fallback option exactly where it will be needed, then explains the escape plan with a reassuring smile.",
+        "uk": "Залишає шлях до відступу саме там, де він знадобиться, а потім із заспокійливою усмішкою пояснює план порятунку."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 23],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 19],
+        "dependence": [20, 26],
+        "sentimentality": [80, 26],
+        "expressiveness": [50, 35],
+        "socialBoldness": [70, 29],
+        "sociability": [60, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [70, 29],
+        "gentleness": [80, 26],
+        "flexibility": [70, 29],
+        "patience": [90, 21],
+        "organisation": [80, 26],
+        "diligence": [90, 23],
+        "perfectionism": [80, 26],
+        "prudence": [90, 14],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [80, 26],
+        "creativity": [90, 16],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "kushina-uzumaki",
+      "name": {
+        "en": "Kushina Uzumaki",
+        "uk": "Кушіна Узумакі"
+      },
+      "description": {
+        "en": "Will tell a loved one exactly what they did wrong, then stay up all night making sure they are all right.",
+        "uk": "Прямо скаже близькій людині, у чому та помилилася, а потім усю ніч не спатиме, щоб упевнитися, що з нею все гаразд."
+      },
+      "traits": {
+        "sincerity": [90, 21],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [50, 35],
+        "fearfulness": [20, 23],
+        "anxiety": [50, 35],
+        "dependence": [60, 32],
+        "sentimentality": [90, 19],
+        "expressiveness": [90, 14],
+        "socialBoldness": [80, 26],
+        "sociability": [80, 26],
+        "liveliness": [90, 23],
+        "forgiveness": [70, 29],
+        "gentleness": [40, 32],
+        "flexibility": [40, 32],
+        "patience": [10, 16],
+        "organisation": [50, 35],
+        "diligence": [70, 29],
+        "perfectionism": [50, 35],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [40, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "danzo-shimura",
+      "name": {
+        "en": "Danzo Shimura",
+        "uk": "Данзо Шімура"
+      },
+      "description": {
+        "en": "Treats every uncertainty as a reason to gather more control. Keeps even close allies on a strict need-to-know basis.",
+        "uk": "Кожна невизначеність для нього є приводом посилити контроль. Навіть найближчим союзникам каже тільки те, що їм необхідно знати."
+      },
+      "traits": {
+        "sincerity": [10, 14],
+        "fairness": [20, 21],
+        "greedAvoidance": [30, 29],
+        "modesty": [20, 26],
+        "fearfulness": [50, 35],
+        "anxiety": [70, 23],
+        "dependence": [20, 26],
+        "sentimentality": [20, 26],
+        "expressiveness": [20, 26],
+        "socialBoldness": [50, 35],
+        "sociability": [20, 26],
+        "liveliness": [20, 26],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 23],
+        "flexibility": [10, 16],
+        "patience": [80, 26],
+        "organisation": [90, 19],
+        "diligence": [80, 26],
+        "perfectionism": [90, 23],
+        "prudence": [90, 23],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [30, 29]
+      }
+    },
+    {
+      "id": "shisui-uchiha",
+      "name": {
+        "en": "Shisui Uchiha",
+        "uk": "Шісуї Учіха"
+      },
+      "description": {
+        "en": "Looks for the smallest intervention that might avert a feud and is happy for someone else to get the credit.",
+        "uk": "Шукає найменше втручання, здатне відвернути ворожнечу, й охоче віддає заслугу іншим."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [80, 21],
+        "greedAvoidance": [80, 26],
+        "modesty": [90, 14],
+        "fearfulness": [20, 23],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [80, 26],
+        "expressiveness": [50, 35],
+        "socialBoldness": [60, 32],
+        "sociability": [60, 32],
+        "liveliness": [70, 29],
+        "forgiveness": [80, 26],
+        "gentleness": [80, 16],
+        "flexibility": [70, 29],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [70, 29],
+        "prudence": [90, 19],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [70, 29],
+        "creativity": [70, 29],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "rin-nohara",
+      "name": {
+        "en": "Rin Nohara",
+        "uk": "Рін Нохара"
+      },
+      "description": {
+        "en": "Can hear the affection buried in a quarrel and usually finds a way to get both friends working together again.",
+        "uk": "Чує приховану за сваркою приязнь і зазвичай знаходить спосіб знову об’єднати обох друзів."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [90, 21],
+        "greedAvoidance": [80, 26],
+        "modesty": [80, 26],
+        "fearfulness": [40, 32],
+        "anxiety": [50, 35],
+        "dependence": [60, 32],
+        "sentimentality": [90, 19],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [70, 23],
+        "liveliness": [70, 29],
+        "forgiveness": [90, 16],
+        "gentleness": [90, 14],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [60, 32],
+        "diligence": [70, 29],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "zabuza-momochi",
+      "name": {
+        "en": "Zabuza Momochi",
+        "uk": "Забуза Момочі"
+      },
+      "description": {
+        "en": "Insists a partnership is strictly practical. His reaction to losing it tells a very different story.",
+        "uk": "Наполягає, що співпрацює з напарником суто з розрахунку. Справжня глибина прив’язаності стає очевидною в мить втрати."
+      },
+      "traits": {
+        "sincerity": [40, 21],
+        "fairness": [30, 29],
+        "greedAvoidance": [30, 29],
+        "modesty": [40, 32],
+        "fearfulness": [10, 14],
+        "anxiety": [20, 26],
+        "dependence": [20, 19],
+        "sentimentality": [70, 23],
+        "expressiveness": [40, 32],
+        "socialBoldness": [60, 32],
+        "sociability": [30, 29],
+        "liveliness": [40, 32],
+        "forgiveness": [20, 26],
+        "gentleness": [20, 16],
+        "flexibility": [20, 26],
+        "patience": [50, 35],
+        "organisation": [60, 32],
+        "diligence": [80, 26],
+        "perfectionism": [60, 32],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "haku",
+      "name": {
+        "en": "Haku",
+        "uk": "Хаку"
+      },
+      "description": {
+        "en": "Wants above all to be needed by someone dear and searches for the gentlest way to carry out a harsh order.",
+        "uk": "Найбільше прагне бути потрібним дорогій людині й шукає наймилосердніший спосіб виконати жорстокий наказ."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [80, 26],
+        "greedAvoidance": [90, 23],
+        "modesty": [90, 16],
+        "fearfulness": [20, 23],
+        "anxiety": [30, 29],
+        "dependence": [80, 14],
+        "sentimentality": [90, 21],
+        "expressiveness": [30, 29],
+        "socialBoldness": [30, 29],
+        "sociability": [40, 32],
+        "liveliness": [40, 32],
+        "forgiveness": [90, 23],
+        "gentleness": [90, 19],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [70, 29],
+        "diligence": [90, 23],
+        "perfectionism": [80, 26],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [80, 26],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "kimimaro",
+      "name": {
+        "en": "Kimimaro",
+        "uk": "Кімімаро"
+      },
+      "description": {
+        "en": "Finds purpose in being indispensable to a chosen leader and pushes a failing body beyond its limits to finish one last task.",
+        "uk": "Знаходить сенс у служінні обраному лідерові й доводить виснажене тіло до межі заради останнього завдання."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [90, 23],
+        "modesty": [90, 14],
+        "fearfulness": [10, 16],
+        "anxiety": [10, 23],
+        "dependence": [80, 19],
+        "sentimentality": [70, 29],
+        "expressiveness": [10, 23],
+        "socialBoldness": [20, 26],
+        "sociability": [20, 26],
+        "liveliness": [20, 26],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [20, 23],
+        "patience": [80, 26],
+        "organisation": [80, 26],
+        "diligence": [90, 21],
+        "perfectionism": [80, 26],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [40, 32],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "karin",
+      "name": {
+        "en": "Karin",
+        "uk": "Карін"
+      },
+      "description": {
+        "en": "Picks up the faintest change in a familiar presence. Her sharpest criticism often lands on the person she worries about most.",
+        "uk": "Вловлює найменшу зміну у знайомій присутності. Найгостріше критикує саме того, за кого найбільше хвилюється."
+      },
+      "traits": {
+        "sincerity": [40, 32],
+        "fairness": [50, 35],
+        "greedAvoidance": [40, 32],
+        "modesty": [40, 32],
+        "fearfulness": [50, 35],
+        "anxiety": [70, 21],
+        "dependence": [60, 32],
+        "sentimentality": [80, 19],
+        "expressiveness": [80, 14],
+        "socialBoldness": [70, 29],
+        "sociability": [50, 35],
+        "liveliness": [70, 29],
+        "forgiveness": [30, 29],
+        "gentleness": [30, 29],
+        "flexibility": [30, 29],
+        "patience": [20, 16],
+        "organisation": [70, 29],
+        "diligence": [70, 29],
+        "perfectionism": [70, 23],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [60, 32]
+      }
+    },
+    {
+      "id": "suigetsu-hozuki",
+      "name": {
+        "en": "Suigetsu Hozuki",
+        "uk": "Суйґецу Ходзукі"
+      },
+      "description": {
+        "en": "Teases his teammates through the worst stretches of a journey and always has time for a detour to inspect a rare sword.",
+        "uk": "Дражнить товаришів навіть на найтяжчих відтинках шляху й завжди має час звернути з дороги заради рідкісного меча."
+      },
+      "traits": {
+        "sincerity": [30, 29],
+        "fairness": [40, 32],
+        "greedAvoidance": [40, 21],
+        "modesty": [30, 29],
+        "fearfulness": [40, 32],
+        "anxiety": [40, 32],
+        "dependence": [30, 29],
+        "sentimentality": [40, 32],
+        "expressiveness": [80, 16],
+        "socialBoldness": [80, 26],
+        "sociability": [60, 32],
+        "liveliness": [80, 26],
+        "forgiveness": [40, 32],
+        "gentleness": [30, 29],
+        "flexibility": [60, 32],
+        "patience": [30, 23],
+        "organisation": [30, 14],
+        "diligence": [50, 35],
+        "perfectionism": [40, 32],
+        "prudence": [30, 29],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [70, 29],
+        "unconventionality": [80, 19]
+      }
+    },
+    {
+      "id": "jugo",
+      "name": {
+        "en": "Jugo",
+        "uk": "Джуґо"
+      },
+      "description": {
+        "en": "Seeks quiet company among animals and puts distance between himself and friends when he fears losing control.",
+        "uk": "Шукає спокою серед тварин і віддаляється від друзів, коли боїться втратити самовладання."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [80, 26],
+        "greedAvoidance": [90, 23],
+        "modesty": [90, 23],
+        "fearfulness": [20, 26],
+        "anxiety": [80, 16],
+        "dependence": [70, 29],
+        "sentimentality": [90, 21],
+        "expressiveness": [20, 26],
+        "socialBoldness": [20, 26],
+        "sociability": [20, 19],
+        "liveliness": [30, 29],
+        "forgiveness": [90, 23],
+        "gentleness": [90, 14],
+        "flexibility": [80, 26],
+        "patience": [40, 32],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [80, 26],
+        "inquisitiveness": [50, 35],
+        "creativity": [50, 35],
+        "unconventionality": [70, 29]
+      }
+    },
+    {
+      "id": "killer-b",
+      "name": {
+        "en": "Killer B",
+        "uk": "Кілер Бі"
+      },
+      "description": {
+        "en": "Turns a reprimand into a rhyme and slips away from official duties to practise the art he loves.",
+        "uk": "Перетворює догану на риму й вислизає зі службових обов’язків, щоб присвятити час улюбленому мистецтву."
+      },
+      "traits": {
+        "sincerity": [80, 26],
+        "fairness": [70, 29],
+        "greedAvoidance": [70, 29],
+        "modesty": [40, 32],
+        "fearfulness": [10, 23],
+        "anxiety": [20, 23],
+        "dependence": [20, 26],
+        "sentimentality": [80, 26],
+        "expressiveness": [90, 16],
+        "socialBoldness": [90, 23],
+        "sociability": [90, 23],
+        "liveliness": [90, 21],
+        "forgiveness": [70, 29],
+        "gentleness": [70, 29],
+        "flexibility": [80, 26],
+        "patience": [80, 26],
+        "organisation": [40, 32],
+        "diligence": [90, 23],
+        "perfectionism": [50, 35],
+        "prudence": [40, 32],
+        "aestheticAppreciation": [90, 23],
+        "inquisitiveness": [70, 29],
+        "creativity": [90, 14],
+        "unconventionality": [90, 19]
+      }
+    },
+    {
+      "id": "a-fourth-raikage",
+      "name": {
+        "en": "A (Fourth Raikage)",
+        "uk": "Ей (Четвертий Райкаґе)"
+      },
+      "description": {
+        "en": "Would rather break through a wall than wait for the meeting to end. A threat to family makes patience almost impossible.",
+        "uk": "Радше проб’є стіну, ніж чекатиме кінця наради. Коли родині загрожує небезпека, витримка зникає геть."
+      },
+      "traits": {
+        "sincerity": [70, 29],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [30, 29],
+        "fearfulness": [10, 19],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [80, 26],
+        "expressiveness": [90, 23],
+        "socialBoldness": [90, 16],
+        "sociability": [50, 35],
+        "liveliness": [90, 23],
+        "forgiveness": [20, 26],
+        "gentleness": [20, 26],
+        "flexibility": [10, 21],
+        "patience": [10, 14],
+        "organisation": [70, 29],
+        "diligence": [80, 26],
+        "perfectionism": [50, 35],
+        "prudence": [20, 23],
+        "aestheticAppreciation": [30, 29],
+        "inquisitiveness": [30, 29],
+        "creativity": [20, 26],
+        "unconventionality": [30, 29]
+      }
+    },
+    {
+      "id": "mei-terumi",
+      "name": {
+        "en": "Mei Terumi",
+        "uk": "Мей Терумі"
+      },
+      "description": {
+        "en": "Can bring former enemies into a negotiation and steer a room towards reform. One badly chosen personal remark can still derail her composure.",
+        "uk": "Може посадити колишніх ворогів за стіл переговорів і схилити всіх до реформ. Одне невдале особисте зауваження здатне вивести її з рівноваги."
+      },
+      "traits": {
+        "sincerity": [60, 32],
+        "fairness": [70, 29],
+        "greedAvoidance": [60, 32],
+        "modesty": [50, 35],
+        "fearfulness": [30, 29],
+        "anxiety": [40, 32],
+        "dependence": [50, 35],
+        "sentimentality": [70, 29],
+        "expressiveness": [70, 29],
+        "socialBoldness": [80, 14],
+        "sociability": [70, 19],
+        "liveliness": [70, 29],
+        "forgiveness": [60, 32],
+        "gentleness": [70, 29],
+        "flexibility": [70, 16],
+        "patience": [50, 35],
+        "organisation": [70, 29],
+        "diligence": [70, 23],
+        "perfectionism": [60, 32],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [70, 29],
+        "inquisitiveness": [60, 32],
+        "creativity": [60, 32],
+        "unconventionality": [70, 21]
+      }
+    },
+    {
+      "id": "onoki",
+      "name": {
+        "en": "Onoki",
+        "uk": "Онокі"
+      },
+      "description": {
+        "en": "Argues over the cost of every commitment, then shoulders an impossible burden when the younger generation needs him.",
+        "uk": "Сперечається про ціну кожного зобов’язання, а тоді бере на плечі непосильну ношу, коли молодшим потрібна його допомога."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [40, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [30, 21],
+        "fearfulness": [20, 19],
+        "anxiety": [30, 29],
+        "dependence": [30, 29],
+        "sentimentality": [60, 32],
+        "expressiveness": [60, 32],
+        "socialBoldness": [70, 29],
+        "sociability": [40, 32],
+        "liveliness": [50, 35],
+        "forgiveness": [30, 29],
+        "gentleness": [30, 29],
+        "flexibility": [20, 14],
+        "patience": [30, 23],
+        "organisation": [80, 26],
+        "diligence": [80, 16],
+        "perfectionism": [70, 29],
+        "prudence": [80, 26],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [60, 32],
+        "creativity": [50, 35],
+        "unconventionality": [40, 32]
+      }
+    },
+    {
+      "id": "kurama",
+      "name": {
+        "en": "Kurama",
+        "uk": "Курама"
+      },
+      "description": {
+        "en": "Remembers every attempt to cage him. Once trust is earned, he will lend his strength with a grumble that fools nobody.",
+        "uk": "Пам’ятає кожну спробу замкнути його в клітці. Тому, хто здобув довіру, позичає свою силу з бурчанням, яке вже нікого не обманює."
+      },
+      "traits": {
+        "sincerity": [80, 14],
+        "fairness": [60, 32],
+        "greedAvoidance": [50, 35],
+        "modesty": [20, 23],
+        "fearfulness": [10, 16],
+        "anxiety": [10, 23],
+        "dependence": [20, 21],
+        "sentimentality": [70, 29],
+        "expressiveness": [70, 29],
+        "socialBoldness": [60, 32],
+        "sociability": [30, 29],
+        "liveliness": [60, 32],
+        "forgiveness": [30, 19],
+        "gentleness": [20, 26],
+        "flexibility": [20, 26],
+        "patience": [30, 29],
+        "organisation": [40, 32],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [60, 32],
+        "aestheticAppreciation": [40, 32],
+        "inquisitiveness": [50, 35],
+        "creativity": [30, 29],
+        "unconventionality": [50, 35]
+      }
+    },
+    {
+      "id": "kaguya-otsutsuki",
+      "name": {
+        "en": "Kaguya Otsutsuki",
+        "uk": "Каґуя Оцуцукі"
+      },
+      "description": {
+        "en": "Holds so tightly to what she once protected that she leaves little room for anyone else to choose their own future.",
+        "uk": "Так міцно тримається за те, що колись захищала, що майже не залишає іншим права обирати власне майбутнє."
+      },
+      "traits": {
+        "sincerity": [30, 29],
+        "fairness": [20, 23],
+        "greedAvoidance": [30, 29],
+        "modesty": [10, 14],
+        "fearfulness": [50, 35],
+        "anxiety": [70, 21],
+        "dependence": [20, 26],
+        "sentimentality": [70, 29],
+        "expressiveness": [10, 23],
+        "socialBoldness": [30, 29],
+        "sociability": [20, 19],
+        "liveliness": [20, 26],
+        "forgiveness": [10, 23],
+        "gentleness": [10, 23],
+        "flexibility": [20, 16],
+        "patience": [60, 32],
+        "organisation": [60, 32],
+        "diligence": [60, 32],
+        "perfectionism": [50, 35],
+        "prudence": [70, 29],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [50, 35],
+        "creativity": [70, 29],
+        "unconventionality": [90, 23]
+      }
+    }
+  ]
+}

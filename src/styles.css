@@ -77,14 +77,32 @@ nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-left: auto; }
 nav a { color: var(--header-ink); padding: .45rem .2rem; }
 nav a[aria-current] { color: var(--header-accent); }
 .preferences { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.language-buttons { display: flex; gap: .3rem; }
+.language-buttons button { width: 2.75rem; padding: .35rem; }
+.language-buttons button[aria-pressed="true"] { box-shadow: inset 0 -2px var(--gold); }
+.flag { width: 1.55rem; display: block; outline: 1px solid var(--control-border); }
+.flag-ua { aspect-ratio: 3 / 2; background: linear-gradient(#0057b7 50%, #ffd700 50%); }
+.flag-gb {
+  aspect-ratio: 2 / 1;
+  background:
+    linear-gradient(#c8102e 0 0) center / 100% 20% no-repeat,
+    linear-gradient(#c8102e 0 0) center / 10% 100% no-repeat,
+    linear-gradient(white 0 0) center / 100% 33% no-repeat,
+    linear-gradient(white 0 0) center / 17% 100% no-repeat,
+    linear-gradient(27deg, transparent 48%, #c8102e 48% 52%, transparent 52%),
+    linear-gradient(153deg, transparent 48%, #c8102e 48% 52%, transparent 52%),
+    linear-gradient(27deg, transparent 44%, white 44% 56%, transparent 56%),
+    linear-gradient(153deg, transparent 44%, white 44% 56%, transparent 56%),
+    #012169;
+}
 .topbar :focus-visible { outline-offset: 2px; }
 .container { max-width: 78rem; margin: auto; padding: clamp(1rem, 3.5vw, 2.5rem); }
+.home { max-width: 46rem; margin: clamp(2rem, 8vh, 6rem) auto; }
+.home-description { max-width: 55ch; margin: 0 auto 1.5rem; text-align: center; }
 .home-actions {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: .8rem;
-  max-width: 46rem;
-  margin: clamp(2rem, 8vh, 6rem) auto;
 }
 .home-actions .button { min-height: 3.8rem; }
 .panel { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: .45rem; padding: clamp(.85rem, 2.7vw, 1.75rem); overflow-wrap: anywhere; }

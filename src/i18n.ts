@@ -3,6 +3,10 @@ import type { IssueCode, Language } from './core/mapping'
 
 const messages = {
   title: ['HEXACO Archetypes', 'Архетипи HEXACO'],
+  homeDescription: [
+    'Take the HEXACO personality quiz or enter your scores to find the characters, roles and classes that best match your traits.',
+    'Пройдіть тест особистості HEXACO або введіть свої бали, щоб знайти персонажів, ролі й класи, які найбільше відповідають вашим рисам.',
+  ],
   quiz: ['Take the quiz', 'Пройти тест'],
   enter: ['Enter scores', 'Ввести бали'],
   matches: ['Archetypes & matches', 'Архетипи й збіги'],

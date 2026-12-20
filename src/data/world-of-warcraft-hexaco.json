@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "world-of-warcraft",
   "name": {
-    "en": "World of Warcraft",
-    "uk": "World of Warcraft"
+    "en": "World of Warcraft: Wrath of the Lich King",
+    "uk": "World of Warcraft: Wrath of the Lich King"
   },
   "model": "ipip-hexaco-24-v1",
   "archetypes": [
