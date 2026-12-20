@@ -18,3 +18,12 @@ Missing facets in Scientists, Philosophers & Inventors: fairness, greedAvoidance
 Missing facets in Historical Political Figures: anxiety, dependence, sentimentality, forgiveness, gentleness, flexibility, diligence, perfectionism, prudence, aestheticAppreciation.
 
 These additions use the same affinity formula and selected-category controls as existing catalogues. No frequency balancing was applied.
+
+| Mapping | Entries | Supplied facets per entry |
+| --- | ---: | ---: |
+| Harry Potter & Fantastic Beasts | 123 | 14 |
+| Middle-earth & Legendarium | 148 | 14 |
+| Iconic Firearms Archetypes | 146 | 14 |
+| Ukrainian Culture Characters v2 | 294 | 14 |
+
+These four catalogues use `[50, 100]` for the ten unspecified facets per archetype. The supplied facet scores were preserved and 14 Iconic Firearms descriptions were edited to focus on personality traits.

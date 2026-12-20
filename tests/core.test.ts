@@ -171,6 +171,10 @@ test('the bundled collections have clear names and rank independently', () => {
       ['historical-political-figures', 'Historical Political Figures (501 Leaders)', 501],
       ['world-religions-mythology', 'World Religions & Mythology', 130],
       ['scp-foundation-universe-v2', 'SCP Foundation Universe v2 (206 Archetypes)', 206],
+      ['harry-potter-wizarding-world', 'Harry Potter & Fantastic Beasts (123 Archetypes)', 123],
+      ['middle-earth-tolkien', 'Middle-earth & Legendarium (148 Archetypes)', 148],
+      ['firearms-stereotypes', 'Iconic Firearms Archetypes (146 Guns)', 146],
+      ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters v2 (294 Archetypes)', 294],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
@@ -299,6 +303,14 @@ test('summary extremes combine categories, exclude unselected maps and resolve t
   const all = summaryMatches(detailed, [...bundledMappings.values()])
   expect(all.closest).toHaveLength(5)
   expect(all.least).toHaveLength(5)
+  expect(new Set(all.closest.map(entry => entry.mapping.id)).size).toBe(5)
+  expect(new Set(all.least.map(entry => entry.mapping.id)).size).toBe(5)
+  for (const entry of all.closest) {
+    expect(entry.affinity).toBe(rank(detailed, entry.mapping)[0].affinity)
+  }
+  for (const entry of all.least) {
+    expect(entry.affinity).toBe(rank(detailed, entry.mapping).at(-1)?.affinity)
+  }
   expect(all.closest[0].affinity).toBeGreaterThanOrEqual(all.closest[4].affinity)
   expect(all.least[0].affinity).toBeLessThanOrEqual(all.least[4].affinity)
   expect(summaryMatches(detailed, [exact, { ...exact, id: 'a' }]).closest.map(entry => entry.mapping.id)).toEqual(['a', 'exact'])

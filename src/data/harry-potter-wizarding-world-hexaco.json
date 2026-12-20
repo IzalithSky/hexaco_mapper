@@ -1,0 +1,4562 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "harry-potter-wizarding-world",
+  "name": {
+    "en": "Harry Potter & Fantastic Beasts (123 Archetypes)",
+    "uk": "Гаррі Поттер і Фантастичні звірі (123 архетипів)"
+  },
+  "archetypes": [
+    {
+      "id": "harry-potter",
+      "name": {
+        "en": "Harry Potter",
+        "uk": "Гаррі Поттер"
+      },
+      "description": {
+        "en": "The Boy Who Lived — a stubborn, fiercely protective Gryffindor seeker who hates fame, bends rules when people are in danger, and walks willingly toward death to save his friends. Driven by gut instinct, empathy, and a sharp temper against injustice. Embodies humble heroism, grit, and fierce loyalty.",
+        "uk": "«Хлопчик, що вижив» — упертий, сміливий ловець Ґрифіндору, який ненавидить славу, ламає правила заради порятунку близьких і готовий піти на смерть заради друзів. Керується інстинктом, емпатією й гострим відчуттям справедливості. Архетип скромного героїзму, вірності та незламної відваги."
+      },
+      "traits": {
+        "sincerity": [86, 29],
+        "fairness": [92, 24],
+        "greedAvoidance": [94, 29],
+        "modesty": [92, 24],
+        "fearfulness": [12, 24],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 24],
+        "sociability": [65, 35],
+        "liveliness": [63, 35],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [34, 29],
+        "organisation": [50, 100],
+        "diligence": [66, 35],
+        "perfectionism": [50, 100],
+        "prudence": [63, 35],
+        "aestheticAppreciation": [74, 35],
+        "inquisitiveness": [65, 35],
+        "creativity": [73, 35],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "hermione-granger",
+      "name": {
+        "en": "Hermione Granger",
+        "uk": "Герміона Ґрейнджер"
+      },
+      "description": {
+        "en": "The brightest witch of her age who solves impossible mysteries with encyclopedic knowledge, Time-Turners, and meticulous planning — yet learns to break rules boldly for justice. Intense, fiercely principled, and endlessly prepared. Embodies analytical brilliance, perfectionism, and loyal diligence.",
+        "uk": "Найрозумніша відьма свого покоління, яка розв'язує смертельні загадки завдяки енциклопедичним знанням, плануванню й залізній логіці, але заради справедливості сміливо порушує правила. Вимоглива, принципова й завжди готова до всього. Архетип інтелектуального перфекціонізму, працьовитості та вірності."
+      },
+      "traits": {
+        "sincerity": [96, 31],
+        "fairness": [94, 25],
+        "greedAvoidance": [91, 31],
+        "modesty": [50, 100],
+        "fearfulness": [62, 37],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [59, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [55, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [96, 25],
+        "diligence": [98, 25],
+        "perfectionism": [98, 25],
+        "prudence": [97, 31],
+        "aestheticAppreciation": [91, 31],
+        "inquisitiveness": [96, 25],
+        "creativity": [95, 31],
+        "unconventionality": [92, 31]
+      }
+    },
+    {
+      "id": "ron-weasley",
+      "name": {
+        "en": "Ron Weasley",
+        "uk": "Рон Візлі"
+      },
+      "description": {
+        "en": "Loyal, witty, chess-playing best friend growing up in the shadow of five older brothers — sometimes insecure and quick to grumble, yet always the first to sacrifice himself on the giant chessboard or stand between Harry and a killer. Embodies warm humor, grounded heart, and steadfast brotherhood.",
+        "uk": "Вірний, дотепний і майстерний у шахах найкращий друг Гаррі, який виріс у тіні старших братів: часом комплексує й буркоче, але без вагань жертвує собою на шахівниці й стоїть поруч до кінця. Архетип щирої дружби, живого гумору й людського тепла."
+      },
+      "traits": {
+        "sincerity": [86, 20],
+        "fairness": [84, 20],
+        "greedAvoidance": [86, 23],
+        "modesty": [78, 23],
+        "fearfulness": [50, 100],
+        "anxiety": [64, 23],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [72, 29],
+        "socialBoldness": [76, 23],
+        "sociability": [82, 20],
+        "liveliness": [68, 29],
+        "forgiveness": [70, 29],
+        "gentleness": [65, 29],
+        "flexibility": [50, 100],
+        "patience": [70, 29],
+        "organisation": [50, 100],
+        "diligence": [36, 23],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [42, 29],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "neville-longbottom",
+      "name": {
+        "en": "Neville Longbottom",
+        "uk": "Невіл Лонґботом"
+      },
+      "description": {
+        "en": "Shy, forgetful Herbology-loving boy who starts out terrified of Snape and his own shadow, yet grows into the fearless resistance leader who pulls Gryffindor's sword from the Hat and slays Nagini. Embodies quiet integrity, gentle empathy, and blooming moral courage.",
+        "uk": "Сором'язливий і забудькуватий любитель гербалогії, який спершу боїться навіть власної тіні, але виростає у безстрашного лідера опору, що витягає меч Ґрифіндору й нищить Наджіні. Архетип тихої гідності, доброти й справжньої мужності."
+      },
+      "traits": {
+        "sincerity": [96, 25],
+        "fairness": [94, 25],
+        "greedAvoidance": [97, 30],
+        "modesty": [98, 25],
+        "fearfulness": [56, 30],
+        "anxiety": [50, 100],
+        "dependence": [72, 36],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [32, 36],
+        "forgiveness": [94, 30],
+        "gentleness": [94, 25],
+        "flexibility": [95, 30],
+        "patience": [88, 30],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [72, 36],
+        "prudence": [72, 36],
+        "aestheticAppreciation": [66, 36],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "luna-lovegood",
+      "name": {
+        "en": "Luna Lovegood",
+        "uk": "Луна Лавґуд"
+      },
+      "description": {
+        "en": "Dreamy, radish-earring-wearing Ravenclaw who believes in Crumple-Horned Snorkacks, stays serenely unbothered by bullies hiding her shoes, and offers disarmingly honest comfort when others panic. Embodies radical originality, gentle clarity, and peaceful eccentricity.",
+        "uk": "Мрійлива рейвенкловка в сережках-редисках, яка вірить у морщаків-рогачів, абсолютно не зважає на насмішки й дарує дивовижно точну та щиру підтримку в найтемніші миті. Архетип чистої нестандартності, спокою й незлобивої мудрості."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [92, 31],
+        "greedAvoidance": [95, 31],
+        "modesty": [92, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [12, 26],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [38, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [96, 26],
+        "gentleness": [91, 31],
+        "flexibility": [92, 31],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [38, 37],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [97, 31],
+        "inquisitiveness": [94, 31],
+        "creativity": [96, 26],
+        "unconventionality": [99, 26]
+      }
+    },
+    {
+      "id": "ginny-weasley",
+      "name": {
+        "en": "Ginny Weasley",
+        "uk": "Джіні Візлі"
+      },
+      "description": {
+        "en": "Fierce, athletic youngest Weasley who transforms from a shy fangirl into a razor-sharp Quidditch star, master of the Bat-Bogey Hex, and fearless Dumbledore's Army rebel. Confident, witty, and intolerant of self-pity. Embodies fiery independence, boldness, and spirited warmth.",
+        "uk": "Рішуча, спортивна й гостра на язик наймолодша Візлі, яка з сором'язливої дівчинки виростає у зірку квідичу, майстриню проклять і безстрашну бійчиню Дамблдорової Армії. Архетип вогняної незалежності, сміливості й прямоти."
+      },
+      "traits": {
+        "sincerity": [86, 25],
+        "fairness": [87, 31],
+        "greedAvoidance": [77, 31],
+        "modesty": [84, 31],
+        "fearfulness": [12, 25],
+        "anxiety": [16, 31],
+        "dependence": [26, 37],
+        "sentimentality": [50, 100],
+        "expressiveness": [87, 31],
+        "socialBoldness": [92, 25],
+        "sociability": [81, 31],
+        "liveliness": [88, 25],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [34, 31],
+        "organisation": [50, 100],
+        "diligence": [77, 31],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [72, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "fred-weasley",
+      "name": {
+        "en": "Fred Weasley",
+        "uk": "Фред Візлі"
+      },
+      "description": {
+        "en": "The slightly bolder, more audacious half of the legendary Weasley prankster twins who turns rebellion against Umbridge into fireworks and builds a booming joke-shop empire from scratch. Embodies fearless mischief, entrepreneurial creativity, and infectious joy.",
+        "uk": "Трохи зухваліший і більш ризиковий із легендарних близнюків-винахідників Візлі, який перетворює бунт проти Амбридж на феєрверк і будує успішну імперію жартів із нуля. Архетип безстрашного драйву, креативу й живого гумору."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [68, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [8, 25],
+        "anxiety": [50, 100],
+        "dependence": [9, 31],
+        "sentimentality": [15, 31],
+        "expressiveness": [97, 31],
+        "socialBoldness": [96, 25],
+        "sociability": [94, 31],
+        "liveliness": [98, 25],
+        "forgiveness": [59, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [34, 31],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [90, 31],
+        "inquisitiveness": [95, 31],
+        "creativity": [96, 25],
+        "unconventionality": [97, 31]
+      }
+    },
+    {
+      "id": "george-weasley",
+      "name": {
+        "en": "George Weasley",
+        "uk": "Джордж Візлі"
+      },
+      "description": {
+        "en": "The slightly warmer, more diplomatic half of the Weasley twins — equally brilliant at inventing magical pranks and running Weasleys' Wizard Wheezes, with a softer touch and deep loyalty. Embodies playful ingenuity, charm, and resilient camaraderie.",
+        "uk": "Трохи м'якший і дипломатичніший із близнюків Візлі — такий самий геній магічних витівок і співзасновник «Відьмацьких витівок», але з теплішим підходом до людей. Архетип винахідливого гумору, шарму й вірної підтримки."
+      },
+      "traits": {
+        "sincerity": [77, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 26],
+        "anxiety": [21, 31],
+        "dependence": [21, 31],
+        "sentimentality": [50, 100],
+        "expressiveness": [88, 31],
+        "socialBoldness": [93, 31],
+        "sociability": [92, 26],
+        "liveliness": [94, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [72, 31],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [54, 37],
+        "aestheticAppreciation": [96, 31],
+        "inquisitiveness": [88, 31],
+        "creativity": [94, 26],
+        "unconventionality": [96, 31]
+      }
+    },
+    {
+      "id": "percy-weasley",
+      "name": {
+        "en": "Percy Weasley",
+        "uk": "Персі Візлі"
+      },
+      "description": {
+        "en": "Pompous, rule-obsessed Hogwarts Head Boy and Ministry climber who writes reports on cauldron-bottom thickness and temporarily estranges himself from his family out of blind ambition — before finding the humility to return and fight. Embodies rigid perfectionism, status hunger, and bureaucratic order.",
+        "uk": "Пихатий і схиблений на правилах староста школи та кар'єрист Міністерства, який пише звіти про товщину дна казанів і свариться з родиною через амбіції, перш ніж знайти сміливість повернутися. Архетип бюрократичного перфекціонізму, дисципліни й статусності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [16, 25],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [55, 36],
+        "expressiveness": [37, 36],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [27, 36],
+        "gentleness": [23, 30],
+        "flexibility": [14, 25],
+        "patience": [27, 36],
+        "organisation": [99, 25],
+        "diligence": [96, 25],
+        "perfectionism": [97, 30],
+        "prudence": [97, 30],
+        "aestheticAppreciation": [28, 36],
+        "inquisitiveness": [50, 100],
+        "creativity": [29, 36],
+        "unconventionality": [14, 25]
+      }
+    },
+    {
+      "id": "bill-weasley",
+      "name": {
+        "en": "Bill Weasley",
+        "uk": "Білл Візлі"
+      },
+      "description": {
+        "en": "Cool, earring-wearing eldest Weasley brother who works as a Gringotts Curse-Breaker in Egypt — effortlessly capable, calm under werewolf scars, and warmly protective of his huge family. Embodies confident competence, adventurous grace, and steady maturity.",
+        "uk": "Стильний старший брат Візлі з довгим волоссям і сережкою, який працює руйнівником проклять у Єгипті: впевнений, спокійний навіть після шрамів від перевертня й надійний для всієї родини. Архетип зрілої харизми, авантюризму й внутрішньої сили."
+      },
+      "traits": {
+        "sincerity": [81, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [83, 32],
+        "modesty": [82, 32],
+        "fearfulness": [12, 26],
+        "anxiety": [14, 32],
+        "dependence": [50, 100],
+        "sentimentality": [16, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [76, 32],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [87, 32],
+        "diligence": [86, 26],
+        "perfectionism": [84, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [85, 32],
+        "inquisitiveness": [82, 26],
+        "creativity": [50, 100],
+        "unconventionality": [85, 32]
+      }
+    },
+    {
+      "id": "charlie-weasley",
+      "name": {
+        "en": "Charlie Weasley",
+        "uk": "Чарлі Візлі"
+      },
+      "description": {
+        "en": "Burly, sun-tanned second Weasley brother who skips Ministry politics to live outdoors in Romania wrangling fire-breathing dragons. Independent, easygoing, and fiercely fearless. Embodies wild practicality, quiet freedom, and hands-on courage.",
+        "uk": "Засмаглий і міцний брат Візлі, який проміняв міністерські інтриги на дику природу Румунії та роботу з вогнедишними драконами. Незалежний, простий і безстрашний. Архетип практичної свободи, витривалості й любові до пригод."
+      },
+      "traits": {
+        "sincerity": [88, 31],
+        "fairness": [87, 31],
+        "greedAvoidance": [92, 26],
+        "modesty": [86, 26],
+        "fearfulness": [6, 26],
+        "anxiety": [12, 26],
+        "dependence": [13, 31],
+        "sentimentality": [11, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [66, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [80, 31],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [73, 37],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [83, 31],
+        "inquisitiveness": [82, 26],
+        "creativity": [50, 100],
+        "unconventionality": [80, 31]
+      }
+    },
+    {
+      "id": "draco-malfoy",
+      "name": {
+        "en": "Draco Malfoy",
+        "uk": "Драко Мелфой"
+      },
+      "description": {
+        "en": "Pale, sneering Slytherin prince raised on pure-blood arrogance who loves boasting and taunting rivals — until Voldemort hands him an impossible murder mission and exposes the terrified, conflicted boy beneath the swagger. Embodies fragile narcissism, social anxiety, and reluctant conscience.",
+        "uk": "Блідий і зарозумілий принц Слизерину, вихований у культі чистокровності: полюбляє зверхні насмішки й статус, аж поки смертельне завдання Волдеморта не оголює під маскою розгубленого й наляканого хлопця. Архетип крихкої пихи, тривоги й внутрішнього зламу."
+      },
+      "traits": {
+        "sincerity": [24, 23],
+        "fairness": [16, 23],
+        "greedAvoidance": [18, 20],
+        "modesty": [8, 20],
+        "fearfulness": [72, 23],
+        "anxiety": [82, 20],
+        "dependence": [74, 29],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [70, 29],
+        "forgiveness": [22, 23],
+        "gentleness": [19, 23],
+        "flexibility": [26, 29],
+        "patience": [28, 29],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [66, 29],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [56, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "cedric-diggory",
+      "name": {
+        "en": "Cedric Diggory",
+        "uk": "Седрік Діґорі"
+      },
+      "description": {
+        "en": "Golden-boy Hufflepuff Triwizard Champion — athletic, handsome, genuinely humble, and fiercely committed to fair play even when it costs him victory. Universally admired without ever letting popularity go to his head. Embodies noble fairness, grace, and warm leadership.",
+        "uk": "Благородний чемпіон Гафелпафу на Турнірі Трьох Чарівників: талановитий, щирий і настільки чесний, що готовий переграти матч чи поділитися перемогою заради справедливості. Архетип світлої гідності, скромності й чесної гри."
+      },
+      "traits": {
+        "sincerity": [97, 31],
+        "fairness": [98, 26],
+        "greedAvoidance": [90, 31],
+        "modesty": [92, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [29, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [82, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [83, 31],
+        "gentleness": [88, 26],
+        "flexibility": [92, 31],
+        "patience": [94, 31],
+        "organisation": [94, 31],
+        "diligence": [88, 26],
+        "perfectionism": [91, 31],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [69, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "cho-chang",
+      "name": {
+        "en": "Cho Chang",
+        "uk": "Чо Чанґ"
+      },
+      "description": {
+        "en": "Graceful, sensitive Ravenclaw Seeker overwhelmed by grief after Cedric's death, torn between loyalty to her friends and the weight of her emotions. Kind-hearted, earnest, and deeply feeling. Embodies emotional sensitivity, loyalty, and quiet elegance.",
+        "uk": "Тендітна й чутлива ловчиня Рейвенклову, яка важко переживає втрату Седріка й розривається між вірністю друзям і власним болем. Щира, добра й глибоко емоційна. Архетип вразливої ніжності, відданості та емпатії."
+      },
+      "traits": {
+        "sincerity": [87, 30],
+        "fairness": [87, 30],
+        "greedAvoidance": [77, 30],
+        "modesty": [76, 30],
+        "fearfulness": [81, 30],
+        "anxiety": [84, 25],
+        "dependence": [78, 30],
+        "sentimentality": [94, 25],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [63, 36],
+        "liveliness": [50, 100],
+        "forgiveness": [77, 30],
+        "gentleness": [84, 25],
+        "flexibility": [50, 100],
+        "patience": [77, 30],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [74, 36],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [76, 30],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "oliver-wood",
+      "name": {
+        "en": "Oliver Wood",
+        "uk": "Олівер Вуд"
+      },
+      "description": {
+        "en": "Fanatically driven Gryffindor Quidditch captain who wakes his team at dawn in torrential rain and treats winning the House Cup like life or death. Intense, loud, and hilariously single-minded. Embodies competitive perfectionism, relentless grit, and obsessive focus.",
+        "uk": "Фанатично відданий капітан квідичної команди Ґрифіндору, який ганяє команду на світанку під зливою й сприймає Кубок із квідичу як питання життя і смерті. Архетип спортивної одержимості, перфекціонізму й невтомного драйву."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [79, 31],
+        "modesty": [76, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [32, 37],
+        "expressiveness": [81, 31],
+        "socialBoldness": [79, 31],
+        "sociability": [80, 31],
+        "liveliness": [76, 31],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [20, 25],
+        "organisation": [92, 25],
+        "diligence": [98, 25],
+        "perfectionism": [96, 25],
+        "prudence": [97, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [26, 31],
+        "creativity": [26, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "seamus-finnigan",
+      "name": {
+        "en": "Seamus Finnigan",
+        "uk": "Шеймус Фінніґан"
+      },
+      "description": {
+        "en": "Lively, outspoken Irish Gryffindor infamous for accidentally blowing things up in class — quick to argue when skeptical, yet fiercely brave and loyal once the battle begins. Embodies fiery sociability, bluntness, and explosive energy.",
+        "uk": "Жвавий і запальний ірландець із Ґрифіндору, відомий схильністю випадково підривати все довкола на уроках: легко сперечається, але в битві за Гоґвортс іде до кінця. Архетип прямолінійного темпераменту, дружби й вибухової енергії."
+      },
+      "traits": {
+        "sincerity": [80, 20],
+        "fairness": [67, 29],
+        "greedAvoidance": [69, 29],
+        "modesty": [76, 23],
+        "fearfulness": [36, 29],
+        "anxiety": [50, 100],
+        "dependence": [33, 29],
+        "sentimentality": [50, 100],
+        "expressiveness": [79, 23],
+        "socialBoldness": [81, 23],
+        "sociability": [86, 20],
+        "liveliness": [88, 20],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [28, 23],
+        "organisation": [50, 100],
+        "diligence": [33, 29],
+        "perfectionism": [50, 100],
+        "prudence": [24, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [62, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "dean-thomas",
+      "name": {
+        "en": "Dean Thomas",
+        "uk": "Дін Томас"
+      },
+      "description": {
+        "en": "Easygoing, artistic Gryffindor who paints banners, cheers for West Ham football, and stays calmly supportive even while on the run from Snatchers. Grounded, warm, and quietly resilient. Represents balanced decency, creativity, and calm friendship.",
+        "uk": "Спокійний і творчий ґрифіндорець, який малює плакати, вболіває за футбол і зберігає витримку навіть у переховуванні від хапачів. Архетип врівноваженої людяності, творчого смаку й надійної дружби."
+      },
+      "traits": {
+        "sincerity": [89, 31],
+        "fairness": [88, 25],
+        "greedAvoidance": [82, 31],
+        "modesty": [81, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [28, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [71, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [81, 31],
+        "gentleness": [84, 25],
+        "flexibility": [83, 31],
+        "patience": [82, 25],
+        "organisation": [73, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [84, 25],
+        "inquisitiveness": [76, 31],
+        "creativity": [80, 25],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "lee-jordan",
+      "name": {
+        "en": "Lee Jordan",
+        "uk": "Лі Джордан"
+      },
+      "description": {
+        "en": "Hilariously biased, fast-talking Hogwarts Quidditch commentator and later underground Potterwatch radio host who keeps resistance spirits high with sharp wit and fearless broadcasting. Embodies vocal charisma, humor, and lively courage.",
+        "uk": "Невиправно упереджений і дотепний коментатор матчів із квідичу, а згодом ведучий підпільного радіо «Поттерварта», який підтримує дух опору гумором і сміливістю. Архетип яскравої експресії, харизми й дотепності."
+      },
+      "traits": {
+        "sincerity": [76, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [78, 31],
+        "modesty": [79, 31],
+        "fearfulness": [23, 31],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [22, 31],
+        "expressiveness": [98, 25],
+        "socialBoldness": [92, 25],
+        "sociability": [97, 31],
+        "liveliness": [96, 25],
+        "forgiveness": [50, 100],
+        "gentleness": [66, 37],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [56, 37],
+        "aestheticAppreciation": [79, 31],
+        "inquisitiveness": [80, 31],
+        "creativity": [84, 25],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "lavender-brown",
+      "name": {
+        "en": "Lavender Brown",
+        "uk": "Лаванда Браун"
+      },
+      "description": {
+        "en": "Bubbly, deeply romantic Gryffindor obsessed with Divination, gossip, and dramatic displays of affection ('Won-Won!'), yet still steps up bravely to defend Hogwarts in the final battle. Embodies expressive warmth, emotional openness, and theatrical romance.",
+        "uk": "Емоційна, романтична й балакуча ґрифіндорка, захоплена віщуванням і гучними проявами кохання, але попри легковажність сміливо стає на захист Гоґвортсу. Архетип відкритої експресії, сентиментальності та життєвості."
+      },
+      "traits": {
+        "sincerity": [72, 36],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [69, 36],
+        "fearfulness": [77, 30],
+        "anxiety": [88, 30],
+        "dependence": [86, 25],
+        "sentimentality": [92, 25],
+        "expressiveness": [94, 25],
+        "socialBoldness": [89, 30],
+        "sociability": [92, 25],
+        "liveliness": [91, 30],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [71, 36],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [32, 36],
+        "perfectionism": [50, 100],
+        "prudence": [28, 30],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [62, 36],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "colin-creevey",
+      "name": {
+        "en": "Colin Creevey",
+        "uk": "Колін Кріві"
+      },
+      "description": {
+        "en": "Wide-eyed, camera-wielding Muggle-born fanboy whose boundless enthusiasm for magic and hero-worship of Harry turns into heartbreakingly pure courage at the Battle of Hogwarts. Embodies innocent zeal, wonder, and fearless devotion.",
+        "uk": "Захоплений маґлонароджений першокурсник із фотоапаратом, чий щирий захват магією й захоплення Гаррі переростають у зворушливу, безстрашну відвагу в битві за Гоґвортс. Архетип дитячого подиву, ентузіазму й чистого серця."
+      },
+      "traits": {
+        "sincerity": [94, 26],
+        "fairness": [84, 31],
+        "greedAvoidance": [85, 31],
+        "modesty": [84, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [61, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [91, 31],
+        "socialBoldness": [89, 31],
+        "sociability": [87, 31],
+        "liveliness": [92, 26],
+        "forgiveness": [83, 31],
+        "gentleness": [86, 26],
+        "flexibility": [50, 100],
+        "patience": [85, 31],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [26, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [84, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "ernie-macmillan",
+      "name": {
+        "en": "Ernie Macmillan",
+        "uk": "Ерні Макміллан"
+      },
+      "description": {
+        "en": "Pompous yet deeply principled Hufflepuff prefect who talks like a miniature politician, jumps to loud conclusions, yet always apologizes honestly and stands firmly for justice. Embodies earnest loyalty, structured pride, and sincere decency.",
+        "uk": "Трохи пихатий, але надзвичайно принциповий староста Гафелпафу: говорить урочисто й поспішно робить висновки, проте завжди чесно вибачається і стоїть за справедливість. Архетип добропорядності, правил і щирого гонору."
+      },
+      "traits": {
+        "sincerity": [86, 22],
+        "fairness": [92, 22],
+        "greedAvoidance": [88, 27],
+        "modesty": [32, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [43, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [71, 32],
+        "socialBoldness": [68, 32],
+        "sociability": [50, 100],
+        "liveliness": [72, 32],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [65, 32],
+        "organisation": [86, 22],
+        "diligence": [84, 22],
+        "perfectionism": [79, 27],
+        "prudence": [81, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [38, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "pansy-parkinson",
+      "name": {
+        "en": "Pansy Parkinson",
+        "uk": "Пенсі Паркінсон"
+      },
+      "description": {
+        "en": "Sharp-tongued, status-obsessed Slytherin mean girl who leads clique gossip, flatters Draco, and panics loudly when real danger reaches Hogwarts. Embodies social snobbery, conformity, and sharp cattiness.",
+        "uk": "Гостра на язик і зациклена на статусі слизеринка, яка обожнює плітки, підлещується до Драко й першою панікує, коли в Гоґвортс приходить справжня небезпека. Архетип кланового снобізму, різкості й конформізму."
+      },
+      "traits": {
+        "sincerity": [20, 23],
+        "fairness": [17, 28],
+        "greedAvoidance": [12, 28],
+        "modesty": [16, 23],
+        "fearfulness": [78, 28],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [82, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [81, 28],
+        "liveliness": [50, 100],
+        "forgiveness": [18, 28],
+        "gentleness": [12, 23],
+        "flexibility": [15, 28],
+        "patience": [19, 28],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [42, 33],
+        "aestheticAppreciation": [21, 28],
+        "inquisitiveness": [20, 23],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "blaise-zabini",
+      "name": {
+        "en": "Blaise Zabini",
+        "uk": "Блез Забіні"
+      },
+      "description": {
+        "en": "Cool, aloof, aristocratic Slytherin who watches Hogwarts drama with detached disdain, valuing beauty, elegance, and self-preservation above noisy loyalty to anyone. Embodies elitist poise, skepticism, and icy detachment.",
+        "uk": "Холодний, відсторонений і аристократичний слизеринець, який дивиться на всі шкільні пристрасті зі скептичною зверхністю, цінуючи стиль і власний спокій вище за гучні гасла. Архетип елітарної відстороненості й крижаного розрахунку."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [24, 27],
+        "greedAvoidance": [23, 27],
+        "modesty": [16, 22],
+        "fearfulness": [15, 27],
+        "anxiety": [16, 22],
+        "dependence": [16, 27],
+        "sentimentality": [16, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [26, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [26, 32],
+        "gentleness": [22, 27],
+        "flexibility": [28, 32],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [74, 32],
+        "prudence": [78, 27],
+        "aestheticAppreciation": [76, 27],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "vincent-crabbe",
+      "name": {
+        "en": "Vincent Crabbe",
+        "uk": "Вінсент Креб"
+      },
+      "description": {
+        "en": "Heavy-set, dim-witted Slytherin enforcer who follows Draco's orders until dark magic gives him a taste for cruel, reckless destruction with Fiendfyre. Embodies brute conformity, aggression, and low foresight.",
+        "uk": "Похмурий і тупуватий підручний Драко зі Слизерину, який сліпо виконує чужі накази, доки темна магія не пробуджує в ньому жорстоку, безрозсудну жагу руйнування. Архетип грубої сили, агресії та повної відсутності обачності."
+      },
+      "traits": {
+        "sincerity": [15, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [17, 32],
+        "modesty": [18, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [22, 32],
+        "expressiveness": [43, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [12, 26],
+        "gentleness": [8, 26],
+        "flexibility": [13, 32],
+        "patience": [4, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [10, 26],
+        "aestheticAppreciation": [17, 32],
+        "inquisitiveness": [8, 26],
+        "creativity": [10, 26],
+        "unconventionality": [13, 32]
+      }
+    },
+    {
+      "id": "cormac-mclaggen",
+      "name": {
+        "en": "Cormac McLaggen",
+        "uk": "Кормак Маклаґен"
+      },
+      "description": {
+        "en": "Loud, swaggering, name-dropping Gryffindor who boasts endlessly about his Ministry connections and bosses around teammates on the Quidditch pitch. Embodies brash arrogance, social boldness, and zero self-awareness.",
+        "uk": "Гучний і самозакоханий ґрифіндорець, який без упину хизується зв'язками в Міністерстві та намагається командувати всіма на полі для квідичу. Архетип гучної пихи, нахабної впевненості й браку самокритики."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [20, 32],
+        "greedAvoidance": [50, 100],
+        "modesty": [4, 26],
+        "fearfulness": [20, 32],
+        "anxiety": [16, 26],
+        "dependence": [15, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 32],
+        "socialBoldness": [94, 26],
+        "sociability": [95, 32],
+        "liveliness": [87, 32],
+        "forgiveness": [15, 32],
+        "gentleness": [16, 26],
+        "flexibility": [14, 26],
+        "patience": [50, 100],
+        "organisation": [56, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [25, 32]
+      }
+    },
+    {
+      "id": "viktor-krum",
+      "name": {
+        "en": "Viktor Krum",
+        "uk": "Віктор Крум"
+      },
+      "description": {
+        "en": "World-famous Bulgarian Quidditch Seeker and Durmstrang Champion who looks broody and intimidating on the ground, yet turns out to be shy, earnest, and quietly honorable off the broom. Embodies focused discipline, modesty, and introverted strength.",
+        "uk": "Всесвітньо відомий болгарський ловець і чемпіон Дурмстренґу, який здається похмурим на землі, але насправді виявляється сором'язливим, чесним і шляхетним. Архетип спортивної дисципліни, скромності й тихої сили."
+      },
+      "traits": {
+        "sincerity": [87, 31],
+        "fairness": [90, 25],
+        "greedAvoidance": [82, 31],
+        "modesty": [84, 25],
+        "fearfulness": [14, 25],
+        "anxiety": [50, 100],
+        "dependence": [21, 31],
+        "sentimentality": [27, 37],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [20, 25],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [64, 37],
+        "patience": [50, 100],
+        "organisation": [92, 31],
+        "diligence": [94, 25],
+        "perfectionism": [95, 31],
+        "prudence": [87, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [42, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "fleur-delacour",
+      "name": {
+        "en": "Fleur Delacour",
+        "uk": "Флер Делякур"
+      },
+      "description": {
+        "en": "Part-Veela Beauxbatons Champion who starts out seeming blunt and haughty about British food and weather, yet proves fiercely brave and deeply devoted when Bill is scarred by a werewolf. Embodies proud honesty, elegance, and passionate loyalty.",
+        "uk": "Напіввіїла й чемпіонка Бобатону, яка спершу здається зверхньою і різкою, але доводить свою глибоку відданість і хоробрість, коли Білл зазнає поранення від перевертня. Архетип гордої елегантності, прямоти й щирої любові."
+      },
+      "traits": {
+        "sincerity": [86, 22],
+        "fairness": [74, 32],
+        "greedAvoidance": [82, 27],
+        "modesty": [30, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [74, 27],
+        "expressiveness": [74, 32],
+        "socialBoldness": [84, 22],
+        "sociability": [76, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [56, 32],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [74, 32],
+        "diligence": [75, 27],
+        "perfectionism": [78, 27],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [88, 22],
+        "inquisitiveness": [50, 100],
+        "creativity": [78, 27],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "albus-dumbledore",
+      "name": {
+        "en": "Albus Dumbledore",
+        "uk": "Албус Дамблдор"
+      },
+      "description": {
+        "en": "Eccentric, twinkling-eyed Headmaster of Hogwarts who loves lemon drops and knitting patterns while playing a decades-long grandmaster chess game against Voldemort. Brilliantly compassionate yet dangerously secretive and burdened by past ambition. Embodies towering intellect, serenity, and strategic mystery.",
+        "uk": "Ексцентричний директор Гоґвортсу з любов'ю до лимонних цукерок, який роками веде грандіозну шахову партію проти Волдеморта. Неймовірно мудрий і милосердний, але потайливий і обтяжений гріхами молодої амбітності. Архетип геніального стратега, спокою й глибокої таємничості."
+      },
+      "traits": {
+        "sincerity": [42, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 31],
+        "anxiety": [12, 26],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [64, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [82, 31],
+        "flexibility": [50, 100],
+        "patience": [96, 26],
+        "organisation": [88, 31],
+        "diligence": [87, 31],
+        "perfectionism": [82, 31],
+        "prudence": [88, 31],
+        "aestheticAppreciation": [97, 31],
+        "inquisitiveness": [99, 26],
+        "creativity": [96, 26],
+        "unconventionality": [97, 31]
+      }
+    },
+    {
+      "id": "minerva-mcgonagall",
+      "name": {
+        "en": "Minerva McGonagall",
+        "uk": "Мінерва Макґонеґел"
+      },
+      "description": {
+        "en": "Strict, tartan-clad Transfiguration professor and Gryffindor Head who enforces Hogwarts rules with a razor glance yet secretly slips Harry a broomstick and leads the castle's animated statues into battle. Embodies iron fairness, fierce discipline, and hidden warmth.",
+        "uk": "Сувора професорка трансфігурації й деканка Ґрифіндору, яка тримає школу в залізній дисципліні, але потайки дарує Гаррі мітлу й веде кам'яні статуї в бій за Гоґвортс. Архетип непохитної справедливості, порядку й прихованого тепла."
+      },
+      "traits": {
+        "sincerity": [92, 26],
+        "fairness": [98, 26],
+        "greedAvoidance": [90, 31],
+        "modesty": [95, 31],
+        "fearfulness": [10, 26],
+        "anxiety": [18, 31],
+        "dependence": [50, 100],
+        "sentimentality": [15, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [58, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [58, 37],
+        "organisation": [98, 26],
+        "diligence": [96, 26],
+        "perfectionism": [97, 31],
+        "prudence": [97, 31],
+        "aestheticAppreciation": [77, 31],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "severus-snape",
+      "name": {
+        "en": "Severus Snape",
+        "uk": "Северус Снейп"
+      },
+      "description": {
+        "en": "Bitter, acid-tongued Potions Master and double agent who spends seventeen years playing the cold Death Eater in Voldemort's face out of haunting, lifelong devotion to Lily Potter. Brilliant, vindictive, and impossibly brave beneath his cruelty. Embodies tragic perfectionism, secrecy, and iron self-control.",
+        "uk": "Уїдливий майстер зіллєваріння й подвійний агент, який сімнадцять років грає роль холодного Смертежера перед самим Волдемортом заради вічної пам'яті про Лілі Поттер. Геніальний, образливий і неймовірно сміливий. Архетип трагічного перфекціонізму, таємничості й залізної витримки."
+      },
+      "traits": {
+        "sincerity": [44, 37],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [6, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [19, 32],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 26],
+        "gentleness": [8, 26],
+        "flexibility": [50, 100],
+        "patience": [5, 32],
+        "organisation": [97, 32],
+        "diligence": [97, 32],
+        "perfectionism": [96, 26],
+        "prudence": [95, 32],
+        "aestheticAppreciation": [90, 32],
+        "inquisitiveness": [92, 26],
+        "creativity": [92, 32],
+        "unconventionality": [90, 32]
+      }
+    },
+    {
+      "id": "rubeus-hagrid",
+      "name": {
+        "en": "Rubeus Hagrid",
+        "uk": "Рубеус Геґрід"
+      },
+      "description": {
+        "en": "Half-giant Keeper of Keys with a giant heart who adopts fire-breathing dragons and giant spiders, cries openly over his friends, and can never keep a secret when excited. Embodies boundless warmth, fierce loyalty, and lovable recklessness.",
+        "uk": "Напіввелетень-лісник із величезним серцем, який усиновлює драконів і гігантських павуків, не стримує сліз за друзів і ніколи не вміє тримати таємниць. Архетип безмежної доброти, щирої вірності та зворушливої безрозсудності."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [94, 32],
+        "greedAvoidance": [94, 32],
+        "modesty": [94, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [94, 26],
+        "expressiveness": [84, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [85, 32],
+        "forgiveness": [85, 32],
+        "gentleness": [92, 26],
+        "flexibility": [84, 32],
+        "patience": [85, 32],
+        "organisation": [20, 26],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [14, 26],
+        "aestheticAppreciation": [68, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "sirius-black",
+      "name": {
+        "en": "Sirius Black",
+        "uk": "Сіріус Блек"
+      },
+      "description": {
+        "en": "Rebellious, dashing godfather of Harry who escaped twelve years in Azkaban on sheer willpower, despises his pure-blood family's bigotry, and craves action and loyalty above caution. Embodies fearless devotion, hot-blooded charm, and restless freedom.",
+        "uk": "Бунтівний і харизматичний хрещений батько Гаррі, який витримав дванадцять років Азкабану завдяки силі волі, зрікся фанатичної родини й понад усе цінує свободу та вірність. Архетип безстрашної відданості, запального шарму й ризику."
+      },
+      "traits": {
+        "sincerity": [82, 32],
+        "fairness": [74, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [81, 32],
+        "fearfulness": [6, 26],
+        "anxiety": [50, 100],
+        "dependence": [22, 32],
+        "sentimentality": [20, 32],
+        "expressiveness": [76, 32],
+        "socialBoldness": [92, 26],
+        "sociability": [88, 32],
+        "liveliness": [87, 32],
+        "forgiveness": [18, 26],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [18, 26],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [16, 26],
+        "aestheticAppreciation": [81, 32],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "remus-lupin",
+      "name": {
+        "en": "Remus Lupin",
+        "uk": "Ремус Люпин"
+      },
+      "description": {
+        "en": "Gentle, chocolate-sharing Defense professor burdened by lycanthropy and quiet self-doubt — the wisest, most empathetic mentor of the Marauders, though terrified of hurting those he loves. Embodies compassionate wisdom, modesty, and thoughtful grace.",
+        "uk": "Лагідний і мудрий професор захисту від темних мистецтв із плиткою шоколаду в кишені, який несе тягар перевертня й страх нашкодити близьким. Найбільш емпатійний наставник серед Мародерів. Архетип делікатної мудрості, скромності й глибокої доброти."
+      },
+      "traits": {
+        "sincerity": [97, 31],
+        "fairness": [95, 31],
+        "greedAvoidance": [97, 31],
+        "modesty": [94, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [74, 31],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [47, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [94, 31],
+        "gentleness": [94, 26],
+        "flexibility": [95, 31],
+        "patience": [90, 26],
+        "organisation": [82, 31],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [83, 31],
+        "inquisitiveness": [84, 26],
+        "creativity": [84, 31],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "nymphadora-tonks",
+      "name": {
+        "en": "Nymphadora Tonks",
+        "uk": "Німфадора Тонкс"
+      },
+      "description": {
+        "en": "Bubblegum-haired Metamorphmagus Auror who trips over umbrella stands, cracks jokes to lighten dark Order meetings, and fights fearlessly beside those she loves. Embodies vibrant authenticity, humor, and resilient warmth.",
+        "uk": "Аврорка-метаморфомаг із яскраво-рожевим волоссям, яка постійно перечіпається, розряджає напругу жартами й безстрашно б'ється поруч із коханими. Архетип живої щирості, гумору й безпосередньої сміливості."
+      },
+      "traits": {
+        "sincerity": [90, 26],
+        "fairness": [84, 32],
+        "greedAvoidance": [83, 32],
+        "modesty": [87, 32],
+        "fearfulness": [18, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 32],
+        "socialBoldness": [83, 32],
+        "sociability": [84, 32],
+        "liveliness": [92, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [81, 32],
+        "flexibility": [86, 32],
+        "patience": [50, 100],
+        "organisation": [26, 32],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 32],
+        "creativity": [50, 100],
+        "unconventionality": [90, 26]
+      }
+    },
+    {
+      "id": "alastor-moody",
+      "name": {
+        "en": "Alastor 'Mad-Eye' Moody",
+        "uk": "Аластор «Дикозор» Муді"
+      },
+      "description": {
+        "en": "Scarred, magic-eyed veteran Auror shouting 'Constant Vigilance!' who drinks only from his hip flask, suspects everyone, and filled half of Azkaban through sheer relentless grit. Embodies paranoid tactical genius, tough honor, and iron vigilance.",
+        "uk": "Вкритий шрамами ветеран-аврор із магічним оком і гаслом «Постійна пильність!», який п'є лише зі своєї фляги, підозрює всіх і заповнив половину Азкабану. Архетип параноїдальної пильності, жорсткої честі й бойової дисципліни."
+      },
+      "traits": {
+        "sincerity": [88, 32],
+        "fairness": [92, 26],
+        "greedAvoidance": [88, 32],
+        "modesty": [50, 100],
+        "fearfulness": [6, 26],
+        "anxiety": [21, 32],
+        "dependence": [50, 100],
+        "sentimentality": [21, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [14, 26],
+        "flexibility": [13, 32],
+        "patience": [50, 100],
+        "organisation": [97, 32],
+        "diligence": [97, 32],
+        "perfectionism": [94, 32],
+        "prudence": [98, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kingsley-shacklebolt",
+      "name": {
+        "en": "Kingsley Shacklebolt",
+        "uk": "Кінґслі Шеклболт"
+      },
+      "description": {
+        "en": "Deep-voiced, imperturbable Auror and future Minister for Magic who guards the Muggle Prime Minister undercover and radiates calm, commanding authority in the worst chaos. Embodies serene leadership, integrity, and rock-solid composure.",
+        "uk": "Спокійний, низькоголосий аврор і майбутній Міністр магії, який під прикриттям охороняє прем'єра й випромінює абсолютний авторитет посеред найгіршого хаосу. Архетип незворушного лідерства, гідності й сталевого спокою."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [96, 26],
+        "greedAvoidance": [97, 31],
+        "modesty": [97, 31],
+        "fearfulness": [8, 26],
+        "anxiety": [6, 26],
+        "dependence": [11, 31],
+        "sentimentality": [7, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [60, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [94, 26],
+        "organisation": [97, 31],
+        "diligence": [97, 31],
+        "perfectionism": [96, 31],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [71, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "arthur-weasley",
+      "name": {
+        "en": "Arthur Weasley",
+        "uk": "Артур Візлі"
+      },
+      "description": {
+        "en": "Warm, perpetually fascinated Ministry tinkerer who secretly enchants Ford Anglias, asks 'What exactly is the function of a rubber duck?', and treats everyone with disarming decency. Embodies childlike curiosity, kindness, and modest integrity.",
+        "uk": "Добродушний працівник Міністерства, який потайки зачаровує маґлівські авто, щиро дивується гумовим качечкам і ставиться до всіх із теплою порядністю. Архетип допитливості, скромності й лагідної людяності."
+      },
+      "traits": {
+        "sincerity": [97, 31],
+        "fairness": [96, 31],
+        "greedAvoidance": [96, 25],
+        "modesty": [94, 25],
+        "fearfulness": [50, 100],
+        "anxiety": [35, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [70, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [94, 25],
+        "flexibility": [90, 31],
+        "patience": [88, 31],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [67, 37],
+        "aestheticAppreciation": [92, 31],
+        "inquisitiveness": [96, 25],
+        "creativity": [84, 25],
+        "unconventionality": [89, 31]
+      }
+    },
+    {
+      "id": "molly-weasley",
+      "name": {
+        "en": "Molly Weasley",
+        "uk": "Молі Візлі"
+      },
+      "description": {
+        "en": "Fiercely protective, sweater-knitting matriarch of the Burrow who adopts Harry like her own son, scolds with Howlers, and duels Bellatrix Lestrange to the death when her daughter is threatened. Embodies fierce maternal love, order, and explosive protective courage.",
+        "uk": "Турботлива й грізна мати родини Візлі, яка в'яже светри, приймає Гаррі як рідного сина, а коли загрожують її доньці — вбиває саму Белатрису Лестранж. Архетип материнської сили, господарності та вибухового захисту."
+      },
+      "traits": {
+        "sincerity": [92, 31],
+        "fairness": [92, 25],
+        "greedAvoidance": [90, 31],
+        "modesty": [94, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [96, 25],
+        "expressiveness": [79, 31],
+        "socialBoldness": [74, 36],
+        "sociability": [68, 36],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [34, 31],
+        "organisation": [90, 25],
+        "diligence": [92, 25],
+        "perfectionism": [90, 31],
+        "prudence": [83, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [36, 36],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "james-potter",
+      "name": {
+        "en": "James Potter",
+        "uk": "Джеймс Поттер"
+      },
+      "description": {
+        "en": "Brilliant, athletic, arrogant teenage Marauder who hexed rivals for fun before maturing into a devoted father who faces Voldemort wandless to buy his wife and son seconds to escape. Embodies bold charisma, fierce loyalty, and heroic growth.",
+        "uk": "Блискучий, зухвалий і трохи зарозумілий підліток-Мародер, який подорослішав у відданого батька й без палички став на шляху Волдеморта, щоб врятувати дружину й сина. Архетип яскравої харизми, відваги й вірності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [28, 31],
+        "fearfulness": [6, 25],
+        "anxiety": [10, 31],
+        "dependence": [21, 31],
+        "sentimentality": [19, 31],
+        "expressiveness": [97, 31],
+        "socialBoldness": [96, 25],
+        "sociability": [96, 31],
+        "liveliness": [94, 25],
+        "forgiveness": [38, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [64, 37],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [75, 31],
+        "inquisitiveness": [50, 100],
+        "creativity": [82, 25],
+        "unconventionality": [82, 31]
+      }
+    },
+    {
+      "id": "lily-potter",
+      "name": {
+        "en": "Lily Potter",
+        "uk": "Лілі Поттер"
+      },
+      "description": {
+        "en": "Bright, compassionate, sharp-witted witch whose fearless refusal to step aside from Harry's crib creates the ancient blood protection that ultimately defeats Voldemort. Embodies radiant warmth, moral clarity, and ultimate self-sacrifice.",
+        "uk": "Талановита, чуйна й гостра на розум чарівниця, чия безстрашна відмова відійти від колиски Гаррі створила прадавній захист любові, який зламав Волдеморта. Архетип світлої мудрості, щирості та самопожертви."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [96, 26],
+        "greedAvoidance": [92, 32],
+        "modesty": [95, 32],
+        "fearfulness": [14, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [90, 26],
+        "expressiveness": [76, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [81, 32],
+        "gentleness": [88, 26],
+        "flexibility": [50, 100],
+        "patience": [90, 32],
+        "organisation": [88, 32],
+        "diligence": [81, 32],
+        "perfectionism": [86, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [78, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "aberforth-dumbledore",
+      "name": {
+        "en": "Aberforth Dumbledore",
+        "uk": "Аберфорт Дамблдор"
+      },
+      "description": {
+        "en": "Gruff, goat-keeping tavern owner of the Hog's Head who resents his famous brother's grand schemes, speaks blunt cynicism, yet quietly watches over Harry through a two-way mirror and saves the trio. Embodies gritty realism, hidden loyalty, and bitter honesty.",
+        "uk": "Похмурий господар корчми «Кабаняча голова», який ненавидить великі інтриги свого знаменитого брата, говорить різку правду, але потайки пильнує за Гаррі й рятує трійцю. Архетип грубуватого реалізму, прямоти й прихованої вірності."
+      },
+      "traits": {
+        "sincerity": [92, 22],
+        "fairness": [83, 27],
+        "greedAvoidance": [86, 22],
+        "modesty": [85, 27],
+        "fearfulness": [29, 32],
+        "anxiety": [50, 100],
+        "dependence": [27, 32],
+        "sentimentality": [20, 27],
+        "expressiveness": [21, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [14, 22],
+        "liveliness": [27, 32],
+        "forgiveness": [18, 22],
+        "gentleness": [24, 27],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [74, 32],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [45, 32]
+      }
+    },
+    {
+      "id": "horace-slughorn",
+      "name": {
+        "en": "Horace Slughorn",
+        "uk": "Горас Слизоріг"
+      },
+      "description": {
+        "en": "Jovial, velvet-armchair-loving Potions professor who collects famous, talented students in his 'Slug Club' for crystallized pineapple and quiet influence — vain and comfort-seeking, yet genuinely courageous when the final battle arrives. Embodies networking charm, epicurean poise, and pragmatic warmth.",
+        "uk": "Добродушний поціновувач комфорту й професор зіллєваріння, який збирає талановитих і впливових учнів у свій «Клуб слимаків» заради зв'язків і затишку, але в битві за Гоґвортс стає на бік добра. Архетип дипломатичного нетворкінгу, гедонізму й хитрого шарму."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [22, 26],
+        "modesty": [28, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [43, 31],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [83, 26],
+        "socialBoldness": [85, 26],
+        "sociability": [94, 22],
+        "liveliness": [86, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [73, 31],
+        "organisation": [50, 100],
+        "diligence": [71, 31],
+        "perfectionism": [50, 100],
+        "prudence": [78, 26],
+        "aestheticAppreciation": [82, 22],
+        "inquisitiveness": [72, 31],
+        "creativity": [69, 31],
+        "unconventionality": [70, 31]
+      }
+    },
+    {
+      "id": "filius-flitwick",
+      "name": {
+        "en": "Filius Flitwick",
+        "uk": "Філіус Флітвік"
+      },
+      "description": {
+        "en": "Tiny, squeaky-voiced Charms master and former dueling champion who stands on stacks of books to teach, celebrates every student's success, and effortlessly defeats Death Eaters in battle. Embodies joyful mastery, warmth, and scholarly agility.",
+        "uk": "Невисокий професор замовлянь і колишній чемпіон із дуелей, який викладає зі стосу книжок, щиро радіє успіхам учнів і в битві легко перемагає Смертежерів. Архетип натхненної майстерності, доброзичливості й ерудиції."
+      },
+      "traits": {
+        "sincerity": [88, 32],
+        "fairness": [94, 32],
+        "greedAvoidance": [50, 100],
+        "modesty": [84, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [31, 37],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [84, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [88, 26],
+        "flexibility": [89, 32],
+        "patience": [87, 32],
+        "organisation": [50, 100],
+        "diligence": [90, 26],
+        "perfectionism": [87, 32],
+        "prudence": [94, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [92, 26],
+        "creativity": [89, 32],
+        "unconventionality": [96, 32]
+      }
+    },
+    {
+      "id": "pomona-sprout",
+      "name": {
+        "en": "Pomona Sprout",
+        "uk": "Помона Спраут"
+      },
+      "description": {
+        "en": "Earthy, cheerful Herbology professor and Head of Hufflepuff with soil under her fingernails who nurtures deadly Mandrakes and weaponizes Venomous Tentacula to defend Hogwarts. Embodies grounded warmth, practical diligence, and calm care.",
+        "uk": "Привітна й земна професорка гербалогії та деканка Гафелпафу, яка вирощує мандрагори для порятунку учнів і перетворює небезпечні рослини на зброю оборони Гоґвортсу. Архетип практичної працьовитості, тепла й спокійної сили."
+      },
+      "traits": {
+        "sincerity": [95, 31],
+        "fairness": [92, 26],
+        "greedAvoidance": [89, 31],
+        "modesty": [90, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [23, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [67, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [86, 31],
+        "gentleness": [88, 26],
+        "flexibility": [85, 31],
+        "patience": [90, 26],
+        "organisation": [84, 31],
+        "diligence": [94, 26],
+        "perfectionism": [50, 100],
+        "prudence": [82, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [67, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "sybill-trelawney",
+      "name": {
+        "en": "Sybill Trelawney",
+        "uk": "Сивіла Трелоні"
+      },
+      "description": {
+        "en": "Dramatic, incense-shrouded Divination professor peering through huge magnifying glasses, dramatically predicting doom every week while unknowingly delivering genuine earth-shaking prophecies. Embodies theatrical mysticism, hypersensitivity, and chaotic eccentricity.",
+        "uk": "Театральна професорка віщування в величезних окулярах і хмарі пахощів, яка щотижня пророкує студентам загибель, але сама того не тямлячи видає справжні доленосні пророцтва. Архетип екзальтованої містики, вразливості й дивацтва."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [58, 36],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [74, 36],
+        "anxiety": [86, 25],
+        "dependence": [76, 30],
+        "sentimentality": [77, 30],
+        "expressiveness": [84, 25],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [52, 36],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [18, 25],
+        "diligence": [50, 100],
+        "perfectionism": [30, 36],
+        "prudence": [24, 30],
+        "aestheticAppreciation": [88, 30],
+        "inquisitiveness": [97, 30],
+        "creativity": [97, 30],
+        "unconventionality": [98, 25]
+      }
+    },
+    {
+      "id": "poppy-pomfrey",
+      "name": {
+        "en": "Madam Poppy Pomfrey",
+        "uk": "Мадам Поппі Помфрі"
+      },
+      "description": {
+        "en": "No-nonsense, brisk Hogwarts matron who regrows bones overnight, shoos away noisy visitors, and fiercely guards her patients' rest regardless of who's Headmaster. Embodies clinical competence, stern care, and unwavering duty.",
+        "uk": "Сувора й бездоганно професійна шкільна лікарка Гоґвортсу, яка за ніч відрощує кістки, виганяє галасливих відвідувачів і береже спокій пацієнтів попри будь-які чини. Архетип чіткої турботи, дисципліни й відповідальності."
+      },
+      "traits": {
+        "sincerity": [92, 30],
+        "fairness": [92, 25],
+        "greedAvoidance": [87, 30],
+        "modesty": [89, 30],
+        "fearfulness": [31, 36],
+        "anxiety": [27, 36],
+        "dependence": [22, 30],
+        "sentimentality": [50, 100],
+        "expressiveness": [38, 36],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [48, 30],
+        "organisation": [96, 25],
+        "diligence": [96, 25],
+        "perfectionism": [90, 30],
+        "prudence": [92, 25],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [43, 36]
+      }
+    },
+    {
+      "id": "gilderoy-lockhart",
+      "name": {
+        "en": "Gilderoy Lockhart",
+        "uk": "Ґільдерой Локарт"
+      },
+      "description": {
+        "en": "Dazzlingly smiling celebrity author with five 'Witch Weekly Most-Charming-Smile' awards who steals other wizards' heroic deeds with Memory Charms while being utterly incompetent at real magic. Embodies peak vanity, polished fraud, and theatrical narcissism.",
+        "uk": "Сяйливий автор бестселерів і п'ятиразовий володар премії за найчарівнішу усмішку, який краде чужі подвиги закляттям забуття, не вміючи сам нічого путнього. Архетип абсолютного нарцисизму, самопіару й пустого блиску."
+      },
+      "traits": {
+        "sincerity": [2, 25],
+        "fairness": [3, 30],
+        "greedAvoidance": [5, 30],
+        "modesty": [1, 25],
+        "fearfulness": [78, 30],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [98, 25],
+        "socialBoldness": [97, 30],
+        "sociability": [97, 30],
+        "liveliness": [97, 30],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [36, 36],
+        "organisation": [25, 30],
+        "diligence": [22, 30],
+        "perfectionism": [28, 36],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [64, 36],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "quirinus-quirrell",
+      "name": {
+        "en": "Quirinus Quirrell",
+        "uk": "Квірінус Квірел"
+      },
+      "description": {
+        "en": "Stuttering, garlic-scented, seemingly terrified Defense professor whose nervous facade conceals Voldemort grafted onto the back of his skull, driven by quiet resentment and hunger for recognition. Embodies anxious ambition, duplicity, and fragile ego.",
+        "uk": "Заїкуватий і начебто заляканий професор у тюрбані, за чиєю нервовою маскою ховається сам Волдеморт на потилиці — слабкий розум, спокушений жагою визнання й сили. Архетип тривожного підступу, амбіцій і слабкої волі."
+      },
+      "traits": {
+        "sincerity": [8, 25],
+        "fairness": [11, 31],
+        "greedAvoidance": [16, 31],
+        "modesty": [10, 31],
+        "fearfulness": [84, 25],
+        "anxiety": [88, 25],
+        "dependence": [77, 31],
+        "sentimentality": [79, 31],
+        "expressiveness": [20, 31],
+        "socialBoldness": [50, 100],
+        "sociability": [16, 25],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [31, 37],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [64, 37],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [78, 31],
+        "creativity": [80, 31],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "argus-filch",
+      "name": {
+        "en": "Argus Filch",
+        "uk": "Арґус Філч"
+      },
+      "description": {
+        "en": "Bitter, rule-obsessed Squib caretaker patrolling Hogwarts corridors with his cat Mrs. Norris, longing for the old days of thumbscrews out of deep resentment toward young wizards. Embodies petty authoritarianism, sour vigilance, and unforgiving rigidity.",
+        "uk": "Озлоблений завгосп-сквіб, який патрулює коридори Гоґвортсу з кішкою Місіс Норріс і мріє про повернення давніх покарань через глибоку заздрість до юних чарівників. Архетип дріб'язкового контролю, суворості та злопам'ятності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [40, 37],
+        "fearfulness": [43, 37],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [21, 31],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [4, 26],
+        "gentleness": [4, 26],
+        "flexibility": [6, 26],
+        "patience": [6, 31],
+        "organisation": [90, 26],
+        "diligence": [84, 31],
+        "perfectionism": [84, 31],
+        "prudence": [89, 31],
+        "aestheticAppreciation": [9, 31],
+        "inquisitiveness": [14, 26],
+        "creativity": [50, 100],
+        "unconventionality": [15, 31]
+      }
+    },
+    {
+      "id": "cornelius-fudge",
+      "name": {
+        "en": "Cornelius Fudge",
+        "uk": "Корнеліус Фадж"
+      },
+      "description": {
+        "en": "Bowler-hatted Minister for Magic who clings desperately to comfort, public approval, and denial — smearing Harry and Dumbledore as liars rather than admitting Voldemort has returned. Embodies cowardly bureaucracy, vanity, and willful blindness.",
+        "uk": "Міністр магії в зеленому котелку, який відчайдушно тримається за спокій і крісло, оголошуючи Гаррі та Дамблдора брехунами, аби лише не визнавати повернення Волдеморта. Архетип боягузливої бюрократії, пихи й заперечення реальності."
+      },
+      "traits": {
+        "sincerity": [18, 22],
+        "fairness": [23, 27],
+        "greedAvoidance": [16, 27],
+        "modesty": [22, 27],
+        "fearfulness": [80, 22],
+        "anxiety": [76, 27],
+        "dependence": [72, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [76, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [37, 32],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [58, 32],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [12, 27],
+        "inquisitiveness": [16, 22],
+        "creativity": [19, 27],
+        "unconventionality": [13, 27]
+      }
+    },
+    {
+      "id": "rufus-scrimgeour",
+      "name": {
+        "en": "Rufus Scrimgeour",
+        "uk": "Руфус Скрімджер"
+      },
+      "description": {
+        "en": "Lion-like former Head Auror turned wartime Minister for Magic — tough, pragmatic, and willing to spin PR, yet refuses to give up Harry's location even under Voldemort's torture. Embodies hardened pragmatism, grit, and stern courage.",
+        "uk": "Схожий на старого лева колишній голова аврорів і воєнний Міністр магії: жорсткий, прагматичний і схильний до піару, але під катуваннями Волдеморта не видає Гаррі. Архетип суворого прагматизму, витримки й солдатської честі."
+      },
+      "traits": {
+        "sincerity": [66, 37],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [8, 25],
+        "anxiety": [12, 31],
+        "dependence": [14, 31],
+        "sentimentality": [11, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [86, 25],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [24, 31],
+        "gentleness": [27, 37],
+        "flexibility": [20, 25],
+        "patience": [50, 100],
+        "organisation": [90, 25],
+        "diligence": [90, 25],
+        "perfectionism": [84, 31],
+        "prudence": [84, 31],
+        "aestheticAppreciation": [38, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "barty-crouch-sr",
+      "name": {
+        "en": "Barty Crouch Sr.",
+        "uk": "Барті Кравч-старший"
+      },
+      "description": {
+        "en": "Rigid, ruthless Ministry official who fought Death Eaters with lethal efficiency and publicly disowned his own son to protect his spotless career — before secretly breaking his own laws out of love for his dying wife. Embodies fanatical order, ambition, and tragic rigidity.",
+        "uk": "Залізний і безжальний чиновник Міністерства, який жорстко карав Смертежерів і публічно зрікся власного сина заради кар'єри, хоч таємно зламав власні ж правила заради дружини. Архетип фанатичного порядку, амбіцій і трагічної негнучкості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [45, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [20, 31],
+        "anxiety": [50, 100],
+        "dependence": [20, 31],
+        "sentimentality": [17, 31],
+        "expressiveness": [36, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 31],
+        "gentleness": [10, 25],
+        "flexibility": [6, 25],
+        "patience": [17, 31],
+        "organisation": [99, 25],
+        "diligence": [96, 25],
+        "perfectionism": [98, 25],
+        "prudence": [97, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [41, 37]
+      }
+    },
+    {
+      "id": "ludo-bagman",
+      "name": {
+        "en": "Ludo Bagman",
+        "uk": "Лудо Беґмен"
+      },
+      "description": {
+        "en": "Exuberant, boyish former Quidditch star running the Department of Magical Games who cheerfully dodges goblin gambling debts with big smiles and reckless bets. Embodies charismatic irresponsibility, optimism, and chronic impulsiveness.",
+        "uk": "Життєрадісний колишній чемпіон із квідичу й голова Департаменту ігор, який із широкою усмішкою тікає від боргів перед гоблінами й робить безрозсудні ставки. Архетип чарівної безвідповідальності, азарту й оптимізму."
+      },
+      "traits": {
+        "sincerity": [16, 26],
+        "fairness": [16, 26],
+        "greedAvoidance": [20, 31],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [20, 31],
+        "expressiveness": [92, 31],
+        "socialBoldness": [93, 31],
+        "sociability": [90, 31],
+        "liveliness": [96, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [68, 37],
+        "patience": [50, 100],
+        "organisation": [10, 26],
+        "diligence": [13, 31],
+        "perfectionism": [13, 31],
+        "prudence": [6, 26],
+        "aestheticAppreciation": [56, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "xenophilius-lovegood",
+      "name": {
+        "en": "Xenophilius Lovegood",
+        "uk": "Ксенофіліус Лавґуд"
+      },
+      "description": {
+        "en": "Eccentric editor of The Quibbler and Luna's devoted father who prints wild conspiracy theories and Deathly Hallows lore — fiercely independent until fear for his kidnapped daughter drives him to desperation. Embodies radical curiosity, devotion, and quirky idealism.",
+        "uk": "Дивакуватий редактор «Базікала» й відданий батько Луни, який друкує теорії про невідомих істот і Смертельні Реліквії, аж поки страх за викрадену доньку не штовхає його на відчай. Архетип ексцентричної допитливості, вільної уяви та батьківської тривоги."
+      },
+      "traits": {
+        "sincerity": [66, 34],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [71, 34],
+        "anxiety": [78, 29],
+        "dependence": [72, 34],
+        "sentimentality": [90, 24],
+        "expressiveness": [50, 100],
+        "socialBoldness": [59, 34],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [62, 34],
+        "gentleness": [62, 34],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [26, 29],
+        "diligence": [50, 100],
+        "perfectionism": [29, 34],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [97, 29],
+        "inquisitiveness": [95, 29],
+        "creativity": [96, 24],
+        "unconventionality": [99, 24]
+      }
+    },
+    {
+      "id": "garrick-ollivander",
+      "name": {
+        "en": "Garrick Ollivander",
+        "uk": "Ґаррік Олівандер"
+      },
+      "description": {
+        "en": "Silvery-eyed master wandmaker who remembers every single wand he has ever sold and speaks of terrible dark magic with eerie, detached scholarly fascination ('terrible, yes, but great'). Embodies obsessive craft, arcane memory, and amoral curiosity.",
+        "uk": "Сріблястоокий майстер чарівних паличок, який пам'ятає кожну продану паличку й говорить про темну магію з моторошним, суто професійним захопленням. Архетип одержимого ремісника, ерудиції й відстороненої цікавості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [74, 36],
+        "greedAvoidance": [50, 100],
+        "modesty": [73, 36],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [25, 31],
+        "sentimentality": [29, 36],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [24, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [90, 25],
+        "organisation": [88, 31],
+        "diligence": [90, 31],
+        "perfectionism": [98, 25],
+        "prudence": [90, 31],
+        "aestheticAppreciation": [90, 25],
+        "inquisitiveness": [98, 25],
+        "creativity": [96, 31],
+        "unconventionality": [93, 31]
+      }
+    },
+    {
+      "id": "rita-skeeter",
+      "name": {
+        "en": "Rita Skeeter",
+        "uk": "Ріта Скітер"
+      },
+      "description": {
+        "en": "Acid-green-clad tabloid journalist and unregistered beetle Animagus whose Quick-Quotes Quill turns innocent interviews into venomous scandals for fame and profit. Embodies shameless manipulation, sharp gossip instinct, and predatory curiosity.",
+        "uk": "Скандальна журналістка в кислотно-зеленій мантії й незареєстрована жук-анімаг, чиє Швидкописне Перо перетворює будь-яку розмову на отруйну сенсацію заради слави й грошей. Архетип безсоромного хайпу, цинізму й хижої допитливості."
+      },
+      "traits": {
+        "sincerity": [2, 26],
+        "fairness": [4, 26],
+        "greedAvoidance": [9, 32],
+        "modesty": [7, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [16, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [88, 32],
+        "socialBoldness": [92, 26],
+        "sociability": [90, 32],
+        "liveliness": [50, 100],
+        "forgiveness": [7, 32],
+        "gentleness": [8, 26],
+        "flexibility": [13, 32],
+        "patience": [9, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [65, 37],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "olympe-maxime",
+      "name": {
+        "en": "Madame Olympe Maxime",
+        "uk": "Олімпія Максім"
+      },
+      "description": {
+        "en": "Towering, elegantly dressed half-giantess Headmistress of Beauxbatons who insists she is merely 'big-boned', commands effortless Parisian grace, and braves the giant colonies on a dangerous mission for the Order. Embodies regal pride, polish, and quiet courage.",
+        "uk": "Велична й елегантна директорка Бобатону, яка наполягає, що просто має «широку кістку», тримає бездоганну поставу й безстрашно вирушає в небезпечну місію до велетнів. Архетип шляхетної гідності, стилю й відваги."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [76, 31],
+        "greedAvoidance": [50, 100],
+        "modesty": [34, 31],
+        "fearfulness": [14, 26],
+        "anxiety": [23, 31],
+        "dependence": [20, 31],
+        "sentimentality": [50, 100],
+        "expressiveness": [77, 31],
+        "socialBoldness": [86, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [66, 37],
+        "patience": [50, 100],
+        "organisation": [88, 26],
+        "diligence": [86, 31],
+        "perfectionism": [82, 31],
+        "prudence": [86, 31],
+        "aestheticAppreciation": [86, 26],
+        "inquisitiveness": [78, 31],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "igor-karkaroff",
+      "name": {
+        "en": "Igor Karkaroff",
+        "uk": "Ігор Каркаров"
+      },
+      "description": {
+        "en": "Slick, paranoid Headmaster of Durmstrang and former Death Eater who sold out his own comrades to escape Azkaban and flees in terror the moment the Dark Mark burns again. Embodies cowardly self-preservation, scheming charm, and chronic paranoia.",
+        "uk": "Слизький і параноїдальний директор Дурмстренґу та колишній Смертежер, який здав побратимів заради свободи й панічно втікає, щойно Чорна Мітка знову починає пекти. Архетип боягузливого розрахунку, фальшивої ввічливості та параної."
+      },
+      "traits": {
+        "sincerity": [8, 25],
+        "fairness": [12, 25],
+        "greedAvoidance": [16, 31],
+        "modesty": [14, 31],
+        "fearfulness": [90, 25],
+        "anxiety": [86, 25],
+        "dependence": [80, 31],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [61, 37],
+        "forgiveness": [21, 31],
+        "gentleness": [18, 31],
+        "flexibility": [18, 31],
+        "patience": [17, 31],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [74, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [57, 37]
+      }
+    },
+    {
+      "id": "nicholas-flamel",
+      "name": {
+        "en": "Nicolas Flamel",
+        "uk": "Ніколас Фламель"
+      },
+      "description": {
+        "en": "Legendary 665-year-old alchemist who created the Philosopher's Stone yet calmly chooses to destroy it and accept death as 'the next great adventure'. Embodies transcendent serenity, scientific mastery, and wise detachment.",
+        "uk": "Легендарний 665-річний алхімік і творець Філософського каменя, який спокійно погоджується знищити камінь і прийняти смерть як «наступну велику пригоду». Архетип вищої мудрості, наукового генія та спокійного прийняття."
+      },
+      "traits": {
+        "sincerity": [90, 32],
+        "fairness": [90, 32],
+        "greedAvoidance": [96, 26],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [6, 26],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [27, 37],
+        "forgiveness": [50, 100],
+        "gentleness": [87, 32],
+        "flexibility": [50, 100],
+        "patience": [98, 26],
+        "organisation": [50, 100],
+        "diligence": [96, 32],
+        "perfectionism": [94, 26],
+        "prudence": [94, 32],
+        "aestheticAppreciation": [94, 32],
+        "inquisitiveness": [98, 26],
+        "creativity": [93, 32],
+        "unconventionality": [97, 32]
+      }
+    },
+    {
+      "id": "madam-rosmerta",
+      "name": {
+        "en": "Madam Rosmerta",
+        "uk": "Мадам Розмерта"
+      },
+      "description": {
+        "en": "Warm, sharp-witted, popular owner of the Three Broomsticks pub in Hogsmeade who pours Butterbeer, knows every local rumor, and keeps her tavern welcoming even in dark times. Embodies hospitable charm, sociability, and grounded composure.",
+        "uk": "Привітна, дотепна й популярна господиня пабу «Три мітли» в Гоґсміді, яка наливає маслопиво, знає всі новини округи й тримає затишок навіть у найтемніші часи. Архетип гостинного шарму, комунікабельності та життєвої витримки."
+      },
+      "traits": {
+        "sincerity": [86, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [85, 31],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [28, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [91, 31],
+        "socialBoldness": [83, 31],
+        "sociability": [94, 25],
+        "liveliness": [84, 25],
+        "forgiveness": [84, 31],
+        "gentleness": [84, 25],
+        "flexibility": [88, 31],
+        "patience": [85, 31],
+        "organisation": [82, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [74, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [56, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "madam-hooch",
+      "name": {
+        "en": "Madam Rolanda Hooch",
+        "uk": "Мадам Роланда Гуч"
+      },
+      "description": {
+        "en": "Hawk-eyed, brisk flying instructor and Quidditch referee with short grey hair and sharp yellow eyes who tolerates zero nonsense in the air and enforces clean, safe sport. Embodies athletic discipline, bluntness, and cool authority.",
+        "uk": "Гостроока й рішуча інструкторка з польотів і суддя квідичу з коротким сивим волоссям і жовтими очима, яка не терпить дурниць у повітрі й суворо стежить за правилами. Архетип спортивної дисципліни, прямоти й холодного авторитету."
+      },
+      "traits": {
+        "sincerity": [83, 31],
+        "fairness": [94, 25],
+        "greedAvoidance": [88, 31],
+        "modesty": [88, 31],
+        "fearfulness": [10, 25],
+        "anxiety": [16, 31],
+        "dependence": [19, 31],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [60, 37],
+        "forgiveness": [50, 100],
+        "gentleness": [34, 31],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [92, 25],
+        "diligence": [93, 31],
+        "perfectionism": [90, 31],
+        "prudence": [88, 25],
+        "aestheticAppreciation": [32, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "lord-voldemort",
+      "name": {
+        "en": "Lord Voldemort",
+        "uk": "Лорд Волдеморт"
+      },
+      "description": {
+        "en": "The Dark Lord who split his own soul into seven Horcruxes to conquer death — a cold, terrifyingly brilliant tyrant who equates love with weakness and rules through pure fear. Embodies absolute ruthlessness, paranoid grandeur, and icy obsession with power.",
+        "uk": "Темний Лорд, який розірвав власну душу на сім горокраксів заради перемоги над смертю: холодний, геніальний тиран, для якого любов — слабкість, а страх — єдина зброя. Архетип абсолютної безжальності, манії величі й крижаної влади."
+      },
+      "traits": {
+        "sincerity": [3, 32],
+        "fairness": [8, 32],
+        "greedAvoidance": [6, 32],
+        "modesty": [1, 26],
+        "fearfulness": [10, 32],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [2, 26],
+        "expressiveness": [50, 100],
+        "socialBoldness": [64, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [1, 26],
+        "gentleness": [1, 26],
+        "flexibility": [3, 32],
+        "patience": [8, 32],
+        "organisation": [96, 32],
+        "diligence": [50, 100],
+        "perfectionism": [93, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [88, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "young-tom-riddle",
+      "name": {
+        "en": "Tom Riddle (Young Hogwarts Prodigy)",
+        "uk": "Том Редл (юний геній Гоґвортсу)"
+      },
+      "description": {
+        "en": "Handsome, impeccably polite Hogwarts Head Boy and orphan prodigy who charms every teacher except Dumbledore while secretly opening the Chamber of Secrets and hunting immortality. Embodies silky Machiavellian manipulation, perfectionism, and icy charisma.",
+        "uk": "Вродливий і бездоганно ввічливий староста школи, який зачаровує всіх викладачів, окрім Дамблдора, а потайки відчиняє Таємну кімнату й шукає шлях до безсмертя. Архетип шовкової маніпуляції, перфекціонізму й холодної харизми."
+      },
+      "traits": {
+        "sincerity": [1, 26],
+        "fairness": [50, 100],
+        "greedAvoidance": [3, 32],
+        "modesty": [6, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [6, 32],
+        "dependence": [50, 100],
+        "sentimentality": [6, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [92, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [11, 32],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [95, 32],
+        "diligence": [97, 32],
+        "perfectionism": [98, 26],
+        "prudence": [97, 32],
+        "aestheticAppreciation": [95, 32],
+        "inquisitiveness": [96, 26],
+        "creativity": [97, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "bellatrix-lestrange",
+      "name": {
+        "en": "Bellatrix Lestrange",
+        "uk": "Белатриса Лестранж"
+      },
+      "description": {
+        "en": "Wild-eyed, laughing, fanatically devoted Death Eater who revels in Cruciatus torture and chaotic violence — terrifyingly skilled in duels and utterly unhinged in her obsession with Voldemort. Embodies manic sadism, fearless fanaticism, and explosive cruelty.",
+        "uk": "Божевільно віддана Волдеморту Смертежерка, яка сміється під час катувань, блискуче володіє темною магією й перетворює кожен бій на шалене свято жорстокості. Архетип фанатичного хаосу, садизму й нестримної люті."
+      },
+      "traits": {
+        "sincerity": [10, 31],
+        "fairness": [3, 31],
+        "greedAvoidance": [6, 31],
+        "modesty": [8, 31],
+        "fearfulness": [4, 26],
+        "anxiety": [11, 31],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 26],
+        "socialBoldness": [50, 100],
+        "sociability": [89, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [2, 26],
+        "gentleness": [1, 26],
+        "flexibility": [6, 31],
+        "patience": [8, 26],
+        "organisation": [41, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [73, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "lucius-malfoy",
+      "name": {
+        "en": "Lucius Malfoy",
+        "uk": "Луціус Мелфой"
+      },
+      "description": {
+        "en": "Silver-haired, snake-cane-wielding aristocrat who buys Ministry influence with gold, sneers at Muggle-borns, and loses his icy poise only when Voldemort threatens his own family. Embodies elitist scheming, greed, and sleek political corruption.",
+        "uk": "Сріблястоволосий аристократ із тростиною-змією, який купує вплив у Міністерстві золотом, зневажає маґлонароджених і втрачає холодну пиху лише тоді, коли під загрозою опиняється його родина. Архетип елітарних інтриг, корупції та зверхності."
+      },
+      "traits": {
+        "sincerity": [6, 25],
+        "fairness": [3, 31],
+        "greedAvoidance": [4, 25],
+        "modesty": [6, 25],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [30, 37],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [72, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [14, 31],
+        "gentleness": [10, 25],
+        "flexibility": [9, 31],
+        "patience": [8, 31],
+        "organisation": [86, 25],
+        "diligence": [79, 31],
+        "perfectionism": [85, 31],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [58, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "narcissa-malfoy",
+      "name": {
+        "en": "Narcissa Malfoy",
+        "uk": "Нарциса Мелфой"
+      },
+      "description": {
+        "en": "Cold, impeccably poised pure-blood matriarch who looks down on outsiders yet lies straight to Voldemort's face in the Forbidden Forest to save her son Draco. Embodies icy elegance, fierce maternal devotion, and razor-sharp nerve.",
+        "uk": "Холодна й бездоганно стримана аристократка, яка зверхньо дивиться на чужих, але заради порятунку сина Драко сміливо бреше в очі самому Волдеморту. Архетип крижаної витримки, материнської відданості й залізних нервів."
+      },
+      "traits": {
+        "sincerity": [28, 23],
+        "fairness": [32, 28],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [24, 23],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [86, 20],
+        "expressiveness": [31, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [24, 23],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [28, 28],
+        "flexibility": [30, 28],
+        "patience": [29, 28],
+        "organisation": [84, 23],
+        "diligence": [81, 23],
+        "perfectionism": [79, 23],
+        "prudence": [88, 20],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [55, 28],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "dolores-umbridge",
+      "name": {
+        "en": "Dolores Umbridge",
+        "uk": "Долорес Амбридж"
+      },
+      "description": {
+        "en": "Pink-cardiganed, kitten-plate-collecting Ministry bureaucrat with a sickly sweet 'hem-hem' who tortures students with blood quills while preaching order and tradition. Universally hated for combining sadistic cruelty with bureaucratic smugness. Embodies tyrannical pedantry and venomous hypocrisy.",
+        "uk": "Міністерська бюрократка в рожевому кардигані з тарілками кошенят і солоденьким «кхе-кхе», яка катує учнів кривавим пером під гаслами порядку й дисципліни. Архетип лицемірного садизму, педантичної тиранії та злобного конформізму."
+      },
+      "traits": {
+        "sincerity": [2, 26],
+        "fairness": [3, 32],
+        "greedAvoidance": [3, 32],
+        "modesty": [5, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [21, 32],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [63, 37],
+        "forgiveness": [4, 32],
+        "gentleness": [2, 26],
+        "flexibility": [4, 26],
+        "patience": [3, 32],
+        "organisation": [98, 26],
+        "diligence": [97, 32],
+        "perfectionism": [50, 100],
+        "prudence": [95, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [8, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "peter-pettigrew",
+      "name": {
+        "en": "Peter Pettigrew (Wormtail)",
+        "uk": "Пітер Петіґрю (Хвосторог)"
+      },
+      "description": {
+        "en": "Cowering, rat-Animagus traitor who always latches onto the strongest bully in the room, betraying his best friends James and Lily to save his own skin. Embodies spineless opportunism, cowardice, and parasitic survival.",
+        "uk": "Боягузливий зрадник-щур, який завжди прилипає до найсильнішого покровителя й видає найкращих друзів Джеймса та Лілі заради власної шкури. Архетип безхребетного боягузтва, підлабузництва й зради."
+      },
+      "traits": {
+        "sincerity": [6, 25],
+        "fairness": [4, 25],
+        "greedAvoidance": [7, 31],
+        "modesty": [3, 31],
+        "fearfulness": [96, 25],
+        "anxiety": [88, 25],
+        "dependence": [92, 25],
+        "sentimentality": [88, 31],
+        "expressiveness": [31, 36],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [33, 36],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [32, 36],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [24, 31],
+        "inquisitiveness": [50, 100],
+        "creativity": [28, 36],
+        "unconventionality": [28, 36]
+      }
+    },
+    {
+      "id": "barty-crouch-jr",
+      "name": {
+        "en": "Barty Crouch Jr.",
+        "uk": "Барті Кравч-молодший"
+      },
+      "description": {
+        "en": "Brilliant, fanatical Death Eater who impersonates Mad-Eye Moody for an entire school year without even Dumbledore catching on, executing a flawless plot to resurrect Voldemort. Embodies chilling intellect, theatrical deception, and obsessive zeal.",
+        "uk": "Блискучий і фанатичний Смертежер, який цілий рік бездоганно грає роль Дикозора Муді під носом у самого Дамблдора, реалізуючи план воскресіння Волдеморта. Архетип геніальної акторської маніпуляції, інтелекту й одержимості."
+      },
+      "traits": {
+        "sincerity": [4, 26],
+        "fairness": [4, 32],
+        "greedAvoidance": [10, 32],
+        "modesty": [8, 32],
+        "fearfulness": [12, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [67, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [5, 32],
+        "gentleness": [6, 26],
+        "flexibility": [50, 100],
+        "patience": [8, 32],
+        "organisation": [97, 32],
+        "diligence": [50, 100],
+        "perfectionism": [94, 26],
+        "prudence": [90, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [90, 26],
+        "unconventionality": [88, 32]
+      }
+    },
+    {
+      "id": "fenrir-greyback",
+      "name": {
+        "en": "Fenrir Greyback",
+        "uk": "Фенрір Ґрейбек"
+      },
+      "description": {
+        "en": "Savage, feral werewolf who delights in hunting and infecting victims even without a full moon, rejecting civilization for primal bloodshed. Embodies raw brutality, predation, and zero restraint.",
+        "uk": "Дикий і кровожерливий перевертень, який із насолодою полює на людей навіть поза повнею, відкидаючи будь-які закони й людяність. Архетип первісної жорстокості, хижацтва й повної відсутності гальм."
+      },
+      "traits": {
+        "sincerity": [10, 32],
+        "fairness": [6, 32],
+        "greedAvoidance": [5, 32],
+        "modesty": [50, 100],
+        "fearfulness": [8, 26],
+        "anxiety": [7, 32],
+        "dependence": [12, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [68, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [2, 26],
+        "gentleness": [1, 26],
+        "flexibility": [7, 32],
+        "patience": [7, 32],
+        "organisation": [18, 26],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [16, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [17, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "antonin-dolohov",
+      "name": {
+        "en": "Antonin Dolohov",
+        "uk": "Антонін Долохов"
+      },
+      "description": {
+        "en": "Deadly, silent-cursing Death Eater veteran and one of Voldemort's most lethal duelists, respected for brutal efficiency rather than theatrical madness. Embodies cold professional lethality, discipline, and pitiless focus.",
+        "uk": "Один із найнебезпечніших дуелянтів серед Смертежерів, відомий власним смертельним безмовним прокляттям і холодною бойовою ефективністю без зайвого пафосу. Архетип безжального професіоналізму й крижаної точності."
+      },
+      "traits": {
+        "sincerity": [8, 32],
+        "fairness": [12, 32],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [6, 26],
+        "anxiety": [14, 32],
+        "dependence": [12, 32],
+        "sentimentality": [4, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 32],
+        "gentleness": [4, 26],
+        "flexibility": [7, 32],
+        "patience": [5, 32],
+        "organisation": [50, 100],
+        "diligence": [88, 26],
+        "perfectionism": [50, 100],
+        "prudence": [82, 26],
+        "aestheticAppreciation": [60, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "corban-yaxley",
+      "name": {
+        "en": "Corban Yaxley",
+        "uk": "Корбан Якслі"
+      },
+      "description": {
+        "en": "Heavy-jawed, calculating Death Eater who infiltrates the highest ranks of the Ministry of Magic via the Imperius Curse and runs Voldemort's bureaucratic terror machine. Embodies institutional cruelty, ambition, and cold efficiency.",
+        "uk": "Холоднокровний Смертежер, який через закляття Імперіус захоплює верхівку Міністерства магії й керує бюрократичною машиною терору Волдеморта. Архетип системної жорстокості, кар'єрної хижості й контролю."
+      },
+      "traits": {
+        "sincerity": [12, 31],
+        "fairness": [4, 26],
+        "greedAvoidance": [9, 31],
+        "modesty": [18, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [14, 31],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [59, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 31],
+        "gentleness": [6, 26],
+        "flexibility": [4, 31],
+        "patience": [3, 31],
+        "organisation": [90, 26],
+        "diligence": [50, 100],
+        "perfectionism": [87, 31],
+        "prudence": [86, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [30, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "regulus-black",
+      "name": {
+        "en": "Regulus Black",
+        "uk": "Реґулус Блек"
+      },
+      "description": {
+        "en": "Sirius's quiet, dutiful younger brother who joins the Death Eaters to please his family, then discovers the horror of Voldemort's Horcrux and secretly sacrifices his life to steal and destroy it. Embodies quiet redemption, secret courage, and tragic conscience.",
+        "uk": "Тихий і слухняний молодший брат Сіріуса, який спершу вступає до Смертежерів заради родини, але, дізнавшись про горокракс Волдеморта, таємно віддає життя, щоб викрасти його й знищити. Архетип тихої спокути, прихованої мужності й пробудженої совісті."
+      },
+      "traits": {
+        "sincerity": [88, 31],
+        "fairness": [88, 25],
+        "greedAvoidance": [79, 31],
+        "modesty": [88, 25],
+        "fearfulness": [40, 37],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [23, 31],
+        "socialBoldness": [50, 100],
+        "sociability": [16, 25],
+        "liveliness": [19, 31],
+        "forgiveness": [62, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [81, 31],
+        "diligence": [86, 25],
+        "perfectionism": [86, 31],
+        "prudence": [84, 25],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [68, 37]
+      }
+    },
+    {
+      "id": "amycus-carrow",
+      "name": {
+        "en": "Amycus Carrow",
+        "uk": "Амікус Керроу"
+      },
+      "description": {
+        "en": "Coarse, sadistic Death Eater appointed to teach Dark Arts at Hogwarts, forcing students to practice the Cruciatus Curse on each other while sneering with blunt brutality. Embodies crude cruelty, arrogance, and petty tyranny.",
+        "uk": "Грубий і садистський Смертежер, призначений викладати Темні мистецтва в Гоґвортсі, який змушує учнів катувати одне одного й упивається безкарністю. Архетип примітивної жорстокості, хамства й тиранії."
+      },
+      "traits": {
+        "sincerity": [12, 31],
+        "fairness": [11, 31],
+        "greedAvoidance": [10, 31],
+        "modesty": [14, 26],
+        "fearfulness": [13, 31],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [65, 37],
+        "forgiveness": [6, 26],
+        "gentleness": [2, 26],
+        "flexibility": [6, 31],
+        "patience": [18, 26],
+        "organisation": [50, 100],
+        "diligence": [40, 37],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [17, 31],
+        "inquisitiveness": [12, 26],
+        "creativity": [17, 31],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "gellert-grindelwald",
+      "name": {
+        "en": "Gellert Grindelwald",
+        "uk": "Ґеллерт Ґріндельвальд"
+      },
+      "description": {
+        "en": "Charismatic, silver-tongued dark revolutionary and Dumbledore's former intellectual equal who rallies millions under the seductive slogan 'For the Greater Good'. Far more persuasive and visionary than Voldemort, yet equally ruthless. Embodies hypnotic idealism, grand ambition, and manipulative brilliance.",
+        "uk": "Харизматичний і блискучий темний революціонер, колись рівний інтелектом самому Дамблдору, який веде за собою натовпи під спокусливим гаслом «Заради загального блага». Набагато переконливіший за Волдеморта, але такий самий безжальний. Архетип гіпнотичного візіонера, амбіцій і тонкої маніпуляції."
+      },
+      "traits": {
+        "sincerity": [10, 26],
+        "fairness": [15, 32],
+        "greedAvoidance": [50, 100],
+        "modesty": [15, 32],
+        "fearfulness": [6, 26],
+        "anxiety": [12, 32],
+        "dependence": [50, 100],
+        "sentimentality": [13, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [98, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [16, 32],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [88, 32],
+        "prudence": [90, 32],
+        "aestheticAppreciation": [97, 32],
+        "inquisitiveness": [96, 26],
+        "creativity": [94, 26],
+        "unconventionality": [97, 32]
+      }
+    },
+    {
+      "id": "vernon-dursley",
+      "name": {
+        "en": "Vernon Dursley",
+        "uk": "Вернон Дурслі"
+      },
+      "description": {
+        "en": "Purple-faced, drill-selling uncle from Privet Drive who worships 'perfectly normal' suburbia, despises anything imaginative or magical, and explodes into blustering rage whenever his routine is disturbed. Embodies narrow-minded conformity, bluster, and stubborn materialism.",
+        "uk": "Багровий від люті дядько з Прівіт-драйв, директор фірми зі свердел, який молиться на «нормальність», ненавидить усе незвичне й вибухає гнівом від найменшого натяку на магію. Архетип войовничого конформізму, впертості й вузьколобої пихи."
+      },
+      "traits": {
+        "sincerity": [20, 31],
+        "fairness": [23, 31],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [35, 37],
+        "expressiveness": [73, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [4, 31],
+        "gentleness": [15, 31],
+        "flexibility": [6, 26],
+        "patience": [10, 26],
+        "organisation": [78, 31],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [80, 31],
+        "aestheticAppreciation": [3, 31],
+        "inquisitiveness": [4, 26],
+        "creativity": [4, 26],
+        "unconventionality": [2, 26]
+      }
+    },
+    {
+      "id": "petunia-dursley",
+      "name": {
+        "en": "Petunia Dursley",
+        "uk": "Петунія Дурслі"
+      },
+      "description": {
+        "en": "Crane-necked suburban gossip obsessed with spotless curtains and appearing respectable, hiding lifelong bitter jealousy of her magical sister Lily beneath prickly hostility toward Harry. Embodies envious perfectionism, anxious snobbery, and repressed grief.",
+        "uk": "Зациклена на ідеальній чистоті й сусідських плітках тітка Гаррі, яка все життя ховає гірку заздрість до магічного дару сестри Лілі за колючою ворожістю. Архетип заздрісного перфекціонізму, статусної тривоги й пригніченої образи."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [24, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [76, 31],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [43, 37],
+        "forgiveness": [10, 26],
+        "gentleness": [16, 26],
+        "flexibility": [16, 31],
+        "patience": [17, 31],
+        "organisation": [92, 26],
+        "diligence": [80, 31],
+        "perfectionism": [91, 31],
+        "prudence": [87, 31],
+        "aestheticAppreciation": [18, 31],
+        "inquisitiveness": [14, 26],
+        "creativity": [8, 31],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "dudley-dursley",
+      "name": {
+        "en": "Dudley Dursley",
+        "uk": "Дадлі Дурслі"
+      },
+      "description": {
+        "en": "Spoiled, tantrum-throwing cousin who counts his 36 birthday presents and leads a neighborhood gang — until a Dementor attack shakes him awake into offering Harry a quiet cup of tea and 'I don't think you're a waste of space.' Embodies pampered impulsiveness with a late spark of decency.",
+        "uk": "Розбещений кузен, який влаштовує істерики через кількість подарунків і ганяє слабших на районі, аж поки напад дементорів не пробуджує в ньому несподівану людяність і повагу до Гаррі. Архетип розбещеного гедонізму, що нарешті дорослішає."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [14, 20],
+        "modesty": [29, 29],
+        "fearfulness": [50, 100],
+        "anxiety": [41, 29],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [77, 24],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [28, 29],
+        "patience": [24, 24],
+        "organisation": [24, 24],
+        "diligence": [20, 20],
+        "perfectionism": [28, 29],
+        "prudence": [22, 24],
+        "aestheticAppreciation": [12, 24],
+        "inquisitiveness": [14, 20],
+        "creativity": [20, 24],
+        "unconventionality": [24, 24]
+      }
+    },
+    {
+      "id": "aunt-marge",
+      "name": {
+        "en": "Aunt Marge Dursley",
+        "uk": "Тітка Мардж"
+      },
+      "description": {
+        "en": "Bulldog-breeding, brandy-swilling bully who insults Harry's parents at the dinner table with booming cruelty until accidental magic inflates her into the night sky. Embodies loud, unapologetic malice and rigid snobbery.",
+        "uk": "Гучна й безцеремонна любителька бульдогів, яка за сімейним столом із задоволенням принижує батьків Гаррі, доки випадкова магія не надуває її, мов повітряну кулю. Архетип нахабної грубості, снобізму й повної відсутності такту."
+      },
+      "traits": {
+        "sincerity": [15, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [14, 32],
+        "modesty": [14, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [16, 32],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [90, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 26],
+        "gentleness": [2, 26],
+        "flexibility": [6, 26],
+        "patience": [9, 32],
+        "organisation": [66, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [15, 32],
+        "inquisitiveness": [8, 26],
+        "creativity": [15, 32],
+        "unconventionality": [14, 32]
+      }
+    },
+    {
+      "id": "godric-gryffindor",
+      "name": {
+        "en": "Godric Gryffindor",
+        "uk": "Ґодрик Ґрифіндор"
+      },
+      "description": {
+        "en": "Legendary sword-wielding founder of Gryffindor House who prized daring, chivalry, and standing up for Muggle-borns even when it broke his friendship with Salazar Slytherin. Embodies fearless nobility, bold leadership, and open-hearted honor.",
+        "uk": "Легендарний засновник Ґрифіндору, який цінував відвагу, лицарство й відкритість до маґлонароджених, навіть коли це зруйнувало його дружбу зі Слизерином. Архетип безстрашної шляхетності, сміливого лідерства й честі."
+      },
+      "traits": {
+        "sincerity": [96, 31],
+        "fairness": [94, 26],
+        "greedAvoidance": [88, 31],
+        "modesty": [85, 31],
+        "fearfulness": [4, 26],
+        "anxiety": [10, 31],
+        "dependence": [50, 100],
+        "sentimentality": [15, 31],
+        "expressiveness": [91, 31],
+        "socialBoldness": [96, 26],
+        "sociability": [90, 31],
+        "liveliness": [88, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [66, 37],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [80, 26],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [72, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "salazar-slytherin",
+      "name": {
+        "en": "Salazar Slytherin",
+        "uk": "Салазар Слизерин"
+      },
+      "description": {
+        "en": "Cunning, secretive founder of Slytherin House who built the hidden Chamber of Secrets, spoke Parseltongue, and prized ruthless ambition, resourcefulness, and selective elitism. Embodies strategic paranoia, cold pride, and uncompromising ambition.",
+        "uk": "Хитрий і потайливий засновник Слизерину, який збудував Таємну кімнату, говорив парселмовою й ставив амбітність, винахідливість та елітарність вище за все. Архетип холодного стратега, недовіри й безкомпромісних амбіцій."
+      },
+      "traits": {
+        "sincerity": [14, 26],
+        "fairness": [50, 100],
+        "greedAvoidance": [11, 32],
+        "modesty": [12, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [16, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [42, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 32],
+        "gentleness": [11, 32],
+        "flexibility": [10, 26],
+        "patience": [6, 32],
+        "organisation": [94, 32],
+        "diligence": [92, 32],
+        "perfectionism": [97, 32],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "rowena-ravenclaw",
+      "name": {
+        "en": "Rowena Ravenclaw",
+        "uk": "Ровена Рейвенклов"
+      },
+      "description": {
+        "en": "Brilliant, sharp-minded founder of Ravenclaw House who designed Hogwarts' shifting floor plan and forged the wisdom-enhancing diadem — valuing wit and learning above all else. Embodies towering intellect, originality, and exacting elegance.",
+        "uk": "Блискуча засновниця Рейвенклову, яка спроєктувала мінливу архітектуру Гоґвортсу й створила діадему мудрості, ставлячи розум і знання понад усе. Архетип чистого інтелекту, креативності та витонченої вимогливості."
+      },
+      "traits": {
+        "sincerity": [77, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [76, 31],
+        "modesty": [82, 31],
+        "fearfulness": [24, 31],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [32, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 37],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [92, 31],
+        "diligence": [90, 31],
+        "perfectionism": [92, 26],
+        "prudence": [88, 31],
+        "aestheticAppreciation": [94, 26],
+        "inquisitiveness": [99, 26],
+        "creativity": [98, 26],
+        "unconventionality": [94, 31]
+      }
+    },
+    {
+      "id": "helga-hufflepuff",
+      "name": {
+        "en": "Helga Hufflepuff",
+        "uk": "Гелґа Гафелпаф"
+      },
+      "description": {
+        "en": "Warm, inclusive founder of Hufflepuff House who declared 'I'll teach the lot and treat them just the same', created Hogwarts' legendary feasts, and welcomed house-elves into safety. Embodies radical fairness, hospitality, and tireless kindness.",
+        "uk": "Тепла й справедлива засновниця Гафелпафу, яка приймала всіх учнів на рівних, створила легендарні рецепти гоґвортських бенкетів і дала прихисток ельфам. Архетип безмежної доброти, працьовитості та рівності."
+      },
+      "traits": {
+        "sincerity": [97, 31],
+        "fairness": [98, 25],
+        "greedAvoidance": [96, 25],
+        "modesty": [96, 25],
+        "fearfulness": [50, 100],
+        "anxiety": [44, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [73, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [97, 31],
+        "gentleness": [98, 25],
+        "flexibility": [97, 31],
+        "patience": [91, 31],
+        "organisation": [88, 31],
+        "diligence": [92, 25],
+        "perfectionism": [50, 100],
+        "prudence": [88, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [69, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "sorting-hat",
+      "name": {
+        "en": "The Sorting Hat",
+        "uk": "Сортувальний Капелюх"
+      },
+      "description": {
+        "en": "Thousand-year-old patched wizard's hat that reads every student's deepest values, composes a fresh philosophical song every September, and subtly respects personal choice. Embodies perceptive wisdom, dry humor, and reflective impartiality.",
+        "uk": "Тисячолітній латаний капелюх, який бачить найглибші риси кожного учня, щороку складає нову філософську пісню й завжди враховує особистий вибір людини. Архетип проникливої мудрості, неупередженості й тонкого гумору."
+      },
+      "traits": {
+        "sincerity": [93, 32],
+        "fairness": [94, 26],
+        "greedAvoidance": [94, 32],
+        "modesty": [90, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [10, 26],
+        "dependence": [13, 32],
+        "sentimentality": [18, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [61, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [94, 26],
+        "organisation": [88, 32],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [96, 32],
+        "inquisitiveness": [96, 26],
+        "creativity": [92, 26],
+        "unconventionality": [92, 32]
+      }
+    },
+    {
+      "id": "dobby",
+      "name": {
+        "en": "Dobby the Free Elf",
+        "uk": "Доббі (Вільний ельф)"
+      },
+      "description": {
+        "en": "Big-eyed, mismatched-sock-wearing house-elf who breaks free from the Malfoys, tries to save Harry with chaotic rogue bludgers, and joyfully gives his life to rescue his friends from Malfoy Manor. Embodies fierce devotion, eccentric courage, and pure-hearted liberty.",
+        "uk": "Вухатий ельф у різних шкарпетках, який здобуває свободу від Мелфоїв, намагається врятувати Гаррі хаотичними витівками й безстрашно віддає життя за друзів. Архетип безмежної відданості, щирої радості та вільної душі."
+      },
+      "traits": {
+        "sincerity": [98, 26],
+        "fairness": [97, 31],
+        "greedAvoidance": [94, 26],
+        "modesty": [93, 31],
+        "fearfulness": [24, 31],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [92, 26],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [83, 31],
+        "forgiveness": [87, 31],
+        "gentleness": [91, 31],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [56, 37],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [84, 31],
+        "inquisitiveness": [87, 31],
+        "creativity": [84, 31],
+        "unconventionality": [86, 26]
+      }
+    },
+    {
+      "id": "kreacher",
+      "name": {
+        "en": "Kreacher",
+        "uk": "Крічер"
+      },
+      "description": {
+        "en": "Grumpy, muttering Black family house-elf who curses visitors under his breath out of bitter isolation — until Harry shows him genuine kindness and honors Master Regulus, transforming him into a fiercely devoted chef and warrior. Embodies prickly loyalty and deep hidden devotion.",
+        "uk": "Буркотливий ельф дому Блеків, який тихо проклинає гостей від років самотності, але після щирої доброти Гаррі й пошани до Реґулуса стає вірним кухарем і сміливим бійцем. Архетип колючої відданості й глибокої пам'яті."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [66, 36],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [74, 30],
+        "expressiveness": [14, 30],
+        "socialBoldness": [21, 30],
+        "sociability": [10, 25],
+        "liveliness": [16, 30],
+        "forgiveness": [22, 30],
+        "gentleness": [20, 25],
+        "flexibility": [21, 30],
+        "patience": [50, 100],
+        "organisation": [84, 30],
+        "diligence": [90, 25],
+        "perfectionism": [87, 30],
+        "prudence": [86, 30],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [27, 36]
+      }
+    },
+    {
+      "id": "winky",
+      "name": {
+        "en": "Winky",
+        "uk": "Вінкі"
+      },
+      "description": {
+        "en": "Tearful, deeply traditional Crouch family house-elf devastated by being 'freed', drowning her heartbreak in Butterbeer because duty and belonging mean everything to her. Embodies extreme loyalty, anxious sensitivity, and traditional devotion.",
+        "uk": "Чутлива й глибоко віддана ельфиня родини Кравчів, для якої «звільнення» стає трагедією, бо сенс її життя — у служінні й приналежності до дому. Архетип тривожної вірності, сентиментальності та страху самотності."
+      },
+      "traits": {
+        "sincerity": [94, 32],
+        "fairness": [89, 32],
+        "greedAvoidance": [95, 32],
+        "modesty": [93, 32],
+        "fearfulness": [97, 32],
+        "anxiety": [94, 26],
+        "dependence": [96, 26],
+        "sentimentality": [94, 26],
+        "expressiveness": [21, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [88, 32],
+        "gentleness": [89, 32],
+        "flexibility": [50, 100],
+        "patience": [92, 32],
+        "organisation": [50, 100],
+        "diligence": [88, 26],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [14, 26]
+      }
+    },
+    {
+      "id": "griphook",
+      "name": {
+        "en": "Griphook",
+        "uk": "Ґрипхук"
+      },
+      "description": {
+        "en": "Razor-shrewd Gringotts goblin who guards ancient goblin-made treasures, despises wizard arrogance, and honors the exact letter of a contract while betraying the trio the second he gets Gryffindor's sword. Embodies cynical bargaining, pride, and cold precision.",
+        "uk": "Проникливий і недовірливий гоблін із Ґрінґотсу, який зневажає зверхність чарівників, шанує лише букву угоди й без вагань кидає трійцю, щойно отримує меч Ґрифіндору. Архетип хижого прагматизму, гордості й холодного розрахунку."
+      },
+      "traits": {
+        "sincerity": [13, 31],
+        "fairness": [24, 31],
+        "greedAvoidance": [6, 25],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [21, 31],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [35, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [8, 25],
+        "gentleness": [11, 31],
+        "flexibility": [13, 31],
+        "patience": [14, 31],
+        "organisation": [90, 25],
+        "diligence": [85, 31],
+        "perfectionism": [96, 31],
+        "prudence": [94, 25],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [68, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "nearly-headless-nick",
+      "name": {
+        "en": "Nearly Headless Nick",
+        "uk": "Майже Безголовий Нік"
+      },
+      "description": {
+        "en": "Polite, ruffled-collar Gryffindor ghost eternally annoyed that a botched execution left his head hanging by half an inch, barring him from the Headless Hunt. Warm, courteous, and gently melancholic. Embodies courtly manners, kindness, and touchy pride.",
+        "uk": "Ввічливий привид Ґрифіндору в мереживному комірці, який вічно засмучений тим, що його не беруть до Клубу безголових мисливців через пів дюйма шкіри. Архетип шляхетних манер, доброзичливості й вразливого гонору."
+      },
+      "traits": {
+        "sincerity": [79, 27],
+        "fairness": [84, 22],
+        "greedAvoidance": [81, 27],
+        "modesty": [44, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [58, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [76, 27],
+        "socialBoldness": [76, 27],
+        "sociability": [82, 22],
+        "liveliness": [50, 100],
+        "forgiveness": [76, 27],
+        "gentleness": [84, 22],
+        "flexibility": [77, 27],
+        "patience": [88, 27],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [74, 32],
+        "aestheticAppreciation": [60, 32],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "moaning-myrtle",
+      "name": {
+        "en": "Moaning Myrtle",
+        "uk": "Плаксива Мірта"
+      },
+      "description": {
+        "en": "Dramatic, oversensitive ghost haunting the second-floor girls' bathroom who wails at the slightest perceived insult, spies on students in the prefects' bath, and craves attention. Embodies theatrical self-pity, hypersensitivity, and chaotic mischief.",
+        "uk": "Драматична й надміру вразлива привидка з туалету на другому поверсі, яка голосить від найменшої образи, підглядає за учнями й відчайдушно прагне уваги. Архетип театральної образливості, тривоги й примхливого бешкету."
+      },
+      "traits": {
+        "sincerity": [41, 37],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [97, 31],
+        "anxiety": [92, 26],
+        "dependence": [90, 31],
+        "sentimentality": [88, 26],
+        "expressiveness": [90, 26],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [14, 26],
+        "gentleness": [50, 100],
+        "flexibility": [20, 31],
+        "patience": [16, 26],
+        "organisation": [18, 31],
+        "diligence": [22, 31],
+        "perfectionism": [20, 31],
+        "prudence": [19, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [58, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "peeves",
+      "name": {
+        "en": "Peeves the Poltergeist",
+        "uk": "Півз (Полтергейст)"
+      },
+      "description": {
+        "en": "Cackling, bell-hatted spirit of pure chaos haunting Hogwarts corridors — dropping chandeliers, tormenting Filch, and saluting Fred and George's rebellion against Umbridge. Embodies unhinged mischief, zero rules, and anarchic humor.",
+        "uk": "Реготливий дух чистого хаосу в Гоґвортсі, який скидає люстри, доводить Філча до сказу й віддає честь бунту Фреда та Джорджа проти Амбридж. Архетип нестримного бешкету, анархії й зловтішного гумору."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [13, 32],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [9, 32],
+        "anxiety": [50, 100],
+        "dependence": [9, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [95, 32],
+        "socialBoldness": [94, 32],
+        "sociability": [92, 32],
+        "liveliness": [98, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [10, 26],
+        "flexibility": [7, 32],
+        "patience": [50, 100],
+        "organisation": [4, 26],
+        "diligence": [10, 32],
+        "perfectionism": [3, 32],
+        "prudence": [6, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [94, 26]
+      }
+    },
+    {
+      "id": "bloody-baron",
+      "name": {
+        "en": "The Bloody Baron",
+        "uk": "Кривавий Барон"
+      },
+      "description": {
+        "en": "Silent, chain-draped Slytherin ghost stained with silver blood who carries centuries of silent penance for murdering Helena Ravenclaw — the only being in Hogwarts whom even Peeves fears. Embodies grim remorse, solitude, and terrifying stillness.",
+        "uk": "Мовчазний, закований у ланцюги привид Слизерину, який століттями несе важку покуту за вбивство Гелени Рейвенклов — єдиний у замку, кого боїться навіть Півз. Архетип похмурого каяття, самотності й грізної тиші."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [41, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [10, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [8, 26],
+        "socialBoldness": [10, 31],
+        "sociability": [4, 26],
+        "liveliness": [8, 31],
+        "forgiveness": [18, 31],
+        "gentleness": [12, 26],
+        "flexibility": [14, 31],
+        "patience": [84, 26],
+        "organisation": [50, 100],
+        "diligence": [81, 31],
+        "perfectionism": [77, 31],
+        "prudence": [80, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [39, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "grey-lady",
+      "name": {
+        "en": "The Grey Lady (Helena Ravenclaw)",
+        "uk": "Сіра Пані (Гелена Рейвенклов)"
+      },
+      "description": {
+        "en": "Aloof, melancholic Ravenclaw ghost who stole her mother's diadem out of envy and was tricked by young Tom Riddle — guarded and proud, yet finally aids Harry to end Voldemort. Embodies proud melancholy, reserve, and quiet intelligence.",
+        "uk": "Відсторонена й меланхолійна привидка Рейвенклову, яка колись викрала діадему матері із заздрості й стала жертвою обману юного Тома Редла. Архетип гордої стриманості, інтелекту й тихої печалі."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [34, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [62, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [24, 27],
+        "socialBoldness": [15, 27],
+        "sociability": [12, 22],
+        "liveliness": [21, 27],
+        "forgiveness": [34, 27],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [75, 27],
+        "diligence": [74, 32],
+        "perfectionism": [74, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [83, 27],
+        "inquisitiveness": [84, 22],
+        "creativity": [87, 27],
+        "unconventionality": [82, 27]
+      }
+    },
+    {
+      "id": "professor-binns",
+      "name": {
+        "en": "Professor Cuthbert Binns",
+        "uk": "Професор Біннс"
+      },
+      "description": {
+        "en": "Ghostly History of Magic teacher who allegedly died in his armchair and simply floated to class the next morning, droning through Goblin Rebellions with zero emotion or awareness of sleeping students. Embodies extreme routine, dry pedantry, and total detachment.",
+        "uk": "Привид-викладач історії магії, який помер у кріслі й наступного ранку просто прилетів на урок, монотонно бубнячи про повстання гоблінів, не помічаючи сонних учнів. Архетип абсолютної рутини, сухого педантизму й відстороненості."
+      },
+      "traits": {
+        "sincerity": [84, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [5, 32],
+        "anxiety": [8, 26],
+        "dependence": [9, 32],
+        "sentimentality": [6, 32],
+        "expressiveness": [6, 26],
+        "socialBoldness": [13, 32],
+        "sociability": [8, 32],
+        "liveliness": [4, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [98, 26],
+        "organisation": [96, 26],
+        "diligence": [96, 32],
+        "perfectionism": [88, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [47, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "hedwig",
+      "name": {
+        "en": "Hedwig",
+        "uk": "Гедвіґа"
+      },
+      "description": {
+        "en": "Proud, snowy-white owl who delivers Harry's mail with dignified precision, nips affectionately when offended, and sacrifices herself mid-flight to block a Killing Curse meant for him. Embodies noble loyalty, quiet pride, and fierce devotion.",
+        "uk": "Горда білосніжна сова Гаррі, яка бездоганно доставляє пошту, ображено пощипує за неувагу й у польоті закриває господаря собою від смертельного закляття. Архетип шляхетної вірності, гідності й тихої хоробрості."
+      },
+      "traits": {
+        "sincerity": [89, 31],
+        "fairness": [90, 25],
+        "greedAvoidance": [96, 31],
+        "modesty": [85, 31],
+        "fearfulness": [12, 25],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [26, 36],
+        "expressiveness": [50, 100],
+        "socialBoldness": [30, 36],
+        "sociability": [24, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [84, 25],
+        "organisation": [87, 31],
+        "diligence": [94, 25],
+        "perfectionism": [86, 31],
+        "prudence": [93, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [61, 36]
+      }
+    },
+    {
+      "id": "fawkes",
+      "name": {
+        "en": "Fawkes the Phoenix",
+        "uk": "Фоукс (Фенікс)"
+      },
+      "description": {
+        "en": "Scarlet-and-gold phoenix of Dumbledore whose tears heal basilisk venom, whose song lifts courage in despair, and who rises endlessly from his own ashes. Embodies transcendent loyalty, serene grace, and healing resilience.",
+        "uk": "Пурпурово-золотий фенікс Дамблдора, чиї сльози зцілюють отруту василиска, пісня повертає надію в безнадії, а сам він вічно відроджується з попелу. Архетип світлої стійкості, милосердя й шляхетної вірності."
+      },
+      "traits": {
+        "sincerity": [97, 32],
+        "fairness": [91, 32],
+        "greedAvoidance": [98, 26],
+        "modesty": [92, 32],
+        "fearfulness": [6, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [43, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [91, 32],
+        "gentleness": [94, 26],
+        "flexibility": [90, 32],
+        "patience": [96, 26],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [89, 32],
+        "aestheticAppreciation": [94, 26],
+        "inquisitiveness": [92, 32],
+        "creativity": [50, 100],
+        "unconventionality": [91, 32]
+      }
+    },
+    {
+      "id": "buckbeak",
+      "name": {
+        "en": "Buckbeak the Hippogriff",
+        "uk": "Бакбик (Гіпогриф)"
+      },
+      "description": {
+        "en": "Proud, fierce half-eagle, half-horse creature who demands a respectful bow before allowing anyone near, rewarding courtesy with soaring trust and punishing arrogance with razor talons. Embodies proud dignity, fairness, and untamed spirit.",
+        "uk": "Гордий і норовливий гіпогриф, який вимагає шанобливого поклону: за повагу дарує політ і вірність, а за нахабство миттєво карає кігтями. Архетип гідності, чесних кордонів і дикої свободи."
+      },
+      "traits": {
+        "sincerity": [78, 27],
+        "fairness": [90, 22],
+        "greedAvoidance": [86, 27],
+        "modesty": [32, 27],
+        "fearfulness": [10, 22],
+        "anxiety": [18, 27],
+        "dependence": [22, 27],
+        "sentimentality": [12, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 22],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [24, 27],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [70, 32],
+        "perfectionism": [69, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [66, 32],
+        "unconventionality": [70, 32]
+      }
+    },
+    {
+      "id": "firenze",
+      "name": {
+        "en": "Firenze the Centaur",
+        "uk": "Флоренц (Кентавр)"
+      },
+      "description": {
+        "en": "Silver-haired Forbidden Forest centaur exiled by his herd for helping humans and teaching Divination at Hogwarts — calm, cosmic-minded, and willing to defy tribal dogma for truth. Embodies philosophical independence, serenity, and dignified wisdom.",
+        "uk": "Сріблястогривий кентавр Забороненого лісу, вигнаний табуном за допомогу людям і викладання в Гоґвортсі: спокійний, глибокий і здатний піти проти догм заради істини. Архетип космічної мудрості, незалежності й гідності."
+      },
+      "traits": {
+        "sincerity": [97, 32],
+        "fairness": [94, 26],
+        "greedAvoidance": [91, 32],
+        "modesty": [94, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [10, 26],
+        "dependence": [13, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [35, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [96, 26],
+        "organisation": [50, 100],
+        "diligence": [88, 32],
+        "perfectionism": [50, 100],
+        "prudence": [90, 32],
+        "aestheticAppreciation": [92, 32],
+        "inquisitiveness": [94, 26],
+        "creativity": [90, 32],
+        "unconventionality": [92, 26]
+      }
+    },
+    {
+      "id": "crookshanks",
+      "name": {
+        "en": "Crookshanks",
+        "uk": "Криволапик (Крукшенкс)"
+      },
+      "description": {
+        "en": "Squashed-faced, half-Kneazle ginger cat of Hermione who instantly spots disguised Pettigrew and secretly teams up with Sirius Black while everyone else thinks he's just being difficult. Embodies sharp intuition, aloof independence, and clever judgment.",
+        "uk": "Рудий напівкнізл Герміони зі сплющеною мордочкою, який єдиний одразу розпізнає Петіґрю-щура й потайки допомагає Сіріусу Блеку, поки люди його не розуміють. Архетип гострої інтуїції, незалежності й котячого розуму."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [80, 32],
+        "modesty": [50, 100],
+        "fearfulness": [15, 32],
+        "anxiety": [15, 32],
+        "dependence": [12, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [34, 32],
+        "flexibility": [50, 100],
+        "patience": [84, 26],
+        "organisation": [87, 32],
+        "diligence": [50, 100],
+        "perfectionism": [85, 32],
+        "prudence": [90, 26],
+        "aestheticAppreciation": [86, 32],
+        "inquisitiveness": [92, 26],
+        "creativity": [85, 32],
+        "unconventionality": [86, 32]
+      }
+    },
+    {
+      "id": "aragog",
+      "name": {
+        "en": "Aragog",
+        "uk": "Араґоґ"
+      },
+      "description": {
+        "en": "Colossal blind Acromantula patriarch ruling a colony of giant spiders deep in the Forbidden Forest — courteous and loyal to Hagrid alone, yet coldly indifferent to his children devouring anyone else. Embodies patriarchal territorialism, grim courtesy, and cold loyalty.",
+        "uk": "Велетенський сліпий павук-акромантул із Забороненого лісу, який зберігає повагу й вірність лише до Геґріда, але спокійно дозволяє своїм дітям з'їсти будь-якого іншого гостя. Архетип кланової відданості, холодної влади й територіальності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [58, 31],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 25],
+        "anxiety": [22, 31],
+        "dependence": [15, 31],
+        "sentimentality": [17, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [22, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 31],
+        "gentleness": [10, 25],
+        "flexibility": [11, 31],
+        "patience": [80, 25],
+        "organisation": [80, 31],
+        "diligence": [84, 31],
+        "perfectionism": [82, 31],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [39, 36],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "grawp",
+      "name": {
+        "en": "Grawp",
+        "uk": "Ґроп"
+      },
+      "description": {
+        "en": "Sixteen-foot-tall younger half-brother of Hagrid who starts out ripping up pine trees in confused frustration, yet slowly learns gentleness and fiercely protects his friends at Hogwarts. Embodies raw strength, childlike simplicity, and clumsy devotion.",
+        "uk": "П'ятиметровий молодший брат-велетень Геґріда, який спершу трощить сосни від розгубленості, але поступово вчиться доброті й самовіддано захищає друзів у битві. Архетип простодушної сили, щирості й незграбної прив'язаності."
+      },
+      "traits": {
+        "sincerity": [86, 20],
+        "fairness": [50, 100],
+        "greedAvoidance": [75, 24],
+        "modesty": [75, 24],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [74, 24],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [58, 29],
+        "liveliness": [50, 100],
+        "forgiveness": [58, 29],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [14, 20],
+        "diligence": [24, 24],
+        "perfectionism": [21, 24],
+        "prudence": [12, 20],
+        "aestheticAppreciation": [28, 29],
+        "inquisitiveness": [24, 24],
+        "creativity": [28, 29],
+        "unconventionality": [27, 29]
+      }
+    },
+    {
+      "id": "dementor",
+      "name": {
+        "en": "Dementor (Personified Archetype)",
+        "uk": "Дементор (персоніфікований архетип)"
+      },
+      "description": {
+        "en": "Cloaked, gliding Azkaban guard that drains warmth, hope, and happy memories simply by entering a room — silent, relentless, and utterly devoid of joy or mercy. Embodies icy emotional emptiness, dread, and pitiless cold.",
+        "uk": "Мовчазний страж Азкабану в чорному балахоні, чия сама присутність висмоктує тепло, надію й радісні спогади, залишаючи лише крижаний холод. Архетип емоційної порожнечі, невблаганного тиску й абсолютної безжальності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [8, 32],
+        "modesty": [50, 100],
+        "fearfulness": [4, 32],
+        "anxiety": [6, 32],
+        "dependence": [3, 32],
+        "sentimentality": [2, 26],
+        "expressiveness": [6, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [4, 26],
+        "liveliness": [2, 26],
+        "forgiveness": [3, 32],
+        "gentleness": [2, 26],
+        "flexibility": [3, 32],
+        "patience": [94, 26],
+        "organisation": [50, 100],
+        "diligence": [86, 32],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [38, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "newt-scamander",
+      "name": {
+        "en": "Newt Scamander (Fantastic Beasts)",
+        "uk": "Ньют Скамандер («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Shy, blue-coated Hufflepuff magizoologist who carries an entire sanctuary of magical creatures inside an enchanted suitcase, avoiding eye contact with humans while speaking effortlessly to beasts. Embodies gentle empathy, encyclopedic curiosity, and quiet, unshakeable integrity.",
+        "uk": "Сором'язливий гафелпафець-магізоолог у синьому пальті, який носить цілий заповідник магічних істот у зачарованій валізі й значно краще ладнає зі звірами, ніж із людьми. Архетип тихої емпатії, дослідницької пристрасті й чистої совісті."
+      },
+      "traits": {
+        "sincerity": [95, 32],
+        "fairness": [97, 32],
+        "greedAvoidance": [97, 32],
+        "modesty": [96, 26],
+        "fearfulness": [42, 37],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [16, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [96, 26],
+        "flexibility": [92, 32],
+        "patience": [96, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [88, 32],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [95, 32],
+        "inquisitiveness": [99, 26],
+        "creativity": [94, 26],
+        "unconventionality": [92, 32]
+      }
+    },
+    {
+      "id": "jacob-kowalski",
+      "name": {
+        "en": "Jacob Kowalski (Fantastic Beasts)",
+        "uk": "Якоб Ковальський («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Warm, big-hearted 1920s New York No-Maj factory worker who dreams of opening a bakery and stumbles headfirst into the wizarding world — winning everyone over with humor, courage, and pure humanity. Embodies grounded warmth, joy, and everyday bravery.",
+        "uk": "Щирий і добродушний нью-йоркський пекар-маґл 1920-х, який випадково потрапляє в магічний світ і підкорює чарівників людяністю, гумором і безстрашним серцем. Архетип теплої щирості, оптимізму й простої життєвої відваги."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [95, 31],
+        "greedAvoidance": [92, 26],
+        "modesty": [97, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [42, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [92, 31],
+        "sociability": [94, 26],
+        "liveliness": [92, 26],
+        "forgiveness": [95, 31],
+        "gentleness": [96, 26],
+        "flexibility": [94, 31],
+        "patience": [94, 31],
+        "organisation": [69, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [80, 31]
+      }
+    },
+    {
+      "id": "tina-goldstein",
+      "name": {
+        "en": "Tina Goldstein (Fantastic Beasts)",
+        "uk": "Тіна Ґольдштейн («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Earnest, fiercely principled MACUSA Auror who got demoted for defending an abused child against protocol — serious, determined, and quietly tender beneath her strict trench-coat professionalism. Embodies moral grit, diligence, and protective duty.",
+        "uk": "Принципова й серйозна аврорка МАКУСА, яку понизили за те, що вона порушила протокол заради порятунку дитини: зібрана, справедлива й ніжна за суворим виглядом. Архетип морального обов'язку, наполегливості та відповідальності."
+      },
+      "traits": {
+        "sincerity": [94, 25],
+        "fairness": [96, 25],
+        "greedAvoidance": [89, 30],
+        "modesty": [94, 30],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [58, 36],
+        "sentimentality": [50, 100],
+        "expressiveness": [43, 36],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [71, 36],
+        "flexibility": [50, 100],
+        "patience": [58, 30],
+        "organisation": [90, 25],
+        "diligence": [94, 25],
+        "perfectionism": [92, 30],
+        "prudence": [90, 30],
+        "aestheticAppreciation": [71, 36],
+        "inquisitiveness": [50, 100],
+        "creativity": [69, 36],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "queenie-goldstein",
+      "name": {
+        "en": "Queenie Goldstein (Fantastic Beasts)",
+        "uk": "Квіні Ґольдштейн («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Radiant, warm-hearted Legilimens who effortlessly reads minds, cooks strudel with a flick of her wand, and craves love and acceptance so intensely that Grindelwald manipulates her gentle heart. Embodies extreme empathy, charm, and emotional vulnerability.",
+        "uk": "Чарівна й чуйна виманолог, яка легко читає думки й настільки відчайдушно прагне права на кохання, що стає вразливою для солодких обіцянок Ґріндельвальда. Архетип надчутливої емпатії, ніжності та емоційної відкритості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [78, 32],
+        "fearfulness": [90, 32],
+        "anxiety": [84, 32],
+        "dependence": [88, 26],
+        "sentimentality": [96, 26],
+        "expressiveness": [88, 26],
+        "socialBoldness": [88, 32],
+        "sociability": [82, 32],
+        "liveliness": [50, 100],
+        "forgiveness": [97, 32],
+        "gentleness": [96, 26],
+        "flexibility": [87, 32],
+        "patience": [92, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [26, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [85, 32]
+      }
+    },
+    {
+      "id": "credence-barebone",
+      "name": {
+        "en": "Credence Barebone (Fantastic Beasts)",
+        "uk": "Креденс Бербоун («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Traumatized, repressed young Obscurial raised under cruel abuse whose bottled-up terror and desperate hunger for identity unleash devastating dark power. Embodies deep emotional pain, isolation, and volatile vulnerability.",
+        "uk": "Зранений і пригнічений юнак-обскурій, вихований у жорстокості, чий прихований страх і відчайдушний пошук власного коріння вивільняють руйнівну темну силу. Архетип глибокої травми, самотності та вибухової вразливості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [64, 36],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [86, 25],
+        "anxiety": [96, 25],
+        "dependence": [88, 25],
+        "sentimentality": [93, 30],
+        "expressiveness": [12, 30],
+        "socialBoldness": [15, 30],
+        "sociability": [8, 25],
+        "liveliness": [18, 30],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [22, 30],
+        "organisation": [50, 100],
+        "diligence": [30, 36],
+        "perfectionism": [36, 36],
+        "prudence": [29, 36],
+        "aestheticAppreciation": [65, 36],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "leta-lestrange",
+      "name": {
+        "en": "Leta Lestrange (Fantastic Beasts)",
+        "uk": "Лета Лестранж («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Sharp, elegant, guilt-haunted witch from a dark pure-blood family who carries a tragic childhood secret yet stands up defiantly to Grindelwald to save the Scamander brothers. Embodies complex pride, hidden remorse, and fierce sacrificial courage.",
+        "uk": "Витончена, гостра й обтяжена тяжкою дитячою провиною спадкоємиця роду Лестранжів, яка в критичну мить безстрашно кидає виклик Ґріндельвальду заради порятунку братів Скамандерів. Архетип складної гордості, болю й відчайдушної мужності."
+      },
+      "traits": {
+        "sincerity": [62, 22],
+        "fairness": [65, 27],
+        "greedAvoidance": [62, 27],
+        "modesty": [50, 100],
+        "fearfulness": [14, 19],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [74, 22],
+        "expressiveness": [50, 100],
+        "socialBoldness": [78, 22],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [40, 27],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [70, 27],
+        "diligence": [65, 27],
+        "perfectionism": [74, 27],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [84, 19],
+        "inquisitiveness": [73, 27],
+        "creativity": [73, 27],
+        "unconventionality": [74, 27]
+      }
+    },
+    {
+      "id": "theseus-scamander",
+      "name": {
+        "en": "Theseus Scamander (Fantastic Beasts)",
+        "uk": "Тесей Скамандер («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Polished, charismatic war hero and Head of the British Auror Office — Newt's outgoing, rule-respecting older brother who loves big hugs, commands respect effortlessly, and fiercely protects his sibling. Embodies gallant leadership, warmth, and structured courage.",
+        "uk": "Харизматичний герой війни й голова британських аврорів — старший брат Ньюта, який поєднує бездоганну виправку й авторитет із щирим теплом та обіймами. Архетип шляхетного лідерства, дисципліни й братерської опори."
+      },
+      "traits": {
+        "sincerity": [93, 32],
+        "fairness": [92, 26],
+        "greedAvoidance": [94, 32],
+        "modesty": [82, 32],
+        "fearfulness": [10, 26],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [82, 32],
+        "socialBoldness": [90, 26],
+        "sociability": [86, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [77, 32],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [90, 26],
+        "diligence": [93, 32],
+        "perfectionism": [87, 32],
+        "prudence": [93, 32],
+        "aestheticAppreciation": [68, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "yusuf-kama",
+      "name": {
+        "en": "Yusuf Kama (Fantastic Beasts)",
+        "uk": "Юсуф Кама («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Brooding, relentless French-Senegalese wizard bound by an Unbreakable Vow to avenge his mother — intense, secretive, and deeply scarred by family tragedy, yet fiercely loyal once allied with Dumbledore. Embodies somber focus, honor, and unforgiving resolve.",
+        "uk": "Похмурий і зосереджений чарівник, зв'язаний Непорушною клятвою помститися за матір: мовчазний, глибоко зранений, але безмежно вірний у спільній боротьбі. Архетип суворої одержимості, честі та незламної витримки."
+      },
+      "traits": {
+        "sincerity": [80, 31],
+        "fairness": [76, 31],
+        "greedAvoidance": [74, 37],
+        "modesty": [79, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [72, 31],
+        "expressiveness": [25, 31],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 25],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 25],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [84, 25],
+        "organisation": [83, 31],
+        "diligence": [90, 25],
+        "perfectionism": [91, 31],
+        "prudence": [87, 31],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [73, 37]
+      }
+    },
+    {
+      "id": "lally-hicks",
+      "name": {
+        "en": "Eulalie 'Lally' Hicks (Fantastic Beasts)",
+        "uk": "Юлалі «Лаллі» Гікс («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Razor-sharp, fast-talking Ilvermorny Charms professor who recruits Jacob with effortless wit, reads people instantly, and duels dark wizards with dazzling style and optimism. Embodies intellectual brilliance, charisma, and fearless energy.",
+        "uk": "Гостророзумна й блискуча професорка замовлянь з Ілверморні, яка легко переконує Якоба, миттєво читає людей і перемагає темних магів із грацією та гумором. Архетип інтелектуальної харизми, впевненості й живого драйву."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [91, 32],
+        "greedAvoidance": [89, 32],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [12, 26],
+        "dependence": [12, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [90, 32],
+        "socialBoldness": [94, 26],
+        "sociability": [96, 32],
+        "liveliness": [92, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [80, 32],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [90, 26],
+        "perfectionism": [50, 100],
+        "prudence": [91, 32],
+        "aestheticAppreciation": [94, 32],
+        "inquisitiveness": [94, 26],
+        "creativity": [97, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "bunty-broadacre",
+      "name": {
+        "en": "Bunty Broadacre (Fantastic Beasts)",
+        "uk": "Банті Бродакр («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Devoted, quiet, hyper-capable assistant to Newt Scamander who tends dangerous beasts without flinching and secretly pulls off the crucial duplicate-suitcase mission to fool Grindelwald. Embodies humble competence, quiet devotion, and steel reliability.",
+        "uk": "Тиха, скромна й неймовірно надійна помічниця Ньюта Скамандера, яка без страху доглядає небезпечних звірів і виконує ключову секретну місію з підміни валіз проти Ґріндельвальда. Архетип скромної майстерності, відданості й залізної витримки."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [92, 31],
+        "greedAvoidance": [97, 31],
+        "modesty": [98, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [45, 37],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [24, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [87, 31],
+        "gentleness": [89, 31],
+        "flexibility": [50, 100],
+        "patience": [91, 31],
+        "organisation": [92, 26],
+        "diligence": [96, 26],
+        "perfectionism": [88, 31],
+        "prudence": [93, 31],
+        "aestheticAppreciation": [80, 31],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "seraphina-picquery",
+      "name": {
+        "en": "Seraphina Picquery (Fantastic Beasts)",
+        "uk": "Серафіна Піквері («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Regal, razor-stern President of MACUSA in 1920s New York who enforces strict magical secrecy to prevent war with No-Majs, projecting icy authority and zero patience for chaos. Embodies commanding discipline, pragmatism, and formidable poise.",
+        "uk": "Велична й сувора президентка МАКУСА у Нью-Йорку 1920-х, яка залізною рукою береже таємницю магічного світу від війни з маґлами й не терпить хаосу. Архетип владного порядку, прагматизму й крижаної витримки."
+      },
+      "traits": {
+        "sincerity": [79, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [80, 32],
+        "modesty": [80, 32],
+        "fearfulness": [10, 26],
+        "anxiety": [21, 32],
+        "dependence": [20, 32],
+        "sentimentality": [11, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [92, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [16, 26],
+        "patience": [50, 100],
+        "organisation": [96, 26],
+        "diligence": [96, 32],
+        "perfectionism": [97, 32],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [59, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "percival-graves",
+      "name": {
+        "en": "Percival Graves (Fantastic Beasts)",
+        "uk": "Персіваль Ґрейвс («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Sleek, intimidating Director of Magical Security in New York — sharp-dressed, brooding, and ruthlessly persuasive in the shadows (as Grindelwald's chillingly effective persona). Embodies noir authority, intensity, and dark magnetism.",
+        "uk": "Холодний і стильний очільник магічної безпеки Нью-Йорка — стриманий, владний і небезпечно переконливий у тіні (культовий нуарний образ із першого фільму). Архетип темної харизми, контролю й крижаної зосередженості."
+      },
+      "traits": {
+        "sincerity": [12, 26],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 32],
+        "anxiety": [8, 26],
+        "dependence": [8, 32],
+        "sentimentality": [15, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [90, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [15, 32],
+        "flexibility": [15, 32],
+        "patience": [50, 100],
+        "organisation": [92, 26],
+        "diligence": [93, 32],
+        "perfectionism": [93, 32],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [82, 32],
+        "creativity": [83, 32],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "vinda-rosier",
+      "name": {
+        "en": "Vinda Rosier (Fantastic Beasts)",
+        "uk": "Вінде Розьє («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Impeccably glamorous, icy-calm right-hand lieutenant of Grindelwald who commits ruthless acts without ever raising her voice or ruffling her Parisian style. Embodies aristocratic fanaticism, composure, and lethal elegance.",
+        "uk": "Бездоганно елегантна й крижано спокійна права рука Ґріндельвальда, яка чинить найжорстокіші речі, навіть не підвищуючи голосу. Архетип аристократичного фанатизму, холоднокровності та витонченої безжальності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [9, 32],
+        "modesty": [50, 100],
+        "fearfulness": [4, 32],
+        "anxiety": [6, 26],
+        "dependence": [9, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [46, 37],
+        "liveliness": [50, 100],
+        "forgiveness": [13, 32],
+        "gentleness": [6, 26],
+        "flexibility": [12, 26],
+        "patience": [13, 32],
+        "organisation": [92, 26],
+        "diligence": [94, 32],
+        "perfectionism": [88, 32],
+        "prudence": [89, 32],
+        "aestheticAppreciation": [88, 26],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "nagini-maledictus",
+      "name": {
+        "en": "Nagini (Maledictus, Fantastic Beasts)",
+        "uk": "Наджіні (Маледиктус, «Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Tragic, fierce circus performer cursed to eventually become a snake forever — deeply protective of Credence, distrustful of abusers, and quietly fighting to hold onto her humanity. Embodies wounded loyalty, resilience, and quiet intensity.",
+        "uk": "Трагічна героїня, проклята назавжди перетворитися на змію: недовірлива до кривдників, але безмежно віддана Креденсу й готова боротися за залишки своєї людяності. Архетип зраненої вірності, стійкості й тихої сили."
+      },
+      "traits": {
+        "sincerity": [86, 20],
+        "fairness": [84, 23],
+        "greedAvoidance": [76, 23],
+        "modesty": [81, 23],
+        "fearfulness": [24, 23],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [82, 20],
+        "expressiveness": [27, 29],
+        "socialBoldness": [31, 29],
+        "sociability": [20, 20],
+        "liveliness": [26, 29],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [64, 23],
+        "organisation": [62, 29],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [71, 29],
+        "inquisitiveness": [50, 100],
+        "creativity": [73, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "mary-lou-barebone",
+      "name": {
+        "en": "Mary Lou Barebone (Fantastic Beasts)",
+        "uk": "Мері Лу Бербоун («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Cold, fanatical leader of the anti-witchcraft New Salem Philanthropic Society who preaches self-righteous terror in the streets while cruelly abusing her adopted children at home. Embodies rigid fanaticism, cruelty, and closed-minded zealotry.",
+        "uk": "Холодна й фанатична очільниця антимагічного руху «Нових Салемців», яка проповідує страх на вулицях і жорстоко знущається з прийомних дітей удома. Архетип жорстокого фанатизму, догматизму й сліпої нетерпимості."
+      },
+      "traits": {
+        "sincerity": [13, 31],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [27, 37],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [61, 37],
+        "forgiveness": [3, 31],
+        "gentleness": [2, 26],
+        "flexibility": [4, 26],
+        "patience": [6, 31],
+        "organisation": [90, 26],
+        "diligence": [93, 31],
+        "perfectionism": [50, 100],
+        "prudence": [92, 31],
+        "aestheticAppreciation": [6, 31],
+        "inquisitiveness": [6, 26],
+        "creativity": [8, 31],
+        "unconventionality": [4, 26]
+      }
+    },
+    {
+      "id": "gnarlak",
+      "name": {
+        "en": "Gnarlak (Fantastic Beasts)",
+        "uk": "Ґнарлак («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Cigar-smoking, jazz-club-running goblin gangster in 1920s New York who trades black-market intel for shiny rarities and sells out Newt to MACUSA the instant the price is right. Embodies noir opportunism, greed, and slick street cynicism.",
+        "uk": "Гоблін-гангстер із підпільного джаз-клубу Нью-Йорка 1920-х, який торгує інформацією за блискучі диковинки й миттєво здає Ньюта владі заради вигоди. Архетип нуарного цинізму, жадібності та хитрого розрахунку."
+      },
+      "traits": {
+        "sincerity": [6, 26],
+        "fairness": [8, 26],
+        "greedAvoidance": [4, 26],
+        "modesty": [8, 32],
+        "fearfulness": [18, 32],
+        "anxiety": [50, 100],
+        "dependence": [17, 32],
+        "sentimentality": [15, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [14, 32],
+        "gentleness": [17, 32],
+        "flexibility": [14, 32],
+        "patience": [12, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [82, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [62, 37],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "niffler",
+      "name": {
+        "en": "Niffler (Fantastic Beasts)",
+        "uk": "Ніфлер / Нюхлер («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Fluffy, platypus-like little troublemaker with a bottomless belly pouch who breaks into banks and jewelry shops driven by an unstoppable, hilarious obsession with anything shiny. Embodies chaotic greed, clever mischief, and irresistible charm.",
+        "uk": "Пухнастий, схожий на качкодзьоба бешкетник із бездонною сумкою на животі, який грабує банки й ювелірні крамниці через нестримну любов до всього блискучого. Архетип хаотичної жадібності, кмітливої витівки й чарівного нахабства."
+      },
+      "traits": {
+        "sincerity": [13, 32],
+        "fairness": [8, 32],
+        "greedAvoidance": [2, 26],
+        "modesty": [12, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [22, 32],
+        "expressiveness": [92, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [92, 32],
+        "liveliness": [92, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [42, 37],
+        "organisation": [14, 26],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [10, 26],
+        "aestheticAppreciation": [85, 32],
+        "inquisitiveness": [50, 100],
+        "creativity": [88, 26],
+        "unconventionality": [85, 32]
+      }
+    },
+    {
+      "id": "pickett-bowtruckle",
+      "name": {
+        "en": "Pickett the Bowtruckle (Fantastic Beasts)",
+        "uk": "Пікетт (Посіпака Ньюта, «Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Tiny twig-like forest guardian riding in Newt's breast pocket — clingy, easily offended when threatened with trade, yet fiercely loyal and a genius at picking impossible locks. Embodies sensitive attachment, quirky loyalty, and nimble precision.",
+        "uk": "Крихітний охоронець дерев у нагрудній кишені Ньюта: прив'язливий, образливий, але безмежно вірний і геніальний майстер відкривання будь-яких замків. Архетип чутливої прив'язаності, тонкої майстерності та відданості."
+      },
+      "traits": {
+        "sincerity": [90, 26],
+        "fairness": [84, 31],
+        "greedAvoidance": [85, 31],
+        "modesty": [81, 31],
+        "fearfulness": [68, 31],
+        "anxiety": [50, 100],
+        "dependence": [92, 26],
+        "sentimentality": [88, 26],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [41, 37],
+        "forgiveness": [79, 31],
+        "gentleness": [77, 31],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [80, 26],
+        "perfectionism": [75, 31],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [77, 31],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [77, 31]
+      }
+    },
+    {
+      "id": "demiguise",
+      "name": {
+        "en": "Demiguise (Fantastic Beasts)",
+        "uk": "Демимаска / Деміґайз («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Peaceful, silvery, ape-like magical creature that turns invisible at will and sees the immediate probable future — escaping danger calmly before conflict even starts. Embodies serene foresight, quiet avoidance, and gentle wisdom.",
+        "uk": "Мирна срібляста істота, яка вміє ставати невидимою й бачити найближче ймовірне майбутнє, тихо уникаючи небезпеки ще до початку конфлікту. Архетип спокійної передбачливості, делікатності та тихої мудрості."
+      },
+      "traits": {
+        "sincerity": [88, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [88, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [42, 37],
+        "expressiveness": [12, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [8, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [97, 32],
+        "gentleness": [94, 26],
+        "flexibility": [97, 32],
+        "patience": [94, 26],
+        "organisation": [50, 100],
+        "diligence": [90, 32],
+        "perfectionism": [50, 100],
+        "prudence": [96, 26],
+        "aestheticAppreciation": [90, 32],
+        "inquisitiveness": [86, 26],
+        "creativity": [50, 100],
+        "unconventionality": [89, 32]
+      }
+    },
+    {
+      "id": "occamy",
+      "name": {
+        "en": "Occamy (Fantastic Beasts)",
+        "uk": "Окамі («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Plumed, two-legged winged serpent that is 'choranaptyxic' — expanding to fill an entire room or shrinking into a teapot as needed — fiercely protective of its pure-silver eggs. Embodies extraordinary adaptability, beauty, and fierce territorial defense.",
+        "uk": "Крилатий пернатий змій, здатний розростатися на цілу кімнату або стискатися до розмірів чайника залежно від простору, й люто оберігає свої срібні яйця. Архетип феноменальної адаптивності, краси й захисної сили."
+      },
+      "traits": {
+        "sincerity": [68, 31],
+        "fairness": [67, 31],
+        "greedAvoidance": [70, 31],
+        "modesty": [50, 100],
+        "fearfulness": [22, 26],
+        "anxiety": [50, 100],
+        "dependence": [31, 31],
+        "sentimentality": [31, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [44, 31],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [30, 26],
+        "flexibility": [92, 22],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [64, 31],
+        "aestheticAppreciation": [94, 22],
+        "inquisitiveness": [91, 26],
+        "creativity": [95, 26],
+        "unconventionality": [94, 22]
+      }
+    },
+    {
+      "id": "qilin-fb",
+      "name": {
+        "en": "Qilin (Fantastic Beasts)",
+        "uk": "Кілін («Фантастичні звірі»)"
+      },
+      "description": {
+        "en": "Rare, luminous deer-like magical creature revered for its ability to look straight into a person's soul, bow only to the pure of heart, and glimpse the future. Embodies absolute integrity, serenity, and incorruptible moral clarity.",
+        "uk": "Рідкісна світла магічна істота, здатна зазирнути просто в душу людини, вклоняється лише справді чистим серцем і відчуває майбутнє. Архетип абсолютної чесності, непохитної чистоти й спокійної величі."
+      },
+      "traits": {
+        "sincerity": [99, 26],
+        "fairness": [99, 26],
+        "greedAvoidance": [99, 26],
+        "modesty": [93, 32],
+        "fearfulness": [20, 32],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [31, 37],
+        "forgiveness": [91, 32],
+        "gentleness": [96, 26],
+        "flexibility": [95, 32],
+        "patience": [94, 26],
+        "organisation": [86, 32],
+        "diligence": [84, 32],
+        "perfectionism": [50, 100],
+        "prudence": [86, 32],
+        "aestheticAppreciation": [85, 32],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    }
+  ]
+}

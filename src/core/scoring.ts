@@ -33,13 +33,16 @@ export function rank(profile: Profile, mapping: Mapping) {
 }
 
 export function summaryMatches(profile: Profile, mappings: Mapping[]) {
-  const all = mappings.flatMap(mapping => mapping.archetypes.map(archetype => ({
-    ...match(profile, mapping.model, archetype), mapping,
-  })))
-  const tie = (a: typeof all[number], b: typeof all[number]) =>
-    a.mapping.id.localeCompare(b.mapping.id, 'en') || a.archetype.id.localeCompare(b.archetype.id, 'en')
+  const extremes = mappings.map(mapping => {
+    const ranked = rank(profile, mapping)
+    const lowest = ranked[ranked.length - 1].affinity
+    const least = ranked.find(entry => entry.affinity === lowest)!
+    return { closest: { ...ranked[0], mapping }, least: { ...least, mapping } }
+  })
+  const byMapping = (a: typeof extremes[number]['closest'], b: typeof extremes[number]['closest']) =>
+    a.mapping.id.localeCompare(b.mapping.id, 'en')
   return {
-    closest: [...all].sort((a, b) => b.affinity - a.affinity || tie(a, b)).slice(0, 5),
-    least: [...all].sort((a, b) => a.affinity - b.affinity || tie(a, b)).slice(0, 5),
+    closest: extremes.map(entry => entry.closest).sort((a, b) => b.affinity - a.affinity || byMapping(a, b)).slice(0, 5),
+    least: extremes.map(entry => entry.least).sort((a, b) => a.affinity - b.affinity || byMapping(a, b)).slice(0, 5),
   }
 }
