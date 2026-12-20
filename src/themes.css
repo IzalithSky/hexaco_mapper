@@ -1,0 +1,161 @@
+:root:is([data-theme="light"], [data-theme="xp"]) {
+  color-scheme: light;
+  --primary-ink: #fff;
+  --teal: #176b68;
+  --error: #a7252c;
+  --chart-ring: #b3a68a;
+  --chart-axis: #897758;
+  --chart-band: #c1934c;
+  --chart-player-fill: #278f89;
+  --legend-band: #f0d6a3;
+  --legend-band-border: #a77d39;
+  --range-track: #e2d9c8;
+}
+
+:root[data-theme="light"] {
+  --text: #2b241d;
+  --muted: #615646;
+  --line: #cdbfa9;
+  --bg: #f8f4eb;
+  --panel: #fffdf8;
+  --raised: #f0e8da;
+  --gold: #7a4f17;
+  --control-border: #9b8567;
+  --primary-hover: #694211;
+  --header-bg: #f1e8d9;
+  --seal-border: #9b8056;
+  --hero-shade: #f0e2c9;
+  --selected-bg: #f5e7ce;
+}
+
+:root[data-theme="xp"] {
+  --body-font: Tahoma, "Segoe UI", system-ui, sans-serif;
+  --heading-font: var(--body-font);
+  --text: #182644;
+  --muted: #465776;
+  --line: #a8b3c9;
+  --bg: #e4ebf8;
+  --panel: #fffaf0;
+  --raised: #f2f5fd;
+  --gold: #815013;
+  --control-border: #7185ae;
+  --primary-hover: #224680;
+  --header-bg: linear-gradient(#315aaa, #214282);
+  --header-ink: #fff;
+  --header-muted: #e3ebff;
+  --header-accent: #ffe1a1;
+  --seal-border: #c7dcff;
+  --hero-shade: #e4eefc;
+  --selected-bg: #e1ebff;
+}
+
+[data-theme="xp"] :is(button, .button, select) {
+  background: linear-gradient(#fff, #e3ebfb);
+  box-shadow: inset 0 1px #fff;
+}
+
+[data-theme="xp"] .primary {
+  background: linear-gradient(#4b71bf, #315398);
+  border-color: #314f89;
+  box-shadow: inset 0 1px #7799dc;
+}
+
+[data-theme="xp"] .primary:hover {
+  background: var(--primary-hover);
+}
+
+[data-theme="xp"] :is(.panel, .hero) {
+  border-color: #94a9d0;
+  box-shadow: inset 0 1px #fff, 0 3px 12px #25467c19;
+}
+
+[data-theme="xp"] .sheet-heading .eyebrow {
+  background: linear-gradient(#dfeafe, #edf3ff);
+  color: #28467e;
+  border: 1px solid #bccbe6;
+  border-radius: .24rem;
+  padding: .35rem .55rem;
+}
+
+[data-theme="xp"] .topbar :focus-visible {
+  outline-color: #ffe1a1;
+}
+
+:root[data-theme="rpgui"] {
+  --text: #fff0d4;
+  --muted: #d6c0a3;
+  --line: #866044;
+  --bg: #24202b;
+  --panel: #3a2c22;
+  --raised: #503723;
+  --gold: #ffda88;
+  --teal: #9eedc6;
+  --control-border: #bc966c;
+  --primary-ink: #291807;
+  --primary-hover: #ffe4ab;
+  --header-bg: #372428;
+  --seal-border: #d3aa60;
+  --hero-shade: #65402c;
+  --selected-bg: #62462e;
+  --chart-ring: #9c7853;
+  --chart-axis: #b48b60;
+  --chart-band: #caa054;
+  --chart-player-fill: #6fc5a6;
+  --legend-band: #725631;
+  --legend-band-border: #b48b52;
+  --range-track: #604531;
+}
+
+/* RPGUI textures are bundled locally. The image slices use the upstream frame edges. */
+[data-theme="rpgui"] :is(.panel, .hero) {
+  background: var(--panel);
+  background-image: linear-gradient(#4d2a1966, #4d2a1966), url('./assets/rpgui/background-image.png');
+  border: 9px solid var(--line);
+  border-image: url('./assets/rpgui/border-image.png') 6 / 9px round;
+  image-rendering: pixelated;
+}
+
+[data-theme="rpgui"] :is(.hero, .sheet) {
+  border-image-source: url('./assets/rpgui/border-image-golden.png');
+  border-image-slice: 4;
+}
+
+[data-theme="rpgui"] .hero {
+  background-image:
+    radial-gradient(ellipse at 0 0, #9c54244a, transparent 70%),
+    url('./assets/rpgui/background-image.png');
+}
+
+[data-theme="rpgui"] :is(button, .button):not(.primary) {
+  background: var(--raised);
+  background-image: linear-gradient(var(--button-shade, #271207a6), var(--button-shade, #271207a6)),
+    url('./assets/rpgui/button.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-color: var(--control-border);
+  text-shadow: 0 1px #1f1009;
+  image-rendering: pixelated;
+}
+
+[data-theme="rpgui"] :is(button, .button):not(.primary):hover {
+  --button-shade: #2712078c;
+}
+
+[data-theme="rpgui"] :is(button, .button, select, input[type="text"], input[type="search"], .preview) {
+  border-radius: .1rem;
+}
+
+[data-theme="rpgui"] .primary {
+  background: linear-gradient(#ffe5a5, #eab356);
+  box-shadow: inset 0 1px #fff2c6, inset 0 -2px #ad6628;
+}
+
+[data-theme="rpgui"] .primary:hover {
+  background: var(--primary-hover);
+}
+
+[data-theme="rpgui"] .seal {
+  border-radius: .1rem;
+  box-shadow: inset 0 0 0 2px #574027;
+}

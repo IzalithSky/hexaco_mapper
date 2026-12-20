@@ -11,6 +11,7 @@ import { match, rank } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, parseScore, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { dataKey, fresh, start } from '../src/state'
+import { startTheme, themeKey } from '../src/theme'
 
 function validated(raw: unknown, bundled = false): Mapping {
   const result = validateMapping(raw, bundled)
@@ -167,6 +168,25 @@ test('saved selections and custom imports survive the new built-in IDs', () => {
         selected: [wow.id, 'lineage-2-c6-imported-2', other.id],
       },
     })
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})
+
+
+test('theme startup restores a valid preference and defaults to dark otherwise', () => {
+  const storage = new Map<string, string>()
+  vi.stubGlobal('localStorage', { getItem: (key: string) => storage.get(key) ?? null })
+  try {
+    expect(startTheme()).toBe('dark')
+    for (const theme of ['dark', 'light', 'xp', 'rpgui']) {
+      storage.set(themeKey, theme)
+      expect(startTheme()).toBe(theme)
+    }
+    storage.set(themeKey, '__proto__')
+    expect(startTheme()).toBe('dark')
+    vi.stubGlobal('localStorage', { getItem: () => { throw new Error('Storage denied') } })
+    expect(startTheme()).toBe('dark')
   } finally {
     vi.unstubAllGlobals()
   }

@@ -18,7 +18,9 @@ The production build goes in `dist/`. Serve that directory with any static HTTP 
 
 All three built-in collections are available in **Browse archetypes** and the collection picker. D&D is preselected for new profiles. Each selected collection gets its own ranking. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
 
-The site keeps the language preference in local storage. Answers, profiles, drafts, selections, and imported files stay in memory unless **Save progress on this device** is enabled. **Clear local data** clears both the current personality data and the locally saved copy. An imported deep link requires the relevant mapping on that browser.
+Use the header dropdowns to switch languages or choose Basic dark, Basic light, XP or RPGUI. The site remembers both preferences in local storage. Answers, profiles, drafts, selections, and imported files stay in memory unless **Save progress on this device** is enabled. **Clear local data** clears both the current personality data and the locally saved copy. An imported deep link requires the relevant mapping on that browser.
+
+The XP theme uses a custom blue-and-cream palette with beveled controls. The RPGUI theme uses unchanged frame, background and button sprites from [RPGUI](https://github.com/RonenNess/RPGUI/tree/048859e6e1a73bd8f5615555609db098beba4e9c). The upstream project credits Michele Bucelli for the public-domain graphics. Its [license notice](src/assets/rpgui/LICENSE.txt) is included.
 
 ## Add a mapping
 

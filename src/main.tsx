@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Browse, Name, Results, browseHref, type BrowseDraft } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
@@ -7,7 +7,9 @@ import { profileSummary, type Profile } from './core/traits'
 import { translator, type Message } from './i18n'
 import { bundledCatalogues, bundledMappings, defaultMappingId } from './data/bundled'
 import { dataKey, fresh, languageKey, readMapping, start, startLanguage, type ImportResult, type PersonalData } from './state'
+import { parseTheme, startTheme, themeKey, themeLabels } from './theme'
 import './styles.css'
+import './themes.css'
 
 const base = import.meta.env.BASE_URL
 const homeBrowse = browseHref(defaultMappingId)
@@ -26,6 +28,7 @@ function App() {
   const update = (change: (previous: PersonalData) => PersonalData) =>
     setStore(previous => ({ ...previous, data: change(previous.data) }))
   const [language, setLanguage] = useState(startLanguage)
+  const [theme, setTheme] = useState(startTheme)
   const [saving, setSaving] = useState(initial.saving)
   const [storageError, setStorageError] = useState(false)
   const [cleared, setCleared] = useState(false)
@@ -63,6 +66,13 @@ function App() {
     document.title = titleKey === 'title' ? i.t('title') : `${i.t(titleKey)} · ${i.t('title')}`
     try { localStorage.setItem(languageKey, language) } catch { /* Browser storage may be disabled. */ }
   }, [language, titleKey])
+  useLayoutEffect(() => {
+    const root = document.documentElement
+    root.dataset.theme = theme
+    const background = getComputedStyle(root).getPropertyValue('--bg').trim()
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', background)
+    try { localStorage.setItem(themeKey, theme) } catch { /* Browser storage may be disabled. */ }
+  }, [theme])
   useEffect(() => {
     try {
       if (saving) localStorage.setItem(dataKey, JSON.stringify(data))
@@ -162,9 +172,14 @@ function App() {
           </a>}
           {data.profile && <a href="#/results" aria-current={page === 'results' ? 'page' : undefined}>{i.t('matches')}</a>}
         </nav>
-        <select className="language" aria-label={i.t('language')} value={language} onChange={event => setLanguage(event.target.value === 'uk' ? 'uk' : 'en')}>
-          <option value="en" lang="en">English</option><option value="uk" lang="uk">Українська</option>
-        </select>
+        <div className="preferences">
+          <select aria-label={i.t('language')} value={language} onChange={event => setLanguage(event.target.value === 'uk' ? 'uk' : 'en')}>
+            <option value="en" lang="en">English</option><option value="uk" lang="uk">Українська</option>
+          </select>
+          <select aria-label={i.t('theme')} value={theme} onChange={event => setTheme(parseTheme(event.target.value))}>
+            {Object.entries(themeLabels).map(([value, label]) => <option key={value} value={value}>{i.t(label)}</option>)}
+          </select>
+        </div>
       </div>
     </header>
     <main className="container" tabIndex={-1}>
