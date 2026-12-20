@@ -1,9 +1,11 @@
 import { useEffect, useId, useMemo, useState } from 'react'
 import { localized, type Mapping } from '../core/mapping'
 import type { Profile } from '../core/traits'
+import { profileShareLink } from '../core/share-link'
 import type { I18n, Message } from '../i18n'
 import { shareResults } from '../share/results'
 import type { Theme } from '../theme'
+import { CopyableText } from './CopyableText'
 
 export function ShareMatches({ i, mappings, profile, neutral, theme }: {
   i: I18n; mappings: Mapping[]; profile: Profile; neutral: boolean; theme: Theme
@@ -17,6 +19,7 @@ export function ShareMatches({ i, mappings, profile, neutral, theme }: {
   const [sharing, setSharing] = useState(false)
   const results = useMemo(() => shareResults(profile, mappings), [profile, mappings])
   const available = !neutral && mappings.length > 0
+  const link = neutral ? undefined : profileShareLink(profile.values, location.href)
   const version = useMemo(() => ({}), [results, theme, i.language, retry, open, available])
   const ready = image?.version === version ? image : undefined
 
@@ -83,7 +86,10 @@ export function ShareMatches({ i, mappings, profile, neutral, theme }: {
         {i.t(open && available ? 'shareHide' : 'shareCreate')}
       </button>
     </div>
-    {!available && <p className="muted">{i.t(neutral ? 'shareNeedsScores' : 'noVisibleMappings')}</p>}
+    {link ? <>
+      <CopyableText key={link} i={i} label="matchLink" action="copyMatchLink" text={link} />
+      <p className="muted">{i.t('matchLinkHelp')}</p>
+    </> : <p className="muted">{i.t('shareNeedsScores')}</p>}
     <div id={`${id}-preview`} hidden={!open || !available} aria-busy={open && available && !ready && !error}>
       {error ? <div role="alert">
         <p className="error">{i.t('shareImageError')}</p>

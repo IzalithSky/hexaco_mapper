@@ -9,8 +9,9 @@ Added catalogues:
 | Scientists, Philosophers & Inventors | 300 | 14 |
 | Historical Political Figures | 501 | 14 |
 | World Religions & Mythology | 130 | 24 |
+| SCP Foundation Universe v2 | 206 | 14 |
 
-The first two files identify themselves as `ipip-hexaco-24-v1` but omit ten facets per entry. To meet the existing 24-facet schema, missing facets use `[50, 40]`: a neutral centre and broad tolerance, matching the supplied catalogues' convention for unspecified traits. Every supplied centre, tolerance, ID, name and description is preserved. The downloadable built-in files include the completed 24 facets so they can be imported again.
+The Thinkers, Political Figures and SCP Foundation files omit ten facets per entry. The omitted facets vary by entry in the SCP file. Missing facets use `[50, 40]`, which sets a neutral centre and broad tolerance. Every supplied centre, tolerance, ID, name and description is preserved. The downloadable built-in files include the completed 24 facets so they can be imported again.
 
 Missing facets in Scientists, Philosophers & Inventors: fairness, greedAvoidance, modesty, anxiety, expressiveness, socialBoldness, liveliness, patience, organisation, perfectionism.
 

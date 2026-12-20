@@ -14,7 +14,7 @@ import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
 import { dataKey, fresh, languageKey, progressKey, saveProgress, start, startLanguage } from '../src/state'
 import { formatScoreString, parseScoreString, scoreStringPrefix } from '../src/core/score-string'
-import { readSharedSummary, summaryLink } from '../src/core/summary-link'
+import { profileShareLink, readSharedProfile } from '../src/core/share-link'
 import { startTheme, themeKey } from '../src/theme'
 import { translator } from '../src/i18n'
 import { shareResults } from '../src/share/results'
@@ -170,6 +170,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['scientists-philosophers-inventors', 'Scientists, Philosophers & Inventors (300 Thinkers)', 300],
       ['historical-political-figures', 'Historical Political Figures (501 Leaders)', 501],
       ['world-religions-mythology', 'World Religions & Mythology', 130],
+      ['scp-foundation-universe-v2', 'SCP Foundation Universe v2 (206 Archetypes)', 206],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
@@ -258,28 +259,29 @@ test('score strings preserve 24 values and reject invalid formats, lengths and r
   }
 })
 
-test('fixed summary links preserve exact scores, selections and base paths without touching storage', () => {
-  const storage = { getItem: vi.fn(), setItem: vi.fn(), removeItem: vi.fn() }
-  vi.stubGlobal('localStorage', storage)
-  try {
-    const scores = { ...detailed.values, sincerity: 62.512345678901234 }
-    const mappingIds = [catalogue.id, 'custom-category']
-    const link = summaryLink(scores, mappingIds, 'https://example.test/app/#/quiz')
+test('archetype share links are short, retain exact scores, and omit viewer settings', () => {
+  const href = 'https://example.test/app/?old=query#/matches/old-id?maps=private-category'
+  const quizScores = Object.fromEntries(facets.map((facet, index) => [facet, 25 * ((index + 11) / 10 - 1)]))
+  const manualScores = { ...detailed.values, sincerity: 62.5, fairness: 0, modesty: 100 }
+  const preciseScores = { ...detailed.values, sincerity: 62.512345678901234 }
+  for (const scores of [quizScores, manualScores, preciseScores]) {
+    const link = profileShareLink(scores, href)
     const url = new URL(link)
     expect(url.origin + url.pathname).toBe('https://example.test/app/')
-    expect(url.hash.startsWith('#/scores?')).toBe(true)
+    expect(url.search).toBe('')
+    expect(url.hash).toMatch(/^#\/matches\?p=[ab][A-Za-z0-9_-]+$/)
     const query = url.hash.split('?')[1]
-    expect(readSharedSummary(query)).toEqual({ scores, mappingIds })
-    expect(summaryLink(scores, mappingIds, link)).toBe(link)
-    expect(readSharedSummary(new URL(summaryLink(scores, [], link)).hash.split('?')[1])).toEqual({ scores, mappingIds: [] })
-    expect(readSharedSummary('profile=' + encodeURIComponent('ipip-hexaco-24-v1:' + JSON.stringify(Object.values(scores))))).toEqual({ scores })
-    expect(readSharedSummary('')).toBeUndefined()
-    expect(readSharedSummary('profile=broken&maps=custom-category')).toEqual({})
-    expect(readSharedSummary(query + ',bad/id')).toEqual({})
-    expect(storage.getItem).not.toHaveBeenCalled()
-    expect(storage.setItem).not.toHaveBeenCalled()
-    expect(storage.removeItem).not.toHaveBeenCalled()
-  } finally { vi.unstubAllGlobals() }
+    expect(readSharedProfile(query)).toEqual({ scores })
+    expect(profileShareLink(scores, link)).toBe(link)
+    expect(readSharedProfile(query.slice(0, -1))?.scores).toBeUndefined()
+    expect(link.length).toBeLessThan(scores === preciseScores ? 310 : 110)
+  }
+  const old = new URLSearchParams({ profile: formatScoreString(preciseScores), maps: 'private-category' })
+  expect(readSharedProfile(old.toString())).toEqual({ scores: preciseScores })
+  old.set('profile', 'ipip-hexaco-24-v1:' + JSON.stringify(Object.values(preciseScores)))
+  expect(readSharedProfile(old.toString())).toEqual({ scores: preciseScores })
+  expect(readSharedProfile('')).toBeUndefined()
+  expect(readSharedProfile('p=broken')?.scores).toBeUndefined()
 })
 
 test('summary extremes combine categories, exclude unselected maps and resolve ties deterministically', () => {

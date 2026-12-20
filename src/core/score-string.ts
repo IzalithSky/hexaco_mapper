@@ -3,8 +3,18 @@ import { axes, facetModel, type Model, type Scores } from './traits'
 const legacyPrefix = `${facetModel}:`
 export const scoreStringPrefix = 'ipip-hexaco-24-v2:'
 
-function encode(value: string) {
+export function encodeBase64Url(value: string) {
   return btoa(value).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '')
+}
+
+export function decodeBase64Url(value: string) {
+  if (!/^[A-Za-z0-9_-]+$/.test(value)) return undefined
+  try {
+    const decoded = atob(value.replaceAll('-', '+').replaceAll('_', '/'))
+    return encodeBase64Url(decoded) === value ? decoded : undefined
+  } catch {
+    return undefined
+  }
 }
 
 export function scoresToList(model: Model, scores: Scores) {
@@ -24,7 +34,7 @@ export function scoresFromList(model: Model, values: unknown): Scores | undefine
 export function formatScoreString(scores: Scores) {
   const values = scoresToList(facetModel, scores)
   if (!scoresFromList(facetModel, values)) throw new Error('Invalid scores')
-  return scoreStringPrefix + encode(JSON.stringify(values))
+  return scoreStringPrefix + encodeBase64Url(JSON.stringify(values))
 }
 
 export function parseScoreString(raw: string): Scores | undefined {
@@ -33,9 +43,9 @@ export function parseScoreString(raw: string): Scores | undefined {
     if (value.startsWith(legacyPrefix)) return scoresFromList(facetModel, JSON.parse(value.slice(legacyPrefix.length)))
     if (!value.startsWith(scoreStringPrefix)) return undefined
     const payload = value.slice(scoreStringPrefix.length)
-    if (payload.length > 4096 || !/^[A-Za-z0-9_-]+$/.test(payload)) return undefined
-    const decoded = atob(payload.replaceAll('-', '+').replaceAll('_', '/'))
-    if (encode(decoded) !== payload) return undefined
+    if (payload.length > 4096) return undefined
+    const decoded = decodeBase64Url(payload)
+    if (decoded === undefined) return undefined
     return scoresFromList(facetModel, JSON.parse(decoded))
   } catch {
     return undefined

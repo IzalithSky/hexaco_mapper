@@ -145,7 +145,8 @@ small { font-size: .875rem; }
 .sheet-heading { padding-bottom: .55rem; }
 .sheet-heading h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
 .score-summary, .quiz { max-width: 58rem; margin-inline: auto; }
-.summary-highlights { margin-top: 1.5rem; }
+.summary-highlights { margin-top: 1rem; }
+.match-filters .mapping-selector { margin-top: .75rem; }
 .summary-match-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .summary-match-grid h2 { font-size: 1.4rem; }
 .summary-match-list { padding: 0; margin: .75rem 0; list-style: none; }
@@ -155,7 +156,6 @@ small { font-size: .875rem; }
 .summary-category { display: block; margin-top: .25rem; line-height: 1.4; }
 @media (max-width: 650px) { .summary-match-grid { grid-template-columns: minmax(0, 1fr); } }
 .share-results { margin: 1rem 0; }
-.score-summary + .share-results { max-width: 58rem; margin-inline: auto; }
 .share-results h2 { font-size: 1.6rem; }
 .share-results .section-header > div { flex: 1 1 24rem; }
 .share-results .section-header p { max-width: 70ch; margin-bottom: 0; }
@@ -221,7 +221,6 @@ summary { color: var(--gold); cursor: pointer; padding: .4rem 0; }
   padding: 0;
   border: 0;
 }
-.mapping-selector legend { padding: 0 0 .3rem; color: var(--gold); }
 .mapping-selector label { display: flex; gap: .45rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
 .workspace details { border-top: 1px solid var(--line); padding-top: .35rem; }
 .workspace button { margin: .15rem; }
