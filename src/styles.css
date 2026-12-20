@@ -166,6 +166,12 @@ small { font-size: .875rem; }
 .score-sources { display: flex; flex-wrap: wrap; gap: .35rem 1rem; border: 0; padding: 0; margin: 1rem 0 .8rem; }
 .score-sources legend { color: var(--muted); padding: 0; }
 .score-sources label { display: inline-flex; align-items: center; gap: .3rem; min-height: 2.75rem; cursor: pointer; }
+.score-comparison { border-block: 1px solid var(--line); padding-block: .4rem; }
+.score-comparison table { border-collapse: collapse; width: 100%; margin: .5rem 0; font-variant-numeric: tabular-nums; }
+.score-comparison :is(th, td) { padding: .45rem clamp(.25rem, 1.4vw, .75rem); border-bottom: 1px solid var(--line); text-align: right; }
+.score-comparison th:first-child { text-align: left; }
+.score-comparison th[scope="row"] { font-weight: 500; }
+.score-comparison td { white-space: nowrap; }
 .score-chart { margin: 1.25rem 0 0; font-variant-numeric: tabular-nums; }
 .chart-axes { display: grid; grid-template-columns: minmax(7rem, 30%) minmax(0, 1fr); padding-right: .4rem; }
 .chart-axis-title { align-self: end; color: var(--muted); font-size: .85rem; padding-bottom: .3rem; }

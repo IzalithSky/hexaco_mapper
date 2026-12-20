@@ -237,6 +237,7 @@ function App() {
         update={(axis, value) => update(previous => ({ ...previous, manualDraft: { ...previous.manualDraft, [axis]: value } }))}
         finish={scores => saveScores('manual24', scores)} /> :
       page === 'scores' ? <ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
+        quizScores={data.scores.quiz} manualScores={data.scores.manual24}
         select={source => update(previous => ({ ...previous, source }))}
         load={scores => saveScores('import', scores)} /> :
       <>

@@ -27,3 +27,5 @@ These additions use the same affinity formula and selected-category controls as 
 | Ukrainian Culture Characters v2 | 294 | 14 |
 
 These four catalogues use `[50, 100]` for the ten unspecified facets per archetype. The supplied facet scores were preserved and 14 Iconic Firearms descriptions were edited to focus on personality traits.
+
+Military Hardware & Combat Vehicles adds 322 archetypes. Each has 14 supplied facets and uses `[50, 100]` for the ten unspecified facets. The bilingual descriptions summarize each archetype's three highest supplied facet scores.

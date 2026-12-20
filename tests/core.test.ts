@@ -175,6 +175,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['middle-earth-tolkien', 'Middle-earth & Legendarium (148 Archetypes)', 148],
       ['firearms-stereotypes', 'Iconic Firearms Archetypes (146 Guns)', 146],
       ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters v2 (294 Archetypes)', 294],
+      ['military-hardware', 'Military Hardware & Combat Vehicles (322 Archetypes)', 322],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
