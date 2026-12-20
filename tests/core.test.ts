@@ -165,6 +165,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['final-fantasy-characters', 'Final Fantasy Characters', 42],
       ['league-of-legends', 'League of Legends', 173],
       ['naruto', 'Naruto: Shippuden', 64],
+      ['iconic-anime-characters', 'Anime', 150],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

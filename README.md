@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, and Naruto: Shippuden. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, Naruto: Shippuden, and Anime. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
 
 ## Run locally
 
