@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 D&D 5e (2014) subclasses, 30 World of Warcraft: Wrath of the Lich King talent trees, and 31 Lineage II: Interlude professions. Enter scores at six-domain or 24-facet resolution, or take the 240-item IPIP–HEXACO questionnaire.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 D&D 5e (2014) subclasses, 30 World of Warcraft: Wrath of the Lich King talent trees, and 31 Lineage II: Interlude professions. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
 
 ## Run locally
 
@@ -14,28 +14,32 @@ npm run build
 npm run preview
 ```
 
-The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/browse/dnd-5e-2014/ranger-horizon-walker`.
+The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/matches/dnd-5e-2014/ranger-horizon-walker`.
 
-The six built-in collections are available in **Browse archetypes** and the collection picker. Each game has its original collection and a separate **Unbalanced** variant. D&D is preselected for new profiles. Each selected collection gets its own ranking. Radar charts show the 24 facets where available, with a six-domain view for comparisons that mix the two resolutions. **Compare with me** stays on as you browse other archetypes and collections until you choose **View archetype alone**. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
+The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **Archetypes** in that order. **Archetypes** shows a tab for each enabled mapping. Use **Mapping tabs** at the bottom of the page to choose which tabs appear. Each tab ranks its archetypes by affinity and opens the top match by default. Select a row to read the description and compare all 24 facets on the same XY graph used in **My scores**. The graph connects the scores along the 0–100 horizontal scale and shades the archetype’s tolerance range. Until the active source has scores, each user marker starts at 50. Older six-domain mappings still rank by domain, with each target and tolerance shown across the four corresponding facets. The [implementation spec](docs/HEXACO-Archetypes-Spec.md) describes the affinity formula.
 
-The app saves language, theme and collection choices in cookies. Quiz answers, progress and scores are saved in browser storage on the same device. Enable **Keep imported mappings on this device** to retain the imported JSON files in browser storage. **Clear local data** clears scores, answers, imports and collection choices while keeping your language and theme.
+**Quiz** and **Enter score** each open directly and send completed scores to **My scores**. Switch between quiz, manual and imported scores there. Select **Imported scores** to paste a score string and choose **Load scores**. **Copy score string** exports the current 24 values in HEXACO order, using the `ipip-hexaco-24-v1:` prefix and a JSON array.
 
-Manual entry opens with **24 facets** for new users. Open **Share 24 scores** in manual entry or on 24-facet results to copy a score string. On another device, open the same section in manual entry, paste the string, and choose **Load scores**. Review the draft and choose **Use these scores** to calculate matches. The string contains only the 24 facet values in HEXACO order, with the `ipip-hexaco-24-v1:` prefix and a JSON array.
+The app saves language, theme and the last open mapping in cookies. Quiz progress, manual drafts and scores are saved in this browser. Enable **Keep imported mappings on this device** under **Local data** to retain the imported JSON files. **Clear local data** clears scores, answers and imports while keeping your language and theme.
 
 The XP theme uses a custom blue-and-cream palette with beveled controls. The RPGUI theme uses unchanged frame, background and button sprites from [RPGUI](https://github.com/RonenNess/RPGUI/tree/048859e6e1a73bd8f5615555609db098beba4e9c). The upstream project credits Michele Bucelli for the public-domain graphics. Its [license notice](src/assets/rpgui/LICENSE.txt) is included.
 
 ## Add a mapping
 
+To generate a mapping with AI, open **Create a mapping with AI** on **Archetypes** and copy the prompt. Fill in the request at the end, save the generated JSON as a file and import it.
+
+To edit a mapping by hand
+
 1. Download a built-in catalogue or the [six-domain example](public/mappings/riverward-hexaco.json) from the app.
 2. Give the copy a new mapping ID using lowercase ASCII letters, digits and single hyphens between segments. Give every archetype an ID unique within the file. The example intentionally shares an archetype ID with D&D to exercise independent ranking.
 3. Edit the locale dictionaries and trait pairs. Use `hexaco-6-v1` for the six domain keys or `ipip-hexaco-24-v1` for all 24 facet keys. Retain JSON number syntax and check the file against the [JSON Schema](public/mappings/mapping.schema.json). The runtime additionally checks mapping and archetype ID uniqueness.
-4. Click **Import mapping** and choose your JSON file. You can import several files together. Imported content can use a single language or additional locale keys.
+4. Open **Manage mappings** on **Archetypes**. Click **Import mapping** and choose your JSON file. You can import several files together. Imported content can use a single language or additional locale keys.
 
-Saved imports of the original [Lineage II](src/data/lineage-2-c6-hexaco.json) and [World of Warcraft](src/data/wow-wotlk-hexaco.json) files now use the built-in versions. Saved custom variants with either ID are kept under a distinct ID, with their selection carried over.
+Saved imports of the original [Lineage II](src/data/lineage-2-c6-hexaco.json) and [World of Warcraft](src/data/wow-wotlk-hexaco.json) files now use the built-in versions. Saved custom variants with either ID are kept under a distinct ID, so they remain available in the tabs.
 
 ## Add a language
 
-Extend the language type and detection in `src/core/mapping.ts` and `src/state.ts`. Add the locale, translated UI strings, trait names and trait definitions in `src/i18n.ts`, and add the language option in `src/main.tsx`. Add translated statements under their existing IDs in `src/data/ipip-hexaco.json` and translated names and descriptions in each bundled mapping. Update bundled completeness validation and tests, and verify number formatting and decimal input for the new locale. Keep scoring metadata independent of language.
+Extend the language type and detection in `src/core/mapping.ts` and `src/state.ts`. Add the locale, translated UI strings, trait names and trait definitions in `src/i18n.ts`, and add the language option in `src/main.tsx`. Add translated statements under their existing IDs in `src/data/ipip-hexaco.json` and translated names and descriptions in each bundled mapping. Update bundled completeness validation and tests, and verify localized score formatting for the new locale. Keep scoring metadata independent of language.
 
 ## Questionnaire provenance
 

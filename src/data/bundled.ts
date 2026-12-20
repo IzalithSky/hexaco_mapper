@@ -14,15 +14,15 @@ import lineageUnbalancedDownload from './lineage-2-c6-hexaco-unbalanced.json?url
 
 export const defaultMappingId = dnd.id
 export const bundledCatalogues = [
-  { source: dnd, download: dndDownload },
-  { source: wow, download: wowDownload },
-  { source: lineage, download: lineageDownload },
-  { source: dndUnbalanced, download: dndUnbalancedDownload },
-  { source: wowUnbalanced, download: wowUnbalancedDownload },
-  { source: lineageUnbalanced, download: lineageUnbalancedDownload },
-].map(({ source, download }) => {
+  { source: dnd, download: dndDownload, label: 'D&D 5e (2014)' },
+  { source: wow, download: wowDownload, label: 'WoW WotLK' },
+  { source: lineage, download: lineageDownload, label: 'Lineage II' },
+  { source: dndUnbalanced, download: dndUnbalancedDownload, label: 'D&D 5e (2014)', unbalanced: true },
+  { source: wowUnbalanced, download: wowUnbalancedDownload, label: 'WoW WotLK', unbalanced: true },
+  { source: lineageUnbalanced, download: lineageUnbalancedDownload, label: 'Lineage II', unbalanced: true },
+].map(({ source, download, label, unbalanced }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)
-  return { mapping, download }
+  return { mapping, download, label, unbalanced }
 })
 export const bundledMappings = new Map(bundledCatalogues.map(({ mapping }) => [mapping.id, mapping]))

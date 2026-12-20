@@ -1,32 +1,32 @@
-import { idPattern, validateMapping, type Issue, type Language, type Mapping } from './core/mapping'
-import { defaults, domainModel, facetModel, type Profile, type Scores } from './core/traits'
+import { validateMapping, type Issue, type Language, type Mapping } from './core/mapping'
+import { defaults, domainModel, expandDomains, facetModel, type ScoreSource, type Scores } from './core/traits'
 import { items, pageCount, type Answer, type Answers } from './core/quiz'
 import { scoresFromList, scoresToList } from './core/score-string'
-import { cookieNames, readCookie, readPreference, saveCookie } from './cookies'
-import { bundledMappings, defaultMappingId } from './data/bundled'
+import { cookieNames, readPreference } from './cookies'
+import { bundledMappings } from './data/bundled'
 
 export const dataKey = 'hexaco-mapper:data:v1'
 export const progressKey = 'hexaco-mapper:progress:v1'
 export const languageKey = 'hexaco-mapper:language'
-export type ManualMode = 'manual6' | 'manual24'
+export const scoreSources = ['quiz', 'manual24', 'import'] as const satisfies readonly ScoreSource[]
+export const neutralScores = defaults(facetModel)
+
 export type PersonalData = {
   imports: Mapping[]
-  selected: string[]
+  hiddenMappings: string[]
   answers: Answers
   quizPage: number
-  profile?: Profile
-  quiz?: Profile
-  drafts: Record<ManualMode, Scores>
-  mode: ManualMode
+  source: ScoreSource
+  scores: Partial<Record<ScoreSource, Scores>>
+  manualDraft: Scores
 }
 export const fresh = (): PersonalData => ({
-  imports: [], selected: [defaultMappingId], answers: {}, quizPage: 0,
-  drafts: { manual6: defaults(domainModel), manual24: defaults(facetModel) }, mode: 'manual24',
+  imports: [], hiddenMappings: [], answers: {}, quizPage: 0, source: 'manual24', scores: {}, manualDraft: { ...neutralScores },
 })
-function restore(data: PersonalData): PersonalData {
-  const usedIds = new Set([...bundledMappings.keys(), ...data.imports.map(mapping => mapping.id)])
-  const renamed = new Map<string, string>()
-  const imports = data.imports.flatMap(mapping => {
+
+function restoreImports(mappings: Mapping[]): Mapping[] {
+  const usedIds = new Set([...bundledMappings.keys(), ...mappings.map(mapping => mapping.id)])
+  return mappings.flatMap(mapping => {
     const bundled = bundledMappings.get(mapping.id)
     if (!bundled) return [mapping]
     if (JSON.stringify(mapping) === JSON.stringify(bundled)) return []
@@ -36,103 +36,125 @@ function restore(data: PersonalData): PersonalData {
     let id = base
     for (let suffix = 2; usedIds.has(id); suffix++) id = `${base}-${suffix}`
     usedIds.add(id)
-    renamed.set(mapping.id, id)
     return [{ ...mapping, id }]
   })
-  const selected = data.selected.map(id => renamed.get(id) ?? id)
-  return { ...fresh(), ...data, imports, selected }
 }
 
 // Save answers by sorted instrument ID, independent of display order or language.
 const quizIds = items.map(item => item.id).sort()
-const mappingIdPattern = new RegExp(idPattern)
 
-function readJsonCookie(name: string): unknown {
-  try {
-    const raw = readCookie(name)
-    return raw === null ? undefined : JSON.parse(raw)
-  } catch {
-    return undefined
+function fields(value: unknown): Record<string, unknown> {
+  return value !== null && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {}
+}
+
+function legacyScores(data: PersonalData, mode: unknown, domains: unknown, facets: unknown,
+  source: unknown, results: unknown, quizResults: unknown) {
+  const domainDraft = scoresFromList(domainModel, domains)
+  data.manualDraft = mode === 'manual6' && domainDraft ? expandDomains(domainDraft) :
+    scoresFromList(facetModel, facets) ?? data.manualDraft
+  const quiz = scoresFromList(facetModel, quizResults)
+  if (quiz) data.scores.quiz = quiz
+
+  if (source === 'manual6') {
+    const values = scoresFromList(domainModel, results)
+    if (values) {
+      data.scores.manual24 = expandDomains(values)
+      data.source = 'manual24'
+    }
+  } else if (source === 'manual24' || source === 'quiz') {
+    const values = scoresFromList(facetModel, results)
+    if (values) {
+      data.scores[source] = values
+      data.source = source
+    }
   }
 }
 
-function readProgress(data: PersonalData): PersonalData {
-  const selected = readJsonCookie(cookieNames.collections)
-  let saved: { quiz?: unknown; scores?: unknown } | undefined
-  try { saved = JSON.parse(localStorage.getItem(progressKey) ?? 'null') } catch { /* Keep the legacy or default progress. */ }
-  const quiz = saved?.quiz
-  const scores = saved?.scores
-  const next = { ...data }
-  if (Array.isArray(selected) && selected.every(id => typeof id === 'string' && mappingIdPattern.test(id))) {
-    next.selected = [...new Set(selected)]
+function readQuiz(data: PersonalData, page: unknown, answers: unknown) {
+  if (typeof page === 'number' && Number.isInteger(page) && page >= 0 && page < pageCount) data.quizPage = page
+  if (typeof answers === 'string' && answers.length === quizIds.length && /^[0-5]+$/.test(answers)) {
+    data.answers = Object.fromEntries(quizIds.flatMap((id, index) => {
+      const answer = Number(answers[index]) as Answer | 0
+      return answer ? [[id, answer]] : []
+    }))
   }
-  if (Array.isArray(quiz)) {
-    const [page, answers] = quiz
-    if (Number.isInteger(page) && page >= 0 && page < pageCount &&
-        typeof answers === 'string' && answers.length === quizIds.length && /^[0-5]+$/.test(answers)) {
-      next.quizPage = page
-      next.answers = Object.fromEntries(quizIds.flatMap((id, index) => {
-        const answer = Number(answers[index]) as Answer | 0
-        return answer ? [[id, answer]] : []
-      }))
-    }
-  }
-  if (Array.isArray(scores)) {
-    const [mode, domains, facets, source, results, quizResults] = scores
-    const manual6 = scoresFromList(domainModel, domains)
-    const manual24 = scoresFromList(facetModel, facets)
-    if (manual6 && manual24 && (mode === 'manual6' || mode === 'manual24')) {
-      next.mode = mode
-      next.drafts = { manual6, manual24 }
-      if (source === 'manual6' || source === 'manual24' || source === 'quiz') {
-        const values = scoresFromList(source === 'manual6' ? domainModel : facetModel, results)
-        next.profile = values ? { source, values } : undefined
-      } else next.profile = undefined
-      const quizValues = scoresFromList(facetModel, quizResults)
-      next.quiz = quizValues ? { source: 'quiz', values: quizValues } : undefined
-    }
-  }
-  return next
 }
 
-export function saveProgress(data: PersonalData) {
+function readProgress(data: PersonalData) {
+  let saved: Record<string, unknown>
+  try { saved = fields(JSON.parse(localStorage.getItem(progressKey) ?? 'null')) } catch { return }
+  if (Array.isArray(saved.hiddenMappings)) {
+    const available = [...bundledMappings.keys(), ...data.imports.map(mapping => mapping.id)]
+    const hidden = saved.hiddenMappings.filter((id: unknown): id is string => typeof id === 'string' && available.includes(id))
+    data.hiddenMappings = [...new Set(hidden)]
+  }
+  if (Array.isArray(saved.quiz)) readQuiz(data, saved.quiz[0], saved.quiz[1])
+  if (Array.isArray(saved.scores)) {
+    const [mode, domains, facets, source, results, quiz] = saved.scores
+    legacyScores(data, mode, domains, facets, source, results, quiz)
+  } else if (saved.scores) {
+    const { source, draft, ...profiles } = fields(saved.scores)
+    data.manualDraft = scoresFromList(facetModel, draft) ?? data.manualDraft
+    data.scores = {}
+    for (const key of scoreSources) {
+      const values = scoresFromList(facetModel, profiles[key])
+      if (values) data.scores[key] = values
+      if (source === key) data.source = key
+    }
+  }
+}
+
+export function saveProgress(data: PersonalData, keepImports = false) {
   const answers = quizIds.map(id => data.answers[id] ?? 0).join('')
-  const domains = scoresToList(domainModel, data.drafts.manual6)
-  const facets = scoresToList(facetModel, data.drafts.manual24)
-  const profile = data.profile && scoresToList(data.profile.source === 'manual6' ? domainModel : facetModel, data.profile.values)
-  const quizResults = data.quiz && scoresToList(facetModel, data.quiz.values)
-  const hasScores = data.mode !== 'manual24' || Boolean(data.profile || data.quiz) || [...domains, ...facets].some(value => value !== 50)
   const hasQuiz = data.quizPage > 0 || /[1-5]/.test(answers)
-  const selectionsSaved = saveCookie(cookieNames.collections, JSON.stringify(data.selected))
+  const hasScores = data.source !== 'manual24' || Object.keys(data.scores).length > 0 ||
+    Object.values(data.manualDraft).some(value => value !== 50)
+  const profiles = Object.fromEntries(scoreSources.flatMap(source => {
+    const values = data.scores[source]
+    return values ? [[source, scoresToList(facetModel, values)]] : []
+  }))
+  const hiddenMappings = data.hiddenMappings.filter(id => bundledMappings.has(id) ||
+    (keepImports && data.imports.some(mapping => mapping.id === id)))
   try {
-    if (hasQuiz || hasScores) {
+    if (hasQuiz || hasScores || hiddenMappings.length) {
       localStorage.setItem(progressKey, JSON.stringify({
         quiz: hasQuiz ? [data.quizPage, answers] : undefined,
-        scores: hasScores ? [data.mode, domains, facets, data.profile?.source, profile, quizResults] : undefined,
+        scores: hasScores ? { source: data.source, draft: scoresToList(facetModel, data.manualDraft), ...profiles } : undefined,
+        hiddenMappings: hiddenMappings.length ? hiddenMappings : undefined,
       }))
     } else localStorage.removeItem(progressKey)
-    return selectionsSaved
+    return true
   } catch {
     return false
   }
 }
 
 export function start(): { data: PersonalData; saving: boolean } {
-  let data = fresh()
+  const data = fresh()
   let saving = false
   try {
-    const raw = localStorage.getItem(dataKey)
-    if (raw) {
-      const saved = JSON.parse(raw) as Partial<PersonalData>
-      if (Array.isArray(saved.imports) && saved.imports.every(mapping => validateMapping(mapping).mapping)) {
-        data = restore({ ...data, ...saved })
-        saving = true
-      }
+    const saved = fields(JSON.parse(localStorage.getItem(dataKey) ?? 'null'))
+    if (Array.isArray(saved.imports) && saved.imports.every(mapping => validateMapping(mapping).mapping)) {
+      data.imports = restoreImports(saved.imports)
+      saving = true
+      const answers = fields(saved.answers)
+      readQuiz(data, saved.quizPage, quizIds.map(id => {
+        const value = answers[id]
+        return typeof value === 'number' && Number.isInteger(value) && value >= 1 && value <= 5 ? value : 0
+      }).join(''))
+      const drafts = fields(saved.drafts)
+      const profile = fields(saved.profile)
+      const list = (model: typeof domainModel | typeof facetModel, values: unknown) =>
+        scoresToList(model, fields(values) as Scores)
+      legacyScores(data, saved.mode, list(domainModel, drafts.manual6), list(facetModel, drafts.manual24),
+        profile.source, list(profile.source === 'manual6' ? domainModel : facetModel, profile.values),
+        list(facetModel, fields(saved.quiz).values))
     }
   } catch {
     // Storage may be denied or contain data from an incompatible version.
   }
-  return { data: readProgress(data), saving }
+  readProgress(data)
+  return { data, saving }
 }
 
 export function startLanguage(): Language {

@@ -6,14 +6,15 @@ import schema from '../public/mappings/mapping.schema.json'
 import wow from '../src/data/wow-wotlk-hexaco.json'
 import lineage from '../src/data/lineage-2-c6-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
+import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
 import { match, rank } from '../src/core/scoring'
-import { byDomain, defaults, domainModel, domains, facetModel, facets, parseScore, profileSummary, traitSummary, type Profile } from '../src/core/traits'
+import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { dataKey, fresh, progressKey, saveProgress, start } from '../src/state'
-import { cookieNames } from '../src/cookies'
 import { formatScoreString, parseScoreString } from '../src/core/score-string'
 import { startTheme, themeKey } from '../src/theme'
+import { translator } from '../src/i18n'
 
 function validated(raw: unknown, bundled = false): Mapping {
   const result = validateMapping(raw, bundled)
@@ -133,30 +134,20 @@ test('quiz scores neutrals, keyed extremes, individual edits and incomplete answ
   expect(quizProfile(neutral)).toBeUndefined()
 })
 
-test('localized number entry preserves fractional scores and rejects invalid input', () => {
-  expect(parseScore('62,5', 'uk')).toBe(62.5)
-  expect(parseScore('62.5', 'en')).toBe(62.5)
-  expect(parseScore('62,5', 'en')).toBeUndefined()
-  for (const raw of ['', '-1', '101', 'Infinity', '1e1', '0x50']) expect(parseScore(raw, 'en')).toBeUndefined()
-  expect(parseScore('0', 'uk')).toBe(0)
-  expect(parseScore('100', 'en')).toBe(100)
-})
-
-
 test('all game collections are bundled and rank independently', () => {
   expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.archetypes.length]))
     .toEqual([
       ['dnd-5e-2014', 118], ['wow-wotlk', 30], ['lineage-2-c6', 31],
       ['dnd-5e-2014-unbalanced', 118], ['wow-wotlk-unbalanced', 30], ['lineage-2-c6-unbalanced', 31],
     ])
-  expect(fresh()).toMatchObject({ imports: [], selected: [defaultMappingId] })
+  expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
     expect(validated(mapping, true)).toBe(mapping)
     expect(rank(summary, mapping)).toHaveLength(mapping.archetypes.length)
   }
 })
 
-test('saved selections and custom imports survive the new built-in IDs', () => {
+test('legacy profiles and custom imports survive the new built-in IDs', () => {
   const custom = { ...validated(lineage), name: { en: 'Custom Lineage II' } }
   const other = { ...validated(riverward), id: 'lineage-2-c6-imported' }
   const saved = {
@@ -168,9 +159,10 @@ test('saved selections and custom imports survive the new built-in IDs', () => {
     expect(start()).toEqual({
       saving: true,
       data: {
-        ...saved,
+        ...fresh(),
+        answers: saved.answers,
         imports: [{ ...custom, id: 'lineage-2-c6-imported-2' }, other],
-        selected: [wow.id, 'lineage-2-c6-imported-2', other.id],
+        scores: { manual24: detailed.values },
       },
     })
   } finally {
@@ -216,7 +208,19 @@ test('score strings preserve 24 values and reject invalid formats, lengths and r
   ]) expect(parseScoreString(invalid)).toBeUndefined()
 })
 
-test('browser storage preserves answers and scores while cookies carry only collection choices', () => {
+test('the copyable AI prompt includes a valid mapping for each language', () => {
+  for (const language of ['en', 'uk'] as const) {
+    const prompt = mappingPrompt(translator(language))
+    const json = prompt.match(/^\{[\s\S]*?^\}/m)
+    expect(json).not.toBeNull()
+    const example = validated(JSON.parse(json![0]), true)
+    expect(example.model).toBe(facetModel)
+    expect(example.archetypes).toHaveLength(1)
+    for (const facet of facets) expect(prompt).toContain(`- ${facet} — `)
+  }
+})
+
+test('browser storage preserves independent score sources and mapping tabs and migrates legacy saves', () => {
   const jar = new Map<string, string>()
   vi.stubGlobal('document', {
     get cookie() { return Array.from(jar, ([name, value]) => `${name}=${value}`).join('; ') },
@@ -242,20 +246,42 @@ test('browser storage preserves answers and scores while cookies carry only coll
   })
   try {
     const data = fresh()
-    expect(data.mode).toBe('manual24')
-    data.selected = [lineage.id, wow.id]
     data.answers = Object.fromEntries(items.map((item, index) => [item.id, index % 2 ? 1 : 5]))
     data.quizPage = 19
-    data.quiz = quizProfile(data.answers)
-    data.drafts.manual24 = { ...data.drafts.manual24, sincerity: 62.512345678901234 }
-    data.profile = { source: 'manual24', values: detailed.values }
+    data.scores.quiz = quizProfile(data.answers)!.values
+    data.manualDraft.sincerity = 62.512345678901234
+    data.scores.manual24 = detailed.values
+    data.scores.import = { ...detailed.values, sincerity: 0, fairness: 100 }
+    data.source = 'import'
+    data.hiddenMappings = [wow.id]
     expect(saveProgress(data)).toBe(true)
     expect(start()).toEqual({ data, saving: false })
-    expect([...jar.keys()]).toEqual([cookieNames.collections])
+    expect([...jar.keys()]).toEqual([])
     expect(local.has(progressKey)).toBe(true)
     expect(saveProgress(fresh())).toBe(true)
     expect(local.has(progressKey)).toBe(false)
     expect(start().data).toEqual(fresh())
+
+    local.set(progressKey, JSON.stringify({
+      scores: ['manual6', [40, 50, 60, 70, 80, 90], Array(24).fill(50),
+        'manual6', [20, 30, 40, 50, 60, 70], Array(24).fill(50)],
+    }))
+    const migrated = start().data
+    expect(migrated.source).toBe('manual24')
+    expect(migrated.scores.manual24).toMatchObject({ sincerity: 20, modesty: 20, creativity: 70 })
+    expect(Object.keys(migrated.scores.manual24!)).toHaveLength(24)
+    expect(migrated.manualDraft).toMatchObject({ sincerity: 40, modesty: 40, creativity: 90 })
+    expect(migrated.scores.quiz).toEqual(defaults(facetModel))
+    expect(saveProgress(migrated)).toBe(true)
+    expect(start().data).toEqual(migrated)
+
+    const imported = validated(riverward)
+    const custom = { ...fresh(), imports: [imported], hiddenMappings: [imported.id] }
+    expect(saveProgress(custom)).toBe(true)
+    expect(local.has(progressKey)).toBe(false)
+    local.set(dataKey, JSON.stringify({ imports: [imported] }))
+    expect(saveProgress(custom, true)).toBe(true)
+    expect(start()).toEqual({ data: custom, saving: true })
   } finally {
     vi.unstubAllGlobals()
   }

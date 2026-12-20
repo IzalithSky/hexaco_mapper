@@ -3,13 +3,8 @@
   --primary-ink: #fff;
   --teal: #176b68;
   --error: #a7252c;
-  --chart-ring: #b3a68a;
   --chart-axis: #897758;
   --chart-band: #c1934c;
-  --chart-player-fill: #278f89;
-  --legend-band: #f0d6a3;
-  --legend-band-border: #a77d39;
-  --range-track: #e2d9c8;
 }
 
 :root[data-theme="light"] {
@@ -24,7 +19,6 @@
   --primary-hover: #694211;
   --header-bg: #f1e8d9;
   --seal-border: #9b8056;
-  --hero-shade: #f0e2c9;
   --selected-bg: #f5e7ce;
 }
 
@@ -42,10 +36,8 @@
   --primary-hover: #224680;
   --header-bg: linear-gradient(#315aaa, #214282);
   --header-ink: #fff;
-  --header-muted: #e3ebff;
   --header-accent: #ffe1a1;
   --seal-border: #c7dcff;
-  --hero-shade: #e4eefc;
   --selected-bg: #e1ebff;
 }
 
@@ -64,17 +56,9 @@
   background: var(--primary-hover);
 }
 
-[data-theme="xp"] :is(.panel, .hero) {
+[data-theme="xp"] .panel {
   border-color: #94a9d0;
   box-shadow: inset 0 1px #fff, 0 3px 12px #25467c19;
-}
-
-[data-theme="xp"] .sheet-heading .eyebrow {
-  background: linear-gradient(#dfeafe, #edf3ff);
-  color: #28467e;
-  border: 1px solid #bccbe6;
-  border-radius: .24rem;
-  padding: .35rem .55rem;
 }
 
 [data-theme="xp"] .topbar :focus-visible {
@@ -95,19 +79,13 @@
   --primary-hover: #ffe4ab;
   --header-bg: #372428;
   --seal-border: #d3aa60;
-  --hero-shade: #65402c;
   --selected-bg: #62462e;
-  --chart-ring: #9c7853;
   --chart-axis: #b48b60;
   --chart-band: #caa054;
-  --chart-player-fill: #6fc5a6;
-  --legend-band: #725631;
-  --legend-band-border: #b48b52;
-  --range-track: #604531;
 }
 
 /* RPGUI textures are bundled locally. The image slices use the upstream frame edges. */
-[data-theme="rpgui"] :is(.panel, .hero) {
+[data-theme="rpgui"] .panel {
   background: var(--panel);
   background-image: linear-gradient(#4d2a1966, #4d2a1966), url('./assets/rpgui/background-image.png');
   border: 9px solid var(--line);
@@ -115,15 +93,9 @@
   image-rendering: pixelated;
 }
 
-[data-theme="rpgui"] :is(.hero, .sheet) {
+[data-theme="rpgui"] .sheet {
   border-image-source: url('./assets/rpgui/border-image-golden.png');
   border-image-slice: 4;
-}
-
-[data-theme="rpgui"] .hero {
-  background-image:
-    radial-gradient(ellipse at 0 0, #9c54244a, transparent 70%),
-    url('./assets/rpgui/background-image.png');
 }
 
 [data-theme="rpgui"] :is(button, .button):not(.primary) {
@@ -142,7 +114,7 @@
   --button-shade: #2712078c;
 }
 
-[data-theme="rpgui"] :is(button, .button, select, input[type="text"], input[type="search"], .preview) {
+[data-theme="rpgui"] :is(button, .button, select, input[type="text"], textarea) {
   border-radius: .1rem;
 }
 

@@ -19,8 +19,9 @@ export type Model = typeof domainModel | typeof facetModel
 export type Scores = Record<string, number>
 export type Pair = [centre: number, spread: number]
 export type Traits = Record<string, Pair>
+export type ScoreSource = 'quiz' | 'manual24' | 'import'
 export type Profile = {
-  source: 'quiz' | 'manual6' | 'manual24'
+  source: ScoreSource | 'manual6'
   values: Scores
 }
 export function axes(model: Model): readonly Axis[] {
@@ -42,9 +43,6 @@ export function traitSummary(model: Model, traits: Traits): Traits {
 export function defaults(model: Model): Scores {
   return Object.fromEntries(axes(model).map(axis => [axis, 50]))
 }
-export function parseScore(raw: string, language: 'en' | 'uk') {
-  const value = (language === 'uk' ? raw.replace(',', '.') : raw).trim()
-  if (!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(value)) return undefined
-  const score = Number(value)
-  return score >= 0 && score <= 100 ? score : undefined
+export function expandDomains<T>(values: Record<string, T>): Record<Facet, T> {
+  return Object.fromEntries(domains.flatMap(domain => byDomain[domain].map(facet => [facet, values[domain]]))) as Record<Facet, T>
 }

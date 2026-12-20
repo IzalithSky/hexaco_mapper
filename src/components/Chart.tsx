@@ -1,161 +1,75 @@
-import { useId, useState } from 'react'
-import { axes, byDomain, domainModel, domains, facetModel, profileSummary, traitSummary, type Axis, type Model, type Profile, type Scores, type Traits } from '../core/traits'
+import { useId } from 'react'
+import { facets, type Scores, type Traits } from '../core/traits'
 import type { I18n } from '../i18n'
 
+const ticks = [0, 25, 50, 75, 100]
+const rowHeight = 30
+const plotHeight = facets.length * rowHeight
 const clamp = (score: number) => Math.min(100, Math.max(0, score))
-const centre = 180
-const rings = [20, 40, 60, 80, 100]
 
-function Chart({ i, model, traits, player, draft }: {
-  i: I18n; model: Model; traits?: Traits; player?: Scores; draft: boolean
-}) {
-  const title = useId()
-  const [selected, setSelected] = useState<Axis>()
-  const [hovered, setHovered] = useState<Axis>()
-  const active = hovered ?? selected
-  const detailed = model === facetModel
-  const chartAxes = axes(model)
-  const facetLabel = (domain: string, offset: number) => `${domain}${offset + 1}`
-  const labels = detailed ? domains.flatMap(domain => byDomain[domain].map((_, offset) => facetLabel(domain, offset))) : domains
+export function ScoreChart({ i, scores, traits }: { i: I18n; scores: Scores; traits?: Traits }) {
+  const titleId = useId()
+  const descriptionId = useId()
+  const samples = facets.map((facet, index) => {
+    const pair = traits?.[facet]
+    const y = rowHeight * (index + .5)
+    const [centre, spread] = pair ?? [0, 0]
+    const target = pair ? { y, centre, lower: clamp(centre - spread), upper: clamp(centre + spread) } : undefined
+    return { facet, y, value: scores[facet], target }
+  })
+  const targets = samples.flatMap(({ target }) => target ? [target] : [])
+  const profileLine = samples.map(({ value, y }) => `${value},${y}`).join(' ')
+  const centreLine = targets.map(({ centre, y }) => `${centre},${y}`).join(' ')
+  const toleranceArea = [
+    ...targets.map(({ lower, y }) => `${lower},${y}`),
+    ...targets.slice().reverse().map(({ upper, y }) => `${upper},${y}`),
+  ].join(' ')
+  const labels = samples.map(({ facet, value, target }) => {
+    const score = `${i.trait(facet)}: ${i.t('player')} ${i.number(value)}`
+    if (!target) return score
+    const { centre, lower, upper } = target
+    return `${score} · ${i.t('gold')} ${i.number(centre)} · ${i.t('band')} ${i.number(lower)}–${i.number(upper)}`
+  })
 
-  function point(index: number, score: number) {
-    const radians = index * 2 * Math.PI / chartAxes.length
-    const radius = score * 1.36
-    return [centre + radius * Math.sin(radians), centre - radius * Math.cos(radians)]
-  }
-  const polygon = (score: (axis: Axis) => number) =>
-    chartAxes.map((axis, index) => point(index, score(axis)).join(',')).join(' ')
-  const path = (score: (axis: Axis) => number) => `M ${polygon(score)} Z`
-  const band = traits && [path(axis => clamp(traits[axis][0] + traits[axis][1])),
-    path(axis => clamp(traits[axis][0] - traits[axis][1]))].join(' ')
-  const axisInfo = (axis: Axis) => [
-    i.trait(axis),
-    ...(traits ? [`${i.t('centre')} ${i.number(traits[axis][0])}`, `${i.t('spread')} ±${i.number(traits[axis][1])}`] : []),
-    ...(player ? [`${i.t(draft ? 'preview' : 'player')} ${i.number(player[axis])}`] : []),
-  ].join(' · ')
-  const axisButton = (axis: Axis, label: string) =>
-    <button type="button" key={axis} aria-label={axisInfo(axis)} aria-pressed={selected === axis}
-      onPointerEnter={() => setHovered(axis)} onPointerLeave={() => setHovered(undefined)}
-      onFocus={() => setHovered(axis)} onBlur={() => setHovered(undefined)} onClick={() => setSelected(axis)}>
-      <b>{label}</b> {i.trait(axis)}
-    </button>
-
-  return <figure className={detailed ? 'chart chart--facets' : 'chart'}>
-    <svg viewBox="0 0 360 360" role="img" aria-labelledby={title}>
-      <title id={title}>{i.t('radar')} · {i.t(detailed ? 'manual24' : 'manual6')}</title>
-      {rings.map(ring => <polygon key={ring} className="ring" points={polygon(() => ring)} />)}
-      {chartAxes.map((axis, index) => {
-        const [x, y] = point(index, 100)
-        const boundary = detailed && index % 4 === 0
-        return <line key={axis} className={`axis${boundary ? ' axis--group' : ''}${active === axis ? ' active' : ''}`}
-          x1={centre} y1={centre} x2={x} y2={y} />
-      })}
-      {band && <path className="band" fillRule="evenodd" d={band} />}
-      {traits && <polygon className="archetype-line" points={polygon(axis => traits[axis][0])} />}
-      {player && <>
-        <polygon className="player-line" points={polygon(axis => player[axis])} />
-        {chartAxes.map((axis, index) => {
-          const [cx, cy] = point(index, player[axis])
-          return <circle className="player-dot" key={axis} cx={cx} cy={cy} r={detailed ? 2.7 : 3.5} />
-        })}
-      </>}
-      <g className="ring-labels">
-        <text x={centre + 5} y={centre + 10}>0</text>
-        {rings.map(ring => <text key={ring} x={centre + 8} y={point(0, ring)[1] + 9}>{ring}</text>)}
-      </g>
-      {chartAxes.map((axis, index) => {
-        const [x, y] = point(index, 114)
-        return <g key={axis} className={active === axis ? 'spoke active' : 'spoke'}
-          onPointerEnter={() => setHovered(axis)} onPointerLeave={() => setHovered(undefined)}
-          onClick={() => setSelected(axis)}>
-          <circle cx={x} cy={y} r="16" fill="transparent" />
-          <text x={x} y={y}>{labels[index]}</text>
-        </g>
-      })}
-    </svg>
-    <figcaption>
-      <div className="legend">
-        {traits && <><span><i className="sample centre" />{i.t('gold')}</span><span><i className="sample tolerance" />{i.t('band')}</span></>}
-        {player && <span><i className="sample player" />{i.t(draft ? 'preview' : 'player')}</span>}
-      </div>
-      <div className="axis-readout" aria-live="polite">{active ? axisInfo(active) : ' '}</div>
-      {detailed ? <details className="facet-key">
-        <summary>{i.t('axisKey')}</summary>
-        <div className="facet-key-grid">
-          {domains.map(domain => <div key={domain} className="facet-key-group">
-            <strong>{domain} · {i.trait(domain)}</strong>
-            <div className="axis-key" aria-label={i.trait(domain)}>
-              {byDomain[domain].map((facet, offset) => axisButton(facet, facetLabel(domain, offset)))}
-            </div>
-          </div>)}
+  return <figure className="score-chart">
+    {traits && <figcaption className="chart-legend">
+      <span><i className="chart-sample profile" />{i.t('player')}</span>
+      <span><i className="chart-sample centre" />{i.t('gold')}</span>
+      <span><i className="chart-sample tolerance" />{i.t('band')}</span>
+    </figcaption>}
+    <div className="chart-axes">
+      <span className="chart-axis-title" aria-hidden="true">{i.t('facet')}</span>
+      <div className="chart-scale" aria-hidden="true">
+        <div className="chart-axis-title">{i.t('score')}</div>
+        <div className="chart-ticks">
+          {ticks.map(tick => <span key={tick} style={{ left: `${tick}%` }}>{i.number(tick)}</span>)}
         </div>
-      </details> : <div className="axis-key" aria-label={i.t('axisKey')}>
-        {domains.map(domain => axisButton(domain, domain))}
-      </div>}
-    </figcaption>
-  </figure>
-}
-
-export function ProfileChart({ i, archetype, profile, draft = false }: {
-  i: I18n; archetype?: { model: Model; traits: Traits }; profile?: Profile; draft?: boolean
-}) {
-  const profileModel = profile && (profile.source === 'manual6' ? domainModel : facetModel)
-  const initialModel = (draft ? profileModel ?? archetype?.model : archetype?.model ?? profileModel) ?? domainModel
-  const mixed = profileModel && archetype && profileModel !== archetype.model
-  const [choice, setChoice] = useState<Model>()
-  const model = mixed ? choice ?? initialModel : initialModel
-  const traits = archetype && (model === domainModel ? traitSummary(archetype.model, archetype.traits) :
-    archetype.model === facetModel ? archetype.traits : undefined)
-  const player = profile && (model === domainModel ? profileSummary(profile) :
-    profileModel === facetModel ? profile.values : undefined)
-  return <>
-    {mixed && <div className="chart-resolution">
-      <div className="segments" role="group" aria-label={i.t('chartResolution')}>
-        <button type="button" aria-pressed={model === facetModel} onClick={() => setChoice(facetModel)}>{i.t('manual24')}</button>
-        <button type="button" aria-pressed={model === domainModel} onClick={() => setChoice(domainModel)}>{i.t('manual6')}</button>
       </div>
-      {model === facetModel && <p className="muted">{i.t(traits ? 'chartPlayerDomains' : 'chartArchetypeDomains')}</p>}
-    </div>}
-    <Chart key={model} i={i} model={model} traits={traits} player={player} draft={draft} />
-  </>
-}
-
-export function TraitTable({ i, model, traits, profile }: {
-  i: I18n; model: Model; traits: Traits; profile?: Profile
-}) {
-  const detailed = model === facetModel
-  const [view, setView] = useState<'details' | 'summary'>('details')
-  const showFacets = detailed && view === 'details'
-  const parameters = showFacets ? traits : traitSummary(model, traits)
-  const values = profile && (showFacets ? profile.source !== 'manual6' ? profile.values : undefined : profileSummary(profile))
-  return <section className="trait-section">
-    <header className="section-header">
-      <h2>{i.t('details')}</h2>
-      {detailed && <div className="segments">
-        <button aria-pressed={showFacets} onClick={() => setView('details')}>{i.t('manual24')}</button>
-        <button aria-pressed={!showFacets} onClick={() => setView('summary')}>{i.t('summary')}</button>
-      </div>}
-    </header>
-    <div className="table-scroll" tabIndex={0} aria-label={i.t('details')}>
-      <table>
-        <thead><tr><th scope="col">{i.t('trait')}</th><th scope="col">{i.t('centre')}</th><th scope="col">{i.t('spread')}</th>{values && <th scope="col">{i.t('player')}</th>}<th scope="col">{i.t('range')}</th></tr></thead>
-        {domains.map(domain => <tbody key={domain}>
-          {showFacets && <tr className="domain-heading"><th scope="rowgroup" colSpan={values ? 5 : 4}>{domain} · {i.trait(domain)}</th></tr>}
-          {(showFacets ? byDomain[domain] : [domain]).map(axis => {
-            const [centre, spread] = parameters[axis]
-            const lower = clamp(centre - spread), upper = clamp(centre + spread)
-            return <tr key={axis}>
-              <th scope="row" title={i.definition(axis)}>{i.trait(axis)}</th>
-              <td>{i.number(centre)}</td><td>±{i.number(spread)}</td>{values && <td>{i.number(values[axis])}</td>}
-              <td><div className="range-track" aria-hidden="true">
-                <span className="range-fill" style={{ left: `${lower}%`, width: `${upper - lower}%` }} />
-                <span className="range-centre" style={{ left: `${centre}%` }} />
-                {values && <span className="range-player" style={{ left: `${values[axis]}%` }} />}
-              </div><span className="range-numeric">{i.number(lower)}–{i.number(upper)}</span></td>
-            </tr>
-          })}
-        </tbody>)}
-      </table>
+      <div className="chart-facets" aria-hidden="true" style={{ gridAutoRows: `${rowHeight}px` }}>
+        {facets.map(facet => <span key={facet}>{i.trait(facet)}</span>)}
+      </div>
+      <svg className="score-plot" width="100%" height={plotHeight} role="img"
+        aria-labelledby={titleId} aria-describedby={descriptionId}>
+        <title id={titleId}>{i.t('scoreChart')}</title>
+        <desc id={descriptionId}>{labels.join('. ')}</desc>
+        {ticks.map(tick => <line key={tick} className={tick === 0 ? 'chart-axis' : 'chart-grid'}
+          x1={`${tick}%`} x2={`${tick}%`} y1="0" y2={plotHeight} />)}
+        <line className="chart-axis" x1="0" x2="100%" y1="0" y2="0" />
+        <svg width="100%" height={plotHeight} viewBox={`0 0 100 ${plotHeight}`} preserveAspectRatio="none">
+          {traits && <>
+            <polygon className="chart-tolerance" points={toleranceArea} />
+            <polyline className="chart-centre-line" points={centreLine} />
+          </>}
+          <polyline className="chart-profile-line" points={profileLine} />
+        </svg>
+        {samples.map(({ facet, y, value }, index) => <g key={facet}>
+          <line className="chart-tick" x1="-4" x2="0" y1={y} y2={y} />
+          <circle className="chart-profile-point" cx={`${value}%`} cy={y} r="3.5" />
+          <rect className="chart-hit" x="0" y={y - rowHeight / 2} width="100%" height={rowHeight}>
+            <title>{labels[index]}</title>
+          </rect>
+        </g>)}
+      </svg>
     </div>
-  </section>
+  </figure>
 }
