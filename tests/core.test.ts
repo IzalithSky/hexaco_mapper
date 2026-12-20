@@ -144,7 +144,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['final-fantasy-14-jobs', 'Final Fantasy XIV Jobs', 23],
       ['final-fantasy-characters', 'Final Fantasy Characters', 42],
       ['league-of-legends', 'League of Legends', 173],
-      ['naruto', 'Naruto', 64],
+      ['naruto', 'Naruto: Shippuden', 64],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, and Naruto. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes mappings for Dungeons and Dragons 5e, World of Warcraft: Wrath of the Lich King, Lineage 2 Interlude, Final Fantasy XIV Jobs, Final Fantasy Characters, League of Legends, and Naruto: Shippuden. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ npm run preview
 
 The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/matches/dungeons-and-dragons-5e/ranger-horizon-walker`.
 
-The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **Archetypes** in that order. **Archetypes** shows the enabled mappings in a grid. Use **Available mappings** at the bottom of the page to choose which ones appear. Selecting a mapping ranks its archetypes by affinity and opens the top match by default. Select a row to read the description and compare all 24 facets on the same XY graph used in **My scores**. The graph connects the scores along the 0–100 horizontal scale and shades the archetype’s tolerance range. Until the active source has scores, each user marker starts at 50. Older six-domain mappings still rank by domain, with each target and tolerance shown across the four corresponding facets. The [implementation spec](docs/HEXACO-Archetypes-Spec.md) describes the affinity formula.
+The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **Archetypes** in that order. **Archetypes** shows the enabled mappings in a grid. Use **Available mappings** at the bottom of the page to choose which ones appear. Selecting a mapping ranks its archetypes by affinity and opens the top match by default. Select a row to read the description and compare all 24 facets on the same XY graph used in **My scores**. Use **Search Google** to look up the selected archetype in English. The graph connects the scores along the 0–100 horizontal scale and shades the archetype’s tolerance range. Until the active source has scores, each user marker starts at 50. Older six-domain mappings still rank by domain, with each target and tolerance shown across the four corresponding facets. The [implementation spec](docs/HEXACO-Archetypes-Spec.md) describes the affinity formula.
 
 **Quiz** and **Enter score** each open directly and send completed scores to **My scores**. Switch between quiz, manual and imported scores there. Select **Imported scores** to paste a score string and choose **Load scores**. **Copy score string** exports the current 24 values in HEXACO order, using the `ipip-hexaco-24-v1:` prefix and a JSON array.
 

@@ -23,6 +23,13 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
   const { archetype } = selected
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits
+  const englishMapping = mapping.name.en?.trim()
+  const englishArchetype = archetype.name.en?.trim().replace(/\s*→\s*/g, ' ')
+  const googleSearch = englishMapping && englishArchetype && new URLSearchParams({
+    q: `${englishMapping} ${englishArchetype}`,
+    hl: 'en',
+    lr: 'lang_en',
+  })
 
   useLayoutEffect(() => {
     const index = list.current
@@ -59,6 +66,10 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
         <header className="sheet-heading">
           <h2><LocalizedName i={i} text={archetype.name} /></h2>
           <p><LocalizedName i={i} text={archetype.description} /></p>
+          {googleSearch && <a className="button" href={`https://www.google.com/search?${googleSearch}`}
+            target="_blank" rel="noopener noreferrer" aria-label={i.t('searchGoogleNewTab')}>
+            {i.t('searchGoogle')} <span aria-hidden="true">↗</span>
+          </a>}
           {coarse && <p className="muted">{i.t('legacyMapping')}</p>}
         </header>
         <ScoreChart i={i} scores={profile.values} traits={traits} />

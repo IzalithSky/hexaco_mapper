@@ -11,6 +11,8 @@ const messages = {
   enter: ['Enter scores', 'Ввести бали'],
   matches: ['Archetypes & matches', 'Архетипи й збіги'],
   archetypes: ['Archetypes', 'Архетипи'],
+  searchGoogle: ['Search Google', 'Пошук у Google'],
+  searchGoogleNewTab: ['Search Google (opens in a new tab)', 'Пошук у Google (відкриється в новій вкладці)'],
   scoreSummary: ['My scores', 'Мої бали'],
   quizNav: ['Quiz', 'Тест'],
   manualNav: ['Enter score', 'Ввести бали'],

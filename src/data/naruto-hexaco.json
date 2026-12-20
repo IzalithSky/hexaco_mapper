@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "naruto",
   "name": {
-    "en": "Naruto",
-    "uk": "Наруто"
+    "en": "Naruto: Shippuden",
+    "uk": "Наруто: Шіппуден"
   },
   "model": "ipip-hexaco-24-v1",
   "archetypes": [
