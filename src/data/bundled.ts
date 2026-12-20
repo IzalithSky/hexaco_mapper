@@ -7,6 +7,9 @@ import finalFantasyCharacters from './final-fantasy-characters-hexaco.json'
 import leagueOfLegends from './league-of-legends-hexaco.json'
 import naruto from './naruto-hexaco.json'
 import anime from './iconic-anime-characters-hexaco.json'
+import thinkers from './scientists-philosophers-inventors-hexaco.json'
+import leaders from './historical-political-figures-hexaco.json'
+import mythology from './world-religions-mythology-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage-2-interlude-hexaco.json?url'
@@ -15,6 +18,9 @@ import finalFantasyCharactersDownload from './final-fantasy-characters-hexaco.js
 import leagueOfLegendsDownload from './league-of-legends-hexaco.json?url'
 import narutoDownload from './naruto-hexaco.json?url'
 import animeDownload from './iconic-anime-characters-hexaco.json?url'
+import thinkersDownload from './scientists-philosophers-inventors-hexaco.json?url'
+import leadersDownload from './historical-political-figures-hexaco.json?url'
+import mythologyDownload from './world-religions-mythology-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const bundledCatalogues = [
@@ -26,6 +32,9 @@ export const bundledCatalogues = [
   { source: leagueOfLegends, download: leagueOfLegendsDownload, legacyIds: ['league-of-legends-unbalanced'] },
   { source: naruto, download: narutoDownload, legacyIds: ['naruto-unbalanced'] },
   { source: anime, download: animeDownload, legacyIds: [] },
+  { source: thinkers, download: thinkersDownload, legacyIds: [] },
+  { source: leaders, download: leadersDownload, legacyIds: [] },
+  { source: mythology, download: mythologyDownload, legacyIds: [] },
 ].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)

@@ -31,3 +31,15 @@ export function rank(profile: Profile, mapping: Mapping) {
     return { ...entry, rank: rankNumber, joint }
   })
 }
+
+export function summaryMatches(profile: Profile, mappings: Mapping[]) {
+  const all = mappings.flatMap(mapping => mapping.archetypes.map(archetype => ({
+    ...match(profile, mapping.model, archetype), mapping,
+  })))
+  const tie = (a: typeof all[number], b: typeof all[number]) =>
+    a.mapping.id.localeCompare(b.mapping.id, 'en') || a.archetype.id.localeCompare(b.archetype.id, 'en')
+  return {
+    closest: [...all].sort((a, b) => b.affinity - a.affinity || tie(a, b)).slice(0, 5),
+    least: [...all].sort((a, b) => a.affinity - b.affinity || tie(a, b)).slice(0, 5),
+  }
+}

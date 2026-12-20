@@ -8,12 +8,13 @@ import lineage from '../src/data/lineage-2-interlude-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
-import { match, rank } from '../src/core/scoring'
+import { match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
 import { dataKey, fresh, languageKey, progressKey, saveProgress, start, startLanguage } from '../src/state'
-import { formatScoreString, parseScoreString } from '../src/core/score-string'
+import { formatScoreString, parseScoreString, scoreStringPrefix } from '../src/core/score-string'
+import { readSharedSummary, summaryLink } from '../src/core/summary-link'
 import { startTheme, themeKey } from '../src/theme'
 import { translator } from '../src/i18n'
 import { shareResults } from '../src/share/results'
@@ -165,7 +166,10 @@ test('the bundled collections have clear names and rank independently', () => {
       ['final-fantasy-characters', 'Final Fantasy Characters', 42],
       ['league-of-legends', 'League of Legends', 173],
       ['naruto', 'Naruto: Shippuden', 64],
-      ['iconic-anime-characters', 'Anime', 150],
+      ['iconic-anime-characters', 'Anime', 178],
+      ['scientists-philosophers-inventors', 'Scientists, Philosophers & Inventors (300 Thinkers)', 300],
+      ['historical-political-figures', 'Historical Political Figures (501 Leaders)', 501],
+      ['world-religions-mythology', 'World Religions & Mythology', 130],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
@@ -230,11 +234,16 @@ test('startup defaults to Ukrainian and RPGUI and restores saved preferences', (
 test('score strings preserve 24 values and reject invalid formats, lengths and ranges', () => {
   const values = { ...detailed.values, sincerity: 62.512345678901234, fairness: 0, modesty: 100 }
   const encoded = formatScoreString(values)
+  expect(encoded).toMatch(/^ipip-hexaco-24-v2:[A-Za-z0-9_-]+$/)
   expect(parseScoreString(`  ${encoded}\n`)).toEqual(values)
   const prefix = 'ipip-hexaco-24-v1:'
   const numbers = Object.values(values)
+  expect(parseScoreString(prefix + JSON.stringify(numbers))).toEqual(values)
   for (const invalid of [
-    encoded.replace('v1:', 'v2:'),
+    encoded.replace('v2:', 'v3:'),
+    encoded + '=', encoded + '!', encoded.slice(0, -1), scoreStringPrefix,
+    scoreStringPrefix + btoa('[]'), scoreStringPrefix + btoa('{}'),
+    scoreStringPrefix + btoa(JSON.stringify([101, ...numbers.slice(1)])).replace(/=+$/, ''),
     prefix + JSON.stringify(numbers.slice(1)),
     prefix + JSON.stringify([101, ...numbers.slice(1)]),
     prefix + JSON.stringify([-1, ...numbers.slice(1)]),
@@ -243,6 +252,54 @@ test('score strings preserve 24 values and reject invalid formats, lengths and r
     prefix + '[1e999,' + numbers.slice(1).join(',') + ']',
     prefix + '{}',
   ]) expect(parseScoreString(invalid)).toBeUndefined()
+  for (let index = 0; index < 30; index++) {
+    const random = Object.fromEntries(facets.map((facet, offset) => [facet, 100 * ((Math.sin(index * 24 + offset) + 1) / 2)]))
+    expect(parseScoreString(formatScoreString(random))).toEqual(random)
+  }
+})
+
+test('fixed summary links preserve exact scores, selections and base paths without touching storage', () => {
+  const storage = { getItem: vi.fn(), setItem: vi.fn(), removeItem: vi.fn() }
+  vi.stubGlobal('localStorage', storage)
+  try {
+    const scores = { ...detailed.values, sincerity: 62.512345678901234 }
+    const mappingIds = [catalogue.id, 'custom-category']
+    const link = summaryLink(scores, mappingIds, 'https://example.test/app/#/quiz')
+    const url = new URL(link)
+    expect(url.origin + url.pathname).toBe('https://example.test/app/')
+    expect(url.hash.startsWith('#/scores?')).toBe(true)
+    const query = url.hash.split('?')[1]
+    expect(readSharedSummary(query)).toEqual({ scores, mappingIds })
+    expect(summaryLink(scores, mappingIds, link)).toBe(link)
+    expect(readSharedSummary(new URL(summaryLink(scores, [], link)).hash.split('?')[1])).toEqual({ scores, mappingIds: [] })
+    expect(readSharedSummary('profile=' + encodeURIComponent('ipip-hexaco-24-v1:' + JSON.stringify(Object.values(scores))))).toEqual({ scores })
+    expect(readSharedSummary('')).toBeUndefined()
+    expect(readSharedSummary('profile=broken&maps=custom-category')).toEqual({})
+    expect(readSharedSummary(query + ',bad/id')).toEqual({})
+    expect(storage.getItem).not.toHaveBeenCalled()
+    expect(storage.setItem).not.toHaveBeenCalled()
+    expect(storage.removeItem).not.toHaveBeenCalled()
+  } finally { vi.unstubAllGlobals() }
+})
+
+test('summary extremes combine categories, exclude unselected maps and resolve ties deterministically', () => {
+  const archetype = validated(riverward).archetypes[0]
+  const exact = { ...catalogue, id: 'exact', archetypes: [{ ...horizon, id: 'same-id' }] }
+  const distant = { ...catalogue, id: 'distant', archetypes: [{ ...archetype, id: 'same-id', traits:
+    Object.fromEntries(facets.map(facet => [facet, [detailed.values[facet] < 50 ? 100 : 0, 1] as [number, number]])) }] }
+  const middle = { ...exact, id: 'middle', archetypes: [{ ...horizon, id: 'middle', traits:
+    Object.fromEntries(facets.map(facet => [facet, [50, 100] as [number, number]])) }] }
+  const extremes = summaryMatches(detailed, [middle, distant, exact])
+  expect(extremes.closest.map(entry => entry.mapping.id)).toEqual(['exact', 'middle', 'distant'])
+  expect(extremes.least.map(entry => entry.mapping.id)).toEqual(['distant', 'middle', 'exact'])
+  expect(summaryMatches(detailed, [exact]).least[0].mapping.id).toBe('exact')
+  expect(summaryMatches(detailed, [])).toEqual({ closest: [], least: [] })
+  const all = summaryMatches(detailed, [...bundledMappings.values()])
+  expect(all.closest).toHaveLength(5)
+  expect(all.least).toHaveLength(5)
+  expect(all.closest[0].affinity).toBeGreaterThanOrEqual(all.closest[4].affinity)
+  expect(all.least[0].affinity).toBeLessThanOrEqual(all.least[4].affinity)
+  expect(summaryMatches(detailed, [exact, { ...exact, id: 'a' }]).closest.map(entry => entry.mapping.id)).toEqual(['a', 'exact'])
 })
 
 test('the copyable AI prompt includes a valid mapping for each language', () => {

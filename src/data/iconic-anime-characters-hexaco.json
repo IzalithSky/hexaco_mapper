@@ -24,95 +24,95 @@
         ],
         "fairness": [
           85,
-          20
+          21
         ],
         "greedAvoidance": [
           90,
-          18
+          19
         ],
         "modesty": [
           75,
-          24
+          26
         ],
         "fearfulness": [
           10,
-          18
+          19
         ],
         "anxiety": [
           15,
-          20
+          21
         ],
         "dependence": [
           50,
-          39
+          40
         ],
         "sentimentality": [
           50,
-          39
+          40
         ],
         "expressiveness": [
           50,
-          39
+          40
         ],
         "socialBoldness": [
           80,
-          24
+          26
         ],
         "sociability": [
           50,
-          39
+          40
         ],
         "liveliness": [
           90,
-          18
+          19
         ],
         "forgiveness": [
           85,
-          20
+          21
         ],
         "gentleness": [
           50,
-          39
+          40
         ],
         "flexibility": [
           50,
-          39
+          40
         ],
         "patience": [
           50,
-          39
+          40
         ],
         "organisation": [
           25,
-          28
+          29
         ],
         "diligence": [
           85,
-          22
+          23
         ],
         "perfectionism": [
           50,
-          39
+          40
         ],
         "prudence": [
           20,
-          20
+          21
         ],
         "aestheticAppreciation": [
-          50,
-          39
+          15,
+          21
         ],
         "inquisitiveness": [
-          65,
-          31
+          35,
+          28
         ],
         "creativity": [
-          50,
-          39
+          45,
+          30
         ],
         "unconventionality": [
-          50,
-          39
+          40,
+          30
         ]
       }
     },
@@ -129,99 +129,99 @@
       "traits": {
         "sincerity": [
           75,
-          27
+          28
         ],
         "fairness": [
           50,
-          39
+          40
         ],
         "greedAvoidance": [
           50,
-          39
+          40
         ],
         "modesty": [
           10,
-          17
+          18
         ],
         "fearfulness": [
           15,
-          20
+          21
         ],
         "anxiety": [
           50,
-          39
+          40
         ],
         "dependence": [
           15,
-          20
+          21
         ],
         "sentimentality": [
           50,
-          39
+          40
         ],
         "expressiveness": [
           50,
-          39
+          40
         ],
         "socialBoldness": [
           80,
-          22
+          24
         ],
         "sociability": [
           20,
-          22
+          24
         ],
         "liveliness": [
           50,
-          39
+          40
         ],
         "forgiveness": [
           20,
-          22
+          24
         ],
         "gentleness": [
           20,
-          20
+          21
         ],
         "flexibility": [
           20,
-          20
+          21
         ],
         "patience": [
           25,
-          22
+          24
         ],
         "organisation": [
           50,
-          39
+          40
         ],
         "diligence": [
           95,
-          15
+          17
         ],
         "perfectionism": [
           85,
-          20
+          21
         ],
         "prudence": [
           50,
-          39
+          40
         ],
         "aestheticAppreciation": [
-          50,
-          39
+          15,
+          21
         ],
         "inquisitiveness": [
-          50,
-          39
+          25,
+          26
         ],
         "creativity": [
-          50,
-          39
+          30,
+          26
         ],
         "unconventionality": [
-          50,
-          39
+          20,
+          21
         ]
       }
     },
@@ -1219,99 +1219,99 @@
       "traits": {
         "sincerity": [
           80,
-          21
+          23
         ],
         "fairness": [
           75,
-          24
+          25
         ],
         "greedAvoidance": [
           75,
-          24
+          25
         ],
         "modesty": [
           50,
-          37
+          40
         ],
         "fearfulness": [
           10,
-          16
+          17
         ],
         "anxiety": [
           15,
-          17
+          18
         ],
         "dependence": [
           15,
-          17
+          18
         ],
         "sentimentality": [
           50,
-          37
+          40
         ],
         "expressiveness": [
           25,
-          21
+          23
         ],
         "socialBoldness": [
           50,
-          37
+          40
         ],
         "sociability": [
           30,
-          26
+          27
         ],
         "liveliness": [
           50,
-          37
+          40
         ],
         "forgiveness": [
           50,
-          37
+          40
         ],
         "gentleness": [
           50,
-          37
+          40
         ],
         "flexibility": [
           50,
-          37
+          40
         ],
         "patience": [
           55,
-          30
+          32
         ],
         "organisation": [
           30,
-          26
+          27
         ],
         "diligence": [
           95,
-          15
+          16
         ],
         "perfectionism": [
           80,
-          21
+          23
         ],
         "prudence": [
           50,
-          37
+          40
         ],
         "aestheticAppreciation": [
-          50,
-          37
+          20,
+          23
         ],
         "inquisitiveness": [
-          50,
-          37
+          20,
+          21
         ],
         "creativity": [
-          50,
-          37
+          25,
+          25
         ],
         "unconventionality": [
-          50,
-          37
+          30,
+          27
         ]
       }
     },
@@ -1654,100 +1654,100 @@
       },
       "traits": {
         "sincerity": [
-          80,
-          17
+          85,
+          20
         ],
         "fairness": [
-          85,
-          17
-        ],
-        "greedAvoidance": [
-          80,
+          90,
           19
         ],
+        "greedAvoidance": [
+          85,
+          20
+        ],
         "modesty": [
-          70,
-          21
+          75,
+          22
         ],
         "fearfulness": [
-          20,
-          17
+          15,
+          20
         ],
         "anxiety": [
-          50,
-          34
+          45,
+          30
         ],
         "dependence": [
-          50,
-          34
+          20,
+          20
         ],
         "sentimentality": [
-          70,
-          21
+          75,
+          22
         ],
         "expressiveness": [
-          50,
-          34
+          65,
+          27
         ],
         "socialBoldness": [
-          70,
-          21
+          75,
+          22
         ],
         "sociability": [
-          50,
-          34
+          35,
+          25
         ],
         "liveliness": [
           50,
-          34
+          40
         ],
         "forgiveness": [
           50,
-          34
+          40
         ],
         "gentleness": [
-          40,
-          24
+          35,
+          25
         ],
         "flexibility": [
           50,
-          34
+          40
         ],
         "patience": [
-          35,
-          23
+          25,
+          22
         ],
         "organisation": [
           50,
-          34
+          40
         ],
         "diligence": [
-          80,
-          19
+          85,
+          20
         ],
         "perfectionism": [
           50,
-          34
+          40
         ],
         "prudence": [
-          40,
+          30,
           25
         ],
         "aestheticAppreciation": [
-          50,
-          34
+          25,
+          25
         ],
         "inquisitiveness": [
-          50,
-          34
+          30,
+          25
         ],
         "creativity": [
           50,
-          34
+          40
         ],
         "unconventionality": [
           50,
-          34
+          40
         ]
       }
     },
@@ -1764,35 +1764,35 @@
       "traits": {
         "sincerity": [
           5,
-          18
+          20
         ],
         "fairness": [
           10,
-          20
+          21
         ],
         "greedAvoidance": [
-          50,
-          40
+          20,
+          25
         ],
         "modesty": [
           5,
-          18
+          17
         ],
         "fearfulness": [
           10,
-          20
+          21
         ],
         "anxiety": [
           10,
-          20
+          21
         ],
         "dependence": [
           10,
-          20
+          21
         ],
         "sentimentality": [
           10,
-          20
+          21
         ],
         "expressiveness": [
           50,
@@ -1800,7 +1800,7 @@
         ],
         "socialBoldness": [
           85,
-          21
+          23
         ],
         "sociability": [
           50,
@@ -1824,11 +1824,11 @@
         ],
         "patience": [
           90,
-          20
+          21
         ],
         "organisation": [
           90,
-          20
+          21
         ],
         "diligence": [
           50,
@@ -1836,23 +1836,23 @@
         ],
         "perfectionism": [
           90,
-          20
+          21
         ],
         "prudence": [
           90,
-          20
+          21
         ],
         "aestheticAppreciation": [
           50,
           40
         ],
         "inquisitiveness": [
-          85,
-          24
+          92,
+          20
         ],
         "creativity": [
-          50,
-          40
+          90,
+          21
         ],
         "unconventionality": [
           50,
@@ -1981,100 +1981,100 @@
       },
       "traits": {
         "sincerity": [
-          40,
-          25
-        ],
-        "fairness": [
-          50,
-          35
-        ],
-        "greedAvoidance": [
-          50,
-          35
-        ],
-        "modesty": [
           30,
           22
         ],
-        "fearfulness": [
+        "fairness": [
+          75,
+          24
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
           20,
-          18
+          19
+        ],
+        "fearfulness": [
+          15,
+          19
         ],
         "anxiety": [
-          30,
+          25,
           22
         ],
         "dependence": [
           50,
-          35
+          40
         ],
         "sentimentality": [
-          50,
-          35
+          65,
+          27
         ],
         "expressiveness": [
-          50,
-          35
+          65,
+          27
         ],
         "socialBoldness": [
-          85,
-          16
+          90,
+          17
         ],
         "sociability": [
-          70,
+          75,
           22
         ],
         "liveliness": [
           50,
-          35
+          40
         ],
         "forgiveness": [
-          30,
-          22
+          20,
+          19
         ],
         "gentleness": [
-          50,
-          35
+          35,
+          24
         ],
         "flexibility": [
           50,
-          35
+          40
         ],
         "patience": [
           50,
-          35
+          40
         ],
         "organisation": [
-          75,
-          20
+          80,
+          22
         ],
         "diligence": [
-          80,
-          20
+          85,
+          19
         ],
         "perfectionism": [
           50,
-          35
+          40
         ],
         "prudence": [
-          80,
-          18
+          85,
+          19
         ],
         "aestheticAppreciation": [
           50,
-          35
+          40
         ],
         "inquisitiveness": [
           70,
-          24
+          29
         ],
         "creativity": [
           50,
-          35
+          40
         ],
         "unconventionality": [
           50,
-          35
+          40
         ]
       }
     },
@@ -2208,23 +2208,23 @@
         ],
         "greedAvoidance": [
           80,
-          26
+          28
         ],
         "modesty": [
-          50,
-          40
+          35,
+          28
         ],
         "fearfulness": [
           20,
-          21
+          23
         ],
         "anxiety": [
           25,
-          26
+          28
         ],
         "dependence": [
           15,
-          19
+          20
         ],
         "sentimentality": [
           50,
@@ -2232,7 +2232,7 @@
         ],
         "expressiveness": [
           20,
-          21
+          23
         ],
         "socialBoldness": [
           50,
@@ -2240,11 +2240,11 @@
         ],
         "sociability": [
           15,
-          19
+          20
         ],
         "liveliness": [
           25,
-          24
+          25
         ],
         "forgiveness": [
           50,
@@ -2260,39 +2260,39 @@
         ],
         "patience": [
           80,
-          21
+          23
         ],
         "organisation": [
-          45,
-          33
+          30,
+          25
         ],
         "diligence": [
           85,
-          21
+          23
         ],
         "perfectionism": [
           85,
-          21
+          23
         ],
         "prudence": [
           85,
-          19
+          20
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          25,
+          25
         ],
         "inquisitiveness": [
           95,
-          17
+          18
         ],
         "creativity": [
-          50,
-          40
+          90,
+          19
         ],
         "unconventionality": [
           95,
-          17
+          18
         ]
       }
     },
@@ -2635,100 +2635,100 @@
       },
       "traits": {
         "sincerity": [
-          75,
-          19
+          80,
+          21
         ],
         "fairness": [
           50,
-          33
+          40
         ],
         "greedAvoidance": [
-          70,
+          80,
           23
         ],
         "modesty": [
-          75,
-          19
+          85,
+          21
         ],
         "fearfulness": [
-          50,
-          33
+          65,
+          23
         ],
         "anxiety": [
-          55,
-          24
+          65,
+          23
         ],
         "dependence": [
-          50,
-          33
+          35,
+          26
         ],
         "sentimentality": [
           50,
-          33
+          40
         ],
         "expressiveness": [
-          40,
+          30,
           23
         ],
         "socialBoldness": [
-          50,
-          33
+          25,
+          23
         ],
         "sociability": [
-          50,
-          33
+          30,
+          23
         ],
         "liveliness": [
-          35,
+          20,
           21
         ],
         "forgiveness": [
           50,
-          33
+          40
         ],
         "gentleness": [
           50,
-          33
+          40
         ],
         "flexibility": [
-          75,
-          19
+          80,
+          21
         ],
         "patience": [
-          80,
-          17
+          85,
+          21
         ],
         "organisation": [
           50,
-          33
+          40
         ],
         "diligence": [
           50,
-          33
+          40
         ],
         "perfectionism": [
           50,
-          33
+          40
         ],
         "prudence": [
-          75,
-          19
+          85,
+          21
         ],
         "aestheticAppreciation": [
-          50,
-          33
+          25,
+          23
         ],
         "inquisitiveness": [
-          50,
-          33
+          20,
+          21
         ],
         "creativity": [
-          50,
-          33
+          25,
+          23
         ],
         "unconventionality": [
-          30,
-          21
+          15,
+          20
         ]
       }
     },
@@ -2753,11 +2753,11 @@
         ],
         "greedAvoidance": [
           75,
-          32
+          33
         ],
         "modesty": [
-          50,
-          40
+          60,
+          36
         ],
         "fearfulness": [
           5,
@@ -2781,15 +2781,15 @@
         ],
         "socialBoldness": [
           85,
-          21
+          22
         ],
         "sociability": [
-          50,
-          40
+          75,
+          27
         ],
         "liveliness": [
-          50,
-          40
+          30,
+          27
         ],
         "forgiveness": [
           50,
@@ -2809,7 +2809,7 @@
         ],
         "organisation": [
           90,
-          20
+          21
         ],
         "diligence": [
           50,
@@ -2817,7 +2817,7 @@
         ],
         "perfectionism": [
           90,
-          20
+          21
         ],
         "prudence": [
           95,
@@ -2828,8 +2828,8 @@
           40
         ],
         "inquisitiveness": [
-          80,
-          29
+          85,
+          25
         ],
         "creativity": [
           50,
@@ -2962,100 +2962,100 @@
       },
       "traits": {
         "sincerity": [
-          50,
-          34
+          70,
+          25
         ],
         "fairness": [
           50,
-          34
+          40
         ],
         "greedAvoidance": [
-          65,
-          25
+          45,
+          30
         ],
         "modesty": [
-          70,
+          80,
           23
         ],
         "fearfulness": [
           20,
-          19
+          23
         ],
         "anxiety": [
-          25,
-          21
+          20,
+          23
         ],
         "dependence": [
-          50,
-          34
+          20,
+          23
         ],
         "sentimentality": [
           50,
-          34
+          40
         ],
         "expressiveness": [
-          70,
-          21
+          80,
+          20
         ],
         "socialBoldness": [
-          50,
-          34
+          80,
+          23
         ],
         "sociability": [
           50,
-          34
+          40
         ],
         "liveliness": [
-          55,
-          27
+          35,
+          25
         ],
         "forgiveness": [
-          75,
-          21
+          85,
+          20
         ],
         "gentleness": [
           50,
-          34
+          40
         ],
         "flexibility": [
           50,
-          34
+          40
         ],
         "patience": [
-          50,
-          34
+          75,
+          23
         ],
         "organisation": [
-          10,
-          14
+          5,
+          18
         ],
         "diligence": [
-          25,
-          21
+          15,
+          19
         ],
         "perfectionism": [
-          50,
-          34
+          15,
+          19
         ],
         "prudence": [
-          35,
-          24
+          25,
+          23
         ],
         "aestheticAppreciation": [
           50,
-          34
+          40
         ],
         "inquisitiveness": [
           50,
-          34
+          40
         ],
         "creativity": [
           50,
-          34
+          40
         ],
         "unconventionality": [
-          85,
-          17
+          90,
+          19
         ]
       }
     },
@@ -4053,99 +4053,99 @@
       "traits": {
         "sincerity": [
           80,
-          21
+          23
         ],
         "fairness": [
           50,
-          36
+          40
         ],
         "greedAvoidance": [
           85,
-          19
+          21
         ],
         "modesty": [
           75,
-          21
+          23
         ],
         "fearfulness": [
           15,
-          17
+          18
         ],
         "anxiety": [
           50,
-          36
+          40
         ],
         "dependence": [
-          50,
-          36
+          70,
+          25
         ],
         "sentimentality": [
           80,
-          21
+          23
         ],
         "expressiveness": [
           20,
-          19
+          21
         ],
         "socialBoldness": [
           50,
-          36
+          40
         ],
         "sociability": [
           20,
-          19
+          21
         ],
         "liveliness": [
           25,
-          21
+          23
         ],
         "forgiveness": [
           50,
-          36
+          40
         ],
         "gentleness": [
           50,
-          36
+          40
         ],
         "flexibility": [
           50,
-          36
+          40
         ],
         "patience": [
           50,
-          36
+          40
         ],
         "organisation": [
           50,
-          36
+          40
         ],
         "diligence": [
           90,
-          16
+          17
         ],
         "perfectionism": [
           50,
-          36
+          40
         ],
         "prudence": [
           70,
-          23
+          25
         ],
         "aestheticAppreciation": [
-          50,
-          36
+          25,
+          25
         ],
         "inquisitiveness": [
-          50,
-          36
+          20,
+          21
         ],
         "creativity": [
-          50,
-          36
+          25,
+          25
         ],
         "unconventionality": [
-          50,
-          36
+          20,
+          21
         ]
       }
     },
@@ -4597,100 +4597,100 @@
       },
       "traits": {
         "sincerity": [
-          50,
-          32
+          35,
+          25
         ],
         "fairness": [
-          50,
-          32
+          40,
+          28
         ],
         "greedAvoidance": [
           50,
-          32
+          40
         ],
         "modesty": [
-          50,
-          32
+          45,
+          30
         ],
         "fearfulness": [
-          35,
-          24
+          25,
+          23
         ],
         "anxiety": [
-          45,
+          55,
           25
         ],
         "dependence": [
-          50,
-          32
+          25,
+          23
         ],
         "sentimentality": [
-          70,
-          22
+          75,
+          23
         ],
         "expressiveness": [
-          40,
-          22
+          30,
+          23
         ],
         "socialBoldness": [
-          50,
-          32
+          70,
+          25
         ],
         "sociability": [
-          35,
-          22
+          20,
+          20
         ],
         "liveliness": [
-          50,
-          32
+          35,
+          25
         ],
         "forgiveness": [
-          50,
-          32
+          20,
+          20
         ],
         "gentleness": [
-          35,
-          22
+          20,
+          20
         ],
         "flexibility": [
           50,
-          32
+          40
         ],
         "patience": [
-          50,
-          32
+          40,
+          25
         ],
         "organisation": [
-          50,
-          32
+          75,
+          23
         ],
         "diligence": [
-          75,
-          20
+          80,
+          23
         ],
         "perfectionism": [
           50,
-          32
+          40
         ],
         "prudence": [
-          85,
-          15
+          90,
+          18
         ],
         "aestheticAppreciation": [
           50,
-          32
+          40
         ],
         "inquisitiveness": [
-          75,
-          20
+          80,
+          23
         ],
         "creativity": [
           75,
-          20
+          28
         ],
         "unconventionality": [
           50,
-          32
+          40
         ]
       }
     },
@@ -5469,100 +5469,100 @@
       },
       "traits": {
         "sincerity": [
-          50,
-          33
+          75,
+          23
         ],
         "fairness": [
-          75,
-          21
+          80,
+          23
         ],
         "greedAvoidance": [
           50,
-          33
+          40
         ],
         "modesty": [
-          75,
-          21
+          85,
+          20
         ],
         "fearfulness": [
-          50,
-          33
+          65,
+          25
         ],
         "anxiety": [
-          80,
-          17
+          88,
+          18
         ],
         "dependence": [
-          50,
-          33
+          65,
+          25
         ],
         "sentimentality": [
-          80,
+          88,
           19
         ],
         "expressiveness": [
-          30,
-          21
+          20,
+          20
         ],
         "socialBoldness": [
-          50,
-          33
+          20,
+          20
         ],
         "sociability": [
-          25,
+          15,
           19
         ],
         "liveliness": [
-          25,
+          15,
           19
         ],
         "forgiveness": [
           50,
-          33
+          40
         ],
         "gentleness": [
-          70,
+          80,
           23
         ],
         "flexibility": [
           50,
-          33
+          40
         ],
         "patience": [
           50,
-          33
+          40
         ],
         "organisation": [
           50,
-          33
+          40
         ],
         "diligence": [
           50,
-          33
+          40
         ],
         "perfectionism": [
           50,
-          33
+          40
         ],
         "prudence": [
           50,
-          33
+          40
         ],
         "aestheticAppreciation": [
-          75,
-          21
+          85,
+          20
         ],
         "inquisitiveness": [
-          80,
-          19
+          85,
+          20
         ],
         "creativity": [
           50,
-          33
+          40
         ],
         "unconventionality": [
           50,
-          33
+          40
         ]
       }
     },
@@ -5688,99 +5688,99 @@
       "traits": {
         "sincerity": [
           85,
-          19
+          21
         ],
         "fairness": [
           50,
-          37
+          40
         ],
         "greedAvoidance": [
           85,
-          19
+          21
         ],
         "modesty": [
           85,
-          19
+          21
         ],
         "fearfulness": [
           50,
-          37
+          40
         ],
         "anxiety": [
           50,
-          37
+          40
         ],
         "dependence": [
           75,
-          21
+          23
         ],
         "sentimentality": [
           90,
-          16
+          17
         ],
         "expressiveness": [
           50,
-          37
+          40
         ],
         "socialBoldness": [
           50,
-          37
+          40
         ],
         "sociability": [
           40,
-          25
+          27
         ],
         "liveliness": [
           50,
-          37
+          40
         ],
         "forgiveness": [
           50,
-          37
+          40
         ],
         "gentleness": [
           50,
-          37
+          40
         ],
         "flexibility": [
           50,
-          37
+          40
         ],
         "patience": [
           50,
-          37
+          40
         ],
         "organisation": [
           90,
-          16
+          17
         ],
         "diligence": [
           95,
-          15
+          16
         ],
         "perfectionism": [
           85,
-          19
+          21
         ],
         "prudence": [
           50,
-          37
+          40
         ],
         "aestheticAppreciation": [
-          50,
-          37
+          30,
+          25
         ],
         "inquisitiveness": [
-          50,
-          37
+          25,
+          23
         ],
         "creativity": [
-          50,
-          37
+          25,
+          23
         ],
         "unconventionality": [
-          50,
-          37
+          20,
+          21
         ]
       }
     },
@@ -5797,99 +5797,99 @@
       "traits": {
         "sincerity": [
           95,
-          15
+          16
         ],
         "fairness": [
           95,
-          15
+          16
         ],
         "greedAvoidance": [
           90,
-          17
+          18
         ],
         "modesty": [
           85,
-          20
+          21
         ],
         "fearfulness": [
-          50,
-          39
+          65,
+          23
         ],
         "anxiety": [
-          65,
-          27
+          75,
+          21
         ],
         "dependence": [
           50,
-          39
+          40
         ],
         "sentimentality": [
           85,
-          20
+          21
         ],
         "expressiveness": [
           50,
-          39
+          40
         ],
         "socialBoldness": [
-          50,
-          39
+          35,
+          26
         ],
         "sociability": [
           50,
-          39
+          40
         ],
         "liveliness": [
           50,
-          39
+          40
         ],
         "forgiveness": [
           85,
-          20
+          21
         ],
         "gentleness": [
           90,
-          17
+          18
         ],
         "flexibility": [
           50,
-          39
+          40
         ],
         "patience": [
           80,
-          22
+          23
         ],
         "organisation": [
           50,
-          39
+          40
         ],
         "diligence": [
           80,
-          22
+          23
         ],
         "perfectionism": [
           50,
-          39
+          40
         ],
         "prudence": [
           50,
-          39
+          40
         ],
         "aestheticAppreciation": [
           50,
-          39
+          40
         ],
         "inquisitiveness": [
           50,
-          39
+          40
         ],
         "creativity": [
           50,
-          39
+          40
         ],
         "unconventionality": [
-          50,
-          39
+          30,
+          26
         ]
       }
     },
@@ -5905,100 +5905,100 @@
       },
       "traits": {
         "sincerity": [
-          40,
-          24
-        ],
-        "fairness": [
           25,
-          19
-        ],
-        "greedAvoidance": [
-          20,
-          17
-        ],
-        "modesty": [
-          50,
-          33
-        ],
-        "fearfulness": [
-          65,
           23
         ],
+        "fairness": [
+          15,
+          21
+        ],
+        "greedAvoidance": [
+          10,
+          18
+        ],
+        "modesty": [
+          30,
+          26
+        ],
+        "fearfulness": [
+          80,
+          21
+        ],
         "anxiety": [
-          50,
-          33
+          70,
+          23
         ],
         "dependence": [
           50,
-          33
+          40
         ],
         "sentimentality": [
-          50,
-          33
+          30,
+          26
         ],
         "expressiveness": [
-          75,
-          19
+          85,
+          21
         ],
         "socialBoldness": [
           50,
-          33
+          40
         ],
         "sociability": [
           50,
-          33
+          40
         ],
         "liveliness": [
           50,
-          33
+          40
         ],
         "forgiveness": [
-          50,
-          33
+          20,
+          21
         ],
         "gentleness": [
-          30,
-          21
+          15,
+          19
         ],
         "flexibility": [
           50,
-          33
+          40
         ],
         "patience": [
-          30,
+          20,
           21
         ],
         "organisation": [
-          50,
-          33
+          25,
+          23
         ],
         "diligence": [
-          30,
+          20,
           21
         ],
         "perfectionism": [
           50,
-          33
+          40
         ],
         "prudence": [
-          70,
-          21
+          75,
+          23
         ],
         "aestheticAppreciation": [
-          50,
-          33
+          25,
+          26
         ],
         "inquisitiveness": [
           50,
-          33
+          40
         ],
         "creativity": [
-          80,
-          19
+          85,
+          21
         ],
         "unconventionality": [
           50,
-          33
+          40
         ]
       }
     },
@@ -6124,23 +6124,23 @@
       "traits": {
         "sincerity": [
           95,
-          16
+          17
         ],
         "fairness": [
           95,
-          16
+          17
         ],
         "greedAvoidance": [
           90,
-          17
+          19
         ],
         "modesty": [
           85,
-          21
+          22
         ],
         "fearfulness": [
-          50,
-          40
+          20,
+          22
         ],
         "anxiety": [
           50,
@@ -6152,31 +6152,31 @@
         ],
         "sentimentality": [
           95,
-          16
+          17
         ],
         "expressiveness": [
           50,
           40
         ],
         "socialBoldness": [
-          50,
-          40
+          75,
+          25
         ],
         "sociability": [
           50,
           40
         ],
         "liveliness": [
-          50,
-          40
+          75,
+          25
         ],
         "forgiveness": [
           85,
-          21
+          22
         ],
         "gentleness": [
           90,
-          17
+          19
         ],
         "flexibility": [
           50,
@@ -6184,15 +6184,15 @@
         ],
         "patience": [
           85,
-          21
+          22
         ],
         "organisation": [
           50,
           40
         ],
         "diligence": [
-          95,
-          16
+          98,
+          15
         ],
         "perfectionism": [
           50,
@@ -6200,7 +6200,7 @@
         ],
         "prudence": [
           70,
-          28
+          30
         ],
         "aestheticAppreciation": [
           50,
@@ -6560,7 +6560,7 @@
       "traits": {
         "sincerity": [
           80,
-          26
+          27
         ],
         "fairness": [
           50,
@@ -6572,11 +6572,11 @@
         ],
         "modesty": [
           10,
-          18
+          19
         ],
         "fearfulness": [
           10,
-          19
+          20
         ],
         "anxiety": [
           50,
@@ -6584,7 +6584,7 @@
         ],
         "dependence": [
           15,
-          20
+          21
         ],
         "sentimentality": [
           50,
@@ -6592,15 +6592,15 @@
         ],
         "expressiveness": [
           90,
-          19
+          20
         ],
         "socialBoldness": [
           85,
-          20
+          21
         ],
         "sociability": [
           20,
-          23
+          24
         ],
         "liveliness": [
           50,
@@ -6608,19 +6608,19 @@
         ],
         "forgiveness": [
           20,
-          23
+          24
         ],
         "gentleness": [
           10,
-          18
+          19
         ],
         "flexibility": [
           20,
-          23
+          24
         ],
         "patience": [
           10,
-          18
+          19
         ],
         "organisation": [
           50,
@@ -6628,31 +6628,31 @@
         ],
         "diligence": [
           95,
-          18
+          19
         ],
         "perfectionism": [
           90,
-          19
+          20
         ],
         "prudence": [
           50,
           40
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          20,
+          27
         ],
         "inquisitiveness": [
-          50,
-          40
+          35,
+          32
         ],
         "creativity": [
-          50,
-          40
+          45,
+          35
         ],
         "unconventionality": [
-          50,
-          40
+          25,
+          27
         ]
       }
     },
@@ -7759,99 +7759,99 @@
       "traits": {
         "sincerity": [
           80,
-          20
+          22
         ],
         "fairness": [
           85,
-          20
+          22
         ],
         "greedAvoidance": [
           50,
-          39
+          40
         ],
         "modesty": [
           80,
-          20
+          22
         ],
         "fearfulness": [
           50,
-          39
+          40
         ],
         "anxiety": [
-          50,
-          39
+          55,
+          29
         ],
         "dependence": [
           50,
-          39
+          40
         ],
         "sentimentality": [
           50,
-          39
+          40
         ],
         "expressiveness": [
           35,
-          27
+          29
         ],
         "socialBoldness": [
           50,
-          39
+          40
         ],
         "sociability": [
           30,
-          24
+          27
         ],
         "liveliness": [
           35,
-          27
+          29
         ],
         "forgiveness": [
           50,
-          39
+          40
         ],
         "gentleness": [
           45,
-          29
+          31
         ],
         "flexibility": [
           50,
-          39
+          40
         ],
         "patience": [
-          65,
-          28
+          40,
+          27
         ],
         "organisation": [
           95,
-          16
+          17
         ],
         "diligence": [
           95,
-          16
+          17
         ],
         "perfectionism": [
           90,
-          17
+          18
         ],
         "prudence": [
           90,
-          17
+          18
         ],
         "aestheticAppreciation": [
-          50,
-          39
+          30,
+          27
         ],
         "inquisitiveness": [
-          50,
-          39
+          30,
+          27
         ],
         "creativity": [
-          50,
-          39
+          25,
+          24
         ],
         "unconventionality": [
-          50,
-          39
+          15,
+          19
         ]
       }
     },
@@ -7977,7 +7977,7 @@
       "traits": {
         "sincerity": [
           75,
-          24
+          25
         ],
         "fairness": [
           50,
@@ -7985,31 +7985,31 @@
         ],
         "greedAvoidance": [
           75,
-          27
+          28
         ],
         "modesty": [
-          75,
-          27
+          80,
+          23
         ],
         "fearfulness": [
           15,
-          19
+          20
         ],
         "anxiety": [
           20,
-          22
+          23
         ],
         "dependence": [
           15,
-          19
+          20
         ],
         "sentimentality": [
           35,
-          29
+          30
         ],
         "expressiveness": [
           30,
-          27
+          28
         ],
         "socialBoldness": [
           50,
@@ -8017,7 +8017,7 @@
         ],
         "sociability": [
           20,
-          22
+          23
         ],
         "liveliness": [
           50,
@@ -8028,8 +8028,8 @@
           40
         ],
         "gentleness": [
-          50,
-          40
+          45,
+          30
         ],
         "flexibility": [
           50,
@@ -8037,27 +8037,27 @@
         ],
         "patience": [
           75,
-          24
+          25
         ],
         "organisation": [
-          50,
-          40
+          75,
+          25
         ],
         "diligence": [
           85,
-          22
+          23
         ],
         "perfectionism": [
           85,
-          22
+          23
         ],
         "prudence": [
           85,
-          19
+          20
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          45,
+          30
         ],
         "inquisitiveness": [
           98,
@@ -8069,7 +8069,7 @@
         ],
         "unconventionality": [
           90,
-          18
+          19
         ]
       }
     },
@@ -8413,39 +8413,39 @@
       "traits": {
         "sincerity": [
           85,
-          21
+          22
         ],
         "fairness": [
           90,
-          17
+          19
         ],
         "greedAvoidance": [
           75,
-          25
+          27
         ],
         "modesty": [
           75,
-          23
+          25
         ],
         "fearfulness": [
           20,
-          21
+          22
         ],
         "anxiety": [
           30,
-          25
+          27
         ],
         "dependence": [
           50,
           40
         ],
         "sentimentality": [
-          50,
-          40
+          65,
+          27
         ],
         "expressiveness": [
           25,
-          23
+          25
         ],
         "socialBoldness": [
           50,
@@ -8453,19 +8453,19 @@
         ],
         "sociability": [
           25,
-          23
+          25
         ],
         "liveliness": [
           25,
-          23
+          25
         ],
         "forgiveness": [
           50,
           40
         ],
         "gentleness": [
-          50,
-          40
+          60,
+          30
         ],
         "flexibility": [
           50,
@@ -8473,15 +8473,15 @@
         ],
         "patience": [
           80,
-          21
+          22
         ],
         "organisation": [
           90,
-          17
+          19
         ],
         "diligence": [
           90,
-          17
+          19
         ],
         "perfectionism": [
           50,
@@ -8489,23 +8489,23 @@
         ],
         "prudence": [
           90,
-          17
+          19
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          25,
+          27
         ],
         "inquisitiveness": [
-          50,
-          40
+          30,
+          27
         ],
         "creativity": [
-          50,
-          40
+          25,
+          27
         ],
         "unconventionality": [
-          50,
-          40
+          15,
+          20
         ]
       }
     },
@@ -8631,11 +8631,11 @@
       "traits": {
         "sincerity": [
           5,
-          18
+          19
         ],
         "fairness": [
           10,
-          20
+          21
         ],
         "greedAvoidance": [
           50,
@@ -8643,35 +8643,35 @@
         ],
         "modesty": [
           20,
-          26
+          28
         ],
         "fearfulness": [
           5,
-          18
+          19
         ],
         "anxiety": [
           5,
-          18
+          19
         ],
         "dependence": [
           10,
-          20
+          21
         ],
         "sentimentality": [
           10,
-          20
+          21
         ],
         "expressiveness": [
-          50,
-          40
+          20,
+          22
         ],
         "socialBoldness": [
           90,
-          20
+          21
         ],
         "sociability": [
-          50,
-          40
+          30,
+          28
         ],
         "liveliness": [
           50,
@@ -8691,11 +8691,11 @@
         ],
         "patience": [
           95,
-          18
+          19
         ],
         "organisation": [
           95,
-          18
+          19
         ],
         "diligence": [
           50,
@@ -8703,19 +8703,19 @@
         ],
         "perfectionism": [
           90,
-          20
+          21
         ],
         "prudence": [
           95,
-          18
+          19
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          75,
+          28
         ],
         "inquisitiveness": [
-          50,
-          40
+          45,
+          36
         ],
         "creativity": [
           50,
@@ -9067,99 +9067,99 @@
       "traits": {
         "sincerity": [
           85,
-          18
+          20
         ],
         "fairness": [
           50,
-          35
+          38
         ],
         "greedAvoidance": [
           85,
-          18
+          20
         ],
         "modesty": [
           90,
-          15
+          16
         ],
         "fearfulness": [
           50,
-          35
+          38
         ],
         "anxiety": [
           65,
-          24
+          26
         ],
         "dependence": [
           50,
-          35
+          38
         ],
         "sentimentality": [
           85,
-          18
+          20
         ],
         "expressiveness": [
           50,
-          35
+          38
         ],
         "socialBoldness": [
           50,
-          35
+          38
         ],
         "sociability": [
           50,
-          35
+          38
         ],
         "liveliness": [
           50,
-          35
+          38
         ],
         "forgiveness": [
           50,
-          35
+          38
         ],
         "gentleness": [
           85,
-          18
+          20
         ],
         "flexibility": [
           50,
-          35
+          38
         ],
         "patience": [
           80,
-          20
+          22
         ],
         "organisation": [
           50,
-          35
+          38
         ],
         "diligence": [
           85,
-          18
+          20
         ],
         "perfectionism": [
           50,
-          35
+          38
         ],
         "prudence": [
           35,
-          25
+          27
         ],
         "aestheticAppreciation": [
-          50,
-          35
+          30,
+          24
         ],
         "inquisitiveness": [
-          50,
-          35
+          20,
+          20
         ],
         "creativity": [
-          50,
-          35
+          20,
+          20
         ],
         "unconventionality": [
-          50,
-          35
+          25,
+          22
         ]
       }
     },
@@ -9611,100 +9611,100 @@
       },
       "traits": {
         "sincerity": [
-          50,
-          33
+          35,
+          25
         ],
         "fairness": [
           50,
-          33
+          40
         ],
         "greedAvoidance": [
-          50,
-          33
+          70,
+          27
         ],
         "modesty": [
           50,
-          33
+          40
         ],
         "fearfulness": [
-          25,
-          21
+          20,
+          22
         ],
         "anxiety": [
-          50,
-          33
+          40,
+          27
         ],
         "dependence": [
-          25,
-          21
+          15,
+          19
         ],
         "sentimentality": [
-          70,
-          23
+          80,
+          22
         ],
         "expressiveness": [
-          25,
+          15,
           19
         ],
         "socialBoldness": [
-          50,
-          33
+          65,
+          27
         ],
         "sociability": [
-          20,
+          10,
           17
         ],
         "liveliness": [
-          30,
-          21
+          20,
+          20
         ],
         "forgiveness": [
-          50,
-          33
+          25,
+          22
         ],
         "gentleness": [
           50,
-          33
+          40
         ],
         "flexibility": [
           50,
-          33
+          40
         ],
         "patience": [
           50,
-          33
+          40
         ],
         "organisation": [
-          75,
-          21
+          80,
+          22
         ],
         "diligence": [
           50,
-          33
+          40
         ],
         "perfectionism": [
           50,
-          33
+          40
         ],
         "prudence": [
-          80,
-          17
+          85,
+          20
         ],
         "aestheticAppreciation": [
-          50,
-          33
+          75,
+          25
         ],
         "inquisitiveness": [
-          75,
-          21
+          80,
+          22
         ],
         "creativity": [
           50,
-          33
+          40
         ],
         "unconventionality": [
-          75,
-          21
+          80,
+          22
         ]
       }
     },
@@ -10484,19 +10484,19 @@
       "traits": {
         "sincerity": [
           85,
-          19
+          20
         ],
         "fairness": [
           50,
-          37
+          38
         ],
         "greedAvoidance": [
           75,
-          23
+          24
         ],
         "modesty": [
           50,
-          37
+          38
         ],
         "fearfulness": [
           10,
@@ -10504,19 +10504,19 @@
         ],
         "anxiety": [
           20,
-          21
+          22
         ],
         "dependence": [
           50,
-          37
+          38
         ],
         "sentimentality": [
           50,
-          37
+          38
         ],
         "expressiveness": [
           80,
-          19
+          20
         ],
         "socialBoldness": [
           85,
@@ -10524,59 +10524,59 @@
         ],
         "sociability": [
           50,
-          37
+          38
         ],
         "liveliness": [
           50,
-          37
+          38
         ],
         "forgiveness": [
           50,
-          37
+          38
         ],
         "gentleness": [
           25,
-          23
+          24
         ],
         "flexibility": [
           50,
-          37
+          38
         ],
         "patience": [
           30,
-          23
+          24
         ],
         "organisation": [
           20,
-          19
+          20
         ],
         "diligence": [
           50,
-          37
+          38
         ],
         "perfectionism": [
           50,
-          37
+          38
         ],
         "prudence": [
           25,
-          23
+          24
         ],
         "aestheticAppreciation": [
-          50,
-          37
+          15,
+          20
         ],
         "inquisitiveness": [
-          50,
-          37
+          30,
+          24
         ],
         "creativity": [
-          50,
-          37
+          25,
+          24
         ],
         "unconventionality": [
-          85,
-          19
+          45,
+          28
         ]
       }
     },
@@ -10702,99 +10702,99 @@
       "traits": {
         "sincerity": [
           85,
-          20
+          21
         ],
         "fairness": [
           85,
-          20
+          21
         ],
         "greedAvoidance": [
           75,
-          24
+          26
         ],
         "modesty": [
           90,
-          16
+          18
         ],
         "fearfulness": [
           80,
-          20
+          21
         ],
         "anxiety": [
           70,
-          24
+          26
         ],
         "dependence": [
           50,
-          38
+          40
         ],
         "sentimentality": [
           50,
-          38
+          40
         ],
         "expressiveness": [
           50,
-          38
+          40
         ],
         "socialBoldness": [
-          50,
-          38
+          25,
+          24
         ],
         "sociability": [
           50,
-          38
+          40
         ],
         "liveliness": [
-          50,
-          38
+          40,
+          28
         ],
         "forgiveness": [
           50,
-          38
+          40
         ],
         "gentleness": [
           85,
-          20
+          21
         ],
         "flexibility": [
           80,
-          20
+          21
         ],
         "patience": [
           80,
-          22
+          24
         ],
         "organisation": [
           80,
-          20
+          21
         ],
         "diligence": [
           50,
-          38
+          40
         ],
         "perfectionism": [
           50,
-          38
+          40
         ],
         "prudence": [
           90,
-          16
+          18
         ],
         "aestheticAppreciation": [
-          50,
-          38
+          35,
+          28
         ],
         "inquisitiveness": [
-          50,
-          38
+          25,
+          26
         ],
         "creativity": [
-          50,
-          38
+          35,
+          28
         ],
         "unconventionality": [
-          50,
-          38
+          15,
+          19
         ]
       }
     },
@@ -10811,23 +10811,23 @@
       "traits": {
         "sincerity": [
           95,
-          17
+          18
         ],
         "fairness": [
           95,
-          17
+          18
         ],
         "greedAvoidance": [
           95,
-          17
+          18
         ],
         "modesty": [
           95,
-          17
+          18
         ],
         "fearfulness": [
-          50,
-          40
+          75,
+          23
         ],
         "anxiety": [
           50,
@@ -10839,15 +10839,15 @@
         ],
         "sentimentality": [
           90,
-          19
+          20
         ],
         "expressiveness": [
-          50,
-          40
+          75,
+          26
         ],
         "socialBoldness": [
-          50,
-          40
+          25,
+          26
         ],
         "sociability": [
           50,
@@ -10859,11 +10859,11 @@
         ],
         "forgiveness": [
           95,
-          17
+          18
         ],
         "gentleness": [
           95,
-          17
+          18
         ],
         "flexibility": [
           50,
@@ -10871,7 +10871,7 @@
         ],
         "patience": [
           90,
-          19
+          20
         ],
         "organisation": [
           50,
@@ -10879,7 +10879,7 @@
         ],
         "diligence": [
           95,
-          17
+          18
         ],
         "perfectionism": [
           50,
@@ -10898,8 +10898,8 @@
           40
         ],
         "creativity": [
-          75,
-          27
+          85,
+          23
         ],
         "unconventionality": [
           50,
@@ -11247,99 +11247,99 @@
       "traits": {
         "sincerity": [
           65,
-          27
+          30
         ],
         "fairness": [
           50,
-          37
+          40
         ],
         "greedAvoidance": [
           35,
-          25
+          28
         ],
         "modesty": [
           50,
-          37
+          40
         ],
         "fearfulness": [
           25,
-          23
+          25
         ],
         "anxiety": [
-          50,
-          37
+          65,
+          25
         ],
         "dependence": [
           20,
-          19
+          21
         ],
         "sentimentality": [
           50,
-          37
+          40
         ],
         "expressiveness": [
           50,
-          37
+          40
         ],
         "socialBoldness": [
           50,
-          37
+          40
         ],
         "sociability": [
           20,
-          19
+          21
         ],
         "liveliness": [
           25,
-          21
+          23
         ],
         "forgiveness": [
           15,
-          17
+          18
         ],
         "gentleness": [
           25,
-          21
+          23
         ],
         "flexibility": [
           50,
-          37
+          40
         ],
         "patience": [
-          50,
-          37
+          30,
+          25
         ],
         "organisation": [
           80,
-          19
+          21
         ],
         "diligence": [
           90,
-          16
+          17
         ],
         "perfectionism": [
           50,
-          37
+          40
         ],
         "prudence": [
           85,
-          17
+          18
         ],
         "aestheticAppreciation": [
-          50,
-          37
+          20,
+          23
         ],
         "inquisitiveness": [
-          50,
-          37
+          35,
+          28
         ],
         "creativity": [
-          50,
-          37
+          40,
+          29
         ],
         "unconventionality": [
-          50,
-          37
+          25,
+          23
         ]
       }
     },
@@ -11465,99 +11465,99 @@
       "traits": {
         "sincerity": [
           80,
-          20
+          21
         ],
         "fairness": [
           80,
-          20
+          21
         ],
         "greedAvoidance": [
           75,
-          22
+          23
         ],
         "modesty": [
           85,
-          18
+          19
         ],
         "fearfulness": [
           50,
-          35
+          37
         ],
         "anxiety": [
           35,
-          24
+          25
         ],
         "dependence": [
           50,
-          35
+          37
         ],
         "sentimentality": [
           50,
-          35
+          37
         ],
         "expressiveness": [
           50,
-          35
+          37
         ],
         "socialBoldness": [
           50,
-          35
+          37
         ],
         "sociability": [
           50,
-          35
+          37
         ],
         "liveliness": [
           50,
-          35
+          37
         ],
         "forgiveness": [
           50,
-          35
+          37
         ],
         "gentleness": [
           70,
-          24
+          25
         ],
         "flexibility": [
           75,
-          22
+          23
         ],
         "patience": [
           80,
-          18
+          19
         ],
         "organisation": [
           75,
-          22
+          23
         ],
         "diligence": [
           80,
-          20
+          21
         ],
         "perfectionism": [
           50,
-          35
+          37
         ],
         "prudence": [
           80,
-          18
+          19
         ],
         "aestheticAppreciation": [
-          50,
-          35
+          30,
+          23
         ],
         "inquisitiveness": [
-          50,
-          35
+          35,
+          25
         ],
         "creativity": [
-          50,
-          35
+          35,
+          25
         ],
         "unconventionality": [
-          50,
-          35
+          25,
+          21
         ]
       }
     },
@@ -11792,7 +11792,7 @@
       "traits": {
         "sincerity": [
           85,
-          20
+          22
         ],
         "fairness": [
           50,
@@ -11804,11 +11804,11 @@
         ],
         "modesty": [
           35,
-          27
+          29
         ],
         "fearfulness": [
           15,
-          18
+          19
         ],
         "anxiety": [
           50,
@@ -11824,11 +11824,11 @@
         ],
         "expressiveness": [
           90,
-          17
+          18
         ],
         "socialBoldness": [
           85,
-          18
+          19
         ],
         "sociability": [
           50,
@@ -11836,7 +11836,7 @@
         ],
         "liveliness": [
           80,
-          23
+          24
         ],
         "forgiveness": [
           50,
@@ -11844,15 +11844,15 @@
         ],
         "gentleness": [
           20,
-          20
+          22
         ],
         "flexibility": [
           20,
-          20
+          22
         ],
         "patience": [
           15,
-          17
+          18
         ],
         "organisation": [
           50,
@@ -11860,7 +11860,7 @@
         ],
         "diligence": [
           95,
-          16
+          17
         ],
         "perfectionism": [
           50,
@@ -11868,23 +11868,23 @@
         ],
         "prudence": [
           20,
-          20
+          22
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          20,
+          24
         ],
         "inquisitiveness": [
-          50,
-          40
+          25,
+          26
         ],
         "creativity": [
-          50,
-          40
+          25,
+          26
         ],
         "unconventionality": [
-          50,
-          40
+          25,
+          26
         ]
       }
     },
@@ -12010,15 +12010,15 @@
       "traits": {
         "sincerity": [
           95,
-          18
+          19
         ],
         "fairness": [
           95,
-          18
+          19
         ],
         "greedAvoidance": [
           90,
-          20
+          21
         ],
         "modesty": [
           50,
@@ -12026,11 +12026,11 @@
         ],
         "fearfulness": [
           10,
-          20
+          21
         ],
         "anxiety": [
           15,
-          24
+          25
         ],
         "dependence": [
           50,
@@ -12042,15 +12042,15 @@
         ],
         "expressiveness": [
           95,
-          18
+          19
         ],
         "socialBoldness": [
           95,
-          18
+          19
         ],
         "sociability": [
           90,
-          20
+          21
         ],
         "liveliness": [
           98,
@@ -12058,7 +12058,7 @@
         ],
         "forgiveness": [
           85,
-          24
+          25
         ],
         "gentleness": [
           50,
@@ -12086,23 +12086,23 @@
         ],
         "prudence": [
           25,
-          26
+          27
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          20,
+          27
         ],
         "inquisitiveness": [
-          50,
-          40
+          30,
+          30
         ],
         "creativity": [
-          50,
-          40
+          30,
+          30
         ],
         "unconventionality": [
-          50,
-          40
+          35,
+          33
         ]
       }
     },
@@ -13318,39 +13318,39 @@
       "traits": {
         "sincerity": [
           85,
-          21
+          22
         ],
         "fairness": [
           85,
-          21
+          22
         ],
         "greedAvoidance": [
           85,
-          21
+          22
         ],
         "modesty": [
           80,
-          23
+          24
         ],
         "fearfulness": [
           15,
-          19
+          20
         ],
         "anxiety": [
           25,
-          23
+          24
         ],
         "dependence": [
           50,
           40
         ],
         "sentimentality": [
-          50,
-          40
+          70,
+          27
         ],
         "expressiveness": [
           20,
-          21
+          22
         ],
         "socialBoldness": [
           50,
@@ -13358,19 +13358,19 @@
         ],
         "sociability": [
           25,
-          23
+          24
         ],
         "liveliness": [
           25,
-          23
+          24
         ],
         "forgiveness": [
-          50,
-          40
+          80,
+          22
         ],
         "gentleness": [
-          50,
-          40
+          75,
+          24
         ],
         "flexibility": [
           50,
@@ -13378,15 +13378,15 @@
         ],
         "patience": [
           90,
-          17
+          18
         ],
         "organisation": [
           85,
-          21
+          22
         ],
         "diligence": [
           90,
-          17
+          18
         ],
         "perfectionism": [
           50,
@@ -13394,11 +13394,11 @@
         ],
         "prudence": [
           85,
-          19
+          20
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          60,
+          32
         ],
         "inquisitiveness": [
           50,
@@ -14194,7 +14194,7 @@
         ],
         "fairness": [
           80,
-          26
+          27
         ],
         "greedAvoidance": [
           50,
@@ -14202,19 +14202,19 @@
         ],
         "modesty": [
           35,
-          31
+          32
         ],
         "fearfulness": [
           10,
-          19
+          20
         ],
         "anxiety": [
           15,
-          20
+          22
         ],
         "dependence": [
           15,
-          20
+          22
         ],
         "sentimentality": [
           50,
@@ -14222,7 +14222,7 @@
         ],
         "expressiveness": [
           15,
-          19
+          20
         ],
         "socialBoldness": [
           50,
@@ -14230,11 +14230,11 @@
         ],
         "sociability": [
           20,
-          23
+          24
         ],
         "liveliness": [
           20,
-          23
+          24
         ],
         "forgiveness": [
           50,
@@ -14250,39 +14250,39 @@
         ],
         "patience": [
           90,
-          19
+          20
         ],
         "organisation": [
           95,
-          18
+          19
         ],
         "diligence": [
           95,
-          18
+          19
         ],
         "perfectionism": [
           95,
-          18
+          19
         ],
         "prudence": [
           90,
-          19
+          20
         ],
         "aestheticAppreciation": [
           80,
-          26
+          27
         ],
         "inquisitiveness": [
-          50,
-          40
+          30,
+          30
         ],
         "creativity": [
-          50,
-          40
+          25,
+          30
         ],
         "unconventionality": [
-          50,
-          40
+          10,
+          19
         ]
       }
     },
@@ -14299,99 +14299,99 @@
       "traits": {
         "sincerity": [
           85,
-          18
+          20
         ],
         "fairness": [
           90,
-          15
+          16
         ],
         "greedAvoidance": [
           85,
-          18
+          20
         ],
         "modesty": [
           75,
-          20
+          22
         ],
         "fearfulness": [
           50,
-          35
+          38
         ],
         "anxiety": [
           50,
-          35
+          38
         ],
         "dependence": [
           50,
-          35
+          38
         ],
         "sentimentality": [
           75,
-          22
+          24
         ],
         "expressiveness": [
           50,
-          35
+          38
         ],
         "socialBoldness": [
           70,
-          22
+          24
         ],
         "sociability": [
           50,
-          35
+          38
         ],
         "liveliness": [
           50,
-          35
+          38
         ],
         "forgiveness": [
           50,
-          35
+          38
         ],
         "gentleness": [
           50,
-          35
+          38
         ],
         "flexibility": [
           50,
-          35
+          38
         ],
         "patience": [
           50,
-          35
+          38
         ],
         "organisation": [
           80,
-          18
+          20
         ],
         "diligence": [
           90,
-          15
+          16
         ],
         "perfectionism": [
           50,
-          35
+          38
         ],
         "prudence": [
           75,
-          22
+          24
         ],
         "aestheticAppreciation": [
-          50,
-          35
+          25,
+          22
         ],
         "inquisitiveness": [
-          50,
-          35
+          35,
+          26
         ],
         "creativity": [
-          50,
-          35
+          25,
+          22
         ],
         "unconventionality": [
-          50,
-          35
+          25,
+          22
         ]
       }
     },
@@ -14626,99 +14626,99 @@
       "traits": {
         "sincerity": [
           80,
-          21
+          23
         ],
         "fairness": [
           80,
-          21
+          23
         ],
         "greedAvoidance": [
           85,
-          19
+          21
         ],
         "modesty": [
           80,
-          21
+          23
         ],
         "fearfulness": [
           25,
-          21
+          23
         ],
         "anxiety": [
-          50,
-          37
+          55,
+          27
         ],
         "dependence": [
           50,
-          37
+          40
         ],
         "sentimentality": [
-          50,
-          37
+          65,
+          25
         ],
         "expressiveness": [
           20,
-          19
+          21
         ],
         "socialBoldness": [
           50,
-          37
+          40
         ],
         "sociability": [
           20,
-          19
+          21
         ],
         "liveliness": [
           25,
-          21
+          23
         ],
         "forgiveness": [
           50,
-          37
+          40
         ],
         "gentleness": [
           50,
-          37
+          40
         ],
         "flexibility": [
           50,
-          37
+          40
         ],
         "patience": [
           75,
-          21
+          23
         ],
         "organisation": [
           75,
-          23
+          25
         ],
         "diligence": [
           80,
-          21
+          23
         ],
         "perfectionism": [
           50,
-          37
+          40
         ],
         "prudence": [
           85,
-          17
+          18
         ],
         "aestheticAppreciation": [
-          50,
-          37
+          30,
+          25
         ],
         "inquisitiveness": [
-          50,
-          37
+          35,
+          27
         ],
         "creativity": [
-          50,
-          37
+          40,
+          27
         ],
         "unconventionality": [
-          50,
-          37
+          25,
+          23
         ]
       }
     },
@@ -15062,15 +15062,15 @@
       "traits": {
         "sincerity": [
           85,
-          23
+          24
         ],
         "fairness": [
           90,
-          19
+          20
         ],
         "greedAvoidance": [
           90,
-          19
+          20
         ],
         "modesty": [
           95,
@@ -15078,7 +15078,7 @@
         ],
         "fearfulness": [
           15,
-          20
+          21
         ],
         "anxiety": [
           50,
@@ -15098,7 +15098,7 @@
         ],
         "socialBoldness": [
           25,
-          25
+          26
         ],
         "sociability": [
           10,
@@ -15106,7 +15106,7 @@
         ],
         "liveliness": [
           15,
-          20
+          21
         ],
         "forgiveness": [
           50,
@@ -15122,7 +15122,7 @@
         ],
         "patience": [
           90,
-          19
+          20
         ],
         "organisation": [
           50,
@@ -15130,7 +15130,7 @@
         ],
         "diligence": [
           90,
-          19
+          20
         ],
         "perfectionism": [
           50,
@@ -15138,23 +15138,23 @@
         ],
         "prudence": [
           85,
-          20
+          21
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          25,
+          29
         ],
         "inquisitiveness": [
-          50,
-          40
+          25,
+          29
         ],
         "creativity": [
-          50,
-          40
+          25,
+          29
         ],
         "unconventionality": [
-          50,
-          40
+          25,
+          29
         ]
       }
     },
@@ -15825,15 +15825,15 @@
       "traits": {
         "sincerity": [
           95,
-          17
+          18
         ],
         "fairness": [
           95,
-          17
+          18
         ],
         "greedAvoidance": [
           95,
-          17
+          18
         ],
         "modesty": [
           90,
@@ -15844,8 +15844,8 @@
           40
         ],
         "anxiety": [
-          50,
-          40
+          55,
+          29
         ],
         "dependence": [
           50,
@@ -15868,8 +15868,8 @@
           40
         ],
         "liveliness": [
-          50,
-          40
+          45,
+          31
         ],
         "forgiveness": [
           90,
@@ -15877,15 +15877,15 @@
         ],
         "gentleness": [
           95,
-          17
+          18
         ],
         "flexibility": [
           85,
-          22
+          23
         ],
         "patience": [
           95,
-          17
+          18
         ],
         "organisation": [
           50,
@@ -15893,23 +15893,23 @@
         ],
         "diligence": [
           85,
-          22
+          23
         ],
         "perfectionism": [
           50,
           40
         ],
         "prudence": [
-          80,
-          22
+          85,
+          21
         ],
         "aestheticAppreciation": [
           50,
           40
         ],
         "inquisitiveness": [
-          50,
-          40
+          80,
+          23
         ],
         "creativity": [
           50,
@@ -15934,27 +15934,27 @@
       "traits": {
         "sincerity": [
           85,
-          22
+          23
         ],
         "fairness": [
           85,
-          22
+          23
         ],
         "greedAvoidance": [
           85,
-          22
+          23
         ],
         "modesty": [
           85,
-          22
+          23
         ],
         "fearfulness": [
           15,
-          20
+          21
         ],
         "anxiety": [
           20,
-          22
+          23
         ],
         "dependence": [
           50,
@@ -15966,7 +15966,7 @@
         ],
         "expressiveness": [
           25,
-          25
+          26
         ],
         "socialBoldness": [
           50,
@@ -15974,7 +15974,7 @@
         ],
         "sociability": [
           30,
-          27
+          28
         ],
         "liveliness": [
           50,
@@ -15994,39 +15994,39 @@
         ],
         "patience": [
           90,
-          18
+          19
         ],
         "organisation": [
           95,
-          17
+          18
         ],
         "diligence": [
           95,
-          17
+          18
         ],
         "perfectionism": [
           90,
-          18
+          19
         ],
         "prudence": [
           95,
-          17
+          18
         ],
         "aestheticAppreciation": [
-          50,
-          40
+          30,
+          28
         ],
         "inquisitiveness": [
-          50,
-          40
+          35,
+          31
         ],
         "creativity": [
-          50,
-          40
+          30,
+          28
         ],
         "unconventionality": [
-          50,
-          40
+          20,
+          23
         ]
       }
     },
@@ -16261,23 +16261,786 @@
       "traits": {
         "sincerity": [
           85,
-          20
+          22
         ],
         "fairness": [
           85,
-          20
+          22
         ],
         "greedAvoidance": [
           85,
-          20
+          22
         ],
         "modesty": [
           80,
-          23
+          24
         ],
         "fearfulness": [
           20,
+          22
+        ],
+        "anxiety": [
+          55,
+          29
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          75,
+          27
+        ],
+        "expressiveness": [
+          25,
+          24
+        ],
+        "socialBoldness": [
+          50,
+          40
+        ],
+        "sociability": [
+          30,
+          27
+        ],
+        "liveliness": [
+          25,
+          24
+        ],
+        "forgiveness": [
+          25,
+          27
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          55,
+          29
+        ],
+        "organisation": [
+          90,
+          18
+        ],
+        "diligence": [
+          95,
+          17
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          85,
+          19
+        ],
+        "aestheticAppreciation": [
+          25,
+          27
+        ],
+        "inquisitiveness": [
+          25,
+          27
+        ],
+        "creativity": [
+          25,
+          27
+        ],
+        "unconventionality": [
+          20,
+          22
+        ]
+      }
+    },
+    {
+      "id": "mahito",
+      "name": {
+        "en": "Mahito",
+        "uk": "Махіто"
+      },
+      "description": {
+        "en": "Treats human souls like modeling clay, giggling through atrocities with boundless, cruel curiosity.",
+        "uk": "Ліпить людські душі, як пластилін, щиро сміючись серед жорстокості й ненаситної цікавості."
+      },
+      "traits": {
+        "sincerity": [
+          15,
+          22
+        ],
+        "fairness": [
+          5,
+          19
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          20,
+          25
+        ],
+        "fearfulness": [
+          35,
+          33
+        ],
+        "anxiety": [
+          20,
+          25
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          5,
+          19
+        ],
+        "expressiveness": [
+          90,
+          21
+        ],
+        "socialBoldness": [
+          90,
+          21
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          95,
+          19
+        ],
+        "forgiveness": [
+          15,
+          22
+        ],
+        "gentleness": [
+          5,
+          19
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          15,
+          22
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          25,
+          28
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          90,
+          21
+        ],
+        "creativity": [
+          95,
+          19
+        ],
+        "unconventionality": [
+          95,
+          19
+        ]
+      }
+    },
+    {
+      "id": "kenjaku",
+      "name": {
+        "en": "Kenjaku",
+        "uk": "Кенджаку"
+      },
+      "description": {
+        "en": "Engineers a thousand-year catastrophe simply because he is bored and wants to see what happens next.",
+        "uk": "Запускає тисячолітню катастрофу суто з нудьги та наукового азарту — побачити, що буде далі."
+      },
+      "traits": {
+        "sincerity": [
+          5,
+          19
+        ],
+        "fairness": [
+          5,
+          19
+        ],
+        "greedAvoidance": [
+          70,
+          33
+        ],
+        "modesty": [
+          20,
+          25
+        ],
+        "fearfulness": [
+          10,
+          21
+        ],
+        "anxiety": [
+          10,
+          21
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          5,
+          19
+        ],
+        "expressiveness": [
+          75,
+          28
+        ],
+        "socialBoldness": [
+          85,
+          22
+        ],
+        "sociability": [
+          65,
+          33
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          95,
+          19
+        ],
+        "organisation": [
+          85,
+          25
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          90,
+          21
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          98,
+          17
+        ],
+        "creativity": [
+          95,
+          19
+        ],
+        "unconventionality": [
+          95,
+          19
+        ]
+      }
+    },
+    {
+      "id": "muzan-kibutsuji",
+      "name": {
+        "en": "Muzan Kibutsuji",
+        "uk": "Мудзан Кібуцуджі"
+      },
+      "description": {
+        "en": "Rules through terror and narcissism while secretly consumed by obsessive panic over death and sunlight.",
+        "uk": "Правити страхом і пихою йому заважає лише одержима паніка перед смертю та сонячним світлом."
+      },
+      "traits": {
+        "sincerity": [
+          10,
+          19
+        ],
+        "fairness": [
+          5,
+          19
+        ],
+        "greedAvoidance": [
+          15,
+          22
+        ],
+        "modesty": [
+          5,
+          19
+        ],
+        "fearfulness": [
+          90,
           20
+        ],
+        "anxiety": [
+          85,
+          22
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          5,
+          19
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          50,
+          40
+        ],
+        "sociability": [
+          15,
+          22
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          5,
+          19
+        ],
+        "gentleness": [
+          5,
+          19
+        ],
+        "flexibility": [
+          10,
+          19
+        ],
+        "patience": [
+          15,
+          22
+        ],
+        "organisation": [
+          80,
+          25
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          85,
+          22
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "akaza",
+      "name": {
+        "en": "Akaza",
+        "uk": "Аказа"
+      },
+      "description": {
+        "en": "Despises weakness yet honors worthy martial artists with fierce, single-minded warrior discipline.",
+        "uk": "Зневажає слабкість, але щиро поважає гідних бійців і живе за суворим кодексом майстра бойових мистецтв."
+      },
+      "traits": {
+        "sincerity": [
+          80,
+          22
+        ],
+        "fairness": [
+          65,
+          30
+        ],
+        "greedAvoidance": [
+          85,
+          22
+        ],
+        "modesty": [
+          35,
+          30
+        ],
+        "fearfulness": [
+          10,
+          19
+        ],
+        "anxiety": [
+          20,
+          22
+        ],
+        "dependence": [
+          15,
+          20
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          70,
+          27
+        ],
+        "socialBoldness": [
+          90,
+          19
+        ],
+        "sociability": [
+          25,
+          25
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          15,
+          20
+        ],
+        "flexibility": [
+          20,
+          22
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          50,
+          40
+        ],
+        "diligence": [
+          95,
+          17
+        ],
+        "perfectionism": [
+          90,
+          19
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          25,
+          27
+        ],
+        "inquisitiveness": [
+          30,
+          27
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          25,
+          27
+        ]
+      }
+    },
+    {
+      "id": "doma",
+      "name": {
+        "en": "Doma",
+        "uk": "Доума"
+      },
+      "description": {
+        "en": "Greets victims with radiant cult-leader warmth while feeling literally nothing behind his bright smile.",
+        "uk": "Зустрічає жертв променистою теплотою лідера культу, не відчуваючи за усмішкою жодної емоції."
+      },
+      "traits": {
+        "sincerity": [
+          5,
+          19
+        ],
+        "fairness": [
+          5,
+          19
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          15,
+          22
+        ],
+        "fearfulness": [
+          10,
+          20
+        ],
+        "anxiety": [
+          10,
+          20
+        ],
+        "dependence": [
+          15,
+          22
+        ],
+        "sentimentality": [
+          5,
+          16
+        ],
+        "expressiveness": [
+          90,
+          20
+        ],
+        "socialBoldness": [
+          95,
+          19
+        ],
+        "sociability": [
+          95,
+          19
+        ],
+        "liveliness": [
+          95,
+          19
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          15,
+          22
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          35,
+          32
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          30,
+          30
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "ubel",
+      "name": {
+        "en": "Übel",
+        "uk": "Юбель"
+      },
+      "description": {
+        "en": "Ignores textbook magical theory completely, slicing through impossible defenses on gut instinct alone.",
+        "uk": "Ігнорує підручники й теорію, розрізаючи неможливий захист на чистій інтуїції та холодній зухвалості."
+      },
+      "traits": {
+        "sincerity": [
+          35,
+          28
+        ],
+        "fairness": [
+          20,
+          21
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          10,
+          17
+        ],
+        "anxiety": [
+          15,
+          19
+        ],
+        "dependence": [
+          20,
+          21
+        ],
+        "sentimentality": [
+          15,
+          19
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          85,
+          19
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          15,
+          19
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          20,
+          21
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          25,
+          23
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          85,
+          21
+        ],
+        "unconventionality": [
+          95,
+          16
+        ]
+      }
+    },
+    {
+      "id": "aura-the-guillotine",
+      "name": {
+        "en": "Aura the Guillotine",
+        "uk": "Аура Гільйотина"
+      },
+      "description": {
+        "en": "Measures every opponent on rigid scales of raw power, blinded by centuries of aristocratic arrogance.",
+        "uk": "Міряє кожного супротивника жорсткою шкалою сили, засліплена століттями аристократичної пихи."
+      },
+      "traits": {
+        "sincerity": [
+          15,
+          20
+        ],
+        "fairness": [
+          10,
+          17
+        ],
+        "greedAvoidance": [
+          20,
+          22
+        ],
+        "modesty": [
+          5,
+          17
+        ],
+        "fearfulness": [
+          50,
+          40
         ],
         "anxiety": [
           50,
@@ -16288,28 +17051,1118 @@
           40
         ],
         "sentimentality": [
-          75,
-          25
+          5,
+          17
         ],
         "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          85,
+          20
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          10,
+          17
+        ],
+        "flexibility": [
+          15,
+          20
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          80,
+          22
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          70,
+          27
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          20,
+          22
+        ],
+        "creativity": [
           25,
+          25
+        ],
+        "unconventionality": [
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "id": "en-dorohedoro",
+      "name": {
+        "en": "En",
+        "uk": "Ен"
+      },
+      "description": {
+        "en": "Runs a brutal mushroom syndicate with extravagant ego while genuinely pampering his inner family.",
+        "uk": "Керує жорстоким грибним синдикатом із гігантським его, але щиро опікується власною «сім’єю»."
+      },
+      "traits": {
+        "sincerity": [
+          55,
+          31
+        ],
+        "fairness": [
+          20,
+          21
+        ],
+        "greedAvoidance": [
+          10,
+          18
+        ],
+        "modesty": [
+          5,
+          17
+        ],
+        "fearfulness": [
+          15,
+          19
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          60,
+          30
+        ],
+        "expressiveness": [
+          80,
+          21
+        ],
+        "socialBoldness": [
+          95,
+          17
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          15,
+          19
+        ],
+        "gentleness": [
+          20,
+          21
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          85,
+          21
+        ],
+        "diligence": [
+          85,
+          21
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          85,
+          21
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "reze",
+      "name": {
+        "en": "Reze",
+        "uk": "Резе"
+      },
+      "description": {
+        "en": "Hides explosive lethality behind playful café warmth, quietly aching for a normal life she never got.",
+        "uk": "Ховає вибухову смертоносність за грайливим теплом, потай мріючи про звичайне життя без наказів."
+      },
+      "traits": {
+        "sincerity": [
+          20,
+          19
+        ],
+        "fairness": [
+          35,
+          25
+        ],
+        "greedAvoidance": [
+          50,
+          36
+        ],
+        "modesty": [
+          50,
+          36
+        ],
+        "fearfulness": [
+          20,
+          19
+        ],
+        "anxiety": [
+          50,
+          36
+        ],
+        "dependence": [
+          50,
+          36
+        ],
+        "sentimentality": [
+          70,
           23
+        ],
+        "expressiveness": [
+          75,
+          21
+        ],
+        "socialBoldness": [
+          85,
+          17
+        ],
+        "sociability": [
+          80,
+          19
+        ],
+        "liveliness": [
+          80,
+          19
+        ],
+        "forgiveness": [
+          50,
+          36
+        ],
+        "gentleness": [
+          50,
+          36
+        ],
+        "flexibility": [
+          75,
+          21
+        ],
+        "patience": [
+          50,
+          36
+        ],
+        "organisation": [
+          50,
+          36
+        ],
+        "diligence": [
+          80,
+          19
+        ],
+        "perfectionism": [
+          50,
+          36
+        ],
+        "prudence": [
+          75,
+          21
+        ],
+        "aestheticAppreciation": [
+          50,
+          36
+        ],
+        "inquisitiveness": [
+          50,
+          36
+        ],
+        "creativity": [
+          50,
+          36
+        ],
+        "unconventionality": [
+          50,
+          36
+        ]
+      }
+    },
+    {
+      "id": "adam-smasher",
+      "name": {
+        "en": "Adam Smasher",
+        "uk": "Адам Смешер"
+      },
+      "description": {
+        "en": "Replaces every shred of humanity with chrome and firepower, living solely to crush anything fragile.",
+        "uk": "Замінив усе людське на хром і вогневу міць, живучи лише заради нищення всього крихкого."
+      },
+      "traits": {
+        "sincerity": [
+          50,
+          40
+        ],
+        "fairness": [
+          5,
+          21
+        ],
+        "greedAvoidance": [
+          25,
+          33
+        ],
+        "modesty": [
+          10,
+          22
+        ],
+        "fearfulness": [
+          5,
+          18
+        ],
+        "anxiety": [
+          5,
+          18
+        ],
+        "dependence": [
+          5,
+          18
+        ],
+        "sentimentality": [
+          5,
+          18
+        ],
+        "expressiveness": [
+          50,
+          40
         ],
         "socialBoldness": [
           50,
           40
         ],
         "sociability": [
-          30,
-          25
+          10,
+          21
         ],
         "liveliness": [
-          25,
-          23
+          50,
+          40
         ],
         "forgiveness": [
+          5,
+          21
+        ],
+        "gentleness": [
+          5,
+          18
+        ],
+        "flexibility": [
+          10,
+          21
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          50,
+          40
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          10,
+          21
+        ],
+        "inquisitiveness": [
+          15,
+          24
+        ],
+        "creativity": [
+          15,
+          24
+        ],
+        "unconventionality": [
+          25,
+          33
+        ]
+      }
+    },
+    {
+      "id": "turbo-granny",
+      "name": {
+        "en": "Turbo Granny",
+        "uk": "Турбо-бабця"
+      },
+      "description": {
+        "en": "Curses like a sailor from inside a lucky cat doll, grudgingly saving kids whenever things get ugly.",
+        "uk": "Лається як швець із тіла порцелянового кота, але буркотливо рятує підлітків у критичну мить."
+      },
+      "traits": {
+        "sincerity": [
+          80,
+          21
+        ],
+        "fairness": [
+          50,
+          40
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          25,
+          24
+        ],
+        "fearfulness": [
+          20,
+          21
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          65,
+          28
+        ],
+        "expressiveness": [
+          95,
+          17
+        ],
+        "socialBoldness": [
+          90,
+          18
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          85,
+          21
+        ],
+        "forgiveness": [
+          20,
+          21
+        ],
+        "gentleness": [
+          10,
+          17
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          10,
+          17
+        ],
+        "organisation": [
+          20,
+          21
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          35,
+          28
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          85,
+          21
+        ]
+      }
+    },
+    {
+      "id": "lakan",
+      "name": {
+        "en": "Lakan",
+        "uk": "Лакан"
+      },
+      "description": {
+        "en": "Cannot tell human faces apart, yet reads court politics like a grandmaster Go board while ignoring every rule.",
+        "uk": "Не розрізняє людських облич, але читає палацову політику як дошку для ґо, ігноруючи всі правила."
+      },
+      "traits": {
+        "sincerity": [
+          40,
+          30
+        ],
+        "fairness": [
+          50,
+          40
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          15,
+          20
+        ],
+        "fearfulness": [
+          15,
+          20
+        ],
+        "anxiety": [
+          15,
+          20
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          50,
+          40
+        ],
+        "sociability": [
+          15,
+          20
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
           25,
           25
+        ],
+        "flexibility": [
+          20,
+          22
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          10,
+          17
+        ],
+        "diligence": [
+          25,
+          25
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          80,
+          22
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          90,
+          19
+        ],
+        "creativity": [
+          95,
+          17
+        ],
+        "unconventionality": [
+          98,
+          15
+        ]
+      }
+    },
+    {
+      "id": "beru",
+      "name": {
+        "en": "Beru",
+        "uk": "Беру"
+      },
+      "description": {
+        "en": "Shifts instantly from terrifying apex predator into a theatrical, hyper-devoted royal attendant.",
+        "uk": "Миттєво перемикається з безжального хижака на театрального й безмежно відданого слугу монарха."
+      },
+      "traits": {
+        "sincerity": [
+          80,
+          22
+        ],
+        "fairness": [
+          50,
+          40
+        ],
+        "greedAvoidance": [
+          90,
+          18
+        ],
+        "modesty": [
+          40,
+          31
+        ],
+        "fearfulness": [
+          10,
+          18
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          80,
+          22
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          90,
+          18
+        ],
+        "socialBoldness": [
+          85,
+          19
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          85,
+          22
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          20,
+          22
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          80,
+          22
+        ],
+        "diligence": [
+          98,
+          14
+        ],
+        "perfectionism": [
+          90,
+          18
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "hikaru-kamiki",
+      "name": {
+        "en": "Hikaru Kamiki",
+        "uk": "Хікару Камікі"
+      },
+      "description": {
+        "en": "Charms everyone with polished star power while quietly extinguishing the brightest lives around him.",
+        "uk": "Зачаровує публіку бездоганною харизмою, потай знищуючи найяскравіших людей довкола."
+      },
+      "traits": {
+        "sincerity": [
+          5,
+          15
+        ],
+        "fairness": [
+          5,
+          15
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          20,
+          23
+        ],
+        "fearfulness": [
+          15,
+          20
+        ],
+        "anxiety": [
+          25,
+          25
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          10,
+          18
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          90,
+          19
+        ],
+        "sociability": [
+          80,
+          23
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          85,
+          20
+        ],
+        "organisation": [
+          85,
+          23
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          90,
+          19
+        ],
+        "aestheticAppreciation": [
+          85,
+          23
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "tomura-shigaraki",
+      "name": {
+        "en": "Tomura Shigaraki",
+        "uk": "Томура Шіґаракі"
+      },
+      "description": {
+        "en": "Scratches at old wounds and wants the whole polished hero society reduced to dust.",
+        "uk": "Роздирає старі рани й прагне стерти в пил усе глянцеве суспільство героїв."
+      },
+      "traits": {
+        "sincerity": [
+          50,
+          40
+        ],
+        "fairness": [
+          10,
+          17
+        ],
+        "greedAvoidance": [
+          75,
+          27
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          50,
+          40
+        ],
+        "anxiety": [
+          80,
+          22
+        ],
+        "dependence": [
+          35,
+          30
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          75,
+          25
+        ],
+        "socialBoldness": [
+          50,
+          40
+        ],
+        "sociability": [
+          10,
+          17
+        ],
+        "liveliness": [
+          20,
+          22
+        ],
+        "forgiveness": [
+          5,
+          15
+        ],
+        "gentleness": [
+          5,
+          15
+        ],
+        "flexibility": [
+          15,
+          20
+        ],
+        "patience": [
+          15,
+          20
+        ],
+        "organisation": [
+          20,
+          22
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          25,
+          25
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "dabi",
+      "name": {
+        "en": "Dabi",
+        "uk": "Дабі"
+      },
+      "description": {
+        "en": "Turns family bitterness into a scorched-earth broadcast, burning himself just to watch hypocrites fall.",
+        "uk": "Перетворює родинну ненависть на вогняне шоу, спалюючи навіть себе, аби зруйнувати лицемірів."
+      },
+      "traits": {
+        "sincerity": [
+          35,
+          30
+        ],
+        "fairness": [
+          15,
+          20
+        ],
+        "greedAvoidance": [
+          80,
+          25
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          5,
+          18
+        ],
+        "anxiety": [
+          30,
+          28
+        ],
+        "dependence": [
+          10,
+          18
+        ],
+        "sentimentality": [
+          15,
+          20
+        ],
+        "expressiveness": [
+          75,
+          25
+        ],
+        "socialBoldness": [
+          85,
+          20
+        ],
+        "sociability": [
+          15,
+          20
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          5,
+          15
+        ],
+        "gentleness": [
+          5,
+          15
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          50,
+          40
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          20,
+          23
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "himiko-toga",
+      "name": {
+        "en": "Himiko Toga",
+        "uk": "Хіміко Тоґа"
+      },
+      "description": {
+        "en": "Chases warped affection with bubbly intensity, refusing to mask her impulses for anyone's normal.",
+        "uk": "Женеться за викривленою любов’ю з грайливою одержимістю, відмовляючись вписуватися в чужу «норму»."
+      },
+      "traits": {
+        "sincerity": [
+          75,
+          24
+        ],
+        "fairness": [
+          15,
+          19
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          20,
+          22
+        ],
+        "anxiety": [
+          65,
+          26
+        ],
+        "dependence": [
+          85,
+          19
+        ],
+        "sentimentality": [
+          80,
+          22
+        ],
+        "expressiveness": [
+          95,
+          17
+        ],
+        "socialBoldness": [
+          85,
+          19
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          90,
+          18
+        ],
+        "forgiveness": [
+          50,
+          40
         ],
         "gentleness": [
           50,
@@ -16324,20 +18177,1219 @@
           40
         ],
         "organisation": [
-          90,
-          17
+          15,
+          19
         ],
         "diligence": [
-          95,
-          16
+          50,
+          40
         ],
         "perfectionism": [
           50,
           40
         ],
         "prudence": [
+          15,
+          19
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          95,
+          17
+        ]
+      }
+    },
+    {
+      "id": "zeke-yeager",
+      "name": {
+        "en": "Zeke Yeager",
+        "uk": "Зік Єґер"
+      },
+      "description": {
+        "en": "Hides bleak fatalism behind casual banter, patiently playing both sides to force his final solution.",
+        "uk": "Ховає похмурий фаталізм за невимушеними жартами, терпляче водячи за ніс обидві сторони війни."
+      },
+      "traits": {
+        "sincerity": [
+          10,
+          16
+        ],
+        "fairness": [
+          20,
+          20
+        ],
+        "greedAvoidance": [
+          80,
+          22
+        ],
+        "modesty": [
+          50,
+          39
+        ],
+        "fearfulness": [
+          35,
+          27
+        ],
+        "anxiety": [
+          35,
+          27
+        ],
+        "dependence": [
+          50,
+          39
+        ],
+        "sentimentality": [
+          25,
+          22
+        ],
+        "expressiveness": [
+          50,
+          39
+        ],
+        "socialBoldness": [
+          80,
+          20
+        ],
+        "sociability": [
+          50,
+          39
+        ],
+        "liveliness": [
+          50,
+          39
+        ],
+        "forgiveness": [
+          50,
+          39
+        ],
+        "gentleness": [
+          50,
+          39
+        ],
+        "flexibility": [
+          50,
+          39
+        ],
+        "patience": [
+          90,
+          17
+        ],
+        "organisation": [
           85,
+          20
+        ],
+        "diligence": [
+          85,
+          20
+        ],
+        "perfectionism": [
+          50,
+          39
+        ],
+        "prudence": [
+          90,
+          17
+        ],
+        "aestheticAppreciation": [
+          50,
+          39
+        ],
+        "inquisitiveness": [
+          80,
+          20
+        ],
+        "creativity": [
+          50,
+          39
+        ],
+        "unconventionality": [
+          50,
+          39
+        ]
+      }
+    },
+    {
+      "id": "reiner-braun",
+      "name": {
+        "en": "Reiner Braun",
+        "uk": "Райнер Браун"
+      },
+      "description": {
+        "en": "Crumbles under impossible guilt and split loyalties, yet keeps dragging himself upright to protect others.",
+        "uk": "Ламається під тягарем провини й подвійної лояльності, але знову підводиться, щоб прикрити інших."
+      },
+      "traits": {
+        "sincerity": [
+          40,
+          26
+        ],
+        "fairness": [
+          75,
+          22
+        ],
+        "greedAvoidance": [
+          50,
+          38
+        ],
+        "modesty": [
+          75,
+          22
+        ],
+        "fearfulness": [
+          50,
+          38
+        ],
+        "anxiety": [
+          90,
+          15
+        ],
+        "dependence": [
+          70,
+          24
+        ],
+        "sentimentality": [
+          85,
+          17
+        ],
+        "expressiveness": [
+          50,
+          38
+        ],
+        "socialBoldness": [
+          50,
+          38
+        ],
+        "sociability": [
+          50,
+          38
+        ],
+        "liveliness": [
+          20,
+          19
+        ],
+        "forgiveness": [
+          50,
+          38
+        ],
+        "gentleness": [
+          50,
+          38
+        ],
+        "flexibility": [
+          50,
+          38
+        ],
+        "patience": [
+          50,
+          38
+        ],
+        "organisation": [
+          75,
+          22
+        ],
+        "diligence": [
+          85,
+          19
+        ],
+        "perfectionism": [
+          50,
+          38
+        ],
+        "prudence": [
+          50,
+          38
+        ],
+        "aestheticAppreciation": [
+          25,
+          22
+        ],
+        "inquisitiveness": [
+          30,
+          24
+        ],
+        "creativity": [
+          50,
+          38
+        ],
+        "unconventionality": [
+          20,
+          19
+        ]
+      }
+    },
+    {
+      "id": "donquixote-doflamingo",
+      "name": {
+        "en": "Donquixote Doflamingo",
+        "uk": "Донкіхот Дофламінґо"
+      },
+      "description": {
+        "en": "Pulls an entire kingdom's strings with a manic grin, reveling in cruelty, luxury and chaos.",
+        "uk": "Смикає за ниточки ціле королівство з маніакальною усмішкою, купаючись у розкоші, жорстокості й хаосі."
+      },
+      "traits": {
+        "sincerity": [
+          10,
+          20
+        ],
+        "fairness": [
+          5,
+          17
+        ],
+        "greedAvoidance": [
+          5,
+          17
+        ],
+        "modesty": [
+          5,
+          17
+        ],
+        "fearfulness": [
+          15,
+          23
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          10,
+          20
+        ],
+        "expressiveness": [
+          90,
+          22
+        ],
+        "socialBoldness": [
+          95,
+          20
+        ],
+        "sociability": [
+          80,
+          26
+        ],
+        "liveliness": [
+          90,
+          22
+        ],
+        "forgiveness": [
+          5,
+          17
+        ],
+        "gentleness": [
+          5,
+          17
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          80,
+          26
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          80,
+          26
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "marshall-d-teach",
+      "name": {
+        "en": "Blackbeard (Marshall D. Teach)",
+        "uk": "Чорна Борода (Маршалл Д. Тіч)"
+      },
+      "description": {
+        "en": "Waits decades in the shadows, then grabs power with loud ambition, dirty tricks and zero shame.",
+        "uk": "Десятиліттями чекає слушної миті в тіні, а потім рве владу гучною амбітністю, підлістю й азартом."
+      },
+      "traits": {
+        "sincerity": [
+          10,
           18
+        ],
+        "fairness": [
+          5,
+          16
+        ],
+        "greedAvoidance": [
+          5,
+          16
+        ],
+        "modesty": [
+          10,
+          18
+        ],
+        "fearfulness": [
+          65,
+          31
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          10,
+          18
+        ],
+        "expressiveness": [
+          90,
+          19
+        ],
+        "socialBoldness": [
+          90,
+          19
+        ],
+        "sociability": [
+          80,
+          23
+        ],
+        "liveliness": [
+          85,
+          23
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          80,
+          23
+        ],
+        "organisation": [
+          20,
+          23
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          75,
+          26
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "meruem",
+      "name": {
+        "en": "Meruem",
+        "uk": "Меруем"
+      },
+      "description": {
+        "en": "Starts as a cold apex tyrant and discovers humility, strategy and meaning across a single board game.",
+        "uk": "Починає як безжальний верховний тиран і відкриває скромність, сенс і людяність за однією настільною грою."
+      },
+      "traits": {
+        "sincerity": [
+          75,
+          26
+        ],
+        "fairness": [
+          50,
+          40
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          20,
+          26
+        ],
+        "fearfulness": [
+          5,
+          18
+        ],
+        "anxiety": [
+          10,
+          19
+        ],
+        "dependence": [
+          15,
+          21
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          25,
+          26
+        ],
+        "socialBoldness": [
+          50,
+          40
+        ],
+        "sociability": [
+          15,
+          21
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          85,
+          21
+        ],
+        "organisation": [
+          90,
+          19
+        ],
+        "diligence": [
+          95,
+          18
+        ],
+        "perfectionism": [
+          95,
+          18
+        ],
+        "prudence": [
+          90,
+          19
+        ],
+        "aestheticAppreciation": [
+          80,
+          23
+        ],
+        "inquisitiveness": [
+          95,
+          18
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "frieza",
+      "name": {
+        "en": "Frieza",
+        "uk": "Фріза"
+      },
+      "description": {
+        "en": "Destroys planets with immaculate etiquette, snapping into petty fury the instant anyone dents his ego.",
+        "uk": "Знищує планети з бездоганним етикетом, миттєво зриваючись у лють, щойно хтось зачіпає його его."
+      },
+      "traits": {
+        "sincerity": [
+          15,
+          22
+        ],
+        "fairness": [
+          5,
+          17
+        ],
+        "greedAvoidance": [
+          5,
+          17
+        ],
+        "modesty": [
+          5,
+          17
+        ],
+        "fearfulness": [
+          60,
+          33
+        ],
+        "anxiety": [
+          50,
+          40
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          5,
+          17
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          90,
+          21
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          5,
+          17
+        ],
+        "gentleness": [
+          5,
+          17
+        ],
+        "flexibility": [
+          10,
+          19
+        ],
+        "patience": [
+          25,
+          28
+        ],
+        "organisation": [
+          80,
+          25
+        ],
+        "diligence": [
+          35,
+          33
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "bondrewd",
+      "name": {
+        "en": "Bondrewd",
+        "uk": "Бондрюд"
+      },
+      "description": {
+        "en": "Commits unthinkable experiments with genuine warmth and polite admiration for every subject's sacrifice.",
+        "uk": "Проводить немислимі експерименти зі щирою ввічливістю й захопленням жертвою кожного піддослідного."
+      },
+      "traits": {
+        "sincerity": [
+          65,
+          36
+        ],
+        "fairness": [
+          5,
+          18
+        ],
+        "greedAvoidance": [
+          85,
+          27
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          5,
+          18
+        ],
+        "anxiety": [
+          5,
+          18
+        ],
+        "dependence": [
+          5,
+          18
+        ],
+        "sentimentality": [
+          10,
+          21
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          85,
+          24
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          50,
+          40
+        ],
+        "patience": [
+          98,
+          18
+        ],
+        "organisation": [
+          95,
+          21
+        ],
+        "diligence": [
+          98,
+          18
+        ],
+        "perfectionism": [
+          95,
+          21
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          98,
+          18
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          95,
+          21
+        ]
+      }
+    },
+    {
+      "id": "gilgamesh",
+      "name": {
+        "en": "Gilgamesh",
+        "uk": "Гільґамеш"
+      },
+      "description": {
+        "en": "Claims the entire world as his personal treasury, respecting only those bold enough to challenge a king.",
+        "uk": "Вважає весь світ власною скарбницею й поважає лише тих, хто наважується кинути виклик царю."
+      },
+      "traits": {
+        "sincerity": [
+          70,
+          31
+        ],
+        "fairness": [
+          25,
+          28
+        ],
+        "greedAvoidance": [
+          5,
+          17
+        ],
+        "modesty": [
+          5,
+          17
+        ],
+        "fearfulness": [
+          5,
+          17
+        ],
+        "anxiety": [
+          10,
+          20
+        ],
+        "dependence": [
+          5,
+          17
+        ],
+        "sentimentality": [
+          15,
+          22
+        ],
+        "expressiveness": [
+          80,
+          25
+        ],
+        "socialBoldness": [
+          98,
+          17
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          50,
+          40
+        ],
+        "gentleness": [
+          10,
+          20
+        ],
+        "flexibility": [
+          15,
+          22
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          50,
+          40
+        ],
+        "diligence": [
+          50,
+          40
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          95,
+          20
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "id": "esdeath",
+      "name": {
+        "en": "Esdeath",
+        "uk": "Есдет"
+      },
+      "description": {
+        "en": "Preaches survival of the fittest with icy military precision while pursuing romance like a ruthless campaign.",
+        "uk": "Проповідує право сильного з крижаною військовою дисципліною й ставиться навіть до кохання як до завоювання."
+      },
+      "traits": {
+        "sincerity": [
+          75,
+          28
+        ],
+        "fairness": [
+          15,
+          22
+        ],
+        "greedAvoidance": [
+          50,
+          40
+        ],
+        "modesty": [
+          15,
+          22
+        ],
+        "fearfulness": [
+          5,
+          17
+        ],
+        "anxiety": [
+          10,
+          20
+        ],
+        "dependence": [
+          10,
+          20
+        ],
+        "sentimentality": [
+          15,
+          22
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          95,
+          20
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          10,
+          20
+        ],
+        "gentleness": [
+          5,
+          17
+        ],
+        "flexibility": [
+          15,
+          22
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          90,
+          21
+        ],
+        "diligence": [
+          95,
+          20
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          25,
+          28
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          25,
+          28
+        ]
+      }
+    },
+    {
+      "id": "garou",
+      "name": {
+        "en": "Garou",
+        "uk": "Ґароу"
+      },
+      "description": {
+        "en": "Hunts celebrated heroes out of fierce resentment for bullies, pushing his body past every limit alone.",
+        "uk": "Полює на визнаних героїв через люту ненависть до натовпу й лицемірства, гартуючи себе наодинці."
+      },
+      "traits": {
+        "sincerity": [
+          75,
+          24
+        ],
+        "fairness": [
+          50,
+          40
+        ],
+        "greedAvoidance": [
+          85,
+          22
+        ],
+        "modesty": [
+          25,
+          24
+        ],
+        "fearfulness": [
+          10,
+          17
+        ],
+        "anxiety": [
+          20,
+          22
+        ],
+        "dependence": [
+          10,
+          17
+        ],
+        "sentimentality": [
+          50,
+          40
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          85,
+          19
+        ],
+        "sociability": [
+          15,
+          19
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          15,
+          19
+        ],
+        "gentleness": [
+          20,
+          22
+        ],
+        "flexibility": [
+          20,
+          22
+        ],
+        "patience": [
+          50,
+          40
+        ],
+        "organisation": [
+          50,
+          40
+        ],
+        "diligence": [
+          95,
+          17
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          50,
+          40
+        ],
+        "aestheticAppreciation": [
+          50,
+          40
+        ],
+        "inquisitiveness": [
+          50,
+          40
+        ],
+        "creativity": [
+          50,
+          40
+        ],
+        "unconventionality": [
+          85,
+          22
+        ]
+      }
+    },
+    {
+      "id": "obito-uchiha",
+      "name": {
+        "en": "Obito Uchiha",
+        "uk": "Обіто Учіха"
+      },
+      "description": {
+        "en": "Hides a shattered idealist behind a mocking mask, willing to rewrite reality just to erase loss.",
+        "uk": "Ховає зламаного ідеаліста за глузливою маскою, готового переписати реальність, аби стерти втрату."
+      },
+      "traits": {
+        "sincerity": [
+          10,
+          16
+        ],
+        "fairness": [
+          15,
+          18
+        ],
+        "greedAvoidance": [
+          80,
+          23
+        ],
+        "modesty": [
+          50,
+          40
+        ],
+        "fearfulness": [
+          50,
+          40
+        ],
+        "anxiety": [
+          40,
+          28
+        ],
+        "dependence": [
+          50,
+          40
+        ],
+        "sentimentality": [
+          80,
+          21
+        ],
+        "expressiveness": [
+          50,
+          40
+        ],
+        "socialBoldness": [
+          80,
+          21
+        ],
+        "sociability": [
+          50,
+          40
+        ],
+        "liveliness": [
+          50,
+          40
+        ],
+        "forgiveness": [
+          10,
+          16
+        ],
+        "gentleness": [
+          50,
+          40
+        ],
+        "flexibility": [
+          15,
+          18
+        ],
+        "patience": [
+          80,
+          21
+        ],
+        "organisation": [
+          80,
+          21
+        ],
+        "diligence": [
+          85,
+          21
+        ],
+        "perfectionism": [
+          50,
+          40
+        ],
+        "prudence": [
+          75,
+          23
         ],
         "aestheticAppreciation": [
           50,

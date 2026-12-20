@@ -9,6 +9,10 @@
       "facet": "sincerity",
       "direction": 1,
       "text": {
+        "en": "Do not pretend to be more important or accomplished than I really am.",
+        "uk": "Не вдаю із себе важливішу чи успішнішу людину, ніж я є насправді."
+      },
+      "originalText": {
         "en": "Don't pretend to be more than I am.",
         "uk": "Не вдаю, ніби я визначніша людина, ніж є насправді."
       }
@@ -18,6 +22,10 @@
       "facet": "sincerity",
       "direction": -1,
       "text": {
+        "en": "Use flattery to gain an advantage.",
+        "uk": "Вдаюся до лестощів, щоб отримати перевагу для себе."
+      },
+      "originalText": {
         "en": "Use flattery to get ahead.",
         "uk": "Лестощами прокладаю собі шлях уперед."
       }
@@ -36,6 +44,10 @@
       "facet": "sincerity",
       "direction": -1,
       "text": {
+        "en": "Put on an act to impress people.",
+        "uk": "Поводжуся награно, щоб справити враження на людей."
+      },
+      "originalText": {
         "en": "Put on a show to impress people.",
         "uk": "Влаштовую виставу, щоб справити враження на людей."
       }
@@ -46,6 +58,9 @@
       "direction": -1,
       "text": {
         "en": "Switch my loyalties when I feel like it.",
+        "uk": "Легко змінюю, кого підтримую і на чиєму боці виступаю, коли мені заманеться."
+      },
+      "originalText": {
         "uk": "Змінюю свої прихильності, коли мені заманеться."
       }
     },
@@ -55,6 +70,9 @@
       "direction": -1,
       "text": {
         "en": "Play a role in order to impress people.",
+        "uk": "Вдаю із себе когось іншого, щоб справити враження на людей."
+      },
+      "originalText": {
         "uk": "Граю роль, щоб справити враження на людей."
       }
     },
@@ -73,6 +91,9 @@
       "direction": -1,
       "text": {
         "en": "Act like different people in different situations.",
+        "uk": "У різних ситуаціях настільки змінюю свою поведінку, що здаюся зовсім іншою людиною."
+      },
+      "originalText": {
         "uk": "У різних ситуаціях поводжуся так, ніби я різні люди."
       }
     },
@@ -82,6 +103,9 @@
       "direction": -1,
       "text": {
         "en": "Find it necessary to please the people who have power.",
+        "uk": "Вважаю за потрібне догоджати людям, від яких щось залежить."
+      },
+      "originalText": {
         "uk": "Вважаю за потрібне догоджати тим, хто має владу."
       }
     },
@@ -90,6 +114,10 @@
       "facet": "sincerity",
       "direction": -1,
       "text": {
+        "en": "Let people boss me around so they can feel important.",
+        "uk": "Дозволяю іншим мною командувати, щоб вони почувалися важливими."
+      },
+      "originalText": {
         "en": "Let people push me around to help them feel important.",
         "uk": "Дозволяю людям мною попихати, щоб вони почувалися важливими."
       }
@@ -109,6 +137,9 @@
       "direction": 1,
       "text": {
         "en": "Would never cheat on my taxes.",
+        "uk": "Ніколи не вдаюся до обману під час сплати податків."
+      },
+      "originalText": {
         "uk": "За жодних обставин не обманюю з податками."
       }
     },
@@ -126,6 +157,10 @@
       "facet": "fairness",
       "direction": 1,
       "text": {
+        "en": "Would feel guilty for a long time if I stole from someone.",
+        "uk": "Мене довго мучило б сумління після крадіжки в когось."
+      },
+      "originalText": {
         "en": "Would feel very badly for a long time if I were to steal from someone.",
         "uk": "Мене довго мучило б сумління, якби я щось у когось украла чи вкрав."
       }
@@ -145,6 +180,9 @@
       "direction": -1,
       "text": {
         "en": "Admire a really clever scam.",
+        "uk": "Захоплююся тим, наскільки хитро може бути продумана шахрайська схема."
+      },
+      "originalText": {
         "uk": "Захоплююся справді хитрою аферою."
       }
     },
@@ -180,6 +218,10 @@
       "facet": "fairness",
       "direction": -1,
       "text": {
+        "en": "Would not regret impulsively taking advantage of someone for my own benefit.",
+        "uk": "Не відчуваю жалю, якщо під впливом імпульсу використовую когось заради власної вигоди."
+      },
+      "originalText": {
         "en": "Would not regret my behavior if I were to take advantage of someone impulsively.",
         "uk": "Мене не мучило б сумління, якби я зопалу скористалася чи скористався кимось."
       }
@@ -199,6 +241,9 @@
       "direction": 1,
       "text": {
         "en": "Don't strive for elegance in my appearance.",
+        "uk": "Не прагну виглядати вишукано й елегантно."
+      },
+      "originalText": {
         "uk": "Не прагну елегантності у своєму зовнішньому вигляді."
       }
     },
@@ -225,6 +270,10 @@
       "facet": "greedAvoidance",
       "direction": -1,
       "text": {
+        "en": "Seek high social status.",
+        "uk": "Прагну високого становища в суспільстві."
+      },
+      "originalText": {
         "en": "Seek status.",
         "uk": "Прагну високого статусу."
       }
@@ -244,6 +293,9 @@
       "direction": -1,
       "text": {
         "en": "Wish to stay young forever.",
+        "uk": "Хочу назавжди зберегти молодість."
+      },
+      "originalText": {
         "uk": "Хочу залишатися молодою людиною назавжди."
       }
     },
@@ -270,6 +322,10 @@
       "facet": "greedAvoidance",
       "direction": -1,
       "text": {
+        "en": "Act with my own personal gain in mind.",
+        "uk": "Дію насамперед заради власної вигоди."
+      },
+      "originalText": {
         "en": "Am out for my own personal gain.",
         "uk": "Дбаю про власну вигоду."
       }
@@ -352,6 +408,9 @@
       "direction": -1,
       "text": {
         "en": "Am likely to show off if I get the chance.",
+        "uk": "За нагоди люблю похизуватися собою чи своїми досягненнями."
+      },
+      "originalText": {
         "uk": "Якщо випаде нагода, найімовірніше, похизуюся."
       }
     },
@@ -360,6 +419,10 @@
       "facet": "modesty",
       "direction": -1,
       "text": {
+        "en": "Boast about my good qualities.",
+        "uk": "Вихваляюся своїми хорошими якостями."
+      },
+      "originalText": {
         "en": "Boast about my virtues.",
         "uk": "Вихваляюся своїми чеснотами."
       }
@@ -369,6 +432,10 @@
       "facet": "fearfulness",
       "direction": 1,
       "text": {
+        "en": "Am afraid of physical danger.",
+        "uk": "Відчуваю страх перед фізичною небезпекою."
+      },
+      "originalText": {
         "en": "Am a physical coward.",
         "uk": "Боюся фізичної небезпеки."
       }
@@ -405,6 +472,10 @@
       "facet": "fearfulness",
       "direction": 1,
       "text": {
+        "en": "Would never paddle a canoe through river rapids.",
+        "uk": "Нізащо не погоджуся на сплав у каное через бурхливі річкові пороги."
+      },
+      "originalText": {
         "en": "Would never go riding down a stretch of rapids in a canoe.",
         "uk": "За жодних обставин не пливу на каное через річкові пороги."
       }
@@ -442,6 +513,9 @@
       "direction": -1,
       "text": {
         "en": "Would be good at rescuing people from a burning building.",
+        "uk": "Гадаю, що мені добре вдалося б рятувати людей із палаючої будівлі."
+      },
+      "originalText": {
         "uk": "Мені добре вдалося б рятувати людей із палаючої будівлі."
       }
     },
@@ -451,6 +525,9 @@
       "direction": -1,
       "text": {
         "en": "Am willing to take risks.",
+        "uk": "Погоджуюся йти на ризик."
+      },
+      "originalText": {
         "uk": "Готовий чи готова ризикувати."
       }
     },
@@ -469,6 +546,9 @@
       "direction": 1,
       "text": {
         "en": "Worry about things.",
+        "uk": "Хвилююся з різних приводів."
+      },
+      "originalText": {
         "uk": "Хвилююся через різні речі."
       }
     },
@@ -478,6 +558,9 @@
       "direction": 1,
       "text": {
         "en": "Get stressed out easily.",
+        "uk": "Легко починаю відчувати стрес."
+      },
+      "originalText": {
         "uk": "Легко піддаюся стресу."
       }
     },
@@ -487,6 +570,9 @@
       "direction": 1,
       "text": {
         "en": "Get upset by unpleasant thoughts that come into my mind.",
+        "uk": "Засмучуюся через неприємні думки, які виникають у мене в голові."
+      },
+      "originalText": {
         "uk": "Неприємні думки, що спадають мені на думку, засмучують мене."
       }
     },
@@ -523,6 +609,9 @@
       "direction": -1,
       "text": {
         "en": "Am not easily disturbed by events.",
+        "uk": "Те, що відбувається довкола, рідко вибиває мене з рівноваги."
+      },
+      "originalText": {
         "uk": "Подіям нелегко вибити мене з рівноваги."
       }
     },
@@ -550,6 +639,9 @@
       "direction": 1,
       "text": {
         "en": "Need reassurance.",
+        "uk": "Мені потрібно, щоб інші мене заспокоювали й підбадьорювали."
+      },
+      "originalText": {
         "uk": "Потребую, щоб мене заспокоїли."
       }
     },
@@ -603,6 +695,10 @@
       "facet": "dependence",
       "direction": 1,
       "text": {
+        "en": "Think my facial expression shows when I feel sad.",
+        "uk": "Гадаю, що мій смуток помітний за виразом обличчя."
+      },
+      "originalText": {
         "en": "Suspect that my facial expressions give me away when I feel sad.",
         "uk": "Підозрюю, що вираз мого обличчя видає мій смуток."
       }
@@ -622,6 +718,9 @@
       "direction": 1,
       "text": {
         "en": "Can't do without the company of others.",
+        "uk": "Мені важко обходитися без товариства інших людей."
+      },
+      "originalText": {
         "uk": "Не можу обходитися без компанії інших."
       }
     },
@@ -640,6 +739,9 @@
       "direction": 1,
       "text": {
         "en": "Feel others' emotions.",
+        "uk": "Переймаюся емоціями інших людей і відчуваю їх разом із ними."
+      },
+      "originalText": {
         "uk": "Відчуваю емоції інших."
       }
     },
@@ -676,6 +778,9 @@
       "direction": 1,
       "text": {
         "en": "Am deeply moved by others' misfortunes.",
+        "uk": "Глибоко переживаю через чужі нещастя."
+      },
+      "originalText": {
         "uk": "Мене глибоко зворушують чужі нещастя."
       }
     },
@@ -702,6 +807,10 @@
       "facet": "sentimentality",
       "direction": -1,
       "text": {
+        "en": "Am seldom upset by seeing strangers suffer.",
+        "uk": "Мене рідко засмучує те, що незнайомі люди явно страждають."
+      },
+      "originalText": {
         "en": "Am seldom bothered by the apparent suffering of strangers.",
         "uk": "Мене рідко непокоять очевидні страждання незнайомців."
       }
@@ -712,6 +821,9 @@
       "direction": -1,
       "text": {
         "en": "Don't understand people who get emotional.",
+        "uk": "Мені важко зрозуміти людей, які бурхливо виявляють свої почуття."
+      },
+      "originalText": {
         "uk": "Не розумію людей, яких захоплюють емоції."
       }
     },
@@ -721,6 +833,9 @@
       "direction": -1,
       "text": {
         "en": "Seldom get emotional.",
+        "uk": "Рідко відчуваю сильні емоційні переживання."
+      },
+      "originalText": {
         "uk": "Рідко піддаюся емоціям."
       }
     },
@@ -747,6 +862,10 @@
       "facet": "expressiveness",
       "direction": 1,
       "text": {
+        "en": "Am the life of the party: I make gatherings lively.",
+        "uk": "Я душа компанії: пожвавлюю спілкування на зустрічах."
+      },
+      "originalText": {
         "en": "Am the life of the party.",
         "uk": "Я душа компанії."
       }
@@ -757,6 +876,9 @@
       "direction": 1,
       "text": {
         "en": "Tell people about it when I'm irritated.",
+        "uk": "Відкрито кажу людям, коли відчуваю роздратування."
+      },
+      "originalText": {
         "uk": "Кажу людям, коли мене щось дратує."
       }
     },
@@ -793,6 +915,9 @@
       "direction": -1,
       "text": {
         "en": "Say little.",
+        "uk": "Зазвичай мало говорю."
+      },
+      "originalText": {
         "uk": "Мало кажу."
       }
     },
@@ -801,6 +926,10 @@
       "facet": "expressiveness",
       "direction": -1,
       "text": {
+        "en": "Keep my feelings to myself instead of expressing them.",
+        "uk": "Стримую свої почуття й не показую їх іншим."
+      },
+      "originalText": {
         "en": "Bottle up my feelings.",
         "uk": "Тримаю почуття в собі."
       }
@@ -820,6 +949,9 @@
       "direction": 1,
       "text": {
         "en": "Am good at making impromptu speeches.",
+        "uk": "Добре виступаю перед людьми навіть без попередньої підготовки."
+      },
+      "originalText": {
         "uk": "Добре виголошую промови без підготовки."
       }
     },
@@ -829,6 +961,9 @@
       "direction": 1,
       "text": {
         "en": "Don't mind being the center of attention.",
+        "uk": "Спокійно ставлюся до того, що опиняюся в центрі уваги."
+      },
+      "originalText": {
         "uk": "Не заперечую проти того, щоб бути в центрі уваги."
       }
     },
@@ -855,6 +990,10 @@
       "facet": "socialBoldness",
       "direction": 1,
       "text": {
+        "en": "Have a confident, assertive personality.",
+        "uk": "У спілкуванні поводжуся впевнено й наполегливо."
+      },
+      "originalText": {
         "en": "Have a strong personality.",
         "uk": "Маю сильний характер."
       }
@@ -873,6 +1012,10 @@
       "facet": "socialBoldness",
       "direction": -1,
       "text": {
+        "en": "Stay in the background in social situations.",
+        "uk": "Під час спілкування тримаюся осторонь і не привертаю до себе уваги."
+      },
+      "originalText": {
         "en": "Keep in the background.",
         "uk": "Тримаюся на задньому плані."
       }
@@ -883,6 +1026,9 @@
       "direction": -1,
       "text": {
         "en": "Find it difficult to approach others.",
+        "uk": "Мені важко підійти до людини й почати розмову."
+      },
+      "originalText": {
         "uk": "Мені важко підійти до інших людей."
       }
     },
@@ -901,6 +1047,9 @@
       "direction": -1,
       "text": {
         "en": "Have little to say.",
+        "uk": "У розмовах мені зазвичай мало що є сказати."
+      },
+      "originalText": {
         "uk": "Мені мало що є сказати."
       }
     },
@@ -928,6 +1077,9 @@
       "direction": 1,
       "text": {
         "en": "Love to chat.",
+        "uk": "Люблю невимушені розмови."
+      },
+      "originalText": {
         "uk": "Люблю потеревенити."
       }
     },
@@ -946,6 +1098,9 @@
       "direction": 1,
       "text": {
         "en": "Enjoy being part of a group.",
+        "uk": "Мені подобається бути серед людей і відчувати себе частиною їхньої компанії."
+      },
+      "originalText": {
         "uk": "Мені подобається бути частиною групи."
       }
     },
@@ -955,6 +1110,9 @@
       "direction": -1,
       "text": {
         "en": "Seem to derive less enjoyment from interacting with people than others do.",
+        "uk": "Порівняно з іншими людьми я, здається, отримую менше задоволення від спілкування."
+      },
+      "originalText": {
         "uk": "Здається, спілкування приносить мені менше задоволення, ніж іншим."
       }
     },
@@ -982,6 +1140,9 @@
       "direction": -1,
       "text": {
         "en": "Am hard to get to know.",
+        "uk": "Іншим людям важко зблизитися зі мною й добре мене пізнати."
+      },
+      "originalText": {
         "uk": "Мене важко пізнати ближче."
       }
     },
@@ -991,6 +1152,9 @@
       "direction": -1,
       "text": {
         "en": "Keep others at a distance.",
+        "uk": "Не підпускаю інших людей близько до себе у стосунках."
+      },
+      "originalText": {
         "uk": "Тримаю інших на відстані."
       }
     },
@@ -1009,6 +1173,9 @@
       "direction": 1,
       "text": {
         "en": "Have great stamina.",
+        "uk": "Можу довго зберігати сили й не втомлюватися."
+      },
+      "originalText": {
         "uk": "Маю велику витривалість."
       }
     },
@@ -1036,6 +1203,9 @@
       "direction": 1,
       "text": {
         "en": "Feel healthy and vibrant most of the time.",
+        "uk": "Здебільшого почуваюся здоровою та сповненою сил людиною."
+      },
+      "originalText": {
         "uk": "Здебільшого відчуваю здоров'я і приплив сил."
       }
     },
@@ -1063,6 +1233,9 @@
       "direction": 1,
       "text": {
         "en": "Have a lot of fun.",
+        "uk": "Часто весело проводжу час."
+      },
+      "originalText": {
         "uk": "Багато розважаюся."
       }
     },
@@ -1080,6 +1253,10 @@
       "facet": "liveliness",
       "direction": -1,
       "text": {
+        "en": "Often feel sad or down.",
+        "uk": "Часто відчуваю смуток або пригнічений настрій."
+      },
+      "originalText": {
         "en": "Often feel blue.",
         "uk": "Часто сумую."
       }
@@ -1117,6 +1294,9 @@
       "direction": 1,
       "text": {
         "en": "Am nice to people I should be angry at.",
+        "uk": "Доброзичливо ставлюся навіть до людей, на яких маю причини сердитися."
+      },
+      "originalText": {
         "uk": "Добре ставлюся до людей, на яких начебто слід сердитися."
       }
     },
@@ -1134,6 +1314,10 @@
       "facet": "forgiveness",
       "direction": -1,
       "text": {
+        "en": "Hold on to resentment after someone wrongs me.",
+        "uk": "Довго зберігаю образу на людину, яка мене скривдила."
+      },
+      "originalText": {
         "en": "Hold a grudge.",
         "uk": "Довго пам'ятаю образу."
       }
@@ -1152,6 +1336,10 @@
       "facet": "forgiveness",
       "direction": -1,
       "text": {
+        "en": "Take revenge on others.",
+        "uk": "Прагну відплатити іншим за завдану мені кривду."
+      },
+      "originalText": {
         "en": "Get even with others.",
         "uk": "Зводжу рахунки з іншими."
       }
@@ -1225,6 +1413,9 @@
       "direction": -1,
       "text": {
         "en": "Am quick to judge others.",
+        "uk": "Поспішаю робити осудливі висновки про інших."
+      },
+      "originalText": {
         "uk": "Швидко берусь судити інших."
       }
     },
@@ -1251,6 +1442,10 @@
       "facet": "gentleness",
       "direction": -1,
       "text": {
+        "en": "Make cutting or hurtful remarks.",
+        "uk": "Роблю різкі, уїдливі зауваження, які можуть зачепити інших."
+      },
+      "originalText": {
         "en": "Have a sharp tongue.",
         "uk": "Маю гострий язик."
       }
@@ -1270,6 +1465,9 @@
       "direction": 1,
       "text": {
         "en": "Adjust easily.",
+        "uk": "Легко пристосовуюся до змін."
+      },
+      "originalText": {
         "uk": "Легко пристосовуюся."
       }
     },
@@ -1306,6 +1504,9 @@
       "direction": -1,
       "text": {
         "en": "Get upset if others change the way that I have arranged things.",
+        "uk": "Мене засмучує, коли інші змінюють те, як я щось упорядковую."
+      },
+      "originalText": {
         "uk": "Засмучуюся, коли інші змінюють заведений мною порядок."
       }
     },
@@ -1350,6 +1551,10 @@
       "facet": "flexibility",
       "direction": -1,
       "text": {
+        "en": "Am hard to persuade through reasonable discussion.",
+        "uk": "Мене важко переконати навіть у спокійній розмові з аргументами."
+      },
+      "originalText": {
         "en": "Am hard to reason with.",
         "uk": "Зі мною важко домовитися за допомогою аргументів."
       }
@@ -1359,6 +1564,10 @@
       "facet": "patience",
       "direction": 1,
       "text": {
+        "en": "It takes a lot to make me angry with someone.",
+        "uk": "Мене непросто довести до гніву на когось."
+      },
+      "originalText": {
         "en": "Find that it takes a lot to make me feel angry at someone.",
         "uk": "Потрібно чимало, щоб я на когось розсердилася чи розсердився."
       }
@@ -1431,6 +1640,10 @@
       "facet": "patience",
       "direction": -1,
       "text": {
+        "en": "Lose my temper and show my anger.",
+        "uk": "Не стримую гніву й виходжу з себе."
+      },
+      "originalText": {
         "en": "Lose my temper.",
         "uk": "Виходжу з себе."
       }
@@ -1441,6 +1654,9 @@
       "direction": -1,
       "text": {
         "en": "Get upset easily.",
+        "uk": "Легко втрачаю емоційну рівновагу."
+      },
+      "originalText": {
         "uk": "Легко засмучуюся."
       }
     },
@@ -1486,6 +1702,9 @@
       "direction": 1,
       "text": {
         "en": "Want everything to be \"just right.\"",
+        "uk": "Хочу, щоб усе було саме так, як треба."
+      },
+      "originalText": {
         "uk": "Хочу, щоб усе було «як слід»."
       }
     },
@@ -1540,6 +1759,9 @@
       "direction": 1,
       "text": {
         "en": "Push myself very hard to succeed.",
+        "uk": "Докладаю дуже багато зусиль, щоб досягти успіху."
+      },
+      "originalText": {
         "uk": "Дуже наполегливо працюю над собою, щоб досягти успіху."
       }
     },
@@ -1557,6 +1779,10 @@
       "facet": "diligence",
       "direction": 1,
       "text": {
+        "en": "Set demanding standards for my work.",
+        "uk": "Ставлю високі вимоги до своєї роботи."
+      },
+      "originalText": {
         "en": "Am exacting in my work.",
         "uk": "Вимогливо ставлюся до своєї роботи."
       }
@@ -1584,6 +1810,10 @@
       "facet": "diligence",
       "direction": -1,
       "text": {
+        "en": "Do only the minimum work needed to get by.",
+        "uk": "Роблю лише мінімум необхідного, щоб обійтися без додаткових зусиль."
+      },
+      "originalText": {
         "en": "Do just enough work to get by.",
         "uk": "Працюю лише стільки, скільки потрібно, щоб якось обійтися."
       }
@@ -1611,6 +1841,10 @@
       "facet": "diligence",
       "direction": -1,
       "text": {
+        "en": "Spend time doing nothing in particular.",
+        "uk": "Проводжу час без діла."
+      },
+      "originalText": {
         "en": "Hang around doing nothing.",
         "uk": "Вештаюся без діла."
       }
@@ -1657,6 +1891,9 @@
       "direction": 1,
       "text": {
         "en": "Want every detail taken care of.",
+        "uk": "Хочу, щоб кожна деталь була опрацьована."
+      },
+      "originalText": {
         "uk": "Хочу, щоб про кожну деталь подбали."
       }
     },
@@ -1674,6 +1911,10 @@
       "facet": "perfectionism",
       "direction": 1,
       "text": {
+        "en": "Want all the details to fit together perfectly.",
+        "uk": "Хочу, щоб усі деталі ідеально узгоджувалися між собою."
+      },
+      "originalText": {
         "en": "Want everything to add up perfectly.",
         "uk": "Хочу, щоб усе сходилося до дрібниць."
       }
@@ -1693,6 +1934,9 @@
       "direction": 1,
       "text": {
         "en": "Demand quality.",
+        "uk": "Наполягаю на високій якості виконання."
+      },
+      "originalText": {
         "uk": "Вимагаю якості."
       }
     },
@@ -1711,6 +1955,9 @@
       "direction": -1,
       "text": {
         "en": "Prefer to just let things happen.",
+        "uk": "Волію, щоб усе відбувалося само собою, без мого втручання."
+      },
+      "originalText": {
         "uk": "Волію просто дозволити подіям іти своїм ходом."
       }
     },
@@ -1746,6 +1993,10 @@
       "facet": "prudence",
       "direction": -1,
       "text": {
+        "en": "Start doing things without thinking them through.",
+        "uk": "Беруся до справ, не обдумавши їх."
+      },
+      "originalText": {
         "en": "Jump into things without thinking.",
         "uk": "Кидаюся в справи, не подумавши."
       }
@@ -1783,6 +2034,9 @@
       "direction": -1,
       "text": {
         "en": "Make careless mistakes.",
+        "uk": "Припускаюся помилок через необачність."
+      },
+      "originalText": {
         "uk": "Припускаюся помилок через неуважність."
       }
     },
@@ -1800,6 +2054,10 @@
       "facet": "prudence",
       "direction": -1,
       "text": {
+        "en": "Act in ways that make me look foolish.",
+        "uk": "Поводжуся так, що виставляю себе на посміх."
+      },
+      "originalText": {
         "en": "Make a fool of myself.",
         "uk": "Ставлю себе в дурне становище."
       }
@@ -1836,6 +2094,10 @@
       "facet": "aestheticAppreciation",
       "direction": 1,
       "text": {
+        "en": "Enjoy feeling close to nature.",
+        "uk": "Мені подобається відчувати єдність із природою."
+      },
+      "originalText": {
         "en": "Enjoy feeling \"close to the earth.\"",
         "uk": "Люблю почуватися близько до землі."
       }
@@ -1845,6 +2107,10 @@
       "facet": "aestheticAppreciation",
       "direction": 1,
       "text": {
+        "en": "Have read major works of classic literature.",
+        "uk": "Мені доводилося читати визначні твори класичної літератури."
+      },
+      "originalText": {
         "en": "Have read the great literary classics.",
         "uk": "Знайомий чи знайома з великими творами літературної класики завдяки читанню."
       }
@@ -1864,6 +2130,9 @@
       "direction": -1,
       "text": {
         "en": "Seldom notice the emotional aspects of paintings and pictures.",
+        "uk": "Рідко помічаю, які емоції передають картини й зображення."
+      },
+      "originalText": {
         "uk": "Рідко помічаю емоційний бік картин і зображень."
       }
     },
@@ -1909,6 +2178,9 @@
       "direction": 1,
       "text": {
         "en": "Would love to explore strange places.",
+        "uk": "Мені хотілося б досліджувати незнайомі місця."
+      },
+      "originalText": {
         "uk": "З радістю досліджую незвичні місця."
       }
     },
@@ -1918,6 +2190,9 @@
       "direction": 1,
       "text": {
         "en": "Enjoy intellectual games.",
+        "uk": "Люблю ігри, які змушують думати."
+      },
+      "originalText": {
         "uk": "Люблю інтелектуальні ігри."
       }
     },
@@ -1927,6 +2202,9 @@
       "direction": 1,
       "text": {
         "en": "Love to read challenging material.",
+        "uk": "Люблю читати тексти, для розуміння яких потрібно докладати розумових зусиль."
+      },
+      "originalText": {
         "uk": "Люблю читати складні тексти."
       }
     },
@@ -1963,6 +2241,9 @@
       "direction": -1,
       "text": {
         "en": "Avoid difficult reading material.",
+        "uk": "Уникаю текстів, які потребують значних розумових зусиль."
+      },
+      "originalText": {
         "uk": "Уникаю складних текстів."
       }
     },
@@ -2007,8 +2288,12 @@
       "facet": "creativity",
       "direction": 1,
       "text": {
-        "en": "Carry the conversation to a higher level.",
-        "uk": "Виводжу розмову на глибший рівень."
+        "en": "Bring new ideas or deeper insights into a conversation.",
+        "uk": "Виводжу розмову на глибше осмислення теми."
+      },
+      "originalText": {
+        "uk": "Виводжу розмову на глибший рівень.",
+        "en": "Carry the conversation to a higher level."
       }
     },
     {
@@ -2026,6 +2311,9 @@
       "direction": 1,
       "text": {
         "en": "Love to think up new ways of doing things.",
+        "uk": "Люблю вигадувати нові способи виконання звичних справ."
+      },
+      "originalText": {
         "uk": "Люблю вигадувати нові способи робити щось."
       }
     },
@@ -2044,6 +2332,9 @@
       "direction": -1,
       "text": {
         "en": "Do not have a good imagination.",
+        "uk": "Моя уява недостатньо розвинена."
+      },
+      "originalText": {
         "uk": "Не маю доброї уяви."
       }
     },
@@ -2070,6 +2361,10 @@
       "facet": "creativity",
       "direction": -1,
       "text": {
+        "en": "Rarely have a sudden intuitive realization or new understanding.",
+        "uk": "Рідко трапляється, щоб нова ідея чи розуміння раптово виникали в мене інтуїтивно."
+      },
+      "originalText": {
         "en": "Seldom experience sudden intuitive insights.",
         "uk": "Рідко маю раптові інтуїтивні осяяння."
       }
@@ -2079,6 +2374,10 @@
       "facet": "unconventionality",
       "direction": 1,
       "text": {
+        "en": "Am considered somewhat eccentric or unusual.",
+        "uk": "Інші вважають мене дещо дивакуватою, незвичною людиною."
+      },
+      "originalText": {
         "en": "Am considered to be kind of eccentric.",
         "uk": "Мене вважають дещо ексцентричною людиною."
       }
@@ -2107,6 +2406,9 @@
       "direction": 1,
       "text": {
         "en": "Rebel against authority.",
+        "uk": "Бунтую проти тих, хто має владу чи авторитет."
+      },
+      "originalText": {
         "uk": "Бунтую проти авторитетів."
       }
     },
@@ -2115,6 +2417,10 @@
       "facet": "unconventionality",
       "direction": 1,
       "text": {
+        "en": "Go against the mainstream rather than follow the crowd.",
+        "uk": "Іду проти загальноприйнятих поглядів і звичаїв, а не слідую за більшістю."
+      },
+      "originalText": {
         "en": "Swim against the current.",
         "uk": "Пливу проти течії."
       }
@@ -2143,6 +2449,9 @@
       "direction": -1,
       "text": {
         "en": "Like to be viewed as proper and conventional.",
+        "uk": "Мені подобається, коли інші бачать у мені людину, яка дотримується прийнятих правил і норм поведінки."
+      },
+      "originalText": {
         "uk": "Мені подобається, коли вважають, що я поводжуся належно й дотримуюся загальноприйнятих норм."
       }
     },
@@ -2160,9 +2469,14 @@
       "facet": "unconventionality",
       "direction": -1,
       "text": {
+        "en": "Try to avoid people who are complicated and difficult to understand.",
+        "uk": "Намагаюся уникати людей, чий характер або погляди мені важко зрозуміти."
+      },
+      "originalText": {
         "en": "Try to avoid complex people.",
         "uk": "Намагаюся уникати складних людей."
       }
     }
-  ]
+  ],
+  "wordingRevision": "2026-12-20-clarity-v1"
 }

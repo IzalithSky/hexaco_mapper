@@ -13,9 +13,10 @@ export function LocalizedName({ i, text }: { i: I18n; text: Localized }) {
 export const matchesHref = (mapping?: string, archetype?: string) =>
   `#/matches${mapping ? `/${encodeURIComponent(mapping)}` : ''}${archetype ? `/${encodeURIComponent(archetype)}` : ''}`
 
-export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral }: {
+export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral, browseHref = matchesHref }: {
   i: I18n; mappings: Mapping[]; mapping: Mapping; archetypeId?: string
   profile: Profile; neutral: boolean
+  browseHref?: (mappingId?: string, archetypeId?: string) => string
 }) {
   const list = useRef<HTMLOListElement>(null)
   const candidates = useMemo(() => rank(profile, mapping), [profile, mapping])
@@ -46,7 +47,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
     <nav className="mapping-grid" aria-label={i.t('collection')}>
       {mappings.map(candidate => <a key={candidate.id} id={`mapping-${candidate.id}`}
-        aria-current={candidate.id === mapping.id ? 'true' : undefined} href={matchesHref(candidate.id)}>
+        aria-current={candidate.id === mapping.id ? 'true' : undefined} href={browseHref(candidate.id)}>
         <span><LocalizedName i={i} text={candidate.name} /></span>
       </a>)}
     </nav>
@@ -55,7 +56,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
         <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('affinity')}</span></div>
         <ol className="archetype-list" ref={list}>
           {candidates.map(entry => <li key={entry.archetype.id}>
-            <a href={matchesHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
+            <a href={browseHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
               <LocalizedName i={i} text={entry.archetype.name} />
               <span className="match-score">{i.affinity(entry.affinity)}</span>
             </a>

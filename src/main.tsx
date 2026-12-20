@@ -7,6 +7,7 @@ import { MappingPrompt } from './components/MappingPrompt'
 import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
 import { localized } from './core/mapping'
+import { readSharedSummary, summaryLink, type SharedSummary } from './core/summary-link'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
 import { translator } from './i18n'
@@ -22,16 +23,18 @@ const navigation = [
 ] as const
 type Store = { data: PersonalData; notices: ImportResult[] }
 
-function route() {
-  const [path, id, archetype] = location.hash.replace(/^#\/?/, '').split('/').map(part => {
+function route(): { page: string; id?: string; archetype?: string; shared?: SharedSummary } {
+  const [pathname, query = ''] = location.hash.replace(/^#\/?/, '').split('?')
+  const shared = readSharedSummary(query)
+  const [path, id, archetype] = pathname.split('/').map(part => {
     try { return decodeURIComponent(part) } catch { return part }
   })
   if (!path) return { page: 'home' }
   // Existing catalogue and collection links still open the corresponding page.
-  if (path === 'browse' || path === 'results' || path === 'matches') return { page: 'matches', id, archetype }
+  if (path === 'browse' || path === 'results' || path === 'matches') return { page: 'matches', id, archetype, shared }
   const input = path === 'collections' ? id : path
   const page = input === 'quiz' || input === 'manual' || input === 'scores' ? input : 'matches'
-  return { page }
+  return { page, shared }
 }
 
 function App() {
@@ -46,12 +49,14 @@ function App() {
   const [preferenceError, setPreferenceError] = useState(false)
   const [resetCount, setResetCount] = useState(0)
   const [cleared, setCleared] = useState(false)
-  const [{ page, id, archetype }, setRoute] = useState(route)
+  const [{ page, id, archetype, shared }, setRoute] = useState(route)
   const [lastMappingId, setLastMappingId] = useState(() => readCookie(cookieNames.browse) ?? defaultMappingId)
   const importGeneration = useRef(0)
   const i = translator(language)
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
-  const visibleMappings = useMemo(() => mappings.filter(mapping => !data.hiddenMappings.includes(mapping.id)), [mappings, data.hiddenMappings])
+  const visibleMappings = useMemo(() => mappings.filter(mapping => shared?.scores && shared.mappingIds ?
+    shared.mappingIds.includes(mapping.id) : !data.hiddenMappings.includes(mapping.id)), [mappings, data.hiddenMappings, shared])
+  const unavailableSharedMappings = shared?.scores ? shared.mappingIds?.filter(id => !mappings.some(mapping => mapping.id === id)) ?? [] : []
   function findMapping(key?: string) {
     if (!key) return
     const replacement = bundledMappingAliases.get(key)
@@ -62,10 +67,11 @@ function App() {
   const mapping = visibleMappings.find(mapping => mapping === requested) ??
     visibleMappings.find(mapping => mapping === previousMapping) ?? visibleMappings[0]
   const missingMapping = id && !requested ? id : undefined
-  const hiddenMapping = requested && data.hiddenMappings.includes(requested.id) ? requested : undefined
-  const savedScores = data.scores[data.source]
+  const hiddenMapping = requested && !visibleMappings.includes(requested) ? requested : undefined
+  const savedScores = shared ? shared.scores : data.scores[data.source]
   const values = savedScores ?? neutralScores
-  const profile = useMemo(() => ({ source: data.source, values }), [data.source, values])
+  const activeSource: ScoreSource = shared?.scores ? 'import' : data.source
+  const profile = useMemo(() => ({ source: activeSource, values }), [activeSource, values])
   const title = navigation.find(([path]) => path === page)?.[1]
 
   useEffect(() => {
@@ -74,16 +80,16 @@ function App() {
     return () => window.removeEventListener('hashchange', listener)
   }, [])
   useEffect(() => {
-    if (page === 'matches' && mapping) setLastMappingId(mapping.id)
-  }, [page, mapping])
+    if (page === 'matches' && mapping && !shared) setLastMappingId(mapping.id)
+  }, [page, mapping, shared])
   useEffect(() => {
     window.scrollTo(0, 0)
     document.querySelector<HTMLElement>('main')?.focus({ preventScroll: true })
   }, [page])
   useEffect(() => {
     document.documentElement.lang = language
-    document.title = title ? `${i.t(title)} · ${i.t('title')}` : i.t('title')
-  }, [language, title])
+    document.title = shared ? `${i.t('sharedSummary')} · ${i.t('title')}` : title ? `${i.t(title)} · ${i.t('title')}` : i.t('title')
+  }, [language, title, shared])
   useLayoutEffect(() => {
     const root = document.documentElement
     root.dataset.theme = theme
@@ -150,7 +156,8 @@ function App() {
     setSaving(false)
     setStore({ data: fresh(), notices: [] })
     setLastMappingId(defaultMappingId)
-    if (page === 'matches') location.hash = matchesHref(defaultMappingId)
+    if (shared) location.hash = '#/scores'
+    else if (page === 'matches') location.hash = matchesHref(defaultMappingId)
     setResetCount(count => count + 1)
     setCleared(true)
   }
@@ -168,6 +175,13 @@ function App() {
   }
 
   function showMapping(mappingId: string, visible: boolean) {
+    if (shared?.scores) {
+      const ids = new Set([...visibleMappings.map(mapping => mapping.id), ...unavailableSharedMappings])
+      if (visible) ids.add(mappingId)
+      else ids.delete(mappingId)
+      location.hash = new URL(summaryLink(shared.scores, [...ids], location.href, matchesHref())).hash
+      return
+    }
     update(previous => ({
       ...previous,
       hiddenMappings: visible ? previous.hiddenMappings.filter(id => id !== mappingId) :
@@ -206,7 +220,11 @@ function App() {
       </div>
     </header>
     <main className="container" tabIndex={-1}>
-      {page === 'home' ? <div className="home">
+      {shared && !shared.scores ? <section className="panel">
+        <h1>{i.t('sharedSummary')}</h1>
+        <p role="alert" className="error">{i.t('invalidSummaryLink')}</p>
+        <a href="#/scores">{i.t('backToMyScores')}</a>
+      </section> : page === 'home' ? <div className="home">
         <p className="home-description">{i.t('homeDescription')}</p>
         <div className="home-actions">
           {navigation.map(([path, label]) => <a key={path} className="button" href={`#/${path}`}>{i.t(label)}</a>)}
@@ -219,26 +237,30 @@ function App() {
       page === 'manual' ? <Manual key={resetCount} i={i} scores={data.manualDraft}
         update={(axis, value) => update(previous => ({ ...previous, manualDraft: { ...previous.manualDraft, [axis]: value } }))}
         finish={scores => saveScores('manual24', scores)} /> :
-      page === 'scores' ? <><ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
+      page === 'scores' ? <><ScoreSummary key={resetCount} i={i} source={activeSource} scores={values} neutral={!savedScores}
+        mappings={visibleMappings} shared={Boolean(shared)} unavailableMappings={unavailableSharedMappings}
         select={source => update(previous => ({ ...previous, source }))}
         load={scores => saveScores('import', scores)} />
         <ShareMatches i={i} mappings={visibleMappings} profile={profile} neutral={!savedScores} theme={theme} />
       </> :
       <>
         <h1>{i.t('matches')}</h1>
+        {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
         <ShareMatches i={i} mappings={visibleMappings} profile={profile} neutral={!savedScores} theme={theme} />
         {missingMapping && <p className="muted" role="status">{i.t('missingMapping', { id: missingMapping })}</p>}
         {hiddenMapping && <p className="muted" role="status">
           {i.t('hiddenMapping', { name: localized(hiddenMapping.name, language).value })}
         </p>}
         {mapping ? <Catalogue i={i} mappings={visibleMappings} mapping={mapping}
+          browseHref={shared?.scores ? (mappingId, archetypeId) => summaryLink(values,
+            shared.mappingIds ?? visibleMappings.map(mapping => mapping.id), location.href, matchesHref(mappingId, archetypeId)) : undefined}
           archetypeId={mapping === requested ? archetype : undefined} profile={profile} neutral={!savedScores} /> :
           <p className="muted" role="status">{i.t('noVisibleMappings')}</p>}
         <section className="workspace panel">
           <fieldset className="mapping-selector">
             <legend>{i.t('availableMappings')}</legend>
             {mappings.map(option => <label key={option.id}>
-              <input type="checkbox" checked={!data.hiddenMappings.includes(option.id)}
+              <input type="checkbox" checked={visibleMappings.includes(option)}
                 onChange={event => showMapping(option.id, event.target.checked)} />
               <span><LocalizedName i={i} text={option.name} /></span>
             </label>)}

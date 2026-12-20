@@ -145,6 +145,15 @@ small { font-size: .875rem; }
 .sheet-heading { padding-bottom: .55rem; }
 .sheet-heading h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
 .score-summary, .quiz { max-width: 58rem; margin-inline: auto; }
+.summary-highlights { margin-top: 1.5rem; }
+.summary-match-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.summary-match-grid h2 { font-size: 1.4rem; }
+.summary-match-list { padding: 0; margin: .75rem 0; list-style: none; }
+.summary-match-list li { border-top: 1px solid var(--line); }
+.summary-match-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: center; padding: .8rem .35rem; text-decoration: none; }
+.summary-match-list a:hover { background: var(--selected-bg); }
+.summary-category { display: block; margin-top: .25rem; line-height: 1.4; }
+@media (max-width: 650px) { .summary-match-grid { grid-template-columns: minmax(0, 1fr); } }
 .share-results { margin: 1rem 0; }
 .score-summary + .share-results { max-width: 58rem; margin-inline: auto; }
 .share-results h2 { font-size: 1.6rem; }
