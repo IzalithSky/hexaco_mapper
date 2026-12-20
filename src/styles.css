@@ -167,11 +167,8 @@ small { font-size: .875rem; }
 .score-sources legend { color: var(--muted); padding: 0; }
 .score-sources label { display: inline-flex; align-items: center; gap: .3rem; min-height: 2.75rem; cursor: pointer; }
 .score-comparison { border-block: 1px solid var(--line); padding-block: .4rem; }
-.score-comparison table { border-collapse: collapse; width: 100%; margin: .5rem 0; font-variant-numeric: tabular-nums; }
-.score-comparison :is(th, td) { padding: .45rem clamp(.25rem, 1.4vw, .75rem); border-bottom: 1px solid var(--line); text-align: right; }
-.score-comparison th:first-child { text-align: left; }
-.score-comparison th[scope="row"] { font-weight: 500; }
-.score-comparison td { white-space: nowrap; }
+.score-comparison label { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; }
+.score-comparison label:has(:enabled) { cursor: pointer; }
 .score-chart { margin: 1.25rem 0 0; font-variant-numeric: tabular-nums; }
 .chart-axes { display: grid; grid-template-columns: minmax(7rem, 30%) minmax(0, 1fr); padding-right: .4rem; }
 .chart-axis-title { align-self: end; color: var(--muted); font-size: .85rem; padding-bottom: .3rem; }
@@ -185,10 +182,11 @@ small { font-size: .875rem; }
 .chart-grid { stroke: var(--line); }
 .chart-axis, .chart-tick { stroke: var(--chart-axis); }
 .chart-tolerance { fill: var(--chart-band); fill-opacity: .28; }
-.chart-centre-line, .chart-profile-line { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
-.chart-centre-line { stroke: var(--gold); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.chart-centre-line, .chart-profile-line, .chart-manual-line { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.chart-centre-line, .chart-manual-line { stroke: var(--gold); stroke-width: 1.6; stroke-dasharray: 5 4; }
 .chart-profile-line { stroke: var(--teal); stroke-width: 2; }
 .chart-profile-point { fill: var(--teal); stroke: var(--bg); stroke-width: 1; }
+.chart-manual-point { fill: none; stroke: var(--gold); stroke-width: 1.7; }
 .chart-hit { fill: transparent; }
 .chart-hit:hover { fill: var(--text); fill-opacity: .05; }
 .chart-legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: .85rem; color: var(--muted); font-size: .85rem; }

@@ -3,8 +3,8 @@
   "model": "ipip-hexaco-24-v1",
   "id": "firearms-stereotypes",
   "name": {
-    "en": "Iconic Firearms Archetypes (146 Guns)",
-    "uk": "Хто ти з вогнепальної зброї (146 архетипів)"
+    "en": "Iconic Firearms Archetypes",
+    "uk": "Хто ти з вогнепальної зброї"
   },
   "archetypes": [
     {

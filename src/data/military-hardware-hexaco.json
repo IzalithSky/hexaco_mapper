@@ -3,8 +3,8 @@
   "model": "ipip-hexaco-24-v1",
   "id": "military-hardware",
   "name": {
-    "en": "Military Hardware & Combat Vehicles (322 Archetypes)",
-    "uk": "Бойова техніка (322 архетипів)"
+    "en": "Military Hardware & Combat Vehicles",
+    "uk": "Бойова техніка"
   },
   "archetypes": [
     {

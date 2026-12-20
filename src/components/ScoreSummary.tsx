@@ -1,4 +1,5 @@
-import { facets, type ScoreSource, type Scores } from '../core/traits'
+import { useState } from 'react'
+import type { ScoreSource, Scores } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { scoreSources } from '../state'
 import { ScoreChart } from './Chart'
@@ -11,9 +12,9 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
   quizScores?: Scores; manualScores?: Scores
   select: (source: ScoreSource) => void; load: (scores: Scores) => void
 }) {
+  const [compare, setCompare] = useState(false)
   const inputPage = source === 'quiz' ? '#/quiz' : '#/manual'
-  const comparisonNumber = new Intl.NumberFormat(i.language, { maximumFractionDigits: 2 })
-  const differenceNumber = new Intl.NumberFormat(i.language, { maximumFractionDigits: 2, signDisplay: 'exceptZero' })
+  const comparison = compare && quizScores && manualScores ? { quizScores, manualScores } : undefined
   return <section className="panel score-summary">
     <h1>{i.t('scoreSummary')}</h1>
     <fieldset className="score-sources">
@@ -28,33 +29,14 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
     <ScoreExport key={source + JSON.stringify(scores)} i={i} scores={scores} />
     {!neutral && <a className="button" href="#/matches">{i.t('viewMatches')}</a>}
-    <details className="score-comparison">
-      <summary id="score-comparison-label">{i.t('compareScores')}</summary>
-      {quizScores && manualScores ? <table aria-labelledby="score-comparison-label">
-        <thead>
-          <tr>
-            <th scope="col">{i.t('facet')}</th>
-            <th scope="col">{i.t('quizNav')}</th>
-            <th scope="col">{i.t('manualSource')}</th>
-            <th scope="col">{i.t('manualMinusQuiz')}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {facets.map(facet => <tr key={facet}>
-            <th scope="row">{i.trait(facet)}</th>
-            <td>{comparisonNumber.format(quizScores[facet])}</td>
-            <td>{comparisonNumber.format(manualScores[facet])}</td>
-            <td>{differenceNumber.format(manualScores[facet] - quizScores[facet])}</td>
-          </tr>)}
-        </tbody>
-      </table> : <>
-        <p className="muted">{i.t('comparisonNeedsScores')}</p>
-        <div className="actions">
-          {!quizScores && <a href="#/quiz">{i.t('quiz')}</a>}
-          {!manualScores && <a href="#/manual">{i.t('enter')}</a>}
-        </div>
-      </>}
-    </details>
-    <ScoreChart i={i} scores={scores} />
+    <div className="score-comparison">
+      <label>
+        <input type="checkbox" checked={Boolean(comparison)} disabled={!quizScores || !manualScores}
+          onChange={event => setCompare(event.target.checked)} />
+        {i.t('compareScores')}
+      </label>
+      {(!quizScores || !manualScores) && <p className="muted">{i.t('comparisonNeedsScores')}</p>}
+    </div>
+    <ScoreChart i={i} scores={comparison?.quizScores ?? scores} manualScores={comparison?.manualScores} />
   </section>
 }

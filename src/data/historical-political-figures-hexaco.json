@@ -3,8 +3,8 @@
   "model": "ipip-hexaco-24-v1",
   "id": "historical-political-figures",
   "name": {
-    "en": "Historical Political Figures (501 Leaders)",
-    "uk": "Історичні політичні діячі (501 лідер)"
+    "en": "Historical Political Figures",
+    "uk": "Історичні політичні діячі"
   },
   "archetypes": [
     {

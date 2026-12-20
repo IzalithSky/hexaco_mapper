@@ -25,6 +25,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits
   const englishMapping = mapping.name.en?.trim()
+    .replace(/\s+(?:v\d+\s+)?\(\d+\s+(?:archetypes?|characters?|entries|guns?|leaders?|thinkers?)\)$/i, '')
   const englishArchetype = archetype.name.en?.trim().replace(/\s*→\s*/g, ' ')
   const googleSearch = englishMapping && englishArchetype && new URLSearchParams({
     q: `${englishMapping} ${englishArchetype}`,

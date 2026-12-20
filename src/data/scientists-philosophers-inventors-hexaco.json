@@ -3,8 +3,8 @@
   "model": "ipip-hexaco-24-v1",
   "id": "scientists-philosophers-inventors",
   "name": {
-    "en": "Scientists, Philosophers & Inventors (300 Thinkers)",
-    "uk": "Науковці, філософи та винахідники (300 мислителів)"
+    "en": "Scientists, Philosophers & Inventors",
+    "uk": "Науковці, філософи та винахідники"
   },
   "archetypes": [
     {

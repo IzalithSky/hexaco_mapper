@@ -20,7 +20,7 @@ The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **
 
 **Quiz** and **Enter score** each open directly and send completed scores to **My scores**. Switch between quiz, manual and imported scores there. Select **Imported scores** to paste a score string and choose **Load scores**. **Copy score string** exports the current 24 values in HEXACO order with the `ipip-hexaco-24-v2:` prefix and an unpadded Base64URL payload containing the JSON array. Encoding preserves full numeric precision; it is not encryption. Existing `ipip-hexaco-24-v1:` JSON-array strings remain supported. Browser storage and preference cookies retain their existing formats and keys.
 
-On **My scores**, open **Compare quiz and manual scores** to see both saved results and the manual-minus-quiz difference for all 24 facets.
+On **My scores**, enable **Compare quiz and manual scores** to overlay both saved results on the same graph. Hover over a facet's row to see both values and the manual-minus-quiz difference.
 
 **Archetypes** lists the five closest and five least similar matches across the viewer's enabled categories. Each category contributes its closest archetype to the first ranking and its least similar archetype to the second. Each row links to its archetype. **Copy match link** creates an Archetypes link with only the 24 facet scores in its URL fragment. The compact encoding covers quiz and slider scores and preserves exact precision for imported scores. Viewers use their local category selections, and opening a link leaves their saved scores and answers intact. Older summary links open the same Archetypes view using the viewer's selections.
 

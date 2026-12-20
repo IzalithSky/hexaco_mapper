@@ -167,15 +167,15 @@ test('the bundled collections have clear names and rank independently', () => {
       ['league-of-legends', 'League of Legends', 173],
       ['naruto', 'Naruto: Shippuden', 64],
       ['iconic-anime-characters', 'Anime', 178],
-      ['scientists-philosophers-inventors', 'Scientists, Philosophers & Inventors (300 Thinkers)', 300],
-      ['historical-political-figures', 'Historical Political Figures (501 Leaders)', 501],
+      ['scientists-philosophers-inventors', 'Scientists, Philosophers & Inventors', 300],
+      ['historical-political-figures', 'Historical Political Figures', 501],
       ['world-religions-mythology', 'World Religions & Mythology', 130],
-      ['scp-foundation-universe-v2', 'SCP Foundation Universe v2 (206 Archetypes)', 206],
-      ['harry-potter-wizarding-world', 'Harry Potter & Fantastic Beasts (123 Archetypes)', 123],
-      ['middle-earth-tolkien', 'Middle-earth & Legendarium (148 Archetypes)', 148],
-      ['firearms-stereotypes', 'Iconic Firearms Archetypes (146 Guns)', 146],
-      ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters v2 (294 Archetypes)', 294],
-      ['military-hardware', 'Military Hardware & Combat Vehicles (322 Archetypes)', 322],
+      ['scp-foundation-universe-v2', 'SCP Foundation Universe', 206],
+      ['harry-potter-wizarding-world', 'Harry Potter & Fantastic Beasts', 123],
+      ['middle-earth-tolkien', 'Middle-earth & Legendarium', 148],
+      ['firearms-stereotypes', 'Iconic Firearms Archetypes', 146],
+      ['ukrainian-culture-characters-v2', 'Ukrainian Culture Characters', 294],
+      ['military-hardware', 'Military Hardware & Combat Vehicles', 322],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
