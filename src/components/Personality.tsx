@@ -3,6 +3,7 @@ import { items, pageCount, pageSize, quizProfile, type Answer, type Answers } fr
 import { byDomain, domainModel, domains, parseScore, profileSummary, traitSummary, type Axis, type Model, type Profile, type Scores, type Traits } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { Chart } from './Chart'
+import { ScoreString } from './ScoreString'
 
 const anchors = [1, 2, 3, 4, 5] as const
 
@@ -81,10 +82,10 @@ function ScoreField({ i, axis, value, onValue, onInvalid }: {
   </div>
 }
 
-export function Manual({ i, mode, setMode, scores, update, finish, back, quiz, copy, copySummary, target }: {
+export function Manual({ i, mode, setMode, scores, update, finish, back, quiz, copy, copySummary, loadScores, target }: {
   i: I18n; mode: 'manual6' | 'manual24'; setMode: (mode: 'manual6' | 'manual24') => void
   scores: Scores; update: (axis: Axis, value: number) => void; finish: (profile: Profile) => void; back: () => void
-  quiz?: Profile; copy: () => void; copySummary: () => void; target?: { model: Model; traits: Traits }
+  quiz?: Profile; copy: () => void; copySummary: () => void; loadScores: (scores: Scores) => void; target?: { model: Model; traits: Traits }
 }) {
   const [invalid, setInvalid] = useState<Axis[]>([])
   const [revision, setRevision] = useState(0)
@@ -126,6 +127,8 @@ export function Manual({ i, mode, setMode, scores, update, finish, back, quiz, c
           <button onClick={() => { setInvalid([]); setRevision(revision + 1); copySummary() }}>{i.t('copySummary')}</button>
         </>}
         {quiz && <button onClick={() => { setInvalid([]); setRevision(revision + 1); copy() }}>{i.t('copyQuiz')}</button>}
+        <ScoreString i={i} scores={mode === 'manual24' && !invalid.length ? scores : undefined}
+          onPaste={values => { setInvalid([]); setRevision(revision + 1); loadScores(values) }} />
       </aside>
     </div>
   </section>

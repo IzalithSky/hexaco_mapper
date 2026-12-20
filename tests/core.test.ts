@@ -10,7 +10,9 @@ import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/cor
 import { match, rank } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, parseScore, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
-import { dataKey, fresh, start } from '../src/state'
+import { dataKey, fresh, progressKey, saveProgress, start } from '../src/state'
+import { cookieNames } from '../src/cookies'
+import { formatScoreString, parseScoreString } from '../src/core/score-string'
 import { startTheme, themeKey } from '../src/theme'
 
 function validated(raw: unknown, bundled = false): Mapping {
@@ -187,6 +189,70 @@ test('theme startup restores a valid preference and defaults to dark otherwise',
     expect(startTheme()).toBe('dark')
     vi.stubGlobal('localStorage', { getItem: () => { throw new Error('Storage denied') } })
     expect(startTheme()).toBe('dark')
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})
+
+
+test('score strings preserve 24 values and reject invalid formats, lengths and ranges', () => {
+  const values = { ...detailed.values, sincerity: 62.512345678901234, fairness: 0, modesty: 100 }
+  const encoded = formatScoreString(values)
+  expect(parseScoreString(`  ${encoded}\n`)).toEqual(values)
+  const prefix = 'ipip-hexaco-24-v1:'
+  const numbers = Object.values(values)
+  for (const invalid of [
+    encoded.replace('v1:', 'v2:'),
+    prefix + JSON.stringify(numbers.slice(1)),
+    prefix + JSON.stringify([101, ...numbers.slice(1)]),
+    prefix + JSON.stringify([-1, ...numbers.slice(1)]),
+    prefix + JSON.stringify(['62', ...numbers.slice(1)]),
+    prefix + JSON.stringify([null, ...numbers.slice(1)]),
+    prefix + '[1e999,' + numbers.slice(1).join(',') + ']',
+    prefix + '{}',
+  ]) expect(parseScoreString(invalid)).toBeUndefined()
+})
+
+test('browser storage preserves answers and scores while cookies carry only collection choices', () => {
+  const jar = new Map<string, string>()
+  vi.stubGlobal('document', {
+    get cookie() { return Array.from(jar, ([name, value]) => `${name}=${value}`).join('; ') },
+    set cookie(cookie: string) {
+      const [pair, ...options] = cookie.split(';')
+      const [name, value] = pair.split('=')
+      expect(options).toContain(' Path=/app/')
+      expect(options).toContain(' SameSite=Strict')
+      expect(options).toContain(' Secure')
+      if (options.includes(' Max-Age=0')) jar.delete(name)
+      else {
+        expect(pair.length).toBeLessThan(4096)
+        jar.set(name, value)
+      }
+    },
+  })
+  vi.stubGlobal('location', new URL('https://example.test/app/#/quiz'))
+  const local = new Map<string, string>()
+  vi.stubGlobal('localStorage', {
+    getItem: (key: string) => local.get(key) ?? null,
+    setItem: (key: string, value: string) => local.set(key, value),
+    removeItem: (key: string) => local.delete(key),
+  })
+  try {
+    const data = fresh()
+    expect(data.mode).toBe('manual24')
+    data.selected = [lineage.id, wow.id]
+    data.answers = Object.fromEntries(items.map((item, index) => [item.id, index % 2 ? 1 : 5]))
+    data.quizPage = 19
+    data.quiz = quizProfile(data.answers)
+    data.drafts.manual24 = { ...data.drafts.manual24, sincerity: 62.512345678901234 }
+    data.profile = { source: 'manual24', values: detailed.values }
+    expect(saveProgress(data)).toBe(true)
+    expect(start()).toEqual({ data, saving: false })
+    expect([...jar.keys()]).toEqual([cookieNames.collections])
+    expect(local.has(progressKey)).toBe(true)
+    expect(saveProgress(fresh())).toBe(true)
+    expect(local.has(progressKey)).toBe(false)
+    expect(start().data).toEqual(fresh())
   } finally {
     vi.unstubAllGlobals()
   }

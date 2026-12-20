@@ -18,7 +18,9 @@ The production build goes in `dist/`. Serve that directory with any static HTTP 
 
 All three built-in collections are available in **Browse archetypes** and the collection picker. D&D is preselected for new profiles. Each selected collection gets its own ranking. The affinity formula and interpretation are described in the [implementation spec](docs/HEXACO-Archetypes-Spec.md).
 
-Use the header dropdowns to switch languages or choose Basic dark, Basic light, XP or RPGUI. The site remembers both preferences in local storage. Answers, profiles, drafts, selections, and imported files stay in memory unless **Save progress on this device** is enabled. **Clear local data** clears both the current personality data and the locally saved copy. An imported deep link requires the relevant mapping on that browser.
+The app saves language, theme and collection choices in cookies. Quiz answers, progress and scores are saved in browser storage on the same device. Enable **Keep imported mappings on this device** to retain the imported JSON files in browser storage. **Clear local data** clears scores, answers, imports and collection choices while keeping your language and theme.
+
+Manual entry opens with **24 facets** for new users. Open **Share 24 scores** in manual entry or on 24-facet results to copy a score string. On another device, open the same section in manual entry, paste the string, and choose **Load scores**. Review the draft and choose **Use these scores** to calculate matches. The string contains only the 24 facet values in HEXACO order, with the `ipip-hexaco-24-v1:` prefix and a JSON array.
 
 The XP theme uses a custom blue-and-cream palette with beveled controls. The RPGUI theme uses unchanged frame, background and button sprites from [RPGUI](https://github.com/RonenNess/RPGUI/tree/048859e6e1a73bd8f5615555609db098beba4e9c). The upstream project credits Michele Bucelli for the public-domain graphics. Its [license notice](src/assets/rpgui/LICENSE.txt) is included.
 

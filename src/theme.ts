@@ -1,4 +1,5 @@
 import type { Message } from './i18n'
+import { cookieNames, readPreference } from './cookies'
 
 export const themeKey = 'hexaco-mapper:theme'
 export const themeLabels = {
@@ -14,9 +15,5 @@ export function parseTheme(value: string | null): Theme {
 }
 
 export function startTheme(): Theme {
-  try {
-    return parseTheme(localStorage.getItem(themeKey))
-  } catch {
-    return 'dark'
-  }
+  return parseTheme(readPreference(cookieNames.theme, themeKey))
 }

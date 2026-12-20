@@ -4,9 +4,10 @@ import { createRoot } from 'react-dom/client'
 import { Browse, Name, Results, browseHref, type BrowseDraft } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { profileSummary, type Profile } from './core/traits'
+import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
 import { translator, type Message } from './i18n'
 import { bundledCatalogues, bundledMappings, defaultMappingId } from './data/bundled'
-import { dataKey, fresh, languageKey, readMapping, start, startLanguage, type ImportResult, type PersonalData } from './state'
+import { dataKey, fresh, languageKey, readMapping, saveProgress, start, startLanguage, type ImportResult, type PersonalData } from './state'
 import { parseTheme, startTheme, themeKey, themeLabels } from './theme'
 import './styles.css'
 import './themes.css'
@@ -31,10 +32,16 @@ function App() {
   const [theme, setTheme] = useState(startTheme)
   const [saving, setSaving] = useState(initial.saving)
   const [storageError, setStorageError] = useState(false)
+  const [preferenceError, setPreferenceError] = useState(false)
+  const [resetCount, setResetCount] = useState(0)
   const [cleared, setCleared] = useState(false)
   const [[page, id, archetype], setRoute] = useState(route)
   const [browseDrafts, setBrowseDrafts] = useState<Record<string, BrowseDraft>>({})
-  const [lastBrowse, setLastBrowse] = useState(homeBrowse)
+  const [lastBrowse, setLastBrowse] = useState(() => {
+    const saved = readCookie(cookieNames.browse)
+    return saved && (bundledMappings.has(saved) || initial.data.imports.some(mapping => mapping.id === saved))
+      ? browseHref(saved) : homeBrowse
+  })
   const [lastInput, setLastInput] = useState<Method>()
   const [overlay, setOverlay] = useState<Target>()
   const [pending, setPending] = useState<Target>()
@@ -43,7 +50,8 @@ function App() {
   const i = translator(language)
   const mappings = [...bundledMappings.values(), ...data.imports]
   const selected = mappings.filter(mapping => data.selected.includes(mapping.id))
-  const browseId = id || defaultMappingId
+  const browseId = id || lastBrowse.split('/')[2]
+  const hasBrowseMapping = mappings.some(mapping => mapping.id === browseId)
   const onBrowse = page === 'browse'
   const collectionMethod = id === 'quiz' ? 'quiz' : id === 'manual' ? 'manual' : 'results'
   const titleKey: Message = onBrowse ? 'catalogue' : page === 'quiz' ? 'quiz' : page === 'manual' ? 'enter' :
@@ -54,8 +62,8 @@ function App() {
     return () => window.removeEventListener('hashchange', listener)
   }, [])
   useEffect(() => {
-    if (onBrowse) setLastBrowse(browseHref(browseId, archetype))
-  }, [onBrowse, browseId, archetype])
+    if (onBrowse && hasBrowseMapping) setLastBrowse(browseHref(browseId, archetype))
+  }, [onBrowse, hasBrowseMapping, browseId, archetype])
   useEffect(() => {
     if (page === 'quiz' || page === 'manual') setLastInput(page)
     window.scrollTo(0, 0)
@@ -64,20 +72,28 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = language
     document.title = titleKey === 'title' ? i.t('title') : `${i.t(titleKey)} · ${i.t('title')}`
-    try { localStorage.setItem(languageKey, language) } catch { /* Browser storage may be disabled. */ }
   }, [language, titleKey])
   useLayoutEffect(() => {
     const root = document.documentElement
     root.dataset.theme = theme
     const background = getComputedStyle(root).getPropertyValue('--bg').trim()
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', background)
-    try { localStorage.setItem(themeKey, theme) } catch { /* Browser storage may be disabled. */ }
   }, [theme])
   useEffect(() => {
+    const saved = [
+      savePreference(cookieNames.language, language, languageKey),
+      savePreference(cookieNames.theme, theme, themeKey),
+      saveCookie(cookieNames.browse, decodeURIComponent(lastBrowse.split('/')[2])),
+    ]
+    setPreferenceError(saved.some(value => !value))
+  }, [language, theme, lastBrowse])
+  useEffect(() => {
+    const progressSaved = saveProgress(data)
     try {
-      if (saving) localStorage.setItem(dataKey, JSON.stringify(data))
-      else localStorage.removeItem(dataKey)
-      setStorageError(false)
+      // Leave older saves available if the cookie migration was blocked.
+      if (saving && progressSaved) localStorage.setItem(dataKey, JSON.stringify({ imports: data.imports }))
+      else if (!saving) localStorage.removeItem(dataKey)
+      setStorageError(!progressSaved)
     } catch { setStorageError(true) }
   }, [data, saving])
 
@@ -142,10 +158,14 @@ function App() {
     setPending(undefined)
     setOverlay(undefined)
     setBrowseDrafts({})
+    setLastBrowse(homeBrowse)
+    if (onBrowse) location.hash = homeBrowse
     setLastInput(undefined)
+    setResetCount(count => count + 1)
     setCleared(true)
   }
   function remove(id: string) {
+    if (lastBrowse.split('/')[2] === id) setLastBrowse(homeBrowse)
     setStore(previous => ({
       data: { ...previous.data, imports: previous.data.imports.filter(mapping => mapping.id !== id),
         selected: previous.data.selected.filter(selectedId => selectedId !== id) },
@@ -201,14 +221,15 @@ function App() {
           <button onClick={openImport}>{i.t('import')}</button>
           <button className="primary" disabled={!selected.length} onClick={() => { location.hash = `#/${collectionMethod}` }}>{i.t('continue')}</button></div>
       </section> :
-      page === 'quiz' ? <Quiz i={i} answers={data.answers} page={data.quizPage} setPage={quizPage => update(previous => ({ ...previous, quizPage }))}
+      page === 'quiz' ? <Quiz key={resetCount} i={i} answers={data.answers} page={data.quizPage} setPage={quizPage => update(previous => ({ ...previous, quizPage }))}
         setAnswer={(item, value) => update(previous => ({ ...previous, answers: { ...previous.answers, [item]: value } }))}
         finish={finish} back={() => { location.hash = '#/collections/quiz' }} /> :
-      page === 'manual' ? <Manual i={i} mode={data.mode} scores={data.drafts[data.mode]} quiz={data.quiz}
+      page === 'manual' ? <Manual key={resetCount} i={i} mode={data.mode} scores={data.drafts[data.mode]} quiz={data.quiz}
         setMode={mode => update(previous => ({ ...previous, mode }))}
         update={(axis, value) => update(previous => ({ ...previous, drafts: { ...previous.drafts,
           [previous.mode]: { ...previous.drafts[previous.mode], [axis]: value } } }))}
         finish={finish} back={() => { location.hash = '#/collections/manual' }}
+        loadScores={values => copyProfile({ source: 'manual24', values }, 'manual24', false)}
         copy={() => data.quiz && copyProfile(data.quiz, 'manual24', false)}
         copySummary={() => copyProfile({ source: data.mode, values: data.drafts[data.mode] }, 'manual6', false)}
         target={targetMapping && targetEntry ? { model: targetMapping.model, traits: targetEntry.traits } : undefined} /> :
@@ -259,7 +280,7 @@ function App() {
         <p className="muted">{i.t('saveInfo')}</p>
         <button onClick={clear}>{i.t('clear')}</button>
         {cleared && <p role="status">{i.t('cleared')}</p>}
-        {storageError && <p role="status" className="error">{i.t('saveError')}</p>}
+        {(storageError || preferenceError) && <p role="status" className="error">{i.t('saveError')}</p>}
       </footer>
     </main>
   </>

@@ -1,6 +1,6 @@
 # HEXACO Archetypes — implementation specification
 
-**Version 1.2**
+**Version 1.3**
 
 Bundle [D&D 5e (2014)](../src/data/dnd-5e-2014-hexaco.json), [World of Warcraft: Wrath of the Lich King](../src/data/wow-wotlk-hexaco.json) and [Lineage II: Interlude](../src/data/lineage-2-c6-hexaco.json). Use D&D as the initial catalogue and scoring selection.
 
@@ -40,9 +40,10 @@ The personality questionnaire measures traits. The archetypes are authored inter
 
 ### C. Enter or adjust traits
 
-- Default to six labelled sliders with adjacent editable numeric fields. Offer detailed entry with four facets under each domain. Accept 0–100 inclusive, including decimals. Show 50 as the editable starting point and require an explicit action to use the values.
+- Default to detailed entry with four facets under each domain. Offer six-domain entry. Both modes use labelled sliders with adjacent editable numeric fields. Accept 0–100 inclusive, including decimals. Show 50 as the editable starting point and require an explicit action to use the values.
 - Six-domain entry creates a six-value profile. Never invent 24 measured values from six scores. When opening detailed entry for the first time, label its 50s as editable defaults. Keep separate drafts for the two modes.
 - Detailed entry and completed quizzes produce 24 scores and a read-only six-domain summary. Allow copying a summary to a separate six-slider draft and copying quiz scores to a detailed draft. Do not overwrite original answers.
+- Allow copying a versioned 24-facet score string from the draft or results. Validate pasted strings and load them into the draft for review.
 - The comparison preview responds immediately to slider or number changes. The result page must identify the active profile source. Switching the visual between summary and details does not change the scoring method.
 
 ## 3. Measurement contract
@@ -184,7 +185,7 @@ For a quick test, the example Horizon Walker has domain centres **60, 31.25, 56.
 - Translate every bundled string, including prompts, all 240 statements, five response anchors, chart legends, trait definitions, accessibility labels, explanations, empty states, validation errors, class names and descriptions. Use message templates and plural rules. Preserve game names where appropriate.
 - For imported content, fall back per field from the selected language to English, then the first supplied nonempty translation. Show which language is being used when falling back. Built-in content must pass translation completeness tests.
 - Accept locale-appropriate decimal input such as `62,5` in Ukrainian. JSON always stores numbers in standard JSON syntax. Never key data by translated labels.
-- Keep profiles and imported files local. No sign-in, analytics, remote scoring or transmission of quiz answers. Persist the language preference. Keep personal data in memory by default and offer optional local saving for quiz progress, profiles and mappings. Explain what survives a reload. Provide a clear local-data action. Never put answers or scores into URLs.
+- Persist language, theme and collection choices in cookies. Persist quiz progress and scores automatically in browser storage. Keep imported JSON files in memory by default and offer optional local storage for them. Keep scoring in the browser. Explain what survives a reload and provide a clear local-data action. Never put answers or scores into URLs.
 
 | English | Українська |
 | --- | --- |
@@ -236,7 +237,7 @@ The bilingual descriptions and Ukrainian names are project interpretations. The 
 | A9 | Switch between English and Ukrainian on each route. Test narrow mobile and desktop layouts, keyboard-only navigation and Ukrainian decimal entry. | All bundled content is translated. Labels remain legible, scores remain stable and every action is accessible. |
 | A10 | Load an English-only imported class in Ukrainian, then a class with markup in its name. | Fallback language is identified and markup displays as inert text. |
 | A11 | Test equal scores, a single-class mapping and a 120-class fixture. | Ties are stable, scores are absolute and every archetype is reachable. |
-| A12 | Inspect network traffic during quiz, import and scoring. Reload with saving off, then on, then clear data. | No personal data leaves the device. Saved state follows the user's choice. Clearing removes saved personal content. |
+| A12 | Reload during quiz and score entry, toggle saving imported files, then clear data. | The browser restores quiz progress, scores and collection choices. Imported JSON files persist when their local-save option is enabled. Clearing removes progress and imports. |
 | A13 | Give two detailed profiles identical domain means by swapping two different facet values in the same domain of the example. | Both draw the same player polygon. Only the unchanged profile is a perfect 24-facet match. |
 | A14 | Change the selected language while editing the manual profile. Select different mappings, then go back. | The active draft, mode and chosen mappings survive. New labels never change numeric values. |
 | A15 | Load the bundled file and search for “Horizon Walker” and “Мандрівник обріїв”. | Both searches open the same Ranger subclass. Exactly 118 subclasses are available across 13 groups, with no standalone base-class matches. |

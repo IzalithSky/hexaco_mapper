@@ -6,6 +6,7 @@ import { defaultMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
 import { Chart, TraitTable } from './Chart'
 import { Summary } from './Personality'
+import { ScoreString } from './ScoreString'
 
 export function Name({ i, text }: { i: I18n; text: Localized }) {
   const { value, locale } = localized(text, i.language)
@@ -41,6 +42,7 @@ export function Results({ i, profile, mappings, compare, copySummary, copyQuiz }
         <div className="actions"><button onClick={copySummary}>{i.t('copySummary')}</button>
           {copyQuiz && <button onClick={copyQuiz}>{i.t('copyQuiz')}</button>}</div>
       </details>}
+      {profile.source !== 'manual6' && <ScoreString i={i} scores={profile.values} panel />}
       {!mappings.length && <p>{i.t('selectOne')}</p>}
       {mappings.map(mapping => {
         const candidates = rank(profile, mapping)
