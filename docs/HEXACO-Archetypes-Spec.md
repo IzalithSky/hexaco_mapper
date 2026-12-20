@@ -4,7 +4,7 @@
 
 The [README](../README.md) describes the current interface. The user journeys and chart requirements below document the earlier design.
 
-Bundle [D&D 5e (2014)](../src/data/dnd-5e-2014-hexaco.json), [World of Warcraft: Wrath of the Lich King](../src/data/wow-wotlk-hexaco.json) and [Lineage II: Interlude](../src/data/lineage-2-c6-hexaco.json). Include a separate **Unbalanced** variant of each collection. Use the original D&D mapping as the initial catalogue and scoring selection.
+The app bundles [Dungeons and Dragons 5e](../src/data/dungeons-and-dragons-5e-hexaco.json), [World of Warcraft](../src/data/world-of-warcraft-hexaco.json), and [Lineage 2 Interlude](../src/data/lineage-2-interlude-hexaco.json) using the trait values of the former unbalanced variants. Dungeons and Dragons 5e is the default catalogue.
 
 Build a bilingual application that lets someone explore fantasy archetypes on their own or discover which archetypes resemble their everyday personality. A single profile can produce a different result in every selected setting. Someone should be able to add a new setting by importing a file without changing the application.
 
@@ -205,8 +205,8 @@ For a quick test of the six-domain view, the example Horizon Walker has domain c
 2. Build standalone browsing and the accessible chart using the complete Horizon Walker example. Include a second, small original six-domain file for import tests.
 3. Add manual entry, independent multi-mapping results and the comparison overlay.
 4. Integrate the complete questionnaire, progress handling and local-save controls. Develop all views in both languages from the start.
-5. Load all 118 entries from `dnd-5e-2014-hexaco.json`. Display names verbatim as **Base class → Subclass** in the chosen locale. The base class groups results for browsing only. Never score it independently. Rank all subclasses directly, allowing multiple matches from one family. For this pack, split the localised name on the first literal ` → ` for the optional base class filter. The shared importer must also support arbitrary names without a separator.
-6. Validate D&D 5e (2014) against the following roster totals. Load all six collections on first launch and rank each independently.
+5. Load all 118 entries from `dungeons-and-dragons-5e-hexaco.json`. Display names verbatim as **Base class → Subclass** in the chosen locale. The base class groups results for browsing only. Never score it independently. Rank all subclasses directly, allowing multiple matches from one family. For this pack, split the localised name on the first literal ` → ` for the optional base class filter. The shared importer must also support arbitrary names without a separator.
+6. Validate D&D 5e (2014) against the following roster totals. Load all three collections on first launch and rank each independently.
 
 | Base class | Count | Base class | Count |
 | --- | ---: | --- | ---: |

@@ -48,7 +48,6 @@ const messages = {
   example: ['Download six-domain example', 'Завантажити шестимірний приклад'],
   schema: ['Download JSON Schema', 'Завантажити схему JSON'],
   collection: ['Collection', 'Набір'],
-  unbalanced: ['Unbalanced', 'Без балансу'],
   missingMapping: ['Load a mapping with ID {id} to open this link.', 'Завантажте набір з ID {id}, щоб відкрити це посилання.'],
   gold: ['Archetype centre', 'Центр архетипу'],
   band: ['Tolerance band', 'Діапазон допуску'],

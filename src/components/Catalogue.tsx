@@ -2,23 +2,16 @@ import { useLayoutEffect, useMemo, useRef, type KeyboardEvent } from 'react'
 import { localized, type Localized, type Mapping } from '../core/mapping'
 import { rank } from '../core/scoring'
 import { domainModel, expandDomains, type Profile } from '../core/traits'
-import { bundledCatalogues } from '../data/bundled'
 import type { I18n } from '../i18n'
 import { ScoreChart } from './Chart'
 
-function Name({ i, text }: { i: I18n; text: Localized }) {
+export function LocalizedName({ i, text }: { i: I18n; text: Localized }) {
   const { value, locale } = localized(text, i.language)
   return <><span lang={locale}>{value}</span>{locale !== i.language && <small className="muted"> ({locale})</small>}</>
 }
 
 export const matchesHref = (mapping?: string, archetype?: string) =>
   `#/matches${mapping ? `/${encodeURIComponent(mapping)}` : ''}${archetype ? `/${encodeURIComponent(archetype)}` : ''}`
-
-export function MappingTabName({ i, mapping }: { i: I18n; mapping: Mapping }) {
-  const bundled = bundledCatalogues.find(entry => entry.mapping.id === mapping.id)
-  if (!bundled) return <Name i={i} text={mapping.name} />
-  return <>{bundled.label}{bundled.unbalanced && ` · ${i.t('unbalanced')}`}</>
-}
 
 export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral }: {
   i: I18n; mappings: Mapping[]; mapping: Mapping; archetypeId?: string
@@ -80,7 +73,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
             event.currentTarget.click()
           } else selectTab(event, index)
         }}>
-        <MappingTabName i={i} mapping={candidate} />
+        <LocalizedName i={i} text={candidate.name} />
       </a>)}
     </div>
     <div className="browse-grid" id="model-panel" role="tabpanel" aria-labelledby={`tab-${mapping.id}`}>
@@ -89,7 +82,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
         <ol className="archetype-list" ref={list}>
           {candidates.map(entry => <li key={entry.archetype.id}>
             <a href={matchesHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
-              <Name i={i} text={entry.archetype.name} />
+              <LocalizedName i={i} text={entry.archetype.name} />
               <span className="match-score">{i.affinity(entry.affinity)}</span>
             </a>
           </li>)}
@@ -97,8 +90,8 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral 
       </div>
       <article className="panel sheet">
         <header className="sheet-heading">
-          <h2><Name i={i} text={archetype.name} /></h2>
-          <p><Name i={i} text={archetype.description} /></p>
+          <h2><LocalizedName i={i} text={archetype.name} /></h2>
+          <p><LocalizedName i={i} text={archetype.description} /></p>
           {coarse && <p className="muted">{i.t('legacyMapping')}</p>}
         </header>
         <ScoreChart i={i} scores={profile.values} traits={traits} />

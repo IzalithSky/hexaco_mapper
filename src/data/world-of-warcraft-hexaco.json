@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "wow-wotlk-unbalanced",
+  "id": "world-of-warcraft",
   "name": {
-    "en": "WoW WotLK · Talent trees · Unbalanced",
-    "uk": "WoW WotLK · Гілки талантів · Без балансування"
+    "en": "World of Warcraft",
+    "uk": "World of Warcraft"
   },
   "model": "ipip-hexaco-24-v1",
   "archetypes": [

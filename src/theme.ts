@@ -11,7 +11,7 @@ export const themeLabels = {
 export type Theme = keyof typeof themeLabels
 
 export function parseTheme(value: string | null): Theme {
-  return value && Object.hasOwn(themeLabels, value) ? value as Theme : 'dark'
+  return value && Object.hasOwn(themeLabels, value) ? value as Theme : 'rpgui'
 }
 
 export function startTheme(): Theme {

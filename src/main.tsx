@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Catalogue, MappingTabName, matchesHref } from './components/Catalogue'
+import { Catalogue, LocalizedName, matchesHref } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { MappingPrompt } from './components/MappingPrompt'
 import { ScoreSummary } from './components/ScoreSummary'
@@ -9,7 +9,7 @@ import { localized } from './core/mapping'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
 import { translator } from './i18n'
-import { bundledCatalogues, bundledMappings, defaultMappingId } from './data/bundled'
+import { bundledCatalogues, bundledMappingAliases, bundledMappings, defaultMappingId } from './data/bundled'
 import { dataKey, fresh, languageKey, neutralScores, readMapping, saveProgress, start, startLanguage, type ImportResult, type PersonalData } from './state'
 import { parseTheme, startTheme, themeKey, themeLabels } from './theme'
 import './styles.css'
@@ -51,9 +51,15 @@ function App() {
   const i = translator(language)
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
   const visibleMappings = mappings.filter(mapping => !data.hiddenMappings.includes(mapping.id))
-  const requested = mappings.find(mapping => mapping.id === id)
-  const mapping = visibleMappings.find(mapping => mapping.id === id) ??
-    visibleMappings.find(mapping => mapping.id === lastMappingId) ?? visibleMappings[0]
+  function findMapping(key?: string) {
+    if (!key) return
+    const replacement = bundledMappingAliases.get(key)
+    return mappings.find(mapping => mapping.id === key) ?? (replacement ? bundledMappings.get(replacement) : undefined)
+  }
+  const requested = findMapping(id)
+  const previousMapping = findMapping(lastMappingId)
+  const mapping = visibleMappings.find(mapping => mapping === requested) ??
+    visibleMappings.find(mapping => mapping === previousMapping) ?? visibleMappings[0]
   const missingMapping = id && !requested ? id : undefined
   const hiddenMapping = requested && data.hiddenMappings.includes(requested.id) ? requested : undefined
   const savedScores = data.scores[data.source]
@@ -166,7 +172,7 @@ function App() {
       hiddenMappings: visible ? previous.hiddenMappings.filter(id => id !== mappingId) :
         [...new Set([...previous.hiddenMappings, mappingId])],
     }))
-    if (!visible && id === mappingId) location.hash = matchesHref()
+    if (!visible && requested?.id === mappingId) location.hash = matchesHref()
   }
 
   return <>
@@ -212,7 +218,7 @@ function App() {
           {i.t('hiddenMapping', { name: localized(hiddenMapping.name, language).value })}
         </p>}
         {mapping ? <Catalogue i={i} mappings={visibleMappings} mapping={mapping}
-          archetypeId={mapping.id === id ? archetype : undefined} profile={profile} neutral={!savedScores} /> :
+          archetypeId={mapping === requested ? archetype : undefined} profile={profile} neutral={!savedScores} /> :
           <p className="muted" role="status">{i.t('noMappingTabs')}</p>}
         <section className="workspace panel">
           <fieldset className="mapping-selector">
@@ -220,7 +226,7 @@ function App() {
             {mappings.map(option => <label key={option.id}>
               <input type="checkbox" checked={!data.hiddenMappings.includes(option.id)}
                 onChange={event => showMapping(option.id, event.target.checked)} />
-              <span><MappingTabName i={i} mapping={option} /></span>
+              <span><LocalizedName i={i} text={option.name} /></span>
             </label>)}
           </fieldset>
           <MappingPrompt i={i} />

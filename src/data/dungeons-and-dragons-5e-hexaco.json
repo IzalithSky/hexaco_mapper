@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "dnd-5e-2014-unbalanced",
+  "id": "dungeons-and-dragons-5e",
   "name": {
-    "en": "D&D 5e (2014) · Classes and subclasses · Unbalanced",
-    "uk": "D&D 5e (2014) · Класи та підкласи · Без балансування"
+    "en": "Dungeons and Dragons 5e",
+    "uk": "Dungeons and Dragons 5e"
   },
   "model": "ipip-hexaco-24-v1",
   "archetypes": [

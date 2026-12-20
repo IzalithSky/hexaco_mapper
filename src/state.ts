@@ -3,7 +3,7 @@ import { defaults, domainModel, expandDomains, facetModel, type ScoreSource, typ
 import { items, pageCount, type Answer, type Answers } from './core/quiz'
 import { scoresFromList, scoresToList } from './core/score-string'
 import { cookieNames, readPreference } from './cookies'
-import { bundledMappings } from './data/bundled'
+import { bundledMappingAliases, bundledMappings } from './data/bundled'
 
 export const dataKey = 'hexaco-mapper:data:v1'
 export const progressKey = 'hexaco-mapper:progress:v1'
@@ -84,8 +84,14 @@ function readProgress(data: PersonalData) {
   let saved: Record<string, unknown>
   try { saved = fields(JSON.parse(localStorage.getItem(progressKey) ?? 'null')) } catch { return }
   if (Array.isArray(saved.hiddenMappings)) {
-    const available = [...bundledMappings.keys(), ...data.imports.map(mapping => mapping.id)]
-    const hidden = saved.hiddenMappings.filter((id: unknown): id is string => typeof id === 'string' && available.includes(id))
+    const available = new Set([...bundledMappings.keys(), ...data.imports.map(mapping => mapping.id)])
+    const hidden = saved.hiddenMappings.flatMap((id: unknown) => {
+      if (typeof id !== 'string') return []
+      if (available.has(id)) return [id]
+      // Carry over the preference for the retained collection.
+      const replacement = id.endsWith('-unbalanced') ? bundledMappingAliases.get(id) : undefined
+      return replacement ? [replacement] : []
+    })
     data.hiddenMappings = [...new Set(hidden)]
   }
   if (Array.isArray(saved.quiz)) readQuiz(data, saved.quiz[0], saved.quiz[1])
@@ -159,8 +165,7 @@ export function start(): { data: PersonalData; saving: boolean } {
 
 export function startLanguage(): Language {
   const saved = readPreference(cookieNames.language, languageKey)
-  if (saved === 'en' || saved === 'uk') return saved
-  return navigator.languages.map(locale => locale.split('-')[0]).find(locale => locale === 'en' || locale === 'uk') === 'uk' ? 'uk' : 'en'
+  return saved === 'en' ? 'en' : 'uk'
 }
 
 export type ImportResult = { file: string } & (

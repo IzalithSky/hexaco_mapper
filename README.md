@@ -1,6 +1,6 @@
 # HEXACO Archetypes
 
-A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 D&D 5e (2014) subclasses, 30 World of Warcraft: Wrath of the Lich King talent trees, and 31 Lineage II: Interlude professions. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
+A client-side English and Ukrainian application for browsing fantasy archetypes or comparing them with a personality profile. It includes 118 Dungeons and Dragons 5e subclasses, 30 World of Warcraft talent trees, and 31 Lineage 2 Interlude professions. Take the 240-item IPIP–HEXACO questionnaire, set 24 facet scores with sliders, or import a score string.
 
 ## Run locally
 
@@ -14,15 +14,19 @@ npm run build
 npm run preview
 ```
 
-The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/matches/dnd-5e-2014/ranger-horizon-walker`.
+The production build goes in `dist/`. Serve that directory with any static HTTP server. The hash routes work without server-side route rewrites. For example, Horizon Walker opens at `#/matches/dungeons-and-dragons-5e/ranger-horizon-walker`.
 
 The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **Archetypes** in that order. **Archetypes** shows a tab for each enabled mapping. Use **Mapping tabs** at the bottom of the page to choose which tabs appear. Each tab ranks its archetypes by affinity and opens the top match by default. Select a row to read the description and compare all 24 facets on the same XY graph used in **My scores**. The graph connects the scores along the 0–100 horizontal scale and shades the archetype’s tolerance range. Until the active source has scores, each user marker starts at 50. Older six-domain mappings still rank by domain, with each target and tolerance shown across the four corresponding facets. The [implementation spec](docs/HEXACO-Archetypes-Spec.md) describes the affinity formula.
 
 **Quiz** and **Enter score** each open directly and send completed scores to **My scores**. Switch between quiz, manual and imported scores there. Select **Imported scores** to paste a score string and choose **Load scores**. **Copy score string** exports the current 24 values in HEXACO order, using the `ipip-hexaco-24-v1:` prefix and a JSON array.
 
-The app saves language, theme and the last open mapping in cookies. Quiz progress, manual drafts and scores are saved in this browser. Enable **Keep imported mappings on this device** under **Local data** to retain the imported JSON files. **Clear local data** clears scores, answers and imports while keeping your language and theme.
+The app opens in Ukrainian with the RPGUI theme on the first visit. It saves language, theme and the last open mapping in cookies. Quiz progress, manual drafts and scores are saved in this browser. Enable **Keep imported mappings on this device** under **Local data** to retain the imported JSON files. **Clear local data** clears scores, answers and imports while keeping your language and theme.
 
 The XP theme uses a custom blue-and-cream palette with beveled controls. The RPGUI theme uses unchanged frame, background and button sprites from [RPGUI](https://github.com/RonenNess/RPGUI/tree/048859e6e1a73bd8f5615555609db098beba4e9c). The upstream project credits Michele Bucelli for the public-domain graphics. Its [license notice](src/assets/rpgui/LICENSE.txt) is included.
+
+## GitHub Pages
+
+Select **GitHub Actions** as the publishing source under **Settings → Pages**. The **Deploy to GitHub Pages** workflow runs the tests and publishes the built site on pushes to `main`. You can also run it manually from the repository’s **Actions** tab.
 
 ## Add a mapping
 
@@ -35,7 +39,7 @@ To edit a mapping by hand
 3. Edit the locale dictionaries and trait pairs. Use `hexaco-6-v1` for the six domain keys or `ipip-hexaco-24-v1` for all 24 facet keys. Retain JSON number syntax and check the file against the [JSON Schema](public/mappings/mapping.schema.json). The runtime additionally checks mapping and archetype ID uniqueness.
 4. Open **Manage mappings** on **Archetypes**. Click **Import mapping** and choose your JSON file. You can import several files together. Imported content can use a single language or additional locale keys.
 
-Saved imports of the original [Lineage II](src/data/lineage-2-c6-hexaco.json) and [World of Warcraft](src/data/wow-wotlk-hexaco.json) files now use the built-in versions. Saved custom variants with either ID are kept under a distinct ID, so they remain available in the tabs.
+The three built-in mappings use the trait values from the former unbalanced editions. Links using the former mapping IDs also open the corresponding game.
 
 ## Add a language
 
@@ -45,8 +49,8 @@ Extend the language type and detection in `src/core/mapping.ts` and `src/state.t
 
 The source is the public-domain [preliminary IPIP scales for HEXACO-PI](https://ipip.ori.org/newHEXACO_PI_key.htm), corresponding to Ashton, Lee and Goldberg (2007). The [local instrument data](src/data/ipip-hexaco.json) records the version, source, retrieval date and per-item directions. All 240 English texts and directions were checked against the published key, including items sharing the preceding scoring heading. Ukrainian statements and anchors are project translations. See the [IPIP scoring instructions](https://ipip.ori.org/newScoringInstructions.htm) and [published scale comparison](https://ipip.ori.org/newHEXACO_PI_table.htm).
 
-## Catalogue audit
+## Original catalogue audit
 
-The supplied trait values were retained. Across all 6,903 D&D archetype pairs, there were no identical profiles and no pairs within 5 points root mean square for both centres and spreads. The nearest pair by centres was Knowledge Domain and Order of Scribes, with 8.16 points root mean square between centres and 2.83 between spreads.
+These figures describe the original Dungeons and Dragons mapping. Across all 6,903 D&D archetype pairs, there were no identical profiles and no pairs within 5 points root mean square for both centres and spreads. The nearest pair by centres was Knowledge Domain and Order of Scribes, with 8.16 points root mean square between centres and 2.83 between spreads.
 
 The facet-resolution audit used 1,200 synthetic profiles with a Python random seed of 73. It sampled 400 uniform facet profiles, 400 independent Gaussian facet profiles centred at 50 with a standard deviation of 15, and 400 profiles with six uniform domain baselines between 10 and 90 and Gaussian facet noise with a standard deviation of 12. Gaussian values were clipped to 0–100. The test produced 116 distinct winners of 118 candidates. Thief won most often, at 33 of 1,200 profiles. No tuning was applied during implementation. These synthetic checks describe the supplied catalogue and do not establish empirical calibration.

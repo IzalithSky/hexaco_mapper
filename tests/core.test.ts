@@ -1,17 +1,18 @@
 import { expect, test, vi } from 'vitest'
-import dnd from '../src/data/dnd-5e-2014-hexaco.json'
+import dnd from '../src/data/dungeons-and-dragons-5e-hexaco.json'
 import instrument from '../src/data/ipip-hexaco.json'
 import riverward from '../public/mappings/riverward-hexaco.json'
 import schema from '../public/mappings/mapping.schema.json'
-import wow from '../src/data/wow-wotlk-hexaco.json'
-import lineage from '../src/data/lineage-2-c6-hexaco.json'
+import wow from '../src/data/world-of-warcraft-hexaco.json'
+import lineage from '../src/data/lineage-2-interlude-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
 import { match, rank } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
-import { dataKey, fresh, progressKey, saveProgress, start } from '../src/state'
+import { cookieNames } from '../src/cookies'
+import { dataKey, fresh, languageKey, progressKey, saveProgress, start, startLanguage } from '../src/state'
 import { formatScoreString, parseScoreString } from '../src/core/score-string'
 import { startTheme, themeKey } from '../src/theme'
 import { translator } from '../src/i18n'
@@ -134,11 +135,12 @@ test('quiz scores neutrals, keyed extremes, individual edits and incomplete answ
   expect(quizProfile(neutral)).toBeUndefined()
 })
 
-test('all game collections are bundled and rank independently', () => {
-  expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.archetypes.length]))
+test('the three game collections have simple names and rank independently', () => {
+  expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.name.en, mapping.archetypes.length]))
     .toEqual([
-      ['dnd-5e-2014', 118], ['wow-wotlk', 30], ['lineage-2-c6', 31],
-      ['dnd-5e-2014-unbalanced', 118], ['wow-wotlk-unbalanced', 30], ['lineage-2-c6-unbalanced', 31],
+      ['dungeons-and-dragons-5e', 'Dungeons and Dragons 5e', 118],
+      ['world-of-warcraft', 'World of Warcraft', 30],
+      ['lineage-2-interlude', 'Lineage 2 Interlude', 31],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
@@ -149,7 +151,7 @@ test('all game collections are bundled and rank independently', () => {
 
 test('legacy profiles and custom imports survive the new built-in IDs', () => {
   const custom = { ...validated(lineage), name: { en: 'Custom Lineage II' } }
-  const other = { ...validated(riverward), id: 'lineage-2-c6-imported' }
+  const other = { ...validated(riverward), id: `${lineage.id}-imported` }
   const saved = {
     ...fresh(), profile: detailed, answers: { [items[0].id]: 4 },
     imports: [validated(wow), custom, other], selected: [wow.id, custom.id, other.id],
@@ -161,7 +163,7 @@ test('legacy profiles and custom imports survive the new built-in IDs', () => {
       data: {
         ...fresh(),
         answers: saved.answers,
-        imports: [{ ...custom, id: 'lineage-2-c6-imported-2' }, other],
+        imports: [{ ...custom, id: `${lineage.id}-imported-2` }, other],
         scores: { manual24: detailed.values },
       },
     })
@@ -171,19 +173,29 @@ test('legacy profiles and custom imports survive the new built-in IDs', () => {
 })
 
 
-test('theme startup restores a valid preference and defaults to dark otherwise', () => {
+test('startup defaults to Ukrainian and RPGUI and restores saved preferences', () => {
   const storage = new Map<string, string>()
   vi.stubGlobal('localStorage', { getItem: (key: string) => storage.get(key) ?? null })
   try {
-    expect(startTheme()).toBe('dark')
+    expect(startLanguage()).toBe('uk')
+    expect(startTheme()).toBe('rpgui')
+    storage.set(languageKey, 'en')
+    expect(startLanguage()).toBe('en')
     for (const theme of ['dark', 'light', 'xp', 'rpgui']) {
       storage.set(themeKey, theme)
       expect(startTheme()).toBe(theme)
     }
+    vi.stubGlobal('document', { cookie: `${cookieNames.language}=uk; ${cookieNames.theme}=light` })
+    expect(startLanguage()).toBe('uk')
+    expect(startTheme()).toBe('light')
+    vi.stubGlobal('document', { cookie: '' })
+    storage.set(languageKey, 'fr')
     storage.set(themeKey, '__proto__')
-    expect(startTheme()).toBe('dark')
+    expect(startLanguage()).toBe('uk')
+    expect(startTheme()).toBe('rpgui')
     vi.stubGlobal('localStorage', { getItem: () => { throw new Error('Storage denied') } })
-    expect(startTheme()).toBe('dark')
+    expect(startLanguage()).toBe('uk')
+    expect(startTheme()).toBe('rpgui')
   } finally {
     vi.unstubAllGlobals()
   }
@@ -265,6 +277,7 @@ test('browser storage preserves independent score sources and mapping tabs and m
     local.set(progressKey, JSON.stringify({
       scores: ['manual6', [40, 50, 60, 70, 80, 90], Array(24).fill(50),
         'manual6', [20, 30, 40, 50, 60, 70], Array(24).fill(50)],
+      hiddenMappings: ['wow-wotlk', 'lineage-2-c6-unbalanced'],
     }))
     const migrated = start().data
     expect(migrated.source).toBe('manual24')
@@ -272,6 +285,7 @@ test('browser storage preserves independent score sources and mapping tabs and m
     expect(Object.keys(migrated.scores.manual24!)).toHaveLength(24)
     expect(migrated.manualDraft).toMatchObject({ sincerity: 40, modesty: 40, creativity: 90 })
     expect(migrated.scores.quiz).toEqual(defaults(facetModel))
+    expect(migrated.hiddenMappings).toEqual([lineage.id])
     expect(saveProgress(migrated)).toBe(true)
     expect(start().data).toEqual(migrated)
 

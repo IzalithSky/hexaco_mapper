@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "lineage-2-c6-unbalanced",
+  "id": "lineage-2-interlude",
   "name": {
-    "en": "Lineage II · Interlude (C6) · Second professions · Unbalanced",
-    "uk": "Lineage II · Interlude (C6) · Другі професії · Без балансування"
+    "en": "Lineage 2 Interlude",
+    "uk": "Lineage 2 Interlude"
   },
   "model": "ipip-hexaco-24-v1",
   "archetypes": [
