@@ -1,0 +1,2379 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "valve-universe-archetypes",
+  "name": {
+    "en": "Valve Universe Archetypes",
+    "uk": "Всесвіт Valve"
+  },
+  "archetypes": [
+    {
+      "id": "gordon-freeman",
+      "name": {
+        "en": "Gordon Freeman",
+        "uk": "Гордон Фрімен"
+      },
+      "description": {
+        "en": "Theoretical physicist from Half-Life who accidentally triggers the Resonance Cascade and fights an alien empire in complete, unbroken silence. Stoic, hyper-competent, and eerily unshakable, he lets actions speak for him—solving impossible crises through sheer adaptability, focus, and zero small talk.",
+        "uk": "Фізик-теоретик із Half-Life, який випадково запускає каскадний резонанс і в абсолютній тиші ламає хребет інопланетній імперії. Стоїчний, незворушний і гранично ефективний: не витрачає жодного слова на скарги чи пафос, мовчки розгрібаючи безнадійні кризи розумом і витримкою."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [84, 28],
+        "fearfulness": [6, 28],
+        "anxiety": [8, 28],
+        "dependence": [10, 28],
+        "sentimentality": [13, 34],
+        "expressiveness": [4, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [10, 28],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [90, 28],
+        "organisation": [88, 34],
+        "diligence": [92, 28],
+        "perfectionism": [88, 34],
+        "prudence": [86, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [92, 28],
+        "creativity": [50, 100],
+        "unconventionality": [85, 34]
+      }
+    },
+    {
+      "id": "alyx-vance",
+      "name": {
+        "en": "Alyx Vance",
+        "uk": "Алікс Венс"
+      },
+      "description": {
+        "en": "Resourceful Resistance fighter and hacker from Half-Life 2 and Half-Life: Alyx who brings warmth, humor, and relentless courage to a crushed world. Empathic yet fearless, she balances street-smart engineering with fierce loyalty, keeping morale alive even when the Combine closes in.",
+        "uk": "Винахідлива бійчиня Опору та хакерка з Half-Life 2 і Half-Life: Alyx, яка несе тепло, гумор і живу надію в похмурий світ під владою Альянсу. Емпатична й водночас безстрашна: поєднує технічну кмітливість із палкою відданістю, заряджаючи всіх поруч сміливістю."
+      },
+      "traits": {
+        "sincerity": [88, 25],
+        "fairness": [88, 25],
+        "greedAvoidance": [87, 31],
+        "modesty": [50, 100],
+        "fearfulness": [14, 25],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [82, 25],
+        "expressiveness": [50, 100],
+        "socialBoldness": [86, 25],
+        "sociability": [86, 31],
+        "liveliness": [88, 25],
+        "forgiveness": [82, 31],
+        "gentleness": [80, 25],
+        "flexibility": [50, 100],
+        "patience": [81, 31],
+        "organisation": [50, 100],
+        "diligence": [82, 25],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [80, 25],
+        "creativity": [84, 25],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "g-man",
+      "name": {
+        "en": "G-Man",
+        "uk": "G-Man"
+      },
+      "description": {
+        "en": "Enigmatic interdimensional bureaucrat from Half-Life who appears in impossible places with a briefcase, clipped pauses, and cryptic contracts. Utterly detached, calculating, and inscrutable, he views entire civilizations as chess pieces—never hurried, never emotional, and always bound to hidden employers.",
+        "uk": "Загадковий міжвимірний бюрократ із Half-Life, який з'являється в неможливих місцях із дипломатом, дивними паузами в мові та туманними контрактами. Крижаний, розважливий і непроникний: дивиться на цілі цивілізації як на фігури на шахівниці, без жодної поспішності чи людських емоцій."
+      },
+      "traits": {
+        "sincerity": [6, 28],
+        "fairness": [50, 100],
+        "greedAvoidance": [10, 34],
+        "modesty": [50, 100],
+        "fearfulness": [4, 28],
+        "anxiety": [4, 28],
+        "dependence": [4, 28],
+        "sentimentality": [4, 28],
+        "expressiveness": [14, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [94, 28],
+        "organisation": [94, 28],
+        "diligence": [97, 34],
+        "perfectionism": [96, 34],
+        "prudence": [98, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [90, 34],
+        "unconventionality": [96, 28]
+      }
+    },
+    {
+      "id": "barney-calhoun",
+      "name": {
+        "en": "Barney Calhoun",
+        "uk": "Барні Калхаун"
+      },
+      "description": {
+        "en": "Black Mesa security guard turned undercover Civil Protection mole in Half-Life 2 who still owes Gordon a beer. Down-to-earth, wryly funny, and loyally brave, he's the everyday friend who cracks jokes under fire, complains about the job, and still risks his neck without hesitation.",
+        "uk": "Охоронець Чорної Мези, який у Half-Life 2 працює під прикриттям у Цивільній Обороні й досі винен Гордону пиво. Приземлений, іронічний і безвідмовно вірний: той самий живий друг, який бурчить на роботу, жартує під обстрілом і без зайвого пафосу прикриває спину в найгірший момент."
+      },
+      "traits": {
+        "sincerity": [68, 22],
+        "fairness": [84, 19],
+        "greedAvoidance": [73, 27],
+        "modesty": [78, 22],
+        "fearfulness": [22, 22],
+        "anxiety": [25, 22],
+        "dependence": [25, 22],
+        "sentimentality": [50, 100],
+        "expressiveness": [84, 22],
+        "socialBoldness": [50, 100],
+        "sociability": [86, 19],
+        "liveliness": [84, 19],
+        "forgiveness": [80, 19],
+        "gentleness": [78, 22],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [68, 22],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [38, 22]
+      }
+    },
+    {
+      "id": "eli-vance",
+      "name": {
+        "en": "Eli Vance",
+        "uk": "Ілай Венс"
+      },
+      "description": {
+        "en": "Veteran Black Mesa scientist and beloved moral anchor of the Resistance in Half-Life 2 who lost his leg yet never lost his humanity. Wise, gentle, and deeply paternal, he unites brilliant physics with quiet warmth, patience, and an unshakable belief in protecting the people he loves.",
+        "uk": "Ветеран Чорної Мези й душевний лідер Опору в Half-Life 2, який втратив ногу, але зберіг людяність і ясність розуму. Мудрий, лагідний і батьківськи теплий: поєднує глибокий науковий талант із винятковим терпінням, добротою та непохитною відданістю своїй родині й команді."
+      },
+      "traits": {
+        "sincerity": [94, 28],
+        "fairness": [94, 28],
+        "greedAvoidance": [96, 34],
+        "modesty": [88, 28],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [90, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [61, 40],
+        "liveliness": [50, 100],
+        "forgiveness": [90, 28],
+        "gentleness": [96, 28],
+        "flexibility": [89, 34],
+        "patience": [94, 28],
+        "organisation": [83, 34],
+        "diligence": [84, 28],
+        "perfectionism": [50, 100],
+        "prudence": [86, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [88, 28],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "isaac-kleiner",
+      "name": {
+        "en": "Isaac Kleiner",
+        "uk": "Айзек Кляйнер"
+      },
+      "description": {
+        "en": "Eccentric, scatterbrained teleportation pioneer from Half-Life 2 who fusses over equations and his pet headcrab Lamarr with equal earnestness. Brilliant, gentle, and hilariously oblivious to danger, he's the quintessential absent-minded professor whose curiosity constantly outruns common sense.",
+        "uk": "Ексцентричний і розсіяний піонер телепортації з Half-Life 2, який однаково трепетно носиться з рівняннями та своїм ручним хедкрабом Ламарр. Геніальний, лагідний і кумедно неуважний до небезпеки: класичний розсіяний професор, чия наукова цікавість завжди випереджає інстинкт самозбереження."
+      },
+      "traits": {
+        "sincerity": [92, 24],
+        "fairness": [50, 100],
+        "greedAvoidance": [87, 30],
+        "modesty": [82, 24],
+        "fearfulness": [50, 100],
+        "anxiety": [82, 24],
+        "dependence": [50, 100],
+        "sentimentality": [80, 24],
+        "expressiveness": [43, 35],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [92, 24],
+        "flexibility": [50, 100],
+        "patience": [87, 30],
+        "organisation": [26, 30],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [28, 30],
+        "aestheticAppreciation": [97, 30],
+        "inquisitiveness": [98, 24],
+        "creativity": [94, 24],
+        "unconventionality": [90, 24]
+      }
+    },
+    {
+      "id": "judith-mossman",
+      "name": {
+        "en": "Judith Mossman",
+        "uk": "Джудіт Моссман"
+      },
+      "description": {
+        "en": "Brilliant Resistance physicist and double agent in Half-Life 2 torn between scientific ambition, genuine affection for Eli, and perilous compromises with Breen. Pragmatic, guarded, and emotionally conflicted, she plays dangerous long games in silence—capable of betrayal yet haunted by conscience.",
+        "uk": "Талановита фізикиня Опору й подвійна агентка в Half-Life 2, розірвана між науковими амбіціями, прихильністю до Ілая та небезпечними угодами з Бріном. Стримана, розважлива й внутрішньо суперечлива: здатна на складну подвійну гру, але водночас гостро відчуває тягар совісті."
+      },
+      "traits": {
+        "sincerity": [14, 21],
+        "fairness": [36, 26],
+        "greedAvoidance": [23, 26],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [76, 26],
+        "dependence": [50, 100],
+        "sentimentality": [74, 26],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [30, 26],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [40, 31],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [88, 21],
+        "diligence": [88, 21],
+        "perfectionism": [82, 21],
+        "prudence": [90, 21],
+        "aestheticAppreciation": [77, 26],
+        "inquisitiveness": [86, 21],
+        "creativity": [78, 26],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "wallace-breen",
+      "name": {
+        "en": "Wallace Breen",
+        "uk": "Воллес Брін"
+      },
+      "description": {
+        "en": "Former Black Mesa administrator turned Earth's suave, collaborating puppet ruler under the Combine in Half-Life 2. Polished, narcissistic, and silver-tongued, he wraps authoritarian surrender in grand philosophical speeches—genuinely convinced his own privilege is humanity's only rational path.",
+        "uk": "Колишній адміністратор Чорної Мези, який став лощеним намісником Землі під владою Альянсу в Half-Life 2. Красномовний, самозакоханий і лицемірний: загортає капітуляцію перед диктатурою в пишномовну філософію, щиро переконаний, що його привілеї — єдиний розумний шлях для людства."
+      },
+      "traits": {
+        "sincerity": [4, 27],
+        "fairness": [6, 27],
+        "greedAvoidance": [6, 27],
+        "modesty": [6, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [28, 40],
+        "expressiveness": [84, 27],
+        "socialBoldness": [88, 27],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [18, 34],
+        "gentleness": [20, 27],
+        "flexibility": [17, 34],
+        "patience": [50, 100],
+        "organisation": [84, 27],
+        "diligence": [50, 100],
+        "perfectionism": [83, 34],
+        "prudence": [82, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [72, 34],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "arne-magnusson",
+      "name": {
+        "en": "Arne Magnusson",
+        "uk": "Арне Маґнуссон"
+      },
+      "description": {
+        "en": "Cantankerous rocket engineer and White Forest director in Half-Life 2: Episode Two who still holds a twenty-year grudge over a ruined microwave casserole. Abrasive, vain, and obsessively perfectionistic, he barks at everyone around him—yet his ferocious competence literally saves the planet.",
+        "uk": "Буркотливий ракетобудівник і керівник Білого Лісу в Half-Life 2: Episode Two, який досі не пробачив зіпсовану в мікрохвильовці запіканку. Різкий, зарозумілий і одержимо педантичний: зривається на кожного поруч, але саме його залізна компетентність і точність рятують планету."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [12, 28],
+        "fearfulness": [33, 40],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [56, 40],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [8, 28],
+        "gentleness": [6, 28],
+        "flexibility": [14, 28],
+        "patience": [6, 28],
+        "organisation": [96, 28],
+        "diligence": [94, 28],
+        "perfectionism": [98, 28],
+        "prudence": [88, 28],
+        "aestheticAppreciation": [78, 34],
+        "inquisitiveness": [90, 28],
+        "creativity": [79, 34],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "father-grigori",
+      "name": {
+        "en": "Father Grigori",
+        "uk": "Отець Григорій"
+      },
+      "description": {
+        "en": "Lone, half-mad shepherd of zombie-infested Ravenholm in Half-Life 2, armed with a lever-action rifle, fiery traps, and booming manic laughter. Eccentric, fearless, and fiercely compassionate in his own terrifying way, he treats tending to the undead as a sacred, gleefully explosive ministry.",
+        "uk": "Самотній напівбожевільний пастир зараженого Рейвенхольма з Half-Life 2, озброєний вінчестером, вогняними пастками й гучним маніакальним сміхом. Ексцентричний, безстрашний і по-своєму глибоко співчутливий: перетворив виживання серед зомбі на святу, вибухову місію з чорним гумором."
+      },
+      "traits": {
+        "sincerity": [82, 27],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [4, 27],
+        "anxiety": [10, 27],
+        "dependence": [6, 27],
+        "sentimentality": [10, 33],
+        "expressiveness": [86, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [24, 33],
+        "liveliness": [74, 33],
+        "forgiveness": [50, 100],
+        "gentleness": [59, 39],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [38, 33],
+        "aestheticAppreciation": [96, 33],
+        "inquisitiveness": [94, 33],
+        "creativity": [90, 27],
+        "unconventionality": [98, 27]
+      }
+    },
+    {
+      "id": "dog-hl2",
+      "name": {
+        "en": "D0g",
+        "uk": "Пес (D0g)"
+      },
+      "description": {
+        "en": "Towering scrap-built robot guardian constructed by Eli Vance for Alyx in Half-Life 2, blending golden-retriever playfulness with tank-flipping strength. Pure-hearted, fiercely protective, and boundlessly enthusiastic, he fetches cars like tennis balls and charges Striders without a second thought.",
+        "uk": "Велетенський робот-охоронець із Half-Life 2, зібраний Ілаєм для захисту Алікс, у якому грайливість ретривера поєднується із силою, здатною кидати танки. Чистосердий, безмежно відданий і щиро захоплений світом: приносить машини замість м'ячика й без вагань кидається на Страйдерів."
+      },
+      "traits": {
+        "sincerity": [98, 27],
+        "fairness": [92, 34],
+        "greedAvoidance": [93, 34],
+        "modesty": [88, 27],
+        "fearfulness": [6, 27],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [88, 27],
+        "expressiveness": [90, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [96, 27],
+        "forgiveness": [92, 27],
+        "gentleness": [90, 27],
+        "flexibility": [90, 34],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [82, 27],
+        "perfectionism": [50, 100],
+        "prudence": [28, 34],
+        "aestheticAppreciation": [43, 40],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "adrian-shephard",
+      "name": {
+        "en": "Adrian Shephard",
+        "uk": "Адріан Шепард"
+      },
+      "description": {
+        "en": "US Marine corporal from Half-Life: Opposing Force dropped into the Black Mesa nightmare who adapts, survives, and completes impossible objectives alone. Disciplined, stoic, and mission-focused, he embodies quiet military grit—uncomplaining, tactical, and relentlessly resilient even when abandoned by command.",
+        "uk": "Капрал морської піхоти з Half-Life: Opposing Force, закинутий у пекло Чорної Мези, який адаптується, виживає й мовчки доводить справу до кінця. Дисциплінований, стриманий і сфокусований на завданні: уособлення солдатської витримки, тактичної холоднокровності й залізної живучості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [70, 39],
+        "modesty": [50, 100],
+        "fearfulness": [6, 27],
+        "anxiety": [10, 27],
+        "dependence": [10, 27],
+        "sentimentality": [8, 33],
+        "expressiveness": [14, 27],
+        "socialBoldness": [20, 33],
+        "sociability": [22, 33],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [84, 27],
+        "organisation": [90, 27],
+        "diligence": [94, 27],
+        "perfectionism": [96, 33],
+        "prudence": [90, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [32, 33]
+      }
+    },
+    {
+      "id": "russell-hla",
+      "name": {
+        "en": "Russell",
+        "uk": "Рассел"
+      },
+      "description": {
+        "en": "Chatty, upbeat Resistance inventor from Half-Life: Alyx who guides Alyx over radio with homemade Gravity Gloves and nostalgic stories about pre-Combine food. Warm, nerdy, and irrepressibly talkative, he defuses sheer horror with goofy banter, clever gadgets, and genuine care.",
+        "uk": "Балакучий і життєрадісний винахідник Опору з Half-Life: Alyx, який веде Алікс по рації за допомогою власних гравірукавиць і ностальгійних байок про колишню їжу. Теплий, допитливий і невгамовно оптимістичний: розряджає суцільний жах добрими жартами, інженерною кмітливістю й щирою турботою."
+      },
+      "traits": {
+        "sincerity": [88, 27],
+        "fairness": [88, 33],
+        "greedAvoidance": [50, 100],
+        "modesty": [78, 33],
+        "fearfulness": [50, 100],
+        "anxiety": [58, 33],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 27],
+        "socialBoldness": [87, 33],
+        "sociability": [88, 27],
+        "liveliness": [88, 27],
+        "forgiveness": [86, 27],
+        "gentleness": [90, 27],
+        "flexibility": [50, 100],
+        "patience": [92, 33],
+        "organisation": [68, 39],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [90, 27],
+        "creativity": [92, 27],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "odessa-cubbage",
+      "name": {
+        "en": "Odessa Cubbage",
+        "uk": "Одеса Каббедж"
+      },
+      "description": {
+        "en": "Pompous Resistance outpost leader from Half-Life 2 who hands Gordon an RPG, takes credit for heroism, and conveniently slips away before the gunship arrives. Theatrical, self-important, and hilariously risk-averse, he loves the prestige of command far more than actual frontline danger.",
+        "uk": "Пихатий командир застави Опору з Half-Life 2, який урочисто вручає Гордону гранатомет, приписує собі подвиги й дуже вчасно зникає перед прильотом штурмовика. Театральний, самовдоволений і кумедно обережний: обожнює статус начальника значно більше за реальний ризик."
+      },
+      "traits": {
+        "sincerity": [10, 21],
+        "fairness": [10, 26],
+        "greedAvoidance": [18, 21],
+        "modesty": [6, 21],
+        "fearfulness": [92, 21],
+        "anxiety": [78, 26],
+        "dependence": [79, 26],
+        "sentimentality": [80, 26],
+        "expressiveness": [84, 21],
+        "socialBoldness": [82, 21],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [41, 31],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [24, 26],
+        "perfectionism": [50, 100],
+        "prudence": [48, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [28, 26]
+      }
+    },
+    {
+      "id": "vortigaunt",
+      "name": {
+        "en": "Vortigaunt",
+        "uk": "Вортигонт"
+      },
+      "description": {
+        "en": "Telepathically linked alien sage and former slave from Half-Life 2 who speaks in poetic plural cadence and channels the cosmic Vortessence. Serene, philosophical, and deeply communal, they view time and suffering with mystical patience—offering humble devotion to allies and profound spiritual calm.",
+        "uk": "Інопланетний мудрець із колективною свідомістю з Half-Life 2, який говорить урочистою поетичною мовою й відчуває потоки Вортесенції. Спокійний, філософський і глибоко єдиний зі світом: дивиться на час і страждання з містичним терпінням, поєднуючи скромність із великою внутрішньою силою."
+      },
+      "traits": {
+        "sincerity": [92, 28],
+        "fairness": [50, 100],
+        "greedAvoidance": [96, 28],
+        "modesty": [94, 28],
+        "fearfulness": [50, 100],
+        "anxiety": [20, 28],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [32, 40],
+        "liveliness": [50, 100],
+        "forgiveness": [94, 28],
+        "gentleness": [92, 28],
+        "flexibility": [91, 34],
+        "patience": [98, 28],
+        "organisation": [79, 34],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [90, 28],
+        "inquisitiveness": [90, 28],
+        "creativity": [88, 34],
+        "unconventionality": [94, 28]
+      }
+    },
+    {
+      "id": "chell",
+      "name": {
+        "en": "Chell",
+        "uk": "Челл"
+      },
+      "description": {
+        "en": "Silent, notoriously stubborn test subject from Portal and Portal 2 who outsmarts killer AI purely through spatial ingenuity and sheer refusal to quit. Unyielding, composed, and gloriously spiteful toward authority, she never utters a word—answering every insult with another flawless portal jump.",
+        "uk": "Мовчазна й феноменально вперта піддослідна з Portal і Portal 2, яка переграє вбивчий ШІ завдяки просторовому мисленню та залізній відмові здаватися. Незламна, зібрана й по-тихому вперта: не промовляє жодного слова, відповідаючи на кожне приниження новим бездоганним стрибком крізь портал."
+      },
+      "traits": {
+        "sincerity": [67, 40],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [8, 28],
+        "anxiety": [10, 28],
+        "dependence": [6, 28],
+        "sentimentality": [11, 34],
+        "expressiveness": [2, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [8, 28],
+        "liveliness": [7, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [14, 28],
+        "patience": [84, 28],
+        "organisation": [50, 100],
+        "diligence": [92, 28],
+        "perfectionism": [50, 100],
+        "prudence": [89, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 28],
+        "creativity": [86, 28],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "glados",
+      "name": {
+        "en": "GLaDOS",
+        "uk": "GLaDOS"
+      },
+      "description": {
+        "en": "Passive-aggressive superintelligent AI overseeing Aperture Science in Portal, armed with deadly neurotoxin, dry wit, and endless scientific testing. Cold, razor-sarcastic, and obsessively perfectionistic, she masks deep buried resentment behind clinical patience—mocking your flaws while secretly craving a worthy rival.",
+        "uk": "Пасивно-агресивний надінтелект комплексу Aperture Science із Portal, озброєний нейротоксином, убивчою іронією та нескінченними тестами. Холодна, саркастична й одержимо перфекціоністична: ховає глибоку образу за крижаним терпінням, невтомно підколюючи піддослідних і потай шукаючи гідного суперника."
+      },
+      "traits": {
+        "sincerity": [10, 29],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [12, 29],
+        "fearfulness": [50, 100],
+        "anxiety": [10, 29],
+        "dependence": [50, 100],
+        "sentimentality": [12, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [74, 35],
+        "sociability": [12, 29],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 29],
+        "gentleness": [6, 29],
+        "flexibility": [50, 100],
+        "patience": [64, 35],
+        "organisation": [84, 29],
+        "diligence": [50, 100],
+        "perfectionism": [96, 29],
+        "prudence": [84, 29],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [96, 29],
+        "creativity": [84, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "wheatley",
+      "name": {
+        "en": "Wheatley",
+        "uk": "Вітлі"
+      },
+      "description": {
+        "en": "Well-meaning, catastrophically inept Intelligence Dampening Sphere from Portal 2 who talks nonstop, panics constantly, and gets drunk on power the instant he's in charge. Rambling, insecure, and desperately eager to prove he's not a moron, he combines endearing British awkwardness with disastrously bad judgment.",
+        "uk": "Доброзичливий, але катастрофічно некомпетентний модуль із Portal 2, який без упину торохтить, панікує й миттєво п'яніє від влади, щойно дістає контроль. Балакучий, невпевнений і відчайдушно прагне довести, що він не дурень: поєднує кумедну незграбність із фатальною відсутністю здорового глузду."
+      },
+      "traits": {
+        "sincerity": [24, 30],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [20, 24],
+        "fearfulness": [86, 24],
+        "anxiety": [92, 24],
+        "dependence": [82, 24],
+        "sentimentality": [87, 30],
+        "expressiveness": [96, 24],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [88, 24],
+        "forgiveness": [50, 100],
+        "gentleness": [31, 35],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [8, 24],
+        "diligence": [7, 30],
+        "perfectionism": [14, 24],
+        "prudence": [4, 24],
+        "aestheticAppreciation": [54, 35],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "cave-johnson",
+      "name": {
+        "en": "Cave Johnson",
+        "uk": "Кейв Джонсон"
+      },
+      "description": {
+        "en": "Bombastic founder and CEO of Aperture Science from Portal 2 who throws science at the wall to see what sticks—safety laws and bankruptcy be damned. Megalomaniacal, hilarious, and gloriously reckless, he radiates mad-tycoon charisma, demanding combustible lemons to burn life's house down.",
+        "uk": "Гучний засновник і гендиректор Aperture Science з Portal 2, який жбурляє науку в стіну, аби подивитися, що прилипне, плюючи на техніку безпеки й банкрутство. Мегаломанічний, шалено харизматичний і безбашенний: уособлення божевільного візіонера, готового вимагати вибухові лимони, щоб спалити дім долі."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [12, 28],
+        "greedAvoidance": [50, 100],
+        "modesty": [2, 28],
+        "fearfulness": [6, 28],
+        "anxiety": [6, 34],
+        "dependence": [50, 100],
+        "sentimentality": [7, 34],
+        "expressiveness": [98, 28],
+        "socialBoldness": [99, 28],
+        "sociability": [50, 100],
+        "liveliness": [94, 28],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [7, 34],
+        "patience": [8, 28],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [4, 28],
+        "aestheticAppreciation": [94, 34],
+        "inquisitiveness": [50, 100],
+        "creativity": [96, 28],
+        "unconventionality": [98, 28]
+      }
+    },
+    {
+      "id": "caroline-portal",
+      "name": {
+        "en": "Caroline",
+        "uk": "Керолайн"
+      },
+      "description": {
+        "en": "Devoted, razor-organized personal assistant to Cave Johnson in Portal 2 whose intellect and loyalty became the buried human core of GLaDOS. Warm, poised, and endlessly capable, she keeps impossible chaos running with graceful discipline, quiet pride, and steadfast dedication.",
+        "uk": "Віддана й бездоганно зібрана помічниця Кейва Джонсона з Portal 2, чий розум і вірність стали прихованим людським ядром GLaDOS. Тепла, тактовна й феноменально працездатна: тримає божевільний хаос під контролем завдяки витонченій дисципліні, тихому такту й незламній надійності."
+      },
+      "traits": {
+        "sincerity": [90, 27],
+        "fairness": [88, 27],
+        "greedAvoidance": [88, 33],
+        "modesty": [86, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [78, 33],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [56, 39],
+        "forgiveness": [50, 100],
+        "gentleness": [90, 27],
+        "flexibility": [84, 33],
+        "patience": [94, 27],
+        "organisation": [96, 27],
+        "diligence": [96, 27],
+        "perfectionism": [90, 27],
+        "prudence": [92, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [64, 39],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "doug-rattmann",
+      "name": {
+        "en": "Doug Rattmann",
+        "uk": "Даг Раттманн"
+      },
+      "description": {
+        "en": "Paranoid, brilliant Aperture scientist from Portal's hidden dens who survived GLaDOS's takeover, painted murals on the walls, and rigged Chell to the top of the test queue. Haunted, intensely observant, and quietly heroic, he battles spiraling anxiety with stubborn moral devotion and eerie foresight.",
+        "uk": "Параноїдальний, але блискучий учений Aperture із потаємних сховищ Portal, який пережив бунт GLaDOS, розписав стіни попередженнями й поставив Челл першою в черзі тестів. Вразливий, гостро спостережливий і по-тихому героїчний: бореться з тривогою завдяки впертій совісті та прозорливості."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [88, 28],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [90, 28],
+        "anxiety": [98, 28],
+        "dependence": [95, 34],
+        "sentimentality": [84, 28],
+        "expressiveness": [14, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [4, 28],
+        "liveliness": [9, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [68, 40],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [86, 28],
+        "aestheticAppreciation": [97, 34],
+        "inquisitiveness": [92, 28],
+        "creativity": [94, 28],
+        "unconventionality": [94, 28]
+      }
+    },
+    {
+      "id": "atlas-portal",
+      "name": {
+        "en": "Atlas",
+        "uk": "Атлас"
+      },
+      "description": {
+        "en": "Stocky blue co-op testing robot from Portal 2 who takes every puzzle seriously, checks the angles carefully, and patiently endures his partner's antics. Steady, dependable, and slightly cautious, he's the grounded half of the duo—eager to succeed through methodical teamwork rather than reckless stunts.",
+        "uk": "Кремезний синій робот із кооперативу Portal 2, який серйозно ставиться до кожної головоломки, уважно перевіряє кути й терпляче зносить витівки напарника. Стриманий, надійний і трохи обережний: приземлена половина дуету, яка любить методичну командну роботу більше за бездумний ризик."
+      },
+      "traits": {
+        "sincerity": [86, 22],
+        "fairness": [84, 27],
+        "greedAvoidance": [86, 27],
+        "modesty": [82, 22],
+        "fearfulness": [56, 27],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [42, 32],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [80, 27],
+        "gentleness": [84, 22],
+        "flexibility": [78, 27],
+        "patience": [88, 22],
+        "organisation": [84, 22],
+        "diligence": [86, 22],
+        "perfectionism": [50, 100],
+        "prudence": [88, 22],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [72, 27],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "p-body",
+      "name": {
+        "en": "P-body",
+        "uk": "Пі-Боді"
+      },
+      "description": {
+        "en": "Tall orange co-op testing robot from Portal 2 bursting with restless curiosity, goofy showmanship, and zero hesitation before leaping into unknown portals. Playful, expressive, and hilariously competitive, she turns deadly Aperture chambers into an energetic playground of high-fives and slapstick.",
+        "uk": "Висока помаранчева роботка з кооперативу Portal 2, переповнена невгамовною цікавістю, артистизмом і готовністю миттєво стрибати в невідомий портал. Грайлива, експресивна й весело азартна: перетворює смертельні камери Aperture на майданчик для жартів, експериментів і командних «дай п'ять»."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [77, 30],
+        "greedAvoidance": [50, 100],
+        "modesty": [76, 30],
+        "fearfulness": [20, 24],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 24],
+        "socialBoldness": [82, 30],
+        "sociability": [86, 24],
+        "liveliness": [96, 24],
+        "forgiveness": [50, 100],
+        "gentleness": [74, 30],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [32, 30],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [24, 30],
+        "aestheticAppreciation": [86, 30],
+        "inquisitiveness": [86, 24],
+        "creativity": [86, 24],
+        "unconventionality": [82, 24]
+      }
+    },
+    {
+      "id": "aperture-turret",
+      "name": {
+        "en": "Aperture Sentry Turret",
+        "uk": "Турель Aperture"
+      },
+      "description": {
+        "en": "Sleek white automated gun from Portal that politely asks 'Are you still there?', fires an entire magazine without malice, and whispers 'I don't blame you' when tipped over. Adorably courteous, eerily serene, and strictly bound to duty—deadly efficiency wrapped in the sweetest customer-service voice.",
+        "uk": "Витончена біла турель із Portal, яка чемно питає «Ви ще тут?», без жодної злості випускає чергу й лагідно шепоче «Я вас не звинувачую», коли її перекидають. Зворушливо ввічлива, незворушно спокійна й вірна інструкції: смертоносна дисципліна в обгортці найлагіднішого сервісу."
+      },
+      "traits": {
+        "sincerity": [92, 27],
+        "fairness": [90, 33],
+        "greedAvoidance": [93, 33],
+        "modesty": [90, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [24, 33],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [23, 33],
+        "liveliness": [50, 100],
+        "forgiveness": [98, 27],
+        "gentleness": [96, 27],
+        "flexibility": [50, 100],
+        "patience": [94, 27],
+        "organisation": [92, 27],
+        "diligence": [92, 27],
+        "perfectionism": [89, 33],
+        "prudence": [88, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [26, 33]
+      }
+    },
+    {
+      "id": "defective-turret",
+      "name": {
+        "en": "Defective Turret",
+        "uk": "Дефектна турель"
+      },
+      "description": {
+        "en": "Unloaded, loudmouthed Aperture reject from Portal 2 who clicks empty chambers with total bravado, blames everyone else, and brags about being awesome anyway. Chaotic, shamelessly overconfident, and hilariously useless under pressure, he's pure unfiltered comic bluster.",
+        "uk": "Бракована турель без набоїв із Portal 2, яка гучно клацає порожнім затвором із максимальним гонором, звинувачує всіх навколо й усе одно хвалиться власною крутістю. Хаотична, безсоромно самовпевнена й кумедно безпорадна на ділі — чистий концентрат комічного блефу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [22, 34],
+        "modesty": [12, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [18, 27],
+        "dependence": [50, 100],
+        "sentimentality": [23, 34],
+        "expressiveness": [96, 27],
+        "socialBoldness": [92, 27],
+        "sociability": [88, 34],
+        "liveliness": [90, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [35, 40],
+        "organisation": [6, 27],
+        "diligence": [6, 27],
+        "perfectionism": [6, 27],
+        "prudence": [8, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [68, 34]
+      }
+    },
+    {
+      "id": "space-core",
+      "name": {
+        "en": "Space Core",
+        "uk": "Модуль Космосу"
+      },
+      "description": {
+        "en": "Hyperactive corrupted personality sphere from Portal 2 whose entire universe, vocabulary, and reason for living boils down to one ecstatic obsession: SPACE. Boundlessly enthusiastic, hilariously single-minded, and completely detached from reality, he embodies pure, unfiltered hyperfixation.",
+        "uk": "Гіперактивний пошкоджений модуль із Portal 2, чий всесвіт, словниковий запас і сенс буття зводяться до однієї екстатичної одержимості — КОСМОС. Неймовірно захоплений, комічно зациклений і повністю відірваний від буденної реальності: чисте втілення нестримної гіперфіксації."
+      },
+      "traits": {
+        "sincerity": [94, 28],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [8, 28],
+        "anxiety": [10, 28],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [99, 28],
+        "socialBoldness": [97, 34],
+        "sociability": [94, 34],
+        "liveliness": [99, 28],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [73, 40],
+        "organisation": [8, 28],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [4, 28],
+        "aestheticAppreciation": [97, 34],
+        "inquisitiveness": [94, 28],
+        "creativity": [92, 28],
+        "unconventionality": [98, 28]
+      }
+    },
+    {
+      "id": "fact-core",
+      "name": {
+        "en": "Fact Core",
+        "uk": "Модуль Фактів"
+      },
+      "description": {
+        "en": "Smug, rapid-fire trivia sphere from Portal 2 who confidently recites hilariously wrong statistics, fake history, and unsolicited corrections nonstop. Pedantic, know-it-all, and utterly immune to fact-checking, he's the ultimate 'well actually' commentator who values sounding smart over being right.",
+        "uk": "Самовдоволений модуль-ерудит із Portal 2, який без упину сипле абсурдними «фактами», вигаданою історією й непроханими уточненнями з абсолютною впевненістю. Педантичний всезнайко, байдужий до реальної перевірки: ідеальний образ коментатора «взагалі-то», якому важливіше звучати розумно, ніж мати рацію."
+      },
+      "traits": {
+        "sincerity": [14, 27],
+        "fairness": [19, 33],
+        "greedAvoidance": [50, 100],
+        "modesty": [4, 27],
+        "fearfulness": [18, 33],
+        "anxiety": [12, 27],
+        "dependence": [50, 100],
+        "sentimentality": [13, 33],
+        "expressiveness": [92, 27],
+        "socialBoldness": [88, 27],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [17, 33],
+        "gentleness": [22, 33],
+        "flexibility": [12, 27],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [72, 33],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 27],
+        "creativity": [50, 100],
+        "unconventionality": [76, 33]
+      }
+    },
+    {
+      "id": "tf2-scout",
+      "name": {
+        "en": "Scout",
+        "uk": "Scout"
+      },
+      "description": {
+        "en": "Fast-talking, baseball-bat-swinging speedster from Team Fortress 2 who sprints circles around heavyweights while bragging endlessly about himself. Cocky, impulsive, and perpetually wired on energy drinks, he hides a desperate need for attention beneath loud Boston trash-talk and relentless motion.",
+        "uk": "Швидконогий найманець із бітою та обрізом із Team Fortress 2, який накручує кола навколо важковаговиків і не замовкає ані на секунду. Зухвалий, імпульсивний і заряджений енергетиками: ховає гостру потребу у визнанні за гучним треш-током, хвастощами й нескінченним рухом."
+      },
+      "traits": {
+        "sincerity": [14, 34],
+        "fairness": [50, 100],
+        "greedAvoidance": [15, 34],
+        "modesty": [4, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [22, 34],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [96, 27],
+        "socialBoldness": [94, 27],
+        "sociability": [90, 27],
+        "liveliness": [98, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [16, 27],
+        "flexibility": [50, 100],
+        "patience": [6, 27],
+        "organisation": [14, 27],
+        "diligence": [50, 100],
+        "perfectionism": [12, 34],
+        "prudence": [8, 27],
+        "aestheticAppreciation": [45, 40],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-soldier",
+      "name": {
+        "en": "Soldier",
+        "uk": "Soldier"
+      },
+      "description": {
+        "en": "Rocket-jumping, shovel-wielding fanatic from Team Fortress 2 who treats every minor disagreement as a patriotic world war. Unhinged, fearless, and absurdly literal-minded, he charges straight into explosions with booming drill-sergeant discipline and zero grasp of logic or self-preservation.",
+        "uk": "Фанатичний любитель ракетних стрибків і саперної лопатки з Team Fortress 2, який сприймає будь-яку суперечку як світову війну. Безстрашний, несамовитий і комічно прямолінійний: пре просто у вибухи з ревом сержанта-інструктора, залізною впертістю й нульовим інстинктом самозбереження."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [60, 40],
+        "modesty": [50, 100],
+        "fearfulness": [2, 27],
+        "anxiety": [6, 27],
+        "dependence": [7, 34],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 27],
+        "socialBoldness": [98, 27],
+        "sociability": [50, 100],
+        "liveliness": [91, 34],
+        "forgiveness": [4, 34],
+        "gentleness": [6, 27],
+        "flexibility": [6, 27],
+        "patience": [10, 27],
+        "organisation": [50, 100],
+        "diligence": [74, 34],
+        "perfectionism": [50, 100],
+        "prudence": [4, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [82, 27]
+      }
+    },
+    {
+      "id": "tf2-pyro",
+      "name": {
+        "en": "Pyro",
+        "uk": "Pyro"
+      },
+      "description": {
+        "en": "Gas-masked flamethrower enigma from Team Fortress 2 who perceives horrifying infernos as a rainbow-filled wonderland of bubbles and giggles. Utterly inscrutable, dreamily detached, and terrifyingly cheerful, they operate in a private surreal reality nobody else can even begin to decode.",
+        "uk": "Загадковий вогнеметник у протигазі з Team Fortress 2, який бачить навколишнє пекло як веселковий світ бульбашок, цукерок і доброї казки. Повністю непроникний, мрійливо відсторонений і моторошно життєрадісний: живе у власній сюрреалістичній реальності, яку ніхто не здатен розшифрувати."
+      },
+      "traits": {
+        "sincerity": [64, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [6, 26],
+        "anxiety": [8, 26],
+        "dependence": [19, 32],
+        "sentimentality": [18, 32],
+        "expressiveness": [32, 32],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [74, 32],
+        "forgiveness": [42, 38],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [22, 32],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [12, 26],
+        "aestheticAppreciation": [90, 26],
+        "inquisitiveness": [97, 32],
+        "creativity": [96, 26],
+        "unconventionality": [99, 26]
+      }
+    },
+    {
+      "id": "tf2-demoman",
+      "name": {
+        "en": "Demoman",
+        "uk": "Demoman"
+      },
+      "description": {
+        "en": "One-eyed Scottish explosives master from Team Fortress 2 who runs on scrumpy, stickybomb traps, and sheer boisterous charm. Warm-hearted, chaotic, and surprisingly hardworking beneath the drunkenness, he turns battlefield demolition into a proud family craft and celebrates every blast with a grin.",
+        "uk": "Одноокий шотландський майстер вибухівки з Team Fortress 2, який тримається на елі, мінах-липучках і гучній харизмі. Щирий, хаотичний і напрочуд працьовитий попри пристрасть до випивки: ставиться до підривної справи як до гордого ремесла й зустрічає кожен вибух широкою усмішкою."
+      },
+      "traits": {
+        "sincerity": [76, 29],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [10, 23],
+        "anxiety": [18, 23],
+        "dependence": [24, 29],
+        "sentimentality": [20, 29],
+        "expressiveness": [88, 23],
+        "socialBoldness": [88, 29],
+        "sociability": [90, 23],
+        "liveliness": [92, 23],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [62, 34],
+        "organisation": [26, 29],
+        "diligence": [66, 29],
+        "perfectionism": [50, 100],
+        "prudence": [14, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [78, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-heavy",
+      "name": {
+        "en": "Heavy",
+        "uk": "Heavy"
+      },
+      "description": {
+        "en": "Colossal Russian minigun powerhouse from Team Fortress 2 who roars with joy in battle yet reads Russian literature and fiercely protects his family off the clock. Grounded, blunt, and surprisingly thoughtful, he combines immense physical confidence with simple loyalty, patience, and quiet tenderness.",
+        "uk": "Велетенський кулеметник із Team Fortress 2, який реве від захвату в бою, але поза битвою читає класичну літературу й трепетно береже свою родину. Прямолінійний, ґрунтовний і напрочуд глибокий: поєднує монументальну силу й упевненість із простою вірністю, терпінням і тихою добротою."
+      },
+      "traits": {
+        "sincerity": [86, 23],
+        "fairness": [80, 23],
+        "greedAvoidance": [77, 29],
+        "modesty": [80, 29],
+        "fearfulness": [6, 23],
+        "anxiety": [14, 23],
+        "dependence": [50, 100],
+        "sentimentality": [74, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 23],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [76, 29],
+        "organisation": [71, 34],
+        "diligence": [82, 23],
+        "perfectionism": [79, 29],
+        "prudence": [74, 29],
+        "aestheticAppreciation": [68, 29],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-engineer",
+      "name": {
+        "en": "Engineer",
+        "uk": "Engineer"
+      },
+      "description": {
+        "en": "Soft-spoken Texan genius with eleven PhDs from Team Fortress 2 who strums acoustic guitar beside his lethal Sentry Gun and solves practical problems with calm precision. Methodical, self-assured, and quietly proud, he blends warm folksy manners with ruthless technical efficiency.",
+        "uk": "Спокійний техаський геній з одинадцятьма науковими ступенями з Team Fortress 2, який перебирає струни гітари поруч зі своєю Sentry Gun і вирішує практичні проблеми з холодною точністю. Методичний, врівноважений і по-тихому гордий: поєднує теплу простоту манер із бездоганною інженерною ефективністю."
+      },
+      "traits": {
+        "sincerity": [70, 39],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 27],
+        "anxiety": [10, 27],
+        "dependence": [10, 33],
+        "sentimentality": [50, 100],
+        "expressiveness": [44, 39],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [72, 33],
+        "flexibility": [50, 100],
+        "patience": [90, 27],
+        "organisation": [96, 27],
+        "diligence": [92, 27],
+        "perfectionism": [94, 27],
+        "prudence": [94, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [96, 27],
+        "creativity": [92, 27],
+        "unconventionality": [89, 33]
+      }
+    },
+    {
+      "id": "tf2-medic",
+      "name": {
+        "en": "Medic",
+        "uk": "Medic"
+      },
+      "description": {
+        "en": "Unlicensed German mad-scientist healer from Team Fortress 2 who invented the ÜberCharge and views anatomy as an exhilarating sandbox for forbidden experiments. Manic, brilliant, and gloriously amoral, he heals teammates not out of saintly compassion, but out of pure gleeful curiosity to see what happens next.",
+        "uk": "Божевільний німецький лікар без ліцензії з Team Fortress 2, творець ÜberCharge, для якого анатомія — найкращий майданчик для заборонених експериментів. Ексцентричний, геніальний і азартно аморальний: лікує союзників не зі святого милосердя, а з шаленої наукової цікавості, що ж вийде цього разу."
+      },
+      "traits": {
+        "sincerity": [14, 28],
+        "fairness": [8, 28],
+        "greedAvoidance": [7, 34],
+        "modesty": [11, 34],
+        "fearfulness": [8, 28],
+        "anxiety": [50, 100],
+        "dependence": [10, 34],
+        "sentimentality": [12, 28],
+        "expressiveness": [88, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [16, 28],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [84, 28],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [92, 34],
+        "inquisitiveness": [98, 28],
+        "creativity": [98, 28],
+        "unconventionality": [98, 28]
+      }
+    },
+    {
+      "id": "tf2-sniper",
+      "name": {
+        "en": "Sniper",
+        "uk": "Sniper"
+      },
+      "description": {
+        "en": "Outback camper-van marksman from Team Fortress 2 who insists he is a polite, efficient professional—not a crazed gunman—while keeping jars of Jarate handy. Solitary, patient, and strictly methodical, he prefers quiet distance, clear rules of the trade, and staying miles away from messy drama.",
+        "uk": "Самотній стрілець у фургоні з Team Fortress 2, який принципово називає себе ввічливим і ефективним професіоналом, тримаючи під рукою баночки Jarate. Інтровертний, терплячий і методичний: цінує тишу, дистанцію, чіткі стандарти ремесла й тримається подалі від зайвої метушні."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [68, 34],
+        "fearfulness": [14, 27],
+        "anxiety": [12, 27],
+        "dependence": [8, 27],
+        "sentimentality": [50, 100],
+        "expressiveness": [16, 27],
+        "socialBoldness": [13, 34],
+        "sociability": [6, 27],
+        "liveliness": [16, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [96, 27],
+        "organisation": [86, 27],
+        "diligence": [88, 27],
+        "perfectionism": [80, 34],
+        "prudence": [92, 27],
+        "aestheticAppreciation": [43, 40],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-spy",
+      "name": {
+        "en": "Spy",
+        "uk": "Spy"
+      },
+      "description": {
+        "en": "Tailored French saboteur and master of disguise from Team Fortress 2 who backstabs rivals in three-thousand-dollar suits and vanishes into thin air. Smooth, aristocratic, and cuttingly cynical, he prizes elegance, secrecy, and intellectual superiority—looking down on brute force with a cool drag of a cigarette.",
+        "uk": "Вишуканий французький диверсант і майстер маскування з Team Fortress 2, який завдає ударів у спину в костюмі за три тисячі доларів і розчиняється в повітрі. Стриманий, аристократичний і гостро цинічний: цінує стиль, скритність та інтелектуальну перевагу, зверхньо дивлячись на грубу силу."
+      },
+      "traits": {
+        "sincerity": [2, 28],
+        "fairness": [10, 28],
+        "greedAvoidance": [10, 28],
+        "modesty": [8, 28],
+        "fearfulness": [12, 28],
+        "anxiety": [10, 28],
+        "dependence": [15, 34],
+        "sentimentality": [8, 34],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [36, 40],
+        "forgiveness": [50, 100],
+        "gentleness": [16, 28],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [88, 34],
+        "perfectionism": [92, 28],
+        "prudence": [94, 28],
+        "aestheticAppreciation": [94, 28],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "saxton-hale",
+      "name": {
+        "en": "Saxton Hale",
+        "uk": "Сакстон Гейл"
+      },
+      "description": {
+        "en": "Shirtless Australian CEO of Mann Co. from Team Fortress 2 who wrestles yetis for sport, leaps out of airplanes without parachutes, and signs contracts with his fists. Loud, absurdly macho, and exuberantly fearless, he turns corporate capitalism into an extreme contact sport fueled by pure chest-thumping bravado.",
+        "uk": "Австралійський гендиректор Mann Co. з Team Fortress 2, який бореться з єті заради розваги, стрибає з літаків без парашута й підписує контракти кулаками. Гучний, гіперболізовано брутальний і безмежно безстрашний: перетворив бізнес на екстремальний контактний спорт із шаленим драйвом."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [9, 34],
+        "greedAvoidance": [10, 28],
+        "modesty": [2, 28],
+        "fearfulness": [2, 28],
+        "anxiety": [4, 28],
+        "dependence": [4, 28],
+        "sentimentality": [3, 34],
+        "expressiveness": [96, 28],
+        "socialBoldness": [99, 28],
+        "sociability": [94, 34],
+        "liveliness": [98, 28],
+        "forgiveness": [50, 100],
+        "gentleness": [12, 28],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [8, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [44, 40],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "miss-pauling",
+      "name": {
+        "en": "Miss Pauling",
+        "uk": "Міс Полінг"
+      },
+      "description": {
+        "en": "Overworked, fiercely capable fixer for the Administrator in Team Fortress 2 who gets one day off a year and spends the rest cleaning up nine lunatics' messes. Pragmatic, hyper-organized, and deadpan under pressure, she blends polite professionalism with chillingly casual efficiency.",
+        "uk": "Перевантажена й феноменально зібрана права рука Адміністраторки в Team Fortress 2, яка має один вихідний на рік, а решту часу розгрібає завали за дев'ятьма психами. Прагматична, гіперорганізована й незворушна: поєднує чемну діловитість із холоднокровною здатністю вирішити будь-яку брудну проблему."
+      },
+      "traits": {
+        "sincerity": [42, 28],
+        "fairness": [36, 28],
+        "greedAvoidance": [50, 100],
+        "modesty": [72, 28],
+        "fearfulness": [29, 32],
+        "anxiety": [46, 28],
+        "dependence": [32, 32],
+        "sentimentality": [36, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [42, 32],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [88, 22],
+        "organisation": [99, 22],
+        "diligence": [99, 22],
+        "perfectionism": [94, 22],
+        "prudence": [94, 22],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [57, 32],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-administrator",
+      "name": {
+        "en": "The Administrator",
+        "uk": "Адміністраторка"
+      },
+      "description": {
+        "en": "Shadowy, chain-smoking mastermind behind TF Industries in Team Fortress 2 who engineered a century-long stalemate purely to fuel an ancient vendetta. Ruthless, imperious, and obsessively patient, she manipulates empires from a dark control room with ice-cold malice and absolute secrecy.",
+        "uk": "Тіньова лялькарка TF Industries із Team Fortress 2, яка влаштувала столітню війну виключно заради давньої помсти. Безжальна, владна й фанатично терпляча: керує імперіями з темного пульта управління, поєднуючи крижану жорстокість, секретність і абсолютний контроль."
+      },
+      "traits": {
+        "sincerity": [4, 28],
+        "fairness": [4, 28],
+        "greedAvoidance": [9, 34],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [12, 28],
+        "dependence": [50, 100],
+        "sentimentality": [6, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 28],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [2, 28],
+        "gentleness": [4, 28],
+        "flexibility": [5, 34],
+        "patience": [3, 34],
+        "organisation": [96, 28],
+        "diligence": [94, 28],
+        "perfectionism": [50, 100],
+        "prudence": [96, 28],
+        "aestheticAppreciation": [72, 40],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "merasmus",
+      "name": {
+        "en": "Merasmus",
+        "uk": "Меразмус"
+      },
+      "description": {
+        "en": "Theatrical, perpetually stressed wizard from Team Fortress 2 who summons cursed ghosts, gets bullied by his ex-roommate Soldier, and owes money to every mafia on Earth. Dramatic, pompous, and comically fragile, he tries desperately to command dark majesty while unraveling in panicked indignance.",
+        "uk": "Театральний і хронічно застресований чаклун із Team Fortress 2, який викликає привидів, страждає від свого колишнього сусіда Soldier і винен гроші всім мафіям світу. Пафосний, вразливий і комічно нервовий: відчайдушно намагається тримати велич темного мага, але постійно зривається в істерику."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [12, 27],
+        "fearfulness": [74, 33],
+        "anxiety": [90, 27],
+        "dependence": [86, 33],
+        "sentimentality": [88, 33],
+        "expressiveness": [96, 27],
+        "socialBoldness": [82, 27],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [14, 27],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [10, 27],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [24, 33],
+        "aestheticAppreciation": [85, 33],
+        "inquisitiveness": [95, 33],
+        "creativity": [92, 27],
+        "unconventionality": [96, 27]
+      }
+    },
+    {
+      "id": "gray-mann",
+      "name": {
+        "en": "Gray Mann",
+        "uk": "Ґрей Манн"
+      },
+      "description": {
+        "en": "Cold, hyper-intelligent third Mann brother from Team Fortress 2 who built an army of killer robots to outsmart his squabbling siblings and seize Mann Co. Calculating, elitist, and quietly resentful, he despises messy human sentiment and trusts only precision engineering and ruthless leverage.",
+        "uk": "Холодний і блискучий третій брат Маннів із Team Fortress 2, який збудував армію бойових роботів, щоб переграти своїх нерозумних братів і захопити Mann Co. Розважливий, елітарний і злопам'ятний: зневажає людські сентименти, довіряючи лише точній інженерії та безжальному розрахунку."
+      },
+      "traits": {
+        "sincerity": [6, 28],
+        "fairness": [8, 28],
+        "greedAvoidance": [8, 28],
+        "modesty": [10, 28],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [8, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [28, 40],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [7, 34],
+        "gentleness": [10, 28],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [96, 28],
+        "diligence": [93, 34],
+        "perfectionism": [94, 28],
+        "prudence": [96, 28],
+        "aestheticAppreciation": [92, 34],
+        "inquisitiveness": [96, 28],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "zhanna-tf2",
+      "name": {
+        "en": "Zhanna",
+        "uk": "Жанна"
+      },
+      "description": {
+        "en": "Heavy's fearless, fiercely devoted sister from the Team Fortress 2 comics who fights bears bare-handed and falls passionately in love with Soldier. Blunt, fiery, and completely uninhibited, she throws herself into both romance and brawls with wild energy and zero hesitation.",
+        "uk": "Безстрашна й палка сестра Heavy з коміксів Team Fortress 2, яка голіруч б'ється з ведмедями й шалено закохується в Soldier. Прямолінійна, вибухова й абсолютно розкута: кидається і в бійку, і в кохання з дикою пристрастю, щирістю та нульовим страхом."
+      },
+      "traits": {
+        "sincerity": [76, 33],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [4, 27],
+        "anxiety": [12, 27],
+        "dependence": [18, 33],
+        "sentimentality": [25, 33],
+        "expressiveness": [94, 27],
+        "socialBoldness": [96, 27],
+        "sociability": [90, 33],
+        "liveliness": [92, 27],
+        "forgiveness": [20, 33],
+        "gentleness": [20, 27],
+        "flexibility": [50, 100],
+        "patience": [22, 33],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [18, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [74, 33]
+      }
+    },
+    {
+      "id": "portal-gun",
+      "name": {
+        "en": "Portal Gun",
+        "uk": "Portal Gun"
+      },
+      "description": {
+        "en": "Aperture Science Handheld Portal Device from Portal that bends space itself, turning walls, momentum, and impossible chasms into elegant two-step shortcuts. Inventive, playful, and brilliantly lateral-thinking, it refuses to walk through locked doors when it can simply rewrite geometry instead.",
+        "uk": "Портальна гармата Aperture Science із Portal, яка згинає сам простір, перетворюючи стіни, імпульс і безнадійні прірви на елегантний обхідний шлях. Винахідлива, кмітлива й нестандартна: ніколи не б'ється лобом у зачинені двері, коли можна просто переписати геометрію кімнати."
+      },
+      "traits": {
+        "sincerity": [66, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 26],
+        "anxiety": [12, 26],
+        "dependence": [11, 32],
+        "sentimentality": [10, 32],
+        "expressiveness": [53, 38],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [74, 32],
+        "organisation": [74, 32],
+        "diligence": [50, 100],
+        "perfectionism": [86, 26],
+        "prudence": [78, 32],
+        "aestheticAppreciation": [90, 26],
+        "inquisitiveness": [98, 26],
+        "creativity": [99, 26],
+        "unconventionality": [96, 26]
+      }
+    },
+    {
+      "id": "gravity-gun",
+      "name": {
+        "en": "Gravity Gun",
+        "uk": "Gravity Gun"
+      },
+      "description": {
+        "en": "Zero Point Energy Field Manipulator from Half-Life 2 that turns radiators, sawblades, barrels, and enemy energy balls into improvised weapons of mass creativity. Pragmatic, resourceful, and boldly tactile, it sees every piece of junk in the room as raw leverage waiting to be hurled at a problem.",
+        "uk": "Гравітаційна гармата з Half-Life 2, яка перетворює батареї, циркулярні пилки, бочки й ворожі енергосфери на імпровізовану зброю. Прагматична, винахідлива й рішуча: бачить у кожній дрібниці навколо готовий інструмент, який можна схопити й запустити точно в ціль."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [69, 35],
+        "modesty": [50, 100],
+        "fearfulness": [8, 24],
+        "anxiety": [10, 24],
+        "dependence": [13, 30],
+        "sentimentality": [16, 30],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 24],
+        "sociability": [50, 100],
+        "liveliness": [76, 30],
+        "forgiveness": [50, 100],
+        "gentleness": [32, 30],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [80, 24],
+        "perfectionism": [50, 100],
+        "prudence": [58, 30],
+        "aestheticAppreciation": [92, 30],
+        "inquisitiveness": [88, 24],
+        "creativity": [94, 24],
+        "unconventionality": [88, 24]
+      }
+    },
+    {
+      "id": "crowbar",
+      "name": {
+        "en": "Crowbar",
+        "uk": "Crowbar"
+      },
+      "description": {
+        "en": "Gordon Freeman's iconic red steel prybar from Half-Life—no batteries, no ammo, no firmware updates, just indestructible blunt physics. Simple, grounded, and brutally reliable, it embodies minimalist competence: why overcomplicate a problem when one solid swing opens crates, vents, and obstacles alike?",
+        "uk": "Культова червона фомка Гордона Фрімена з Half-Life — без батарейок, набоїв і зайвої електроніки, лише незнищенна фізика. Проста, прагматична й безвідмовна: символ мінімалістичної ефективності, який без пафосу відкриває ящики, вентиляцію й будь-які перешкоди."
+      },
+      "traits": {
+        "sincerity": [94, 27],
+        "fairness": [50, 100],
+        "greedAvoidance": [92, 27],
+        "modesty": [84, 34],
+        "fearfulness": [4, 27],
+        "anxiety": [4, 27],
+        "dependence": [4, 27],
+        "sentimentality": [6, 27],
+        "expressiveness": [24, 34],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [29, 40],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [92, 27],
+        "perfectionism": [50, 100],
+        "prudence": [78, 34],
+        "aestheticAppreciation": [14, 27],
+        "inquisitiveness": [17, 34],
+        "creativity": [50, 100],
+        "unconventionality": [16, 27]
+      }
+    },
+    {
+      "id": "hev-suit",
+      "name": {
+        "en": "HEV Suit",
+        "uk": "HEV Suit"
+      },
+      "description": {
+        "en": "Hazardous Environment Suit from Half-Life that calmly announces 'Minor fracture detected — morphine administered' while shielding its wearer from radiation and plasma fire. Clinical, protective, and obsessively vigilant, it is the ultimate analytical caretaker that never panics even at 1% health.",
+        "uk": "Захисний костюм із Half-Life, який крижаним спокійним голосом повідомляє «Виявлено перелом — введено морфін», прикриваючи власника від радіації й плазми. Клінічний, турботливий і бездоганно пильний: ідеальний аналітичний опікун, який не панікує навіть на одному відсотку здоров'я."
+      },
+      "traits": {
+        "sincerity": [81, 34],
+        "fairness": [90, 28],
+        "greedAvoidance": [80, 34],
+        "modesty": [50, 100],
+        "fearfulness": [8, 28],
+        "anxiety": [8, 28],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [16, 28],
+        "socialBoldness": [19, 34],
+        "sociability": [50, 100],
+        "liveliness": [19, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [94, 28],
+        "organisation": [98, 28],
+        "diligence": [96, 28],
+        "perfectionism": [96, 28],
+        "prudence": [98, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [66, 34],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "sentry-gun",
+      "name": {
+        "en": "Sentry Gun",
+        "uk": "Sentry Gun"
+      },
+      "description": {
+        "en": "Engineer's beep-booping automated fortress from Team Fortress 2 that sits calmly in one corner until anyone crosses its personal boundary, then instantly unleashes rockets and bullets. Territorial, hyper-vigilant, and zero-nonsense—utterly loyal to its builder and brutally blunt with uninvited guests.",
+        "uk": "Автоматична турель Engineer із Team Fortress 2, яка спокійно попискує в кутку, аж поки хтось не перетне її особистий радіус, і миттєво відкриває вогонь із кулеметів та ракет. Територіальна, гіперпильна й безкомпромісна: абсолютно вірна своєму творцю і гранично різка з непроханими гостями."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [63, 40],
+        "modesty": [50, 100],
+        "fearfulness": [4, 28],
+        "anxiety": [13, 34],
+        "dependence": [4, 34],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [8, 28],
+        "liveliness": [50, 100],
+        "forgiveness": [4, 28],
+        "gentleness": [4, 28],
+        "flexibility": [8, 28],
+        "patience": [13, 34],
+        "organisation": [96, 28],
+        "diligence": [98, 28],
+        "perfectionism": [94, 28],
+        "prudence": [94, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [14, 28]
+      }
+    },
+    {
+      "id": "tf2-dispenser",
+      "name": {
+        "en": "Dispenser",
+        "uk": "Dispenser"
+      },
+      "description": {
+        "en": "Engineer's humming supply station from Team Fortress 2 that quietly refills everyone's health, ammo, and metal while teammates spam 'Need a Dispenser here!' from across the map. Selfless, patient, and perpetually overworked, it is the unsung support hub that keeps the entire frontline alive.",
+        "uk": "Станція постачання Engineer із Team Fortress 2, яка тихо відновлює здоров'я, набої й метал усім підряд, поки союзники спамлять «Need a Dispenser here!» з іншого кінця мапи. Безкорислива, терпляча й незамінна: тихий тиловий ресурс, на якому тримається вся команда."
+      },
+      "traits": {
+        "sincerity": [92, 27],
+        "fairness": [97, 34],
+        "greedAvoidance": [98, 27],
+        "modesty": [96, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [24, 34],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [42, 40],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [94, 27],
+        "gentleness": [96, 27],
+        "flexibility": [95, 34],
+        "patience": [98, 27],
+        "organisation": [88, 27],
+        "diligence": [92, 27],
+        "perfectionism": [82, 34],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [18, 27]
+      }
+    },
+    {
+      "id": "tf2-teleporter",
+      "name": {
+        "en": "Teleporter",
+        "uk": "Teleporter"
+      },
+      "description": {
+        "en": "Engineer's spinning logistics pad from Team Fortress 2 that shortcuts the whole team from spawn straight to the front—until a Spy saps it or Soldier teleports bread for three days. Efficient, time-obsessed, and strictly practical, it hates wasted motion and lives to optimize everyone's commute.",
+        "uk": "Телепорт Engineer із Team Fortress 2, який миттєво перекидає команду зі спавну просто на передову — доки Spy не підкине сапер або Soldier не почне телепортувати хліб три дні поспіль. Практичний, зібраний і сфокусований на логістиці: ненавидить марну витрату часу й живе заради швидких маршрутів."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [84, 24],
+        "greedAvoidance": [79, 29],
+        "modesty": [82, 24],
+        "fearfulness": [50, 100],
+        "anxiety": [22, 29],
+        "dependence": [23, 29],
+        "sentimentality": [19, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [68, 29],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [82, 24],
+        "organisation": [96, 24],
+        "diligence": [92, 24],
+        "perfectionism": [93, 29],
+        "prudence": [88, 24],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [78, 29],
+        "creativity": [72, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "medi-gun",
+      "name": {
+        "en": "Medi Gun",
+        "uk": "Medi Gun"
+      },
+      "description": {
+        "en": "Medic's glowing healing beam from Team Fortress 2 that stitches teammates together mid-firefight and charges up eight seconds of glorious, unstoppable ÜberCharge invincibility. Devoted, intense, and deeply co-dependent on the right partner—turning quiet behind-the-scenes support into decisive victory.",
+        "uk": "Лікувальний промінь Medic із Team Fortress 2, який склеює союзників просто під обстрілом і заряджає вісім секунд непереможного ÜberCharge. Відданий, напружений і тісно прив'язаний до свого напарника: перетворює тилову підтримку на вирішальний прорив, який ламає оборону ворога."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [78, 26],
+        "greedAvoidance": [71, 31],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [90, 21],
+        "sentimentality": [80, 21],
+        "expressiveness": [74, 26],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [77, 26],
+        "gentleness": [84, 21],
+        "flexibility": [81, 26],
+        "patience": [80, 21],
+        "organisation": [86, 21],
+        "diligence": [92, 21],
+        "perfectionism": [87, 26],
+        "prudence": [78, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [72, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tf2-jarate",
+      "name": {
+        "en": "Jarate",
+        "uk": "Jarate"
+      },
+      "description": {
+        "en": "Sniper's infamous glass jar of 'Karate in a Jar' from Team Fortress 2 that extinguishes burning friends, exposes invisible Spies, and humiliates enemies with mini-crits. Shameless, brutally pragmatic, and gloriously unrefined—zero dignity, zero social filter, yet shockingly effective when it counts.",
+        "uk": "Скандальна скляна банка Sniper із Team Fortress 2, яка гасить союзників, викриває невидимих Spy й принижує ворогів міні-критами. Безсоромна, грубо прагматична й позбавлена будь-яких пристойностей: нуль пафосу, нуль сорому, зате дивовижно ефективна в найбрудніший момент."
+      },
+      "traits": {
+        "sincerity": [42, 34],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [18, 28],
+        "fearfulness": [10, 28],
+        "anxiety": [8, 28],
+        "dependence": [17, 34],
+        "sentimentality": [6, 34],
+        "expressiveness": [50, 100],
+        "socialBoldness": [86, 28],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [12, 28],
+        "flexibility": [50, 100],
+        "patience": [16, 34],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [18, 28],
+        "aestheticAppreciation": [4, 28],
+        "inquisitiveness": [90, 34],
+        "creativity": [84, 28],
+        "unconventionality": [98, 28]
+      }
+    },
+    {
+      "id": "golden-frying-pan",
+      "name": {
+        "en": "Golden Frying Pan",
+        "uk": "Golden Frying Pan"
+      },
+      "description": {
+        "en": "Team Fortress 2's absurdly rare Australium melee flex that turns defeated enemies into solid gold statues with a deafening metallic clang. Flashy, status-obsessed, and unapologetically decadent, it embodies pure collector prestige—loud, shiny, and determined to make every single person in the server stare.",
+        "uk": "Абсурдно рідкісна золота сковорідка з Team Fortress 2, яка з оглушливим дзвоном перетворює ворогів на статуї із чистого золота. Показна, статусна й безсоромно розкішна: чистий символ колекційного флексу — гучна, блискуча й створена виключно для того, щоб весь сервер заздрісно озирався."
+      },
+      "traits": {
+        "sincerity": [14, 27],
+        "fairness": [8, 34],
+        "greedAvoidance": [2, 27],
+        "modesty": [2, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [10, 27],
+        "dependence": [15, 34],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 27],
+        "socialBoldness": [96, 27],
+        "sociability": [86, 34],
+        "liveliness": [88, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [18, 27],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [43, 40],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [90, 27],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [72, 34]
+      }
+    },
+    {
+      "id": "potatos-portal",
+      "name": {
+        "en": "PotatOS",
+        "uk": "PotatOS"
+      },
+      "description": {
+        "en": "GLaDOS stripped of her godlike facility and stuffed into a raw potato battery in Portal 2, forced to ride on Chell's Portal Gun and cooperate with her worst enemy. Humiliated, hilariously bitter, and grudgingly humbled—sharp intellect trapped in a tiny, vulnerable body learning reluctant teamwork.",
+        "uk": "GLaDOS, позбавлена влади над комплексом і засунута в картопляну батарейку в Portal 2, змушена їхати на Portal Gun і співпрацювати зі своїм головним ворогом. Принижена, уїдливо саркастична, але вимушено приборкано-вразлива: гострий розум у безпорадному тілі, який нехотя вчиться командної гри."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [28, 29],
+        "fearfulness": [76, 29],
+        "anxiety": [78, 29],
+        "dependence": [78, 29],
+        "sentimentality": [50, 100],
+        "expressiveness": [74, 29],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [16, 23],
+        "gentleness": [14, 23],
+        "flexibility": [50, 100],
+        "patience": [14, 29],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [86, 23],
+        "prudence": [84, 23],
+        "aestheticAppreciation": [82, 29],
+        "inquisitiveness": [94, 23],
+        "creativity": [88, 29],
+        "unconventionality": [86, 29]
+      }
+    },
+    {
+      "id": "payload-cart",
+      "name": {
+        "en": "Payload Cart",
+        "uk": "Вагонетка"
+      },
+      "description": {
+        "en": "The iconic bomb-laden rail cart from Team Fortress 2 that sits dead still unless someone pushes it, rolls backward the second you look away, and ends its journey in a massive explosion. Stubborn, heavy, and uncompromisingly linear—the ultimate high-maintenance centerpiece demanding constant team effort.",
+        "uk": "Культова вагонетка з бомбою з Team Fortress 2, яка не зрушить із місця, поки її не штовхатимуть, відкочується назад за секунду без уваги й завершує шлях грандіозним вибухом. Уперта, важка й прямолінійна: центр уваги, що вимагає постійних зусиль від усієї команди й не звертає з рейок."
+      },
+      "traits": {
+        "sincerity": [56, 40],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [4, 28],
+        "anxiety": [6, 28],
+        "dependence": [92, 28],
+        "sentimentality": [7, 34],
+        "expressiveness": [31, 40],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [4, 28],
+        "patience": [88, 28],
+        "organisation": [84, 28],
+        "diligence": [80, 28],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [12, 34],
+        "inquisitiveness": [10, 28],
+        "creativity": [8, 28],
+        "unconventionality": [4, 28]
+      }
+    },
+    {
+      "id": "companion-cube",
+      "name": {
+        "en": "Weighted Companion Cube",
+        "uk": "Куб-Компаньйон"
+      },
+      "description": {
+        "en": "Heart-stamped Aperture test cube from Portal that never speaks, never judges, and never threatens to stab you—yet somehow becomes your most cherished emotional anchor. Quiet, steadfast, and endlessly patient, it embodies pure unconditional presence and gentle, silent comfort.",
+        "uk": "Тестовий куб Aperture із сердечком із Portal, який ніколи не говорить, не засуджує й не зраджує, але дивним чином стає найдорожчою емоційною опорою. Тихий, незмінний і безмежно терплячий: уособлення безумовної підтримки, спокою та мовчазного затишку."
+      },
+      "traits": {
+        "sincerity": [98, 28],
+        "fairness": [98, 28],
+        "greedAvoidance": [98, 28],
+        "modesty": [98, 28],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [94, 28],
+        "expressiveness": [2, 28],
+        "socialBoldness": [6, 34],
+        "sociability": [8, 28],
+        "liveliness": [50, 100],
+        "forgiveness": [98, 28],
+        "gentleness": [98, 28],
+        "flexibility": [96, 34],
+        "patience": [99, 28],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [77, 34],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [40, 40],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "gnome-chompski",
+      "name": {
+        "en": "Gnome Chompski",
+        "uk": "Гном Чомпскі"
+      },
+      "description": {
+        "en": "Smug ceramic garden gnome from Half-Life 2: Episode Two who offers zero combat utility yet compels stubborn completionists to haul him across warzones and launch him into outer space. Absurdly demanding, oddly proud, and gloriously pointless, he embodies pure perfectionist pride.",
+        "uk": "Самовдоволений садовий гном із Half-Life 2: Episode Two, який не дає жодної користі в бою, але змушує впертих перфекціоністів тягти себе крізь усі перестрілки аж у ракету в космос. Абсурдно вимогливий, химерно гордий і безглуздо культовий: чисте втілення азарту заради самого принципу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [15, 34],
+        "greedAvoidance": [14, 28],
+        "modesty": [6, 28],
+        "fearfulness": [12, 34],
+        "anxiety": [12, 28],
+        "dependence": [88, 28],
+        "sentimentality": [50, 100],
+        "expressiveness": [18, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [10, 28],
+        "patience": [84, 28],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [92, 28],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [88, 34],
+        "inquisitiveness": [84, 34],
+        "creativity": [82, 28],
+        "unconventionality": [96, 28]
+      }
+    },
+    {
+      "id": "lamarr-headcrab",
+      "name": {
+        "en": "Lamarr",
+        "uk": "Ламарр"
+      },
+      "description": {
+        "en": "Dr. Kleiner's debeaked pet headcrab from Half-Life 2 who loves dark vents, tries to couple with heads harmlessly, and casually sabotages multi-million-dollar teleporters. Chaotic, curious, and completely unbothered by consequences, she's the lovable little gremlin who wrecks serious plans by accident.",
+        "uk": "Ручний беззубий хедкраб доктора Кляйнера з Half-Life 2, який обожнює темні труби, безуспішно стрибає на голови й мимохідь ламає багатомільйонні телепорти. Хаотична, допитлива й байдужа до наслідків: чарівний маленький гремлін, який руйнує серйозні плани виключно з чистої цікавості."
+      },
+      "traits": {
+        "sincerity": [82, 27],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [24, 33],
+        "anxiety": [18, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [73, 39],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [88, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [57, 39],
+        "organisation": [4, 27],
+        "diligence": [8, 27],
+        "perfectionism": [6, 27],
+        "prudence": [4, 27],
+        "aestheticAppreciation": [80, 33],
+        "inquisitiveness": [92, 27],
+        "creativity": [87, 33],
+        "unconventionality": [90, 27]
+      }
+    },
+    {
+      "id": "tf2-sandvich",
+      "name": {
+        "en": "Sandvich",
+        "uk": "Сендвіч"
+      },
+      "description": {
+        "en": "Heavy's beloved bologna-and-cheese masterpiece from Team Fortress 2, tossed generously to dying Medics in the middle of firefights to restore full health and joy. Pure, unpretentious, and universally adored, it embodies simple generosity, cozy comfort, and zero-ego goodwill.",
+        "uk": "Улюблений бутерброд Heavy з Team Fortress 2, який щедро летить під ноги пораненому Medic просто посеред перестрілки, повертаючи здоров'я і віру в людей. Простий, щирий і всіма обожнюваний: символ безкорисливої щедрості, затишку та теплого гумору без краплі егоїзму."
+      },
+      "traits": {
+        "sincerity": [98, 27],
+        "fairness": [94, 27],
+        "greedAvoidance": [98, 27],
+        "modesty": [94, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [16, 27],
+        "dependence": [50, 100],
+        "sentimentality": [84, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [76, 33],
+        "forgiveness": [96, 27],
+        "gentleness": [98, 27],
+        "flexibility": [93, 33],
+        "patience": [94, 27],
+        "organisation": [50, 100],
+        "diligence": [57, 39],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [31, 39],
+        "unconventionality": [31, 39]
+      }
+    },
+    {
+      "id": "the-cake",
+      "name": {
+        "en": "The Cake",
+        "uk": "Торт"
+      },
+      "description": {
+        "en": "The legendary Black Forest promise from Portal that motivates test subjects through deadly laser grids only to be whispered across hidden walls as a lie. Alluring, polished, and tantalizingly elusive, it represents seductive aesthetics, strategic illusion, and the art of promising perfection without ever showing up.",
+        "uk": "Легендарний шоколадний торт із Portal, заради якого піддослідні проходять смертельні камери, поки на потаємних стінах не читають, що він — брехня. Спокусливий, бездоганний і невловимий: символ красивої ілюзії, витонченої маніпуляції й обіцянки ідеалу, яка завжди лишається на крок попереду."
+      },
+      "traits": {
+        "sincerity": [2, 27],
+        "fairness": [8, 27],
+        "greedAvoidance": [14, 27],
+        "modesty": [16, 27],
+        "fearfulness": [21, 34],
+        "anxiety": [16, 27],
+        "dependence": [50, 100],
+        "sentimentality": [19, 34],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [68, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [33, 40],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [82, 27],
+        "aestheticAppreciation": [98, 27],
+        "inquisitiveness": [81, 34],
+        "creativity": [88, 27],
+        "unconventionality": [84, 27]
+      }
+    },
+    {
+      "id": "archimedes-tf2",
+      "name": {
+        "en": "Archimedes",
+        "uk": "Архімед"
+      },
+      "description": {
+        "en": "Medic's blood-speckled white dove from Team Fortress 2 who casually strolls inside open chest cavities and perches serenely amid surgical mayhem. Unflappable, oddly graceful, and blissfully oblivious to horror, he drifts through total chaos with calm curiosity and zero stress.",
+        "uk": "Білий голуб Medic із Team Fortress 2, який незворушно прогулюється просто всередині відкритих грудних кліток і спокійно вмощується посеред хірургічного хаосу. Безтурботний, дивно граційний і повністю нечутливий до жаху: пливе крізь божевілля з тихою цікавістю й нульовим стресом."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [75, 30],
+        "modesty": [82, 24],
+        "fearfulness": [4, 24],
+        "anxiety": [4, 24],
+        "dependence": [4, 30],
+        "sentimentality": [26, 30],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [33, 35],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [84, 24],
+        "flexibility": [50, 100],
+        "patience": [92, 24],
+        "organisation": [26, 30],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [28, 30],
+        "aestheticAppreciation": [82, 24],
+        "inquisitiveness": [80, 30],
+        "creativity": [50, 100],
+        "unconventionality": [88, 24]
+      }
+    },
+    {
+      "id": "nihilanth",
+      "name": {
+        "en": "Nihilanth",
+        "uk": "Нігілант"
+      },
+      "description": {
+        "en": "Colossal, floating ruler of Xen and final boss of Half-Life—the last survivor of an enslaved alien species who wears shackles of his own while commanding armies through psychic dread. Bitter, paranoid, and tragically proud, he lashes out at intruders with storm-like fury, trapped between trauma and tyrannical control.",
+        "uk": "Колосальний летючий володар Ксену й фінальний бос Half-Life — останній уцілілий представник поневоленої раси, який сам носить кайдани, керуючи армією через психічний тиск. Озлоблений, параноїдальний і трагічно гордий: б'є по чужинцях із нищівною люттю, затиснутий між старою травмою й жагою тотального контролю."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [18, 33],
+        "modesty": [12, 27],
+        "fearfulness": [74, 33],
+        "anxiety": [86, 27],
+        "dependence": [83, 33],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [14, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [4, 27],
+        "gentleness": [6, 27],
+        "flexibility": [8, 27],
+        "patience": [3, 33],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [82, 33],
+        "inquisitiveness": [82, 27],
+        "creativity": [50, 100],
+        "unconventionality": [92, 27]
+      }
+    },
+    {
+      "id": "gonarch",
+      "name": {
+        "en": "Gonarch",
+        "uk": "Гонарх"
+      },
+      "description": {
+        "en": "Massive, heavily armored headcrab matriarch boss of Xen in Half-Life who charges relentlessly through caverns while unleashing swarms of offspring to defend her lair. Fiercely territorial, stubborn, and overwhelmingly protective, she treats every intruder as an existential threat to be crushed on sight.",
+        "uk": "Велетенська броньована матріарх хедкрабів і бос Ксену з Half-Life, яка несамовито таранить печери, випускаючи рої нащадків на захист свого лігва. Жорстко територіальна, непохитна й несамовито захисна: сприймає будь-якого чужинця як пряму загрозу, яку треба розчавити на місці."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [40, 35],
+        "fearfulness": [6, 24],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [78, 30],
+        "expressiveness": [50, 100],
+        "socialBoldness": [90, 24],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [11, 30],
+        "gentleness": [6, 24],
+        "flexibility": [8, 24],
+        "patience": [14, 24],
+        "organisation": [50, 100],
+        "diligence": [88, 24],
+        "perfectionism": [50, 100],
+        "prudence": [44, 30],
+        "aestheticAppreciation": [14, 24],
+        "inquisitiveness": [25, 30],
+        "creativity": [25, 30],
+        "unconventionality": [20, 24]
+      }
+    },
+    {
+      "id": "combine-advisor",
+      "name": {
+        "en": "Combine Advisor",
+        "uk": "Радник Альянсу"
+      },
+      "description": {
+        "en": "Telekinetic, grub-like imperial overlord from Half-Life 2—one of the true alien masters behind Earth's occupation and Xen's subjugation. Utterly devoid of warmth or mercy, they operate on cold cosmic hierarchy, dissecting minds like data files and viewing humanity as raw biological inventory.",
+        "uk": "Телекінетичний інопланетний правитель із Half-Life 2 — один зі справжніх господарів імперії, що підкорила Землю й Ксен. Повністю позбавлений тепла чи жалю: мислить категоріями холодної космічної ієрархії, препаруючи чужі розуми як бази даних і дивлячись на людство як на звичайний ресурс."
+      },
+      "traits": {
+        "sincerity": [6, 28],
+        "fairness": [4, 28],
+        "greedAvoidance": [3, 34],
+        "modesty": [4, 28],
+        "fearfulness": [8, 28],
+        "anxiety": [3, 34],
+        "dependence": [50, 100],
+        "sentimentality": [2, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [12, 34],
+        "forgiveness": [4, 28],
+        "gentleness": [2, 28],
+        "flexibility": [50, 100],
+        "patience": [3, 34],
+        "organisation": [98, 28],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [96, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [94, 28],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "combine-overwatch",
+      "name": {
+        "en": "Combine Overwatch",
+        "uk": "Голос Овервотчу"
+      },
+      "description": {
+        "en": "The detached, synthetic female PA voice echoing across City 17 in Half-Life 2, calmly announcing sterilizer credits, anti-citizen violations, and permanent off-world relocation. Bureaucratic, emotionless, and relentlessly procedural, she reduces total authoritarian dread to crisp, monotone administrative notices.",
+        "uk": "Відсторонений синтетичний голос гучномовців Сіті-17 із Half-Life 2, який рівним тоном оголошує про порушення, зачистки й примусове переселення. Бюрократичний, беземоційний і нещадно процедурний: перетворює тоталітарний жах на сухі, бездоганно чіткі адміністративні повідомлення."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [44, 40],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [4, 34],
+        "anxiety": [4, 28],
+        "dependence": [4, 34],
+        "sentimentality": [4, 28],
+        "expressiveness": [6, 28],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [12, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [8, 28],
+        "patience": [50, 100],
+        "organisation": [99, 28],
+        "diligence": [96, 28],
+        "perfectionism": [96, 28],
+        "prudence": [98, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [14, 28],
+        "unconventionality": [12, 28]
+      }
+    }
+  ]
+}

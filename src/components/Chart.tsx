@@ -7,8 +7,8 @@ const rowHeight = 30
 const plotHeight = facets.length * rowHeight
 const clamp = (score: number) => Math.min(100, Math.max(0, score))
 
-export function ScoreChart({ i, scores, traits, manualScores }: {
-  i: I18n; scores: Scores; traits?: Traits; manualScores?: Scores
+export function ScoreChart({ i, scores, traits, manualScores, targetLabel = i.t('gold') }: {
+  i: I18n; scores: Scores; traits?: Traits; manualScores?: Scores; targetLabel?: string
 }) {
   const titleId = useId()
   const descriptionId = useId()
@@ -35,7 +35,7 @@ export function ScoreChart({ i, scores, traits, manualScores }: {
     const score = `${i.trait(facet)}: ${i.t('player')} ${i.number(value)}`
     if (!target) return score
     const { centre, lower, upper } = target
-    return `${score} · ${i.t('gold')} ${i.number(centre)} · ${i.t('band')} ${i.number(lower)}–${i.number(upper)}`
+    return `${score} · ${targetLabel} ${i.number(centre)} · ${i.t('band')} ${i.number(lower)}–${i.number(upper)}`
   })
 
   return <figure className="score-chart">
@@ -43,7 +43,7 @@ export function ScoreChart({ i, scores, traits, manualScores }: {
       <span><i className="chart-sample profile" />{i.t(manualScores ? 'quizNav' : 'player')}</span>
       {manualScores && <span><i className="chart-sample centre" />{i.t('manualSource')}</span>}
       {traits && <>
-        <span><i className="chart-sample centre" />{i.t('gold')}</span>
+        <span><i className="chart-sample centre" />{targetLabel}</span>
         <span><i className="chart-sample tolerance" />{i.t('band')}</span>
       </>}
     </figcaption>}

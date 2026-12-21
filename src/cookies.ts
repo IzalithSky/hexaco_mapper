@@ -2,6 +2,7 @@ export const cookieNames = {
   language: 'hexaco-language',
   theme: 'hexaco-theme',
   browse: 'hexaco-browse',
+  comparisons: 'hexaco-comparisons',
 } as const
 
 export function readCookie(name: string): string | null {

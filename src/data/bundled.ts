@@ -17,6 +17,7 @@ import militaryHardware from './military-hardware-hexaco.json'
 import pokemon from './all-pokemon-national-dex-hexaco.json'
 import dere from './dere-archetypes-hexaco.json'
 import myersBriggs from './myers-briggs-types-hexaco.json'
+import valve from './valve-universe-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage2-kamael-classes-hexaco.json?url'
@@ -35,6 +36,7 @@ import militaryHardwareDownload from './military-hardware-hexaco.json?url'
 import pokemonDownload from './all-pokemon-national-dex-hexaco.json?url'
 import dereDownload from './dere-archetypes-hexaco.json?url'
 import myersBriggsDownload from './myers-briggs-types-hexaco.json?url'
+import valveDownload from './valve-universe-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const personalityTypesMappingId = myersBriggs.id
@@ -57,6 +59,7 @@ export const bundledCatalogues = [
   { source: pokemon, download: pokemonDownload, legacyIds: [] },
   { source: dere, download: dereDownload, legacyIds: [] },
   { source: myersBriggs, download: myersBriggsDownload, legacyIds: [] },
+  { source: valve, download: valveDownload, legacyIds: [] },
 ].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)

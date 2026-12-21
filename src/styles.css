@@ -101,7 +101,7 @@ small { font-size: .875rem; }
 .home-description { max-width: 55ch; margin: 0 auto 1.5rem; text-align: center; }
 .home-actions {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   gap: .8rem;
 }
 .home-actions .button { min-height: 3.8rem; }
@@ -144,6 +144,12 @@ small { font-size: .875rem; }
 .match-score { color: var(--teal); font-size: .875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sheet-heading { padding-bottom: .55rem; }
 .sheet-heading h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
+.comparison-form { display: grid; gap: .5rem; }
+.comparison-form label { color: var(--muted); }
+.comparison-form .actions { margin-block: .3rem; }
+.comparison-people { list-style: none; padding: 0; margin: 1rem 0 0; }
+.comparison-people li + li { margin-top: .4rem; }
+.comparison-people button { width: 100%; justify-content: space-between; gap: .7rem; text-align: left; overflow-wrap: anywhere; }
 .score-summary, .quiz, .sources { max-width: 58rem; margin-inline: auto; }
 .sources section + section { margin-top: 1.5rem; }
 .sources li + li { margin-top: .4rem; }

@@ -5,6 +5,7 @@ import { Catalogue, LocalizedName, matchesHref } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { MappingPrompt } from './components/MappingPrompt'
 import { MatchHighlights } from './components/MatchHighlights'
+import { PersonalComparison } from './components/PersonalComparison'
 import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
 import { Sources } from './components/Sources'
@@ -12,6 +13,7 @@ import { localized } from './core/mapping'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
+import { readComparisons, saveComparisons, type ComparisonEntry } from './comparisons'
 import { translator } from './i18n'
 import { bundledCatalogues, bundledMappingAliases, bundledMappings, defaultMappingId } from './data/bundled'
 import { dataKey, fresh, languageKey, neutralScores, readMapping, saveProgress, start, startLanguage, type ImportResult, type PersonalData } from './state'
@@ -22,6 +24,7 @@ import './themes.css'
 const base = import.meta.env.BASE_URL
 const navigation = [
   ['quiz', 'quizNav'], ['manual', 'manualNav'], ['scores', 'scoreSummary'], ['matches', 'archetypes'],
+  ['comparison', 'personalComparison'],
 ] as const
 type Store = { data: PersonalData; notices: ImportResult[] }
 
@@ -32,6 +35,7 @@ function route(): { page: string; id?: string; archetype?: string; shared?: Shar
   })
   if (!path) return { page: 'home' }
   if (path === 'sources') return { page: 'sources' }
+  if (path === 'comparison') return { page: 'comparison' }
   // Existing catalogue and collection links still open the corresponding page.
   if (path === 'browse' || path === 'results' || path === 'matches') {
     return { page: 'matches', id, archetype, shared: readSharedProfile(query) }
@@ -55,6 +59,8 @@ function App() {
   const [saving, setSaving] = useState(initial.saving)
   const [storageError, setStorageError] = useState(false)
   const [preferenceError, setPreferenceError] = useState(false)
+  const [comparisons, setComparisons] = useState(readComparisons)
+  const [comparisonClearError, setComparisonClearError] = useState(false)
   const [resetCount, setResetCount] = useState(0)
   const [cleared, setCleared] = useState(false)
   const [{ page, id, archetype, shared }, setRoute] = useState(route)
@@ -164,10 +170,22 @@ function App() {
     setSaving(false)
     setStore({ data: fresh(), notices: [] })
     setLastMappingId(defaultMappingId)
+    const issue = updateComparisons([])
+    setComparisonClearError(Boolean(issue))
     if (shared) location.hash = '#/scores'
     else if (page === 'matches') location.hash = matchesHref(defaultMappingId)
     setResetCount(count => count + 1)
-    setCleared(true)
+    setCleared(!issue)
+  }
+
+  function updateComparisons(entries: ComparisonEntry[]) {
+    const issue = saveComparisons(entries)
+    if (!issue) {
+      setComparisons(entries)
+      setComparisonClearError(false)
+      setCleared(false)
+    }
+    return issue
   }
 
   function remove(id: string) {
@@ -243,6 +261,8 @@ function App() {
         select={source => update(previous => ({ ...previous, source }))}
         load={scores => saveScores('import', scores)} /> :
       page === 'sources' ? <Sources i={i} /> :
+      page === 'comparison' ? <PersonalComparison key={resetCount} i={i} entries={comparisons}
+        profile={savedScores ? profile : undefined} save={updateComparisons} /> :
       <>
         <h1>{i.t('matches')}</h1>
         {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
@@ -305,7 +325,7 @@ function App() {
           <button onClick={clear}>{i.t('clear')}</button>
         </details>}
         {cleared && <p role="status">{i.t('cleared')}</p>}
-        {(storageError || preferenceError) && <p role="status" className="error">{i.t('saveError')}</p>}
+        {(storageError || preferenceError || comparisonClearError) && <p role="status" className="error">{i.t('saveError')}</p>}
       </footer>
     </main>
   </>

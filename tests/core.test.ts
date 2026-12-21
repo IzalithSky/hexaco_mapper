@@ -177,6 +177,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['all-pokemon-national-dex', 'Pokémon National Pokédex', 1025],
       ['dere-archetypes', 'Anime Dere Archetypes', 60],
       ['myers-briggs-types', '16Personalities A/T Variants', 32],
+      ['valve-universe-archetypes', 'Valve Universe Archetypes', 64],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

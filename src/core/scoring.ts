@@ -1,10 +1,14 @@
 import type { Archetype, Mapping } from './mapping'
-import { axes, domainModel, facetModel, mean, profileSummary, traitSummary, type Model, type Profile } from './traits'
+import { axes, domainModel, facetModel, mean, profileSummary, traitSummary, type Model, type Profile, type Traits } from './traits'
 
 export function match(profile: Profile, model: Model, archetype: Archetype) {
+  return { archetype, ...compareTraits(profile, model, archetype.traits) }
+}
+
+export function compareTraits(profile: Profile, model: Model, targetTraits: Traits) {
   const resolution = model === facetModel && profile.source !== 'manual6' ? facetModel : domainModel
   const values = resolution === facetModel ? profile.values : profileSummary(profile)
-  const traits = resolution === facetModel ? archetype.traits : traitSummary(model, archetype.traits)
+  const traits = resolution === facetModel ? targetTraits : traitSummary(model, targetTraits)
   const deviations = axes(resolution).map(axis => {
     const [centre, spread] = traits[axis]
     const value = values[axis]
@@ -16,7 +20,7 @@ export function match(profile: Profile, model: Model, archetype: Archetype) {
   const aligned = deviations.filter(entry => entry.distance <= 1)
     .sort((a, b) => a.spread - b.spread || a.distance - b.distance)[0]
   const largest = [...deviations].sort((a, b) => b.distance - a.distance)[0]
-  return { archetype, resolution, affinity, aligned: aligned ?? closest, withinBand: Boolean(aligned),
+  return { resolution, affinity, aligned: aligned ?? closest, withinBand: Boolean(aligned),
     mismatch: largest.distance > 0 ? largest : undefined }
 }
 export type Match = ReturnType<typeof match>
