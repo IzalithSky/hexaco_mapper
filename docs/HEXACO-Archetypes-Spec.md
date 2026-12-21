@@ -4,7 +4,7 @@
 
 The [README](../README.md) describes the current interface. The user journeys and chart requirements below document the earlier design.
 
-The app bundles [Dungeons and Dragons 5e](../src/data/dungeons-and-dragons-5e-hexaco.json), [World of Warcraft](../src/data/world-of-warcraft-hexaco.json), and [Lineage 2 Interlude](../src/data/lineage-2-interlude-hexaco.json) using the trait values of the former unbalanced variants. Dungeons and Dragons 5e is the default catalogue.
+The app bundles [Dungeons and Dragons 5e](../src/data/dungeons-and-dragons-5e-hexaco.json) and [World of Warcraft](../src/data/world-of-warcraft-hexaco.json) using the trait values of the former unbalanced variants. Dungeons and Dragons 5e is the default catalogue. The [Lineage 2: The Kamael map](../src/data/lineage2-kamael-classes-hexaco.json) includes 35 classes and uses `[50, 100]` for the ten unspecified facets per class.
 
 Build a bilingual application that lets someone explore fantasy archetypes on their own or discover which archetypes resemble their everyday personality. A single profile can produce a different result in every selected setting. Someone should be able to add a new setting by importing a file without changing the application.
 

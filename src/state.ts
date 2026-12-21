@@ -89,7 +89,8 @@ function readProgress(data: PersonalData) {
       if (typeof id !== 'string') return []
       if (available.has(id)) return [id]
       // Carry over the preference for the retained collection.
-      const replacement = id.endsWith('-unbalanced') ? bundledMappingAliases.get(id) : undefined
+      const replacement = id.endsWith('-unbalanced') || id === 'lineage-2-interlude'
+        ? bundledMappingAliases.get(id) : undefined
       return replacement ? [replacement] : []
     })
     data.hiddenMappings = [...new Set(hidden)]

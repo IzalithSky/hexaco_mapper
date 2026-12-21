@@ -1,7 +1,7 @@
 import { validateMapping } from '../core/mapping'
 import dnd from './dungeons-and-dragons-5e-hexaco.json'
 import wow from './world-of-warcraft-hexaco.json'
-import lineage from './lineage-2-interlude-hexaco.json'
+import lineage from './lineage2-kamael-classes-hexaco.json'
 import finalFantasyJobs from './final-fantasy-14-jobs-hexaco.json'
 import finalFantasyCharacters from './final-fantasy-characters-hexaco.json'
 import leagueOfLegends from './league-of-legends-hexaco.json'
@@ -19,7 +19,7 @@ import dere from './dere-archetypes-hexaco.json'
 import myersBriggs from './myers-briggs-types-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
-import lineageDownload from './lineage-2-interlude-hexaco.json?url'
+import lineageDownload from './lineage2-kamael-classes-hexaco.json?url'
 import finalFantasyJobsDownload from './final-fantasy-14-jobs-hexaco.json?url'
 import finalFantasyCharactersDownload from './final-fantasy-characters-hexaco.json?url'
 import leagueOfLegendsDownload from './league-of-legends-hexaco.json?url'
@@ -41,7 +41,7 @@ export const personalityTypesMappingId = myersBriggs.id
 export const bundledCatalogues = [
   { source: dnd, download: dndDownload, legacyIds: ['dnd-5e-2014', 'dnd-5e-2014-unbalanced'] },
   { source: wow, download: wowDownload, legacyIds: ['wow-wotlk', 'wow-wotlk-unbalanced'] },
-  { source: lineage, download: lineageDownload, legacyIds: ['lineage-2-c6', 'lineage-2-c6-unbalanced'] },
+  { source: lineage, download: lineageDownload, legacyIds: ['lineage-2-interlude', 'lineage-2-c6', 'lineage-2-c6-unbalanced'] },
   { source: finalFantasyJobs, download: finalFantasyJobsDownload, legacyIds: ['ffxiv-jobs-unbalanced'] },
   { source: finalFantasyCharacters, download: finalFantasyCharactersDownload, legacyIds: ['final-fantasy-characters-unbalanced'] },
   { source: leagueOfLegends, download: leagueOfLegendsDownload, legacyIds: ['league-of-legends-unbalanced'] },

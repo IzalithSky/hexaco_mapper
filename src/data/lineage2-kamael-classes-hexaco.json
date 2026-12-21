@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "lineage2-kamael-classes",
+  "name": {
+    "en": "Lineage 2: The Kamael",
+    "uk": "Lineage 2: The Kamael"
+  },
+  "archetypes": [
+    {
+      "id": "paladin",
+      "name": {
+        "en": "Paladin",
+        "uk": "Paladin"
+      },
+      "description": {
+        "en": "Human holy tank armed with sword, shield, and light magic, built to absorb incoming fire, protect allies with Sacrifice, and anchor the frontline. Disciplined, principled, and fiercely dutiful, they carry a classic knight's code—stubbornly honorable, dependable in a crisis, and slightly rigid about doing things the right way.",
+        "uk": "Людина, світлий танк із мечем, щитом і магією світла, створений тримати удар, рятувати союзників через Sacrifice і бути опорою передової. Дисциплінований, принциповий і непохитний у своєму кодексі: на нього завжди можна покластися в кризі, хоч упертість і прямолінійна чесність іноді заважають іти на компроміси."
+      },
+      "traits": {
+        "sincerity": [90, 27],
+        "fairness": [96, 27],
+        "greedAvoidance": [88, 34],
+        "modesty": [82, 34],
+        "fearfulness": [12, 27],
+        "anxiety": [20, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [62, 40],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [68, 34],
+        "flexibility": [50, 100],
+        "patience": [84, 27],
+        "organisation": [90, 27],
+        "diligence": [92, 27],
+        "perfectionism": [89, 34],
+        "prudence": [88, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [18, 27]
+      }
+    },
+    {
+      "id": "dark-avenger",
+      "name": {
+        "en": "Dark Avenger",
+        "uk": "Dark Avenger"
+      },
+      "description": {
+        "en": "Human dark tank fighting with sword, shield, reflect-damage curses, and a ferocious Black Panther summon that punishes anyone who dares strike first. Cynical, brooding, and unapologetically pragmatic, they protect their circle through intimidation and retribution rather than idealism, never forgetting a grudge.",
+        "uk": "Людина, темний танк із мечем, щитом, відбиттям шкоди та бойовою пантерою, яка карає кожного, хто наважиться вдарити першим. Цинічний, похмурий і жорстко прагматичний: він тримає лінію не на світлих ідеалах, а на залякуванні й холодній відплаті, і жодної образи не пробачає."
+      },
+      "traits": {
+        "sincerity": [28, 30],
+        "fairness": [22, 30],
+        "greedAvoidance": [19, 30],
+        "modesty": [50, 100],
+        "fearfulness": [8, 25],
+        "anxiety": [16, 25],
+        "dependence": [50, 100],
+        "sentimentality": [18, 25],
+        "expressiveness": [50, 100],
+        "socialBoldness": [78, 30],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 25],
+        "gentleness": [10, 25],
+        "flexibility": [7, 30],
+        "patience": [10, 30],
+        "organisation": [50, 100],
+        "diligence": [80, 25],
+        "perfectionism": [50, 100],
+        "prudence": [82, 25],
+        "aestheticAppreciation": [44, 35],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "warlord",
+      "name": {
+        "en": "Warlord",
+        "uk": "Warlord"
+      },
+      "description": {
+        "en": "Human polearm frontline brawler built to pull massive trains of monsters, lock down entire crowds with AoE stuns, and wade straight into the thickest brawl. Loud, fearless, and gloriously reckless, they thrive on chaos, rally the room with booming energy, and believe every problem yields to a bigger crowd and a longer spear.",
+        "uk": "Людина, боєць передової зі списом, створений збирати величезні парики мобів, тримати натовпи в масових станах і лізти в саму гущу бійки. Гучний, безстрашний і драйвовий: він розквітає в хаосі, заряджає команду бойовим азартом і свято вірить, що будь-яку проблему вирішує вчасний вліт у центр подій."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [26, 32],
+        "fearfulness": [5, 26],
+        "anxiety": [12, 26],
+        "dependence": [10, 32],
+        "sentimentality": [20, 32],
+        "expressiveness": [90, 26],
+        "socialBoldness": [96, 26],
+        "sociability": [88, 26],
+        "liveliness": [92, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [35, 38],
+        "patience": [30, 32],
+        "organisation": [50, 100],
+        "diligence": [68, 32],
+        "perfectionism": [50, 100],
+        "prudence": [20, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [43, 38],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "gladiator",
+      "name": {
+        "en": "Gladiator",
+        "uk": "Gladiator"
+      },
+      "description": {
+        "en": "Human dual-sword melee duelist who channels sonic energy charges into explosive combos made for arena glory and 1v1 showdowns. Proud, theatrical, and fiercely competitive, they radiate main-character ego—obsessed with personal mastery, flashy victories, and proving they can carry the fight solo.",
+        "uk": "Людина, дуелянт із парними мечами, який накопичує заряд енергії для вибухових комбінацій на арені та в поєдинках сам на сам. Гордий, театральний і запекло амбітний: у ньому живе яскраве его головного героя, одержиме особистою майстерністю, ефектними перемогами й бажанням довести, що він витягне бій соло."
+      },
+      "traits": {
+        "sincerity": [16, 30],
+        "fairness": [18, 30],
+        "greedAvoidance": [22, 30],
+        "modesty": [6, 25],
+        "fearfulness": [10, 25],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [22, 30],
+        "expressiveness": [90, 25],
+        "socialBoldness": [96, 25],
+        "sociability": [50, 100],
+        "liveliness": [84, 25],
+        "forgiveness": [50, 100],
+        "gentleness": [18, 30],
+        "flexibility": [18, 25],
+        "patience": [20, 25],
+        "organisation": [50, 100],
+        "diligence": [78, 30],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [44, 35],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "treasure-hunter",
+      "name": {
+        "en": "Treasure Hunter",
+        "uk": "Treasure Hunter"
+      },
+      "description": {
+        "en": "Human dagger rogue specializing in lethal backstabs, sudden Dash bursts, chest-picking, and Fake Death escapes when a fight turns ugly. Opportunistic, street-smart, and allergic to fair fights, they strike from blind spots, vanish before consequences arrive, and always keep one eye on the loot.",
+        "uk": "Людина, розбійник із кинджалом, майстер ударів у спину, ривків через Dash, зламу скринь і втечі через Fake Death, коли бій іде не за планом. Спритний, хитрий і байдужий до правил чесної дуелі: б'є зі сліпої зони, зникає швидше за наслідки й завжди тримає в полі зору здобич."
+      },
+      "traits": {
+        "sincerity": [12, 23],
+        "fairness": [8, 23],
+        "greedAvoidance": [10, 23],
+        "modesty": [6, 26],
+        "fearfulness": [14, 23],
+        "anxiety": [50, 100],
+        "dependence": [23, 26],
+        "sentimentality": [18, 23],
+        "expressiveness": [50, 100],
+        "socialBoldness": [82, 23],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [21, 26],
+        "gentleness": [50, 100],
+        "flexibility": [64, 26],
+        "patience": [23, 26],
+        "organisation": [26, 26],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [24, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [72, 26]
+      }
+    },
+    {
+      "id": "hawkeye",
+      "name": {
+        "en": "Hawkeye",
+        "uk": "Hawkeye"
+      },
+      "description": {
+        "en": "Human long-range archer armed with a bow and Snipe stance, anchoring siege walls and mass PvP lines with steady, punishing volleys. Practical, observant, and cool-headed, they prefer clear sightlines and calculated distance over messy brawls—reliable team shooters who read the battlefield before pulling the string.",
+        "uk": "Людина, далекобійний лучник зі стійкою Snipe, який тримає стіни на осадах і видає стабільний шквал стріл у масовому PvP. Практичний, спостережливий і тверезий: замість сумбурної штовханини обирає чисту дистанцію й холодний розрахунок, влучно зчитуючи поле бою ще до першого пострілу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [66, 25],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [22, 25],
+        "anxiety": [16, 21],
+        "dependence": [23, 25],
+        "sentimentality": [22, 25],
+        "expressiveness": [38, 25],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [76, 25],
+        "organisation": [78, 25],
+        "diligence": [80, 21],
+        "perfectionism": [78, 25],
+        "prudence": [88, 21],
+        "aestheticAppreciation": [34, 30],
+        "inquisitiveness": [54, 25],
+        "creativity": [50, 100],
+        "unconventionality": [28, 25]
+      }
+    },
+    {
+      "id": "sorcerer",
+      "name": {
+        "en": "Sorcerer",
+        "uk": "Sorcerer"
+      },
+      "description": {
+        "en": "Human fire mage wielding devastating AoE flames, Prominence nukes, and battlefield control like Sleep and Cancel to dictate the pace of every skirmish. Bold, charismatic, and volatile, they love dramatic spectacle and decisive firepower—confident, expressive, and quick to scorch anyone testing their patience.",
+        "uk": "Людина, маг вогню з руйнівними масовими закляттями, Prominence і контролем поля бою через Sleep та Cancel. Сміливий, харизматичний і запальний: любить масштабний ефект і рішучий натиск, не лізе за словом у кишеню й миттєво спалахує, коли хтось випробовує його терпіння."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [24, 30],
+        "fearfulness": [20, 25],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [90, 25],
+        "socialBoldness": [88, 25],
+        "sociability": [86, 30],
+        "liveliness": [84, 25],
+        "forgiveness": [19, 30],
+        "gentleness": [20, 25],
+        "flexibility": [18, 30],
+        "patience": [16, 25],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [36, 30],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [78, 30],
+        "creativity": [80, 25],
+        "unconventionality": [79, 30]
+      }
+    },
+    {
+      "id": "necromancer",
+      "name": {
+        "en": "Necromancer",
+        "uk": "Necromancer"
+      },
+      "description": {
+        "en": "Human dark mage and summoner who combines crippling curses, Anchor paralysis, Transfer Pain, and skeletal servitors to grind enemies down slowly. Detached, sardonic, and intellectually ruthless, they view morality as an optional constraint, preferring dark humor, layered contingencies, and letting minions handle the dirty work.",
+        "uk": "Людина, темний маг і некромант, який поєднує виснажливі прокляття, параліч Anchor, Transfer Pain і слуг-нежить для методичного знищення ворогів. Відсторонений, саркастичний і інтелектуально безжальний: сприймає мораль як зайву умовність, цінує чорний гумор, запасні плани й чужі руки для брудної роботи."
+      },
+      "traits": {
+        "sincerity": [18, 28],
+        "fairness": [16, 28],
+        "greedAvoidance": [14, 34],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [12, 28],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [12, 28],
+        "liveliness": [50, 100],
+        "forgiveness": [14, 28],
+        "gentleness": [16, 28],
+        "flexibility": [12, 34],
+        "patience": [14, 34],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [86, 28],
+        "aestheticAppreciation": [92, 34],
+        "inquisitiveness": [92, 28],
+        "creativity": [82, 28],
+        "unconventionality": [92, 28]
+      }
+    },
+    {
+      "id": "warlock",
+      "name": {
+        "en": "Warlock",
+        "uk": "Warlock"
+      },
+      "description": {
+        "en": "Human summoner who fights alongside clever feline servitors like Kai the Cat and Queen of Cat, quietly supercharging melee parties with critical buffs. Eccentric, independent, and self-sufficient, they prefer the company of their quirky companions to loud crowds, blending dry wit with surprising strategic usefulness.",
+        "uk": "Людина, сумонер, який б'ється поруч із кмітливими котячими слугами на кшталт Kai the Cat та Queen of Cat і непомітно розганяє мілі-паті критичними бафами. Ексцентричний, автономний і самодостатній: гучним натовпам надає перевагу затишній компанії своїх фамільярів, поєднуючи сухий гумор із тонкою тактичною користю."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [68, 23],
+        "fearfulness": [50, 100],
+        "anxiety": [32, 27],
+        "dependence": [24, 23],
+        "sentimentality": [50, 100],
+        "expressiveness": [24, 23],
+        "socialBoldness": [50, 100],
+        "sociability": [22, 23],
+        "liveliness": [38, 23],
+        "forgiveness": [50, 100],
+        "gentleness": [66, 23],
+        "flexibility": [67, 27],
+        "patience": [74, 23],
+        "organisation": [56, 23],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [84, 23],
+        "inquisitiveness": [84, 19],
+        "creativity": [88, 19],
+        "unconventionality": [88, 19]
+      }
+    },
+    {
+      "id": "bishop",
+      "name": {
+        "en": "Bishop",
+        "uk": "Bishop"
+      },
+      "description": {
+        "en": "Human main healer armed with rapid group heals, Cleanse, Balance Life, and Resurrection, carrying the survival of the entire party on their shoulders. Steady, selfless, and forged under relentless pressure, they stay ice-calm while health bars plummet—quietly absorbing blame for wipes while keeping everyone else alive.",
+        "uk": "Людина, головний хілер із миттєвим груповим лікуванням, Cleanse, Balance Life і воскресінням, на чиїх плечах тримається виживання всієї паті. Витриманий, жертовний і загартований постійним тиском: зберігає крижаний спокій, коли смужки здоров'я падають до нуля, і мовчки тягне команду навіть тоді, коли у всіх бідах звинувачують його."
+      },
+      "traits": {
+        "sincerity": [87, 33],
+        "fairness": [90, 27],
+        "greedAvoidance": [50, 100],
+        "modesty": [88, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [26, 33],
+        "dependence": [50, 100],
+        "sentimentality": [78, 33],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [39, 39],
+        "forgiveness": [86, 27],
+        "gentleness": [90, 27],
+        "flexibility": [50, 100],
+        "patience": [94, 27],
+        "organisation": [88, 27],
+        "diligence": [92, 27],
+        "perfectionism": [92, 33],
+        "prudence": [92, 27],
+        "aestheticAppreciation": [37, 39],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "prophet",
+      "name": {
+        "en": "Prophet",
+        "uk": "Prophet"
+      },
+      "description": {
+        "en": "Human single-target buffer and versatile support who maintains intricate chains of combat enhancements, Root control, and Mana Burn. Methodical, organized, and quietly indispensable, they are the spreadsheet-minded planner behind every successful expedition—rarely chasing spotlight glory, yet subtly holding the levers of power.",
+        "uk": "Людина, бафер-універсал підтримки, який тримає складні комбінації бойових посилень, контроль через Root і випалювання мани. Методичний, зібраний і незамінний: це людина-графік, без якої не рушає жоден похід — не женеться за славою на передовій, але спокійно тримає в руках усі важелі підготовки."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [82, 24],
+        "greedAvoidance": [75, 29],
+        "modesty": [80, 24],
+        "fearfulness": [50, 100],
+        "anxiety": [26, 29],
+        "dependence": [50, 100],
+        "sentimentality": [29, 35],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [30, 29],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [76, 29],
+        "flexibility": [73, 35],
+        "patience": [88, 24],
+        "organisation": [96, 24],
+        "diligence": [90, 24],
+        "perfectionism": [86, 24],
+        "prudence": [92, 24],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [30, 29]
+      }
+    },
+    {
+      "id": "temple-knight",
+      "name": {
+        "en": "Temple Knight",
+        "uk": "Temple Knight"
+      },
+      "description": {
+        "en": "Elven defensive tank wielding sword, shield, and healing cubics, engineered for unmatched shield-block rate, speed, and near-indestructible self-sustain. Serene, refined, and impossibly patient, they treat defense as an elegant art form—calmly outlasting louder foes with grace, precision, and quiet pride.",
+        "uk": "Світлий ельф, оборонний танк із мечем, щитом і лікувальними кубіками, створений для максимального блоку, швидкості й майже нескінченної живучості. Спокійний, витончений і безмежно терплячий: сприймає захист як високе мистецтво й методично переграє гарячкових супротивників завдяки витримці та точності."
+      },
+      "traits": {
+        "sincerity": [86, 33],
+        "fairness": [90, 27],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 27],
+        "anxiety": [14, 27],
+        "dependence": [16, 33],
+        "sentimentality": [50, 100],
+        "expressiveness": [22, 33],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [74, 33],
+        "flexibility": [81, 33],
+        "patience": [96, 27],
+        "organisation": [90, 27],
+        "diligence": [87, 33],
+        "perfectionism": [90, 27],
+        "prudence": [94, 27],
+        "aestheticAppreciation": [76, 33],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "swordsinger",
+      "name": {
+        "en": "Swordsinger",
+        "uk": "Swordsinger"
+      },
+      "description": {
+        "en": "Elven melee bard and support fighter whose rhythmic defensive Songs boost the entire party's armor, speed, and survival every two minutes. Harmonious, dependable, and deeply team-oriented, they bring steady cadence and warm diplomacy to chaotic groups, shining brightest when elevating everyone around them.",
+        "uk": "Світлий ельф, бард-воїн підтримки, чиї ритмічні оборонні пісні кожні дві хвилини підсилюють захист, швидкість і стійкість усієї групи. Гармонійний, надійний і командний: вносить лад і теплу дипломатію в хаотичний колектив, розкриваючись найяскравіше тоді, коли допомагає засяяти іншим."
+      },
+      "traits": {
+        "sincerity": [86, 27],
+        "fairness": [83, 34],
+        "greedAvoidance": [88, 34],
+        "modesty": [86, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [74, 34],
+        "expressiveness": [50, 100],
+        "socialBoldness": [62, 40],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [86, 27],
+        "gentleness": [92, 27],
+        "flexibility": [88, 27],
+        "patience": [90, 27],
+        "organisation": [86, 27],
+        "diligence": [84, 27],
+        "perfectionism": [88, 34],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [88, 27],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "plains-walker",
+      "name": {
+        "en": "Plains Walker",
+        "uk": "Plains Walker"
+      },
+      "description": {
+        "en": "Elven dagger rogue famed for blinding sprint speed, high evasion, and agile hit-and-run precision rather than brute force. Restless, graceful, and fiercely freedom-loving, they hate feeling cornered or tied down—slipping through tight situations with cool reflexes and effortless nonchalance.",
+        "uk": "Світлий ельф, кинджальник із рекордною швидкістю бігу, високим ухиленням і філігранною тактикою швидких випадів замість грубої сили. Невгамовний, легкий на підйом і волелюбний: терпіти не може обмежень і тиску, вислизаючи з найскладніших пасток завдяки рефлексам і холодній невимушеності."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [57, 30],
+        "modesty": [50, 100],
+        "fearfulness": [14, 21],
+        "anxiety": [16, 21],
+        "dependence": [14, 21],
+        "sentimentality": [19, 25],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [84, 21],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [68, 25],
+        "patience": [50, 100],
+        "organisation": [26, 25],
+        "diligence": [36, 30],
+        "perfectionism": [50, 100],
+        "prudence": [38, 25],
+        "aestheticAppreciation": [72, 25],
+        "inquisitiveness": [73, 30],
+        "creativity": [72, 25],
+        "unconventionality": [78, 25]
+      }
+    },
+    {
+      "id": "silver-ranger",
+      "name": {
+        "en": "Silver Ranger",
+        "uk": "Silver Ranger"
+      },
+      "description": {
+        "en": "Elven archer built for blistering attack speed, rapid movement, and relentless kiting that keeps enemies perpetually out of reach. Nimble, alert, and playfully competitive, they prefer staying light on their feet and two steps ahead—combining breezy optimism with crisp, disciplined aim.",
+        "uk": "Світлий ельф, лучник із найвищою швидкістю стрільби й бігу, майстер безперервного кайту, який тримає ворога на безпечній дистанції. Рухливий, зібраний і азартний: любить легкість, темп і перевагу на два кроки вперед, поєднуючи світлий оптимізм із вивіреною влучністю."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [65, 30],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [20, 21],
+        "anxiety": [18, 21],
+        "dependence": [19, 25],
+        "sentimentality": [20, 25],
+        "expressiveness": [50, 100],
+        "socialBoldness": [80, 25],
+        "sociability": [72, 25],
+        "liveliness": [88, 21],
+        "forgiveness": [50, 100],
+        "gentleness": [60, 25],
+        "flexibility": [50, 100],
+        "patience": [64, 25],
+        "organisation": [64, 25],
+        "diligence": [72, 25],
+        "perfectionism": [50, 100],
+        "prudence": [70, 25],
+        "aestheticAppreciation": [74, 25],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "spellsinger",
+      "name": {
+        "en": "Spellsinger",
+        "uk": "Spellsinger"
+      },
+      "description": {
+        "en": "Elven water and ice mage boasting the fastest casting speed in the game, shutting down targets with rapid Hydro Blasts, Freezing Shackle, and swift Cancels. Sharp, fast-talking, and mentally restless, they think three beats ahead of the room—perfectionistic, crisp, and slightly impatient with slower minds.",
+        "uk": "Світлий ельф, маг води й льоду з найвищою швидкістю касту у грі, який засипає ворогів Hydro Blast, Freezing Shackle і блискавичним Cancel. Швидкий на думку, точний і нетерплячий до повільності: мислить на три такти попереду оточення, поєднуючи холодну елегантність із високою вибагливістю."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [38, 25],
+        "fearfulness": [50, 100],
+        "anxiety": [34, 25],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [74, 25],
+        "socialBoldness": [50, 100],
+        "sociability": [70, 31],
+        "liveliness": [80, 22],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [22, 25],
+        "organisation": [73, 31],
+        "diligence": [78, 25],
+        "perfectionism": [86, 22],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [86, 22],
+        "inquisitiveness": [88, 22],
+        "creativity": [80, 22],
+        "unconventionality": [82, 25]
+      }
+    },
+    {
+      "id": "elemental-summoner",
+      "name": {
+        "en": "Elemental Summoner",
+        "uk": "Elemental Summoner"
+      },
+      "description": {
+        "en": "Elven summoner partnered with graceful unicorn servitors like Merrow and Seraphim, empowering mage parties with faster cooldowns and mana flow. Gentle, dreamy, and deeply aesthetic, they value beauty, harmony, and quiet wonder—preferring peaceful flow and thoughtful support over noisy ego clashes.",
+        "uk": "Світлий ельф, сумонер у парі з витонченими єдинорогами Merrow та Seraphim, який прискорює відкат заклять і підтримує магічні паті. Лагідний, мрійливий і тонкий естет: цінує красу, гармонію й тиху глибину, надаючи перевагу вдумливій підтримці перед гучними змаганнями его."
+      },
+      "traits": {
+        "sincerity": [90, 27],
+        "fairness": [50, 100],
+        "greedAvoidance": [84, 27],
+        "modesty": [86, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [84, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [24, 34],
+        "liveliness": [50, 100],
+        "forgiveness": [88, 27],
+        "gentleness": [92, 27],
+        "flexibility": [82, 34],
+        "patience": [88, 27],
+        "organisation": [66, 40],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [96, 27],
+        "inquisitiveness": [86, 34],
+        "creativity": [88, 27],
+        "unconventionality": [84, 34]
+      }
+    },
+    {
+      "id": "elven-elder",
+      "name": {
+        "en": "Elven Elder",
+        "uk": "Elven Elder"
+      },
+      "description": {
+        "en": "Elven defensive support and mana recharger bringing Recharge, Clarity, Agility, and Party Recall to bail allies out of impossible ambushes. Quick-reflexed, attentive, and genuinely nurturing, they are the thoughtful guardian who always has an escape plan ready—warm, conscientious, and quietly anxious for everyone's safety.",
+        "uk": "Світлий ельф, сапорт-заливник із Recharge, Clarity, Agility та Party Recall, здатний витягнути паті з безнадійної засідки за секунду. Уважний, швидкий на реакцію й по-справжньому турботливий: це той самий надійний охоронець, у якого завжди готовий план евакуації і щире переживання за кожного союзника."
+      },
+      "traits": {
+        "sincerity": [90, 27],
+        "fairness": [88, 27],
+        "greedAvoidance": [93, 33],
+        "modesty": [88, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [68, 33],
+        "dependence": [50, 100],
+        "sentimentality": [86, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [35, 39],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [92, 27],
+        "flexibility": [89, 33],
+        "patience": [88, 27],
+        "organisation": [88, 27],
+        "diligence": [84, 27],
+        "perfectionism": [50, 100],
+        "prudence": [92, 27],
+        "aestheticAppreciation": [56, 39],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "shillien-knight",
+      "name": {
+        "en": "Shillien Knight",
+        "uk": "Shillien Knight"
+      },
+      "description": {
+        "en": "Dark Elven offensive tank pairing sword and shield with lightning, poison, and Hex cubics plus life-draining dark strikes. Calculating, austere, and quietly menacing, they refuse passive defense—controlling fights through layered debuffs, cold discipline, and an uncompromising edge.",
+        "uk": "Темний ельф, атакувальний танк із мечем, щитом, кубіками блискавки, отрути й Hex та темним витягуванням життя. Розважливий, суворий і холоднокровний: йому чужий пасивний захист — він ламає ворога системними дебафами, залізною дисципліною й гострим стратегічним тиском."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [34, 40],
+        "fearfulness": [12, 27],
+        "anxiety": [14, 27],
+        "dependence": [17, 34],
+        "sentimentality": [18, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [16, 27],
+        "gentleness": [16, 27],
+        "flexibility": [20, 34],
+        "patience": [50, 100],
+        "organisation": [84, 27],
+        "diligence": [84, 34],
+        "perfectionism": [84, 27],
+        "prudence": [90, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [76, 34],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "bladedancer",
+      "name": {
+        "en": "Bladedancer",
+        "uk": "Bladedancer"
+      },
+      "description": {
+        "en": "Dark Elven dual-sword support fighter whose aggressive Dances supercharge party attack speed, crit power, and Shadow Dance stealth runs. Stylish, driven, and fiercely loyal to their squad, they bring sharp tempo and dark elegance to every raid—proud of their craft yet disciplined enough to keep the rhythm tight.",
+        "uk": "Темний ельф, боєць підтримки з парними мечами, чиї агресивні танці розганяють швидкість атаки, крити й проводять групу крізь небезпеки під Shadow Dance. Стильний, енергійний і відданий своїй паті: задає гострий бойовий темп, поєднуючи темну елегантність із чіткою командною дисципліною."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [40, 25],
+        "fearfulness": [21, 25],
+        "anxiety": [22, 25],
+        "dependence": [24, 25],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [78, 25],
+        "sociability": [78, 25],
+        "liveliness": [78, 25],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [58, 25],
+        "patience": [50, 100],
+        "organisation": [82, 21],
+        "diligence": [82, 21],
+        "perfectionism": [78, 25],
+        "prudence": [74, 25],
+        "aestheticAppreciation": [84, 21],
+        "inquisitiveness": [50, 100],
+        "creativity": [70, 25],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "abyss-walker",
+      "name": {
+        "en": "Abyss Walker",
+        "uk": "Abyss Walker"
+      },
+      "description": {
+        "en": "Dark Elven dagger assassin engineered for maximum raw STR and lethal single-target burst, pairing Hex and Bleed with devastating backstabs on a fragile frame. Intense, solitary, and all-or-nothing, they live for high-risk precision—coldly patient before striking, ruthless once an opening appears.",
+        "uk": "Темний ельф, кинджальник-асасин із максимальним вибуховим уроном, Hex і кровотечами при крихкому запасі здоров'я. Закритий, напружений і максималістський: живе за принципом «усе або нічого», холодно вичікує ідеальної миті й не залишає ворогу другого шансу."
+      },
+      "traits": {
+        "sincerity": [24, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [12, 27],
+        "anxiety": [16, 32],
+        "dependence": [50, 100],
+        "sentimentality": [14, 27],
+        "expressiveness": [16, 27],
+        "socialBoldness": [14, 32],
+        "sociability": [8, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 27],
+        "gentleness": [8, 27],
+        "flexibility": [11, 32],
+        "patience": [7, 32],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [78, 32],
+        "prudence": [58, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [74, 32]
+      }
+    },
+    {
+      "id": "phantom-ranger",
+      "name": {
+        "en": "Phantom Ranger",
+        "uk": "Phantom Ranger"
+      },
+      "description": {
+        "en": "Dark Elven sniper archer boasting the heaviest single-shot bow damage in the game via Dead Eye and Hex, trading durability for terrifying crits. Aloof, razor-focused, and brutally unsentimental, they avoid noisy chatter and let one devastating shot settle the entire argument.",
+        "uk": "Темний ельф, лучник-снайпер із найпотужнішим одиничним пострілом у грі через Dead Eye та Hex, який жертвує живучістю заради нищівних критів. Відсторонений, гранично сфокусований і позбавлений сентиментів: уникає зайвих розмов і воліє закривати суперечку одним влучним пострілом."
+      },
+      "traits": {
+        "sincerity": [41, 35],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [14, 25],
+        "anxiety": [12, 25],
+        "dependence": [18, 30],
+        "sentimentality": [12, 25],
+        "expressiveness": [14, 25],
+        "socialBoldness": [12, 30],
+        "sociability": [10, 25],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [16, 25],
+        "flexibility": [50, 100],
+        "patience": [76, 30],
+        "organisation": [81, 30],
+        "diligence": [50, 100],
+        "perfectionism": [88, 25],
+        "prudence": [82, 25],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 30],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "spellhowler",
+      "name": {
+        "en": "Spellhowler",
+        "uk": "Spellhowler"
+      },
+      "description": {
+        "en": "Dark Elven wind and dark nuker carrying the highest raw magic attack, trading their own HP for mana via Body to Mind and silencing enemy casters. Intense, obsessive, and fiercely intellectual, they push power to the absolute edge—scornful of half-measures and thriving on high-stakes glass-cannon brilliance.",
+        "uk": "Темний ельф, маг вітру й пітьми з найвищою сирою магічною атакою, який розмінює власне здоров'я на ману через Body to Mind і затикає ворожих кастерів Silence. Напружений, одержимий і гострий на розум: не визнає напівмір і свідомо грає на межі ризику заради максимальної сили."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [22, 29],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [23, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [22, 29],
+        "liveliness": [50, 100],
+        "forgiveness": [19, 29],
+        "gentleness": [14, 25],
+        "flexibility": [22, 29],
+        "patience": [24, 29],
+        "organisation": [50, 100],
+        "diligence": [80, 25],
+        "perfectionism": [86, 25],
+        "prudence": [36, 29],
+        "aestheticAppreciation": [86, 29],
+        "inquisitiveness": [94, 25],
+        "creativity": [88, 25],
+        "unconventionality": [88, 25]
+      }
+    },
+    {
+      "id": "phantom-summoner",
+      "name": {
+        "en": "Phantom Summoner",
+        "uk": "Phantom Summoner"
+      },
+      "description": {
+        "en": "Dark Elven summoner commanding shadowy servitors like Soulless and Nightshade, excelling at self-reliant solo hunting and dark tactical debuffs. Enigmatic, fiercely independent, and comfortable in solitude, they rarely ask anyone for help—observing from the margins and solving problems quietly on their own terms.",
+        "uk": "Темний ельф, сумонер із тіньовими слугами Soulless та Nightshade, майстер автономного сольного фарму й темних тактичних дебафів. Загадковий, глибоко незалежний і цілком комфортний наодинці: майже ніколи не просить допомоги, спостерігає з тіні й вирішує завдання за власними правилами."
+      },
+      "traits": {
+        "sincerity": [44, 40],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [18, 27],
+        "dependence": [8, 27],
+        "sentimentality": [50, 100],
+        "expressiveness": [12, 27],
+        "socialBoldness": [16, 34],
+        "sociability": [6, 27],
+        "liveliness": [15, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [30, 34],
+        "flexibility": [50, 100],
+        "patience": [80, 27],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [82, 27],
+        "aestheticAppreciation": [91, 34],
+        "inquisitiveness": [88, 27],
+        "creativity": [82, 27],
+        "unconventionality": [90, 27]
+      }
+    },
+    {
+      "id": "shillien-elder",
+      "name": {
+        "en": "Shillien Elder",
+        "uk": "Shillien Elder"
+      },
+      "description": {
+        "en": "Dark Elven offensive support and mana recharger delivering Empower, Vampiric Rage, and Stigma/debuff amplification that turn allies into relentless damage machines. Pragmatic, sharp-tongued, and quietly ambitious, they help without sugary sentimentality—valuing efficiency, loyalty, and winning ugly if needed.",
+        "uk": "Темний ельф, атакувальний сапорт-заливник із Empower, Vampiric Rage та підсиленням шкоди, що перетворює союзників на машину знищення. Прагматичний, гострий на слово й тверезий: підтримує команду без зайвої солодкавості, цінує ефективність, вірність і результат будь-якою ціною."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [60, 23],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 23],
+        "fearfulness": [50, 100],
+        "anxiety": [28, 23],
+        "dependence": [30, 27],
+        "sentimentality": [30, 23],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [33, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 23],
+        "flexibility": [50, 100],
+        "patience": [74, 23],
+        "organisation": [88, 19],
+        "diligence": [86, 19],
+        "perfectionism": [79, 23],
+        "prudence": [88, 19],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [70, 23],
+        "creativity": [70, 27],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "destroyer",
+      "name": {
+        "en": "Destroyer",
+        "uk": "Destroyer"
+      },
+      "description": {
+        "en": "Orc heavy two-handed fighter built around greatswords, polearms, and the iconic Frenzy, Guts, and Zealot low-HP spikes that melt raid bosses in seconds. Stoic until pushed to the brink, then volcanic and unstoppable, they embody controlled fury—patiently setting up the perfect moment before unleashing nuclear force.",
+        "uk": "Орк, важкий боєць із дворучним мечем або списом, відомий зв'язкою Frenzy, Guts і Zealot, яка на низькому здоров'ї розносить рейд-босів за лічені секунди. Стриманий до критичної межі, а потім нестримний і вулканічний: уособлює контрольовану лють, яка терпляче готує момент, щоб вибухнути максимальною силою."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [60, 35],
+        "modesty": [50, 100],
+        "fearfulness": [4, 24],
+        "anxiety": [10, 24],
+        "dependence": [10, 24],
+        "sentimentality": [17, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [84, 24],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [14, 24],
+        "flexibility": [20, 29],
+        "patience": [34, 29],
+        "organisation": [50, 100],
+        "diligence": [78, 29],
+        "perfectionism": [50, 100],
+        "prudence": [42, 29],
+        "aestheticAppreciation": [18, 24],
+        "inquisitiveness": [23, 29],
+        "creativity": [50, 100],
+        "unconventionality": [24, 29]
+      }
+    },
+    {
+      "id": "tyrant",
+      "name": {
+        "en": "Tyrant",
+        "uk": "Tyrant"
+      },
+      "description": {
+        "en": "Orc martial artist fighting with fist weapons and shifting animal Totem stances—Ogre, Rabbit, Bison, Hawk—to adapt seamlessly mid-brawl. Driven, physical, and intensely self-disciplined, they treat every battle as personal training, combining raw ferocity with relentless focus on honing their own limits.",
+        "uk": "Орк, майстер ближнього бою з кастетами та змінними тотемами — Ogre, Rabbit, Bison, Hawk — які дозволяють миттєво підлаштовувати стиль прямо в сутичці. Напористий, фізично заряджений і самодисциплінований: сприймає кожен бій як тренування духу й невтомно розширює власні межі."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [61, 35],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [6, 24],
+        "anxiety": [12, 24],
+        "dependence": [9, 29],
+        "sentimentality": [20, 24],
+        "expressiveness": [50, 100],
+        "socialBoldness": [86, 24],
+        "sociability": [50, 100],
+        "liveliness": [84, 24],
+        "forgiveness": [50, 100],
+        "gentleness": [22, 29],
+        "flexibility": [42, 29],
+        "patience": [50, 100],
+        "organisation": [77, 29],
+        "diligence": [90, 24],
+        "perfectionism": [74, 29],
+        "prudence": [62, 29],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [39, 35]
+      }
+    },
+    {
+      "id": "overlord",
+      "name": {
+        "en": "Overlord",
+        "uk": "Overlord"
+      },
+      "description": {
+        "en": "Orc clan-wide commander and debuff shaman who restores entire alliances' CP, layers mass curses across siege battlefields, and holds the center line in heavy or robe armor. Authoritative, strategic, and unapologetically dominant, they think in alliances rather than individuals—commanding loyalty through sheer presence and iron will.",
+        "uk": "Орк, клановий командир і шаман-дебафер, який відновлює CP цілому альянсу, накриває масовими прокляттями осади й тримає центр бою. Авторитетний, стратегічний і владний: мислить масштабом клану, а не одинака, підкоряючи простір харизмою, залізною волею й відчуттям переваги."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [10, 28],
+        "fearfulness": [8, 28],
+        "anxiety": [50, 100],
+        "dependence": [12, 28],
+        "sentimentality": [50, 100],
+        "expressiveness": [86, 28],
+        "socialBoldness": [98, 28],
+        "sociability": [91, 34],
+        "liveliness": [91, 34],
+        "forgiveness": [12, 34],
+        "gentleness": [16, 28],
+        "flexibility": [16, 28],
+        "patience": [50, 100],
+        "organisation": [90, 28],
+        "diligence": [90, 28],
+        "perfectionism": [50, 100],
+        "prudence": [86, 28],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [61, 40],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "warcryer",
+      "name": {
+        "en": "Warcryer",
+        "uk": "Warcryer"
+      },
+      "description": {
+        "en": "Orc party buffer and sturdy frontline shaman who rallies the entire squad with Chant of Victory and full-party buffs while standing firm in heavy armor. Boisterous, protective, and fiercely loyal, they are the heartbeat of the pack—blunt, warm-hearted beneath the rough exterior, and always first to lift team morale.",
+        "uk": "Орк, партійний бафер і міцний шаман передової, який піднімає всю групу через Chant of Victory й тримає удар у важкій броні. Гучний, надійний і по-братерськи відданий: це серце своєї зграї — прямолінійний, але щиро турботливий до своїх і завжди готовий підняти бойовий дух."
+      },
+      "traits": {
+        "sincerity": [82, 25],
+        "fairness": [50, 100],
+        "greedAvoidance": [76, 30],
+        "modesty": [78, 30],
+        "fearfulness": [14, 25],
+        "anxiety": [21, 30],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [88, 25],
+        "socialBoldness": [86, 25],
+        "sociability": [90, 25],
+        "liveliness": [88, 25],
+        "forgiveness": [50, 100],
+        "gentleness": [62, 30],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [78, 30],
+        "diligence": [82, 25],
+        "perfectionism": [79, 30],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [28, 30]
+      }
+    },
+    {
+      "id": "bounty-hunter",
+      "name": {
+        "en": "Bounty Hunter",
+        "uk": "Bounty Hunter"
+      },
+      "description": {
+        "en": "Dwarven scavenger fighter wielding blunt weapons or polearms alongside Spoil and Sweeper to squeeze rare materials and recipes from every monster. Shrewd, mercantile, and irrepressibly opportunistic, they see the entire world through profit margins—cheerful, tireless, and forever hunting the next jackpot.",
+        "uk": "Гном, воїн-спойлер із молотом або списом, який за допомогою Spoil та Sweeper вичавлює рідкісні ресурси й рецепти з кожного монстра. Кмітливий, меркантильний і невтомний ділок: дивиться на світ крізь призму вигоди й прибутку, але робить це з таким життєрадісним азартом, що неможливо не поважати."
+      },
+      "traits": {
+        "sincerity": [24, 29],
+        "fairness": [14, 29],
+        "greedAvoidance": [4, 24],
+        "modesty": [10, 29],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [21, 29],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [78, 29],
+        "liveliness": [80, 24],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [72, 29],
+        "organisation": [84, 24],
+        "diligence": [92, 24],
+        "perfectionism": [72, 34],
+        "prudence": [82, 24],
+        "aestheticAppreciation": [24, 29],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [30, 29]
+      }
+    },
+    {
+      "id": "warsmith",
+      "name": {
+        "en": "Warsmith",
+        "uk": "Warsmith"
+      },
+      "description": {
+        "en": "Dwarven master crafter and siege engineer who forges top-grade gear, sets up trade shops in Giran, and deploys Siege Golems and Big Boom summons in war. Methodical, practical, and proudly self-made, they love tangible craftsmanship, clean numbers, and building empires one reliable transaction at a time.",
+        "uk": "Гном, майстер-крафтер та облоговий інженер, який кує топові речі, тримає торгівлю в Гірані й випускає на осадах Siege Golem та Big Boom. Методичний, ґрунтовний і гордий своєю справою: цінує якісне ремесло, точний розрахунок і будує власну імперію крок за кроком без зайвого пафосу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [16, 26],
+        "modesty": [50, 100],
+        "fearfulness": [21, 32],
+        "anxiety": [18, 26],
+        "dependence": [20, 32],
+        "sentimentality": [26, 38],
+        "expressiveness": [43, 38],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [88, 26],
+        "organisation": [96, 26],
+        "diligence": [96, 26],
+        "perfectionism": [94, 26],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [66, 32],
+        "creativity": [68, 32],
+        "unconventionality": [34, 32]
+      }
+    },
+    {
+      "id": "berserker",
+      "name": {
+        "en": "Berserker",
+        "uk": "Berserker"
+      },
+      "description": {
+        "en": "Male Kamael heavy melee striker wielding a two-handed ancient sword, crashing through enemy formations with Rush Impact stuns and furious soul-fueled bursts. Impetuous, fearless, and gloriously blunt, they reject subtle schemes in favor of overwhelming momentum—charging headfirst and letting steel settle the debate.",
+        "uk": "Камаель (чоловіча гілка), важкий штурмовик із дворучним древнім мечем, який проламує ворожі ряди ривками Rush Impact і вибуховими ударами душ. Різкий, безстрашний і прямолінійний: зневажає хитрі інтриги, обираючи шалений натиск — летить уперед першим і вирішує суперечку силою удару."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [41, 39],
+        "modesty": [50, 100],
+        "fearfulness": [4, 27],
+        "anxiety": [12, 27],
+        "dependence": [9, 33],
+        "sentimentality": [50, 100],
+        "expressiveness": [86, 27],
+        "socialBoldness": [94, 27],
+        "sociability": [50, 100],
+        "liveliness": [88, 27],
+        "forgiveness": [6, 33],
+        "gentleness": [10, 27],
+        "flexibility": [20, 27],
+        "patience": [10, 27],
+        "organisation": [26, 33],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [14, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [43, 39]
+      }
+    },
+    {
+      "id": "soul-breaker",
+      "name": {
+        "en": "Soul Breaker",
+        "uk": "Soul Breaker"
+      },
+      "description": {
+        "en": "Kamael rapier spellblade blending swift melee thrusts, blinks, paralysis, and the infamous Steal Divinity that strips enemy buffs right off their backs. Smug, slick, and razor-clever, they fight with aristocratic flair and mischievous cruelty—delighting in turning an opponent's own advantages against them.",
+        "uk": "Камаель, фехтувальник-маг із рапірою, який поєднує блискавичні випади, телепорти, параліч і знаменитий Steal Divinity для крадіжки ворожих бафів. Самовпевнений, витончений і хитрий: б'ється з аристократичним шиком і зловтішним азартом, обожнюючи забирати в супротивника його ж головні козирі."
+      },
+      "traits": {
+        "sincerity": [10, 28],
+        "fairness": [10, 28],
+        "greedAvoidance": [5, 34],
+        "modesty": [12, 28],
+        "fearfulness": [50, 100],
+        "anxiety": [14, 28],
+        "dependence": [50, 100],
+        "sentimentality": [12, 34],
+        "expressiveness": [50, 100],
+        "socialBoldness": [90, 28],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 34],
+        "gentleness": [16, 28],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [68, 40],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [80, 28],
+        "inquisitiveness": [82, 28],
+        "creativity": [86, 28],
+        "unconventionality": [84, 28]
+      }
+    },
+    {
+      "id": "arbalester",
+      "name": {
+        "en": "Arbalester",
+        "uk": "Arbalester"
+      },
+      "description": {
+        "en": "Female Kamael crossbow skirmisher who disrupts battlefields with traps, decoys, Warp blinks, and anti-magic hexes while staying maddeningly untouchable. Playful, inventive, and gloriously unpredictable, they treat combat like a prankster's obstacle course—outsmarting heavier rivals with timing, chaos, and wicked humor.",
+        "uk": "Камаель (жіноча гілка), арбалетниця-диверсантка, яка ламає стрій пастками, приманками, стрибками Warp і антимагією, лишаючись недосяжною. Грайлива, винахідлива й непередбачувана: перетворює бій на смугу перешкод і з хитрою усмішкою переграє важчих суперників завдяки темпу й нестандартним трюкам."
+      },
+      "traits": {
+        "sincerity": [34, 30],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [18, 25],
+        "anxiety": [16, 25],
+        "dependence": [50, 100],
+        "sentimentality": [16, 30],
+        "expressiveness": [84, 25],
+        "socialBoldness": [50, 100],
+        "sociability": [86, 30],
+        "liveliness": [90, 25],
+        "forgiveness": [37, 35],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [32, 30],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [44, 30],
+        "aestheticAppreciation": [88, 30],
+        "inquisitiveness": [86, 25],
+        "creativity": [96, 25],
+        "unconventionality": [94, 25]
+      }
+    },
+    {
+      "id": "inspector",
+      "name": {
+        "en": "Inspector",
+        "uk": "Inspector"
+      },
+      "description": {
+        "en": "Kamael rare subclass tactician wielding a rapier alongside party-wide burst buffs like Appetite for Destruction and surgical battlefield debuffs. Analytical, observant, and quietly manipulative in the best strategic sense, they skip personal spotlight to orchestrate decisive fifteen-second windows that flip entire wars.",
+        "uk": "Камаель, рідкісний сабклас-тактик із рапірою, який володіє потужними короткочасними бафами на паті на кшталт Appetite for Destruction і точковими дебафами. Аналітичний, спостережливий і системний: свідомо віддає софіти іншим, щоб із тіні диригувати тими самими п'ятнадцятьма секундами, які перевертають бій."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [74, 33],
+        "fearfulness": [50, 100],
+        "anxiety": [20, 27],
+        "dependence": [19, 33],
+        "sentimentality": [18, 33],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [26, 33],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [84, 27],
+        "organisation": [92, 27],
+        "diligence": [88, 33],
+        "perfectionism": [90, 27],
+        "prudence": [96, 27],
+        "aestheticAppreciation": [83, 33],
+        "inquisitiveness": [94, 27],
+        "creativity": [84, 27],
+        "unconventionality": [86, 27]
+      }
+    }
+  ]
+}

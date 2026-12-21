@@ -4,7 +4,7 @@ import instrument from '../src/data/ipip-hexaco.json'
 import riverward from '../public/mappings/riverward-hexaco.json'
 import schema from '../public/mappings/mapping.schema.json'
 import wow from '../src/data/world-of-warcraft-hexaco.json'
-import lineage from '../src/data/lineage-2-interlude-hexaco.json'
+import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
@@ -161,7 +161,7 @@ test('the bundled collections have clear names and rank independently', () => {
     .toEqual([
       ['dungeons-and-dragons-5e', 'Dungeons and Dragons 5e', 118],
       ['world-of-warcraft', 'World of Warcraft: Wrath of the Lich King', 30],
-      ['lineage-2-interlude', 'Lineage 2 Interlude', 31],
+      ['lineage2-kamael-classes', 'Lineage 2: The Kamael', 35],
       ['final-fantasy-14-jobs', 'Final Fantasy XIV Jobs', 23],
       ['final-fantasy-characters', 'Final Fantasy Characters', 42],
       ['league-of-legends', 'League of Legends', 173],
@@ -386,6 +386,9 @@ test('browser storage preserves independent score sources and mapping tabs and m
     expect(migrated.hiddenMappings).toEqual([lineage.id])
     expect(saveProgress(migrated)).toBe(true)
     expect(start().data).toEqual(migrated)
+
+    local.set(progressKey, JSON.stringify({ hiddenMappings: ['lineage-2-interlude'] }))
+    expect(start().data.hiddenMappings).toEqual([lineage.id])
 
     const imported = validated(riverward)
     const custom = { ...fresh(), imports: [imported], hiddenMappings: [imported.id] }
