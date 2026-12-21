@@ -5,6 +5,7 @@ import { profileShareLink } from '../core/share-link'
 import { facetModel, facets, type Pair, type Profile } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { ScoreChart } from './Chart'
+import { CopyableText } from './CopyableText'
 
 const tolerance = 20
 const blankEntry = { name: '', link: '' }
@@ -22,6 +23,7 @@ export function PersonalComparison({ i, profile, entries, save }: {
     return { entry, index, traits, affinity: profile ? compareTraits(profile, facetModel, traits).affinity : undefined }
   }).sort((a, b) => (b.affinity ?? 0) - (a.affinity ?? 0)), [entries, profile])
   const selected = ranked.find(row => row.index === selectedIndex) ?? ranked[0]
+  const selectedMatchLink = selected ? profileShareLink(selected.entry.scores, location.href) : ''
 
   function resetForm() {
     setDraft(blankEntry)
@@ -102,9 +104,11 @@ export function PersonalComparison({ i, profile, entries, save }: {
           {selected.affinity !== undefined && <span className="match-score">{i.affinity(selected.affinity)}</span>}
         </div>
         <div className="actions">
+          <a className="button primary" href={selectedMatchLink}>{i.t('viewMatches')}</a>
           <button type="button" onClick={() => edit(selected.index)}>{i.t('comparisonEdit')}</button>
           <button type="button" onClick={() => remove(selected.index)}>{i.t('remove', { name: selected.entry.name })}</button>
         </div>
+        <CopyableText key={selectedMatchLink} i={i} label="matchLink" action="copyMatchLink" text={selectedMatchLink} />
         {profile && <ScoreChart i={i} scores={profile.values} traits={selected.traits} targetLabel={selected.entry.name} />}
       </article>}
     </div>
