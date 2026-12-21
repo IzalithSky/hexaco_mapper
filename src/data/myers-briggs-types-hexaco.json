@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "myers-briggs-types",
+  "name": {
+    "en": "Myers–Briggs Types",
+    "uk": "Типи Маєрс–Бріґґс"
+  },
+  "model": "ipip-hexaco-24-v1",
+  "archetypes": [
+    {
+      "id": "istj",
+      "name": {
+        "en": "ISTJ",
+        "uk": "ISTJ"
+      },
+      "description": {
+        "en": "You prefer clear responsibilities and a plan you can follow. You check the facts, apply a consistent standard and finish what you commit to.",
+        "uk": "Ти цінуєш чіткі обов’язки та зрозумілий план. Перевіряєш факти, послідовно застосовуєш однакові критерії й доводиш до кінця те, за що берешся."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "isfj",
+      "name": {
+        "en": "ISFJ",
+        "uk": "ISFJ"
+      },
+      "description": {
+        "en": "You notice the small things people count on. You prefer steady routines, remember what helps those close to you and make time to follow through.",
+        "uk": "Ти помічаєш дрібниці, на які покладаються люди. Цінуєш сталий розпорядок, пам’ятаєш, що допомагає близьким, і знаходиш час виконати обіцяне."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "infj",
+      "name": {
+        "en": "INFJ",
+        "uk": "INFJ"
+      },
+      "description": {
+        "en": "You take time alone to see how ideas and people’s needs fit together. Once the larger picture comes into focus, you turn it into a deliberate plan.",
+        "uk": "Наодинці ти обмірковуєш, як ідеї узгоджуються з потребами людей. Коли вимальовується загальна картина, ти складаєш продуманий план."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "intj",
+      "name": {
+        "en": "INTJ",
+        "uk": "INTJ"
+      },
+      "description": {
+        "en": "You work through possibilities on your own and choose a direction once the reasoning holds up. A plan gives you a way to turn a long-range idea into practice.",
+        "uk": "Ти самостійно обмірковуєш можливості й обираєш напрям, коли аргументи видаються переконливими. План допомагає перетворити задум на практичні кроки."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "istp",
+      "name": {
+        "en": "ISTP",
+        "uk": "ISTP"
+      },
+      "description": {
+        "en": "You like to see how something works by handling it yourself. You make decisions from the evidence in front of you and keep your options open as conditions change.",
+        "uk": "Тобі подобається на власному досвіді з’ясовувати, як щось працює. Ти спираєшся на доступні факти й залишаєш собі кілька варіантів дій, коли обставини змінюються."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "isfp",
+      "name": {
+        "en": "ISFP",
+        "uk": "ISFP"
+      },
+      "description": {
+        "en": "You notice what feels right in a particular moment and often express it through something concrete. You prefer space to work at your own pace and follow your values as situations unfold.",
+        "uk": "Ти відчуваєш, що доречно в конкретну мить, і часто виражаєш це в чомусь відчутному. Тобі потрібен простір, щоб діяти у власному темпі й керуватися своїми цінностями."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "infp",
+      "name": {
+        "en": "INFP",
+        "uk": "INFP"
+      },
+      "description": {
+        "en": "You explore possibilities in private and weigh them against what matters to you. You like leaving room for a new idea or a more personal way to proceed.",
+        "uk": "Ти наодинці обмірковуєш можливості й зіставляєш їх із тим, що для тебе має значення. Тобі подобається лишати місце для нової ідеї або більш особистого підходу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "intp",
+      "name": {
+        "en": "INTP",
+        "uk": "INTP"
+      },
+      "description": {
+        "en": "You turn a question over until you can see the assumptions underneath it. You enjoy testing several explanations and letting the strongest reasoning guide the next step.",
+        "uk": "Ти розглядаєш запитання з різних боків, доки не побачиш, на яких припущеннях воно ґрунтується. Тобі цікаво перевіряти кілька пояснень і обирати наступний крок за найпереконливішими аргументами."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [37, 30],
+        "socialBoldness": [32, 26],
+        "sociability": [28, 24],
+        "liveliness": [41, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "estp",
+      "name": {
+        "en": "ESTP",
+        "uk": "ESTP"
+      },
+      "description": {
+        "en": "You learn quickly by getting involved and seeing what happens. You share what you notice, make a practical call and adjust while events are still unfolding.",
+        "uk": "Ти швидко вчишся, коли берешся до справи й бачиш результат. Ділишся спостереженнями, ухвалюєш практичне рішення та коригуєш дії на ходу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "esfp",
+      "name": {
+        "en": "ESFP",
+        "uk": "ESFP"
+      },
+      "description": {
+        "en": "You get involved in what is happening right now and notice how others are experiencing it. You enjoy improvising together when a new opportunity comes up.",
+        "uk": "Ти охоче долучаєшся до того, що відбувається зараз, і помічаєш, як це сприймають інші. Коли з’являється нагода, тобі подобається імпровізувати разом."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "enfp",
+      "name": {
+        "en": "ENFP",
+        "uk": "ENFP"
+      },
+      "description": {
+        "en": "Conversation helps you discover possibilities you would have missed alone. You follow ideas that feel meaningful and leave room for the people involved to shape what comes next.",
+        "uk": "У розмові ти знаходиш можливості, яких міг би не помітити наодинці. Розвиваєш ідеї, що мають для тебе сенс, і даєш іншим змогу впливати на подальші кроки."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "entp",
+      "name": {
+        "en": "ENTP",
+        "uk": "ENTP"
+      },
+      "description": {
+        "en": "You like thinking aloud and asking what would happen if a premise changed. You see debate as a way to test an idea and are willing to switch directions when a better one appears.",
+        "uk": "Тобі подобається міркувати вголос і запитувати, що буде, якщо змінити вихідне припущення. Дискусія допомагає перевіряти ідеї, а переконливіша ідея спонукає змінити напрям."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [27, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [37, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "estj",
+      "name": {
+        "en": "ESTJ",
+        "uk": "ESTJ"
+      },
+      "description": {
+        "en": "You bring people together around a concrete objective. You clarify who is doing what, apply explicit criteria and check that the agreed work gets done.",
+        "uk": "Ти гуртуєш людей навколо конкретної мети. Узгоджуєш, хто за що відповідає, застосовуєш чіткі критерії й перевіряєш, чи виконано домовлене."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "esfj",
+      "name": {
+        "en": "ESFJ",
+        "uk": "ESFJ"
+      },
+      "description": {
+        "en": "You pay attention to what people need from one another and turn it into practical arrangements. You like shared commitments that everyone can understand and count on.",
+        "uk": "Ти помічаєш, чого люди потребують одне від одного, і переводиш це в конкретні домовленості. Цінуєш спільні зобов’язання, які всім зрозумілі й на які можна покластися."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [32, 28],
+        "creativity": [33, 30],
+        "unconventionality": [36, 34]
+      }
+    },
+    {
+      "id": "enfj",
+      "name": {
+        "en": "ENFJ",
+        "uk": "ENFJ"
+      },
+      "description": {
+        "en": "You enjoy helping a group see what it could become. You make space for people’s concerns and turn a shared aim into steps that others can get behind.",
+        "uk": "Тобі подобається допомагати команді побачити, чого вона може досягти. Вислуховуєш людей і перетворюєш спільну мету на кроки, які вони готові підтримати."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [64, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [58, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    },
+    {
+      "id": "entj",
+      "name": {
+        "en": "ENTJ",
+        "uk": "ENTJ"
+      },
+      "description": {
+        "en": "You talk through the larger possibilities and choose a direction by testing the trade-offs. You then organise people and resources around a clear plan.",
+        "uk": "Ти обговорюєш перспективи й обираєш напрям, зважуючи переваги та витрати. Потім узгоджуєш дії людей і розподіляєш ресурси за чітким планом."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [36, 36],
+        "expressiveness": [63, 30],
+        "socialBoldness": [68, 26],
+        "sociability": [72, 24],
+        "liveliness": [59, 38],
+        "forgiveness": [50, 100],
+        "gentleness": [42, 45],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [73, 25],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [63, 34],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [68, 28],
+        "creativity": [67, 30],
+        "unconventionality": [64, 34]
+      }
+    }
+  ]
+}

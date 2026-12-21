@@ -1,0 +1,2231 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "dere-archetypes",
+  "name": {
+    "en": "Anime Dere Archetypes",
+    "uk": "Аніме дере-архетипи"
+  },
+  "archetypes": [
+    {
+      "id": "tsundere",
+      "name": {
+        "en": "Tsundere",
+        "uk": "Цундере"
+      },
+      "description": {
+        "en": "Hides a fiercely loyal, surprisingly tender heart behind sharp sarcasm, crossed arms, and defensive denials. They bristle at vulnerability and snap when flustered, yet quietly remember every detail that matters to the people they care about.",
+        "uk": "Ховає віддане й напрочуд чуйне серце за колючим сарказмом, схрещеними руками та запереченням власних почуттів. Вони миттєво випускають голки, щойно стає ніяково, але нишком пам'ятають кожну дрібницю про тих, хто їм справді дорогий."
+      },
+      "traits": {
+        "sincerity": [24, 24],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [68, 29],
+        "anxiety": [72, 24],
+        "dependence": [68, 29],
+        "sentimentality": [82, 20],
+        "expressiveness": [54, 29],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [15, 24],
+        "gentleness": [14, 20],
+        "flexibility": [15, 20],
+        "patience": [10, 20],
+        "organisation": [67, 29],
+        "diligence": [72, 24],
+        "perfectionism": [59, 29],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [40, 29],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "yandere",
+      "name": {
+        "en": "Yandere",
+        "uk": "Яндере"
+      },
+      "description": {
+        "en": "Radiates sweet, all-consuming devotion that flips into jealous, hyper-vigilant obsession the moment their bond feels threatened. Their love leaves zero room for rivals or distance, blending theatrical tenderness with terrifyingly rigid possessiveness.",
+        "uk": "Випромінює солодку, всепоглинальну відданість, яка миттєво перетворюється на ревниву одержимість, щойно їхньому зв'язку щось загрожує. У їхній системі координат не існує ані суперників, ані особистих кордонів — лише тотальна прив'язаність і контроль."
+      },
+      "traits": {
+        "sincerity": [12, 27],
+        "fairness": [10, 27],
+        "greedAvoidance": [50, 100],
+        "modesty": [11, 33],
+        "fearfulness": [97, 33],
+        "anxiety": [94, 27],
+        "dependence": [98, 27],
+        "sentimentality": [95, 27],
+        "expressiveness": [58, 39],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [4, 27],
+        "gentleness": [11, 33],
+        "flexibility": [6, 27],
+        "patience": [9, 33],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [84, 27],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [40, 39],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kuudere",
+      "name": {
+        "en": "Kuudere",
+        "uk": "Кудере"
+      },
+      "description": {
+        "en": "Maintains an icy, deadpan composure even when chaos erupts around them, speaking in clipped, logical sentences devoid of dramatic flair. Beneath that glacial exterior lies steady, unspoken loyalty that shows up through quiet actions rather than gushing words.",
+        "uk": "Зберігає крижаний, незворушний спокій навіть посеред повного хаосу, відповідаючи короткими й сухими фразами без зайвої драми. За цим фасадом ховається глибока, мовчазна вірність, яка проявляється в конкретних вчинках, а не в гучних зізнаннях."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [73, 39],
+        "modesty": [50, 100],
+        "fearfulness": [12, 27],
+        "anxiety": [10, 27],
+        "dependence": [10, 27],
+        "sentimentality": [8, 33],
+        "expressiveness": [6, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [11, 33],
+        "liveliness": [12, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [84, 27],
+        "organisation": [86, 27],
+        "diligence": [91, 33],
+        "perfectionism": [91, 33],
+        "prudence": [92, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [65, 39],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "dandere",
+      "name": {
+        "en": "Dandere",
+        "uk": "Дандере"
+      },
+      "description": {
+        "en": "Shrinks into the background around strangers, speaking in hushed tones and overthinking every social cue until they fade into the wallpaper. Once someone earns their trust, the quiet shell opens to reveal an unexpectedly warm, witty, and deeply attentive companion.",
+        "uk": "Губиться серед незнайомців, говорить пошепки й настільки боїться зайвої уваги, що буквально зливається зі стіною. Проте з тією єдиною людиною, якій довіряє, ця тиха оболонка розкривається теплим, дотепним і напрочуд щирим співрозмовником."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [78, 32],
+        "modesty": [88, 26],
+        "fearfulness": [79, 32],
+        "anxiety": [88, 26],
+        "dependence": [84, 32],
+        "sentimentality": [82, 26],
+        "expressiveness": [12, 26],
+        "socialBoldness": [4, 26],
+        "sociability": [8, 26],
+        "liveliness": [11, 32],
+        "forgiveness": [80, 32],
+        "gentleness": [84, 26],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [64, 38],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [59, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "deredere",
+      "name": {
+        "en": "Deredere",
+        "uk": "Дередере"
+      },
+      "description": {
+        "en": "Pure, unfiltered warmth with zero irony, zero hidden agenda, and an inexhaustible supply of hugs, praise, and bright optimism. They wear their heart openly on both sleeves and treat every encounter as a chance to make someone's day brighter.",
+        "uk": "Чисте, нерозбавлене тепло без жодної іронії, підтексту чи захисної маски — суцільна щирість, обійми й невичерпний оптимізм. Вони носять серце на долоні й перетворюють будь-яку зустріч на маленьке свято для кожного, хто опинився поруч."
+      },
+      "traits": {
+        "sincerity": [95, 26],
+        "fairness": [91, 32],
+        "greedAvoidance": [86, 32],
+        "modesty": [89, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [88, 26],
+        "expressiveness": [96, 26],
+        "socialBoldness": [89, 32],
+        "sociability": [94, 26],
+        "liveliness": [98, 26],
+        "forgiveness": [90, 26],
+        "gentleness": [95, 26],
+        "flexibility": [90, 32],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [57, 38],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [61, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "himedere",
+      "name": {
+        "en": "Himedere",
+        "uk": "Хімедере"
+      },
+      "description": {
+        "en": "Expects royal treatment, velvet carpets, and theatrical devotion regardless of whether they actually hold a noble title. Vain, demanding, and dramatic, they secretly melt the moment someone sees past the crown and cares for the lonely perfectionist underneath.",
+        "uk": "Вимагає королівського ставлення, компліментів і беззаперечного поклоніння незалежно від того, чи має хоч краплю блакитної крові. Гордовита, вибаглива й театральна, вона таємно тане, коли хтось бачить за короною вразливу й самотню натуру."
+      },
+      "traits": {
+        "sincerity": [6, 32],
+        "fairness": [6, 32],
+        "greedAvoidance": [6, 26],
+        "modesty": [4, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [61, 38],
+        "sentimentality": [50, 100],
+        "expressiveness": [88, 26],
+        "socialBoldness": [92, 26],
+        "sociability": [50, 100],
+        "liveliness": [86, 32],
+        "forgiveness": [13, 32],
+        "gentleness": [16, 32],
+        "flexibility": [10, 26],
+        "patience": [14, 26],
+        "organisation": [70, 38],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [88, 26],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "oujidere",
+      "name": {
+        "en": "Oujidere",
+        "uk": "Оджідере"
+      },
+      "description": {
+        "en": "Carries themselves like a storybook prince destined to dazzle crowds, bestow grand gestures, and command admiration from every room they enter. Beneath the pompous chivalry and towering ego sits a surprisingly earnest need to live up to their own gleaming legend.",
+        "uk": "Тримається як казковий принц, народжений засліплювати публіку, дарувати широкі жести й приймати захоплені погляди. За пишномовною галантністю та роздутим его ховається щире прагнення відповідати власному ідеальному образу."
+      },
+      "traits": {
+        "sincerity": [6, 32],
+        "fairness": [16, 32],
+        "greedAvoidance": [12, 26],
+        "modesty": [5, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [30, 38],
+        "sentimentality": [50, 100],
+        "expressiveness": [90, 26],
+        "socialBoldness": [96, 26],
+        "sociability": [87, 32],
+        "liveliness": [84, 26],
+        "forgiveness": [26, 38],
+        "gentleness": [24, 32],
+        "flexibility": [16, 26],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [76, 32],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [84, 26],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kamidere",
+      "name": {
+        "en": "Kamidere",
+        "uk": "Камідере"
+      },
+      "description": {
+        "en": "Operates with an unshakable god complex, utterly convinced their intellect, vision, and authority place them several tiers above ordinary mortals. They issue decrees rather than requests, yet can become shockingly generous to anyone clever enough to earn their respect.",
+        "uk": "Живе з непохитним комплексом бога, щиро переконаний, що власний інтелект і масштаб бачення ставлять його на кілька щаблів вище за смертних. Віддає накази замість прохань, але здатен на царську щедрість до тих, хто заслужив його повагу."
+      },
+      "traits": {
+        "sincerity": [14, 27],
+        "fairness": [10, 33],
+        "greedAvoidance": [4, 33],
+        "modesty": [2, 27],
+        "fearfulness": [8, 27],
+        "anxiety": [50, 100],
+        "dependence": [14, 33],
+        "sentimentality": [14, 33],
+        "expressiveness": [50, 100],
+        "socialBoldness": [98, 27],
+        "sociability": [89, 33],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [10, 27],
+        "flexibility": [6, 27],
+        "patience": [9, 33],
+        "organisation": [50, 100],
+        "diligence": [88, 27],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [82, 27],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "bakadere",
+      "name": {
+        "en": "Bakadere",
+        "uk": "Бакадере"
+      },
+      "description": {
+        "en": "Trips over flat floors, misreads obvious hints, and charges into every situation with hilarious, unguarded sincerity. What they lack in tactical foresight or neat organization, they make up for tenfold with infectious cheer and a completely guileless heart.",
+        "uk": "Спотикається на рівному місці, не помічає очевидних натяків і кидається в будь-яку авантюру з обеззброювальною щирістю. Те, чого їм бракує в розрахунку чи зібраності, вони з лишком компенсують заразливою добротою та чистим серцем."
+      },
+      "traits": {
+        "sincerity": [96, 26],
+        "fairness": [96, 32],
+        "greedAvoidance": [93, 32],
+        "modesty": [89, 32],
+        "fearfulness": [59, 38],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [94, 26],
+        "forgiveness": [90, 26],
+        "gentleness": [88, 26],
+        "flexibility": [50, 100],
+        "patience": [89, 32],
+        "organisation": [8, 26],
+        "diligence": [10, 32],
+        "perfectionism": [10, 26],
+        "prudence": [5, 26],
+        "aestheticAppreciation": [54, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "genkidere",
+      "name": {
+        "en": "Genkidere",
+        "uk": "Генкідере"
+      },
+      "description": {
+        "en": "A human espresso shot operating at maximum volume, dragging reluctant introverts into adventures before anyone has finished waking up. Unstoppable enthusiasm, athletic restlessness, and booming laughter turn every dull afternoon into a high-energy spectacle.",
+        "uk": "Живий заряд еспресо на максимальній гучності, який витягує похмурих інтровертів у пригоди ще до того, як ті встигли прокинутись. Невгамовний ентузіазм, рухливість і дзвінкий сміх перетворюють будь-який сірий день на вибухову пригоду."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [71, 38],
+        "greedAvoidance": [79, 32],
+        "modesty": [80, 32],
+        "fearfulness": [14, 26],
+        "anxiety": [10, 26],
+        "dependence": [19, 32],
+        "sentimentality": [28, 38],
+        "expressiveness": [98, 26],
+        "socialBoldness": [92, 26],
+        "sociability": [96, 26],
+        "liveliness": [99, 26],
+        "forgiveness": [71, 38],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [20, 26],
+        "aestheticAppreciation": [62, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tsuntsun",
+      "name": {
+        "en": "Tsuntsun",
+        "uk": "Цунцун"
+      },
+      "description": {
+        "en": "All thorns and almost zero thaw: stubborn, brusque, and fiercely allergic to sentimentality or soft compromises. They guard their independence like a fortress, offering rare, grudging respect only after months of proven competence and resilience.",
+        "uk": "Суцільні колючки й майже жодної відлиги: впертий, різкий і категорично нетерпимий до сентиментальності чи м'яких компромісів. Свою незалежність тримає як фортецю, даруючи скупу повагу лише тим, хто довго витримував його характер."
+      },
+      "traits": {
+        "sincerity": [39, 33],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [26, 33],
+        "anxiety": [24, 28],
+        "dependence": [10, 23],
+        "sentimentality": [14, 23],
+        "expressiveness": [28, 33],
+        "socialBoldness": [50, 100],
+        "sociability": [18, 23],
+        "liveliness": [29, 33],
+        "forgiveness": [12, 23],
+        "gentleness": [6, 23],
+        "flexibility": [8, 23],
+        "patience": [8, 23],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [71, 33],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [36, 33],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tsunshun",
+      "name": {
+        "en": "Tsunshun",
+        "uk": "Цуншун"
+      },
+      "description": {
+        "en": "Snaps defensively in the heat of the moment, then immediately collapses into private guilt and agonizing self-reproach over being too harsh. Caught between prickly reflex and tender conscience, they spend half their day wishing they could take back their sharpest lines.",
+        "uk": "Різко огризається в пориві розгубленості, а вже за мить провалюється у важкі докори сумління через власну грубість. Розриваючись між колючим рефлексом і вразливою совістю, половину дня шкодує про слова, сказані з переляку."
+      },
+      "traits": {
+        "sincerity": [66, 23],
+        "fairness": [50, 100],
+        "greedAvoidance": [67, 29],
+        "modesty": [50, 100],
+        "fearfulness": [93, 23],
+        "anxiety": [95, 20],
+        "dependence": [78, 23],
+        "sentimentality": [88, 20],
+        "expressiveness": [26, 29],
+        "socialBoldness": [29, 29],
+        "sociability": [26, 29],
+        "liveliness": [18, 20],
+        "forgiveness": [50, 100],
+        "gentleness": [26, 23],
+        "flexibility": [50, 100],
+        "patience": [22, 23],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [62, 29],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [42, 29],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tsunpure",
+      "name": {
+        "en": "Tsunpure",
+        "uk": "Цунпуре"
+      },
+      "description": {
+        "en": "Puts on a fierce, scolding front purely because genuine affection short-circuits their innocent, easily flustered brain. Every huffy protest is transparent theater, instantly betrayed by bright red cheeks and an earnest desire to do right by everyone.",
+        "uk": "Напускає на себе грізний і суворий вигляд лише тому, що щирі почуття миттєво закорочують її наївну й сором'язливу голову. Кожен сердитий протест — прозорий театр, який одразу видають палкий рум'янець і чиста доброта."
+      },
+      "traits": {
+        "sincerity": [90, 22],
+        "fairness": [88, 22],
+        "greedAvoidance": [85, 28],
+        "modesty": [82, 22],
+        "fearfulness": [84, 28],
+        "anxiety": [86, 22],
+        "dependence": [82, 28],
+        "sentimentality": [88, 22],
+        "expressiveness": [50, 100],
+        "socialBoldness": [24, 28],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [24, 28],
+        "organisation": [67, 32],
+        "diligence": [72, 32],
+        "perfectionism": [50, 100],
+        "prudence": [71, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [41, 32]
+      }
+    },
+    {
+      "id": "tsungire",
+      "name": {
+        "en": "Tsungire",
+        "uk": "Цунгіре"
+      },
+      "description": {
+        "en": "Runs on a hair-trigger temper where mild embarrassment or provocation detonates into volcanic, table-flipping fury. Beneath the loud explosions sits fierce, ride-or-die protectiveness that turns that exact same wrath on anyone who dares hurt their friends.",
+        "uk": "Живе з коротким запалом, де легка ніяковість чи провокація миттєво вибухають вулканічною люттю й гучними розносами. Але під цим шквалом ховається запекла відданість: ту саму бурю вони обрушать на будь-кого, хто образить їхніх близьких."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [42, 33],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [56, 33],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [94, 23],
+        "socialBoldness": [86, 23],
+        "sociability": [78, 28],
+        "liveliness": [70, 33],
+        "forgiveness": [10, 23],
+        "gentleness": [6, 23],
+        "flexibility": [10, 23],
+        "patience": [2, 23],
+        "organisation": [38, 33],
+        "diligence": [40, 33],
+        "perfectionism": [50, 100],
+        "prudence": [14, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [39, 33],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "tsunkuudere",
+      "name": {
+        "en": "Tsunkuudere",
+        "uk": "Куцундере"
+      },
+      "description": {
+        "en": "Combines razor-sharp intellectual detachment with dry, surgical sarcasm that slices through nonsense without ever raising their voice. Earning their approval feels like passing a brutal graduate defense—yet once you do, their loyalty is ironclad.",
+        "uk": "Поєднує крижану інтелектуальну відстороненість із сухим, хірургічним сарказмом, який ріже дурниці без жодного підвищення голосу. Заслужити їхнє схвалення важче, ніж захистити дисертацію, але здобута довіра тримається вічно."
+      },
+      "traits": {
+        "sincerity": [61, 39],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [12, 27],
+        "dependence": [14, 33],
+        "sentimentality": [12, 33],
+        "expressiveness": [12, 27],
+        "socialBoldness": [50, 100],
+        "sociability": [14, 27],
+        "liveliness": [50, 100],
+        "forgiveness": [19, 33],
+        "gentleness": [16, 27],
+        "flexibility": [18, 27],
+        "patience": [50, 100],
+        "organisation": [89, 33],
+        "diligence": [92, 33],
+        "perfectionism": [92, 27],
+        "prudence": [88, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [86, 27],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "hiyakasudere",
+      "name": {
+        "en": "Hiyakasudere",
+        "uk": "Хіякасудере"
+      },
+      "description": {
+        "en": "Turns affection into a relentless game of smug teasing, playful traps, and knowing smirks designed to make their target blush first. They thrive on banter and psychological ping-pong, secretly hoping someone will finally turn the tables on them.",
+        "uk": "Перетворює симпатію на нескінченну гру в підколи, хитрі пастки й самовдоволені посмішки, аби першим змусити співрозмовника почервоніти. Обожнює словесний пінг-понг і таємно мріє про того, хто нарешті зможе переграти їх у відповідь."
+      },
+      "traits": {
+        "sincerity": [14, 23],
+        "fairness": [22, 29],
+        "greedAvoidance": [50, 100],
+        "modesty": [24, 29],
+        "fearfulness": [50, 100],
+        "anxiety": [16, 23],
+        "dependence": [26, 34],
+        "sentimentality": [20, 29],
+        "expressiveness": [84, 23],
+        "socialBoldness": [94, 23],
+        "sociability": [85, 29],
+        "liveliness": [88, 23],
+        "forgiveness": [50, 100],
+        "gentleness": [26, 29],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [56, 34],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [77, 29],
+        "creativity": [80, 23],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "oradere",
+      "name": {
+        "en": "Oradere",
+        "uk": "Орадере"
+      },
+      "description": {
+        "en": "Swaggers in with delinquent bravado, rough street slang, and a permanent scowl that scares off polite company. Cross their threshold into the inner circle, though, and you find an old-school romantic who protects their people with fearless devotion.",
+        "uk": "Заходить із хуліганським гонором, грубим сленгом і похмурим поглядом, що миттєво відлякує чемну публіку. Проте для «своїх» за цією бронею відкривається старомодний романтик, готовий без страху йти напролом заради близьких."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [68, 29],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [6, 23],
+        "anxiety": [14, 23],
+        "dependence": [20, 29],
+        "sentimentality": [62, 29],
+        "expressiveness": [50, 100],
+        "socialBoldness": [94, 23],
+        "sociability": [71, 34],
+        "liveliness": [82, 29],
+        "forgiveness": [12, 29],
+        "gentleness": [14, 23],
+        "flexibility": [18, 29],
+        "patience": [16, 23],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [20, 23],
+        "aestheticAppreciation": [42, 34],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "mayadere",
+      "name": {
+        "en": "Mayadere",
+        "uk": "Маядере"
+      },
+      "description": {
+        "en": "Begins as a dangerous rival or ruthless antagonist before switching sides solely out of fierce devotion to one extraordinary person. Even after joining the heroes, their pragmatic, lethal instincts remain intact—and betrayal would be a fatal mistake.",
+        "uk": "Починає як небезпечний ворог або безжальний суперник, але змінює сторону виключно заради однієї людини. Навіть опинившись серед союзників, зберігає холодний хижий інстинкт — і зраду точно нікому не пробачить."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [12, 27],
+        "greedAvoidance": [18, 33],
+        "modesty": [50, 100],
+        "fearfulness": [8, 27],
+        "anxiety": [17, 33],
+        "dependence": [19, 33],
+        "sentimentality": [14, 33],
+        "expressiveness": [50, 100],
+        "socialBoldness": [82, 27],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [6, 27],
+        "gentleness": [12, 27],
+        "flexibility": [9, 33],
+        "patience": [8, 33],
+        "organisation": [50, 100],
+        "diligence": [84, 27],
+        "perfectionism": [50, 100],
+        "prudence": [86, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [78, 33]
+      }
+    },
+    {
+      "id": "goudere",
+      "name": {
+        "en": "Goudere",
+        "uk": "Годере"
+      },
+      "description": {
+        "en": "Demonstrates love through relentless, bulldozing over-eagerness, aggressively solving problems nobody asked them to touch. Their intentions are pure gold, yet their intense micromanagement and zero chill frequently steamroll right over personal boundaries.",
+        "uk": "Виявляє турботу через нестримну, напористу гіперопіку, буквально зносячи перешкоди й вирішуючи проблеми, про які їх навіть не просили. Наміри щирі й золоті, але залізний натиск і нульове відчуття міри часто змітають чужі кордони."
+      },
+      "traits": {
+        "sincerity": [67, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [51, 38],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [90, 26],
+        "socialBoldness": [88, 26],
+        "sociability": [86, 32],
+        "liveliness": [88, 32],
+        "forgiveness": [25, 32],
+        "gentleness": [50, 100],
+        "flexibility": [12, 26],
+        "patience": [18, 26],
+        "organisation": [92, 26],
+        "diligence": [98, 26],
+        "perfectionism": [90, 26],
+        "prudence": [89, 32],
+        "aestheticAppreciation": [35, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "shundere",
+      "name": {
+        "en": "Shundere",
+        "uk": "Шундере"
+      },
+      "description": {
+        "en": "Moves through the world under a perpetual personal raincloud, expecting rejection and quietly deflating at the tiniest hint of criticism. A single genuine compliment can lift them sky-high for days, though they will still wonder if they truly deserve it.",
+        "uk": "Ходить під власною дощовою хмарою, наперед готуючись до відмов і миттєво згасаючи від найменшого натяку на критику. Єдине тепле слово здатне окрилити їх на кілька днів, хоча всередині все одно жеврітиме сумнів у власній цінності."
+      },
+      "traits": {
+        "sincerity": [74, 37],
+        "fairness": [71, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [90, 26],
+        "fearfulness": [92, 32],
+        "anxiety": [96, 26],
+        "dependence": [90, 26],
+        "sentimentality": [86, 26],
+        "expressiveness": [18, 26],
+        "socialBoldness": [10, 26],
+        "sociability": [10, 32],
+        "liveliness": [6, 26],
+        "forgiveness": [73, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [40, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [54, 37]
+      }
+    },
+    {
+      "id": "yangire",
+      "name": {
+        "en": "Yangire",
+        "uk": "Янгіре"
+      },
+      "description": {
+        "en": "Switches from bright, breezy normalcy to chaotic, unsettling intensity in a split second—triggered not by romantic jealousy, but by old scars, pressure, or sudden frustration. Unpredictable and volatile, they keep everyone guessing which version will show up next.",
+        "uk": "Перемикається з безтурботної привітності в хаотичний, лякаючий зрив за долю секунди — і справа тут не в ревнощах, а в старих ранах, стресі чи раптовому подразнику. Непередбачувані й вибухові, вони тримають усіх у постійній напрузі."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [14, 27],
+        "greedAvoidance": [22, 33],
+        "modesty": [19, 33],
+        "fearfulness": [50, 100],
+        "anxiety": [82, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [62, 39],
+        "forgiveness": [6, 27],
+        "gentleness": [6, 27],
+        "flexibility": [10, 33],
+        "patience": [4, 27],
+        "organisation": [18, 27],
+        "diligence": [22, 33],
+        "perfectionism": [14, 33],
+        "prudence": [8, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [86, 27]
+      }
+    },
+    {
+      "id": "sadodere",
+      "name": {
+        "en": "Sadodere",
+        "uk": "Садодере"
+      },
+      "description": {
+        "en": "Sharp-tongued, composed provocateur who delights in pushing buttons, exposing weak spots, and watching people squirm under pressure. Their affection wears a wicked smile: the harder they test your nerve, the more intrigued they actually are.",
+        "uk": "Гострий на язик і холоднокровний провокатор, який отримує задоволення, натискаючи на болючі точки й спостерігаючи за чужим збентеженням. Їхня симпатія носить хижу посмішку: чим жорсткіше вони випробовують твої нерви, тим сильніший інтерес."
+      },
+      "traits": {
+        "sincerity": [10, 27],
+        "fairness": [14, 27],
+        "greedAvoidance": [14, 33],
+        "modesty": [12, 33],
+        "fearfulness": [10, 27],
+        "anxiety": [50, 100],
+        "dependence": [15, 33],
+        "sentimentality": [10, 27],
+        "expressiveness": [50, 100],
+        "socialBoldness": [92, 27],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [10, 27],
+        "gentleness": [3, 27],
+        "flexibility": [3, 33],
+        "patience": [11, 33],
+        "organisation": [50, 100],
+        "diligence": [71, 39],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [78, 33],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "dorodere",
+      "name": {
+        "en": "Dorodere",
+        "uk": "Дородере"
+      },
+      "description": {
+        "en": "Presents a spotless, honey-sweet exterior of polite smiles and gentle words while nursing a swirling cauldron of envy, grudges, and quiet schemes underneath. You only realize how muddy the waters run long after their polite sabotage has already worked.",
+        "uk": "Демонструє бездоганно милий, медовий фасад із ввічливих усмішок і лагідних фраз, але всередині вирує котел заздрощів, образ і тихих інтриг. Про справжню каламуть під цією гладкою поверхнею дізнаються, коли їхня гра вже зіграна."
+      },
+      "traits": {
+        "sincerity": [2, 26],
+        "fairness": [8, 26],
+        "greedAvoidance": [3, 31],
+        "modesty": [9, 31],
+        "fearfulness": [50, 100],
+        "anxiety": [80, 26],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [59, 37],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [5, 26],
+        "gentleness": [22, 31],
+        "flexibility": [20, 31],
+        "patience": [11, 31],
+        "organisation": [78, 31],
+        "diligence": [75, 31],
+        "perfectionism": [50, 100],
+        "prudence": [84, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [46, 37],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kekkondere",
+      "name": {
+        "en": "Kekkondere",
+        "uk": "Кеккондере"
+      },
+      "description": {
+        "en": "Treats the very first polite conversation as an official engagement, already picking wedding venues, family surnames, and retirement plans by Tuesday. Intense, earnest, and wildly premature, they sprint straight past casual dating into lifelong domesticity.",
+        "uk": "Сприймає першу ж ввічливу розмову як офіційні заручини й уже до вівторка обирає зал для весілля, спільне прізвище та дизайн вітальні. Палкі, серйозні й катастрофічно поспішні, вони перестрибують флірт одразу до планування спільного життя."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [60, 37],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [92, 32],
+        "anxiety": [95, 32],
+        "dependence": [96, 26],
+        "sentimentality": [96, 26],
+        "expressiveness": [86, 26],
+        "socialBoldness": [72, 37],
+        "sociability": [80, 32],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [60, 37],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [88, 26],
+        "diligence": [84, 26],
+        "perfectionism": [84, 32],
+        "prudence": [16, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [24, 32]
+      }
+    },
+    {
+      "id": "shindere",
+      "name": {
+        "en": "Shindere",
+        "uk": "Шіндере"
+      },
+      "description": {
+        "en": "Lives at operatic emotional voltage where love is an all-or-nothing vow and every parting feels like the end of the world. Dramatic, brooding, and fiercely intense, they turn ordinary relationships into high-stakes tragedies worthy of a gothic novel.",
+        "uk": "Живе на оперній емоційній напрузі, де кохання — це клятва на все життя, а найменша розлука звучить як кінець світу. Драматичні, похмурі й несамовито віддані, вони перетворюють буденні стосунки на готичну трагедію з максимальними ставками."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [40, 37],
+        "modesty": [50, 100],
+        "fearfulness": [97, 31],
+        "anxiety": [95, 26],
+        "dependence": [94, 26],
+        "sentimentality": [98, 26],
+        "expressiveness": [26, 37],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [14, 26],
+        "forgiveness": [27, 37],
+        "gentleness": [24, 31],
+        "flexibility": [25, 31],
+        "patience": [22, 31],
+        "organisation": [46, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [86, 26],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [80, 26]
+      }
+    },
+    {
+      "id": "kanedere",
+      "name": {
+        "en": "Kanedere",
+        "uk": "Канедере"
+      },
+      "description": {
+        "en": "Measures romance, prestige, and security with a gleaming mental spreadsheet, gravitating unabashedly toward wealth, status, and five-star comfort. Pragmatic to the bone, they argue that love fades fast when the bills pile up—so why not fall for luxury first?",
+        "uk": "Оцінює романтику, статус і надійність через бездоганний внутрішній калькулятор, відкрито тяжіючи до грошей, престижу й розкоші. Прагматичні до кісток, вони переконані, що почуття швидко гаснуть у побуті, тож краще одразу закохуватись у комфорт."
+      },
+      "traits": {
+        "sincerity": [14, 26],
+        "fairness": [3, 32],
+        "greedAvoidance": [2, 26],
+        "modesty": [12, 26],
+        "fearfulness": [21, 32],
+        "anxiety": [50, 100],
+        "dependence": [22, 32],
+        "sentimentality": [18, 26],
+        "expressiveness": [50, 100],
+        "socialBoldness": [74, 38],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [27, 38],
+        "patience": [50, 100],
+        "organisation": [84, 26],
+        "diligence": [50, 100],
+        "perfectionism": [83, 32],
+        "prudence": [88, 26],
+        "aestheticAppreciation": [76, 32],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [22, 32]
+      }
+    },
+    {
+      "id": "uzadere",
+      "name": {
+        "en": "Uzadere",
+        "uk": "Узадере"
+      },
+      "description": {
+        "en": "Clingy, chatterbox hurricane who hovers at zero personal distance, narrates every thought out loud, and refuses to take a subtle hint. Maddeningly persistent yet genuinely affectionate, they wear down even the coldest cynics through sheer affectionate volume.",
+        "uk": "Нав'язливий балакучий ураган, який ігнорує особистий простір, озвучує кожну думку вголос і принципово не розуміє тонких натяків. Нестерпно настирливі, але по-справжньому прихильні, вони пробивають навіть найтовстішу кригу голосною наполегливістю."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [69, 38],
+        "greedAvoidance": [67, 38],
+        "modesty": [24, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [86, 26],
+        "sentimentality": [50, 100],
+        "expressiveness": [99, 26],
+        "socialBoldness": [92, 26],
+        "sociability": [98, 26],
+        "liveliness": [94, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [46, 38],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [18, 26],
+        "diligence": [14, 32],
+        "perfectionism": [22, 32],
+        "prudence": [10, 26],
+        "aestheticAppreciation": [62, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "byoukidere",
+      "name": {
+        "en": "Byoukidere",
+        "uk": "Бьокідере"
+      },
+      "description": {
+        "en": "Delicate, wistful, and perpetually wrapped in a quiet aura of fragility, turning every chilly breeze or missed message into a poignant scene. Their gentle melancholy awakens fierce protective instincts in everyone around them, drawing people in through tender vulnerability.",
+        "uk": "Крихкі, задумливі й огорнуті тихою аурою вразливості, де кожен холодний вітер чи пропущене повідомлення стають щемливою драмою. Їхня лагідна меланхолія миттєво пробуджує в оточенні інстинкт захисту та бажання берегти їх від світу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [78, 32],
+        "fearfulness": [94, 26],
+        "anxiety": [94, 26],
+        "dependence": [95, 26],
+        "sentimentality": [92, 26],
+        "expressiveness": [15, 32],
+        "socialBoldness": [12, 26],
+        "sociability": [18, 32],
+        "liveliness": [10, 26],
+        "forgiveness": [78, 32],
+        "gentleness": [86, 26],
+        "flexibility": [50, 100],
+        "patience": [77, 32],
+        "organisation": [41, 38],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [70, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "nemudere",
+      "name": {
+        "en": "Nemudere",
+        "uk": "Немудере"
+      },
+      "description": {
+        "en": "Runs permanently on five percent battery, drifting from pillow to couch with half-closed eyes and minimalist one-word answers. Almost nothing is worth getting up for—except the rare person whose presence somehow makes staying awake feel worthwhile.",
+        "uk": "Постійно працює на п'яти відсотках заряду, перетікаючи з подушки на диван із напівзаплющеними очима й односкладовими відповідями. Майже ніщо у світі не варте зайвого руху — крім тієї єдиної людини, заради якої хочеться прокинутися."
+      },
+      "traits": {
+        "sincerity": [72, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [18, 26],
+        "dependence": [25, 32],
+        "sentimentality": [50, 100],
+        "expressiveness": [10, 26],
+        "socialBoldness": [14, 32],
+        "sociability": [13, 32],
+        "liveliness": [4, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [80, 26],
+        "flexibility": [50, 100],
+        "patience": [90, 26],
+        "organisation": [12, 26],
+        "diligence": [6, 26],
+        "perfectionism": [14, 32],
+        "prudence": [8, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [58, 38]
+      }
+    },
+    {
+      "id": "hinedere",
+      "name": {
+        "en": "Hinedere",
+        "uk": "Хінедере"
+      },
+      "description": {
+        "en": "World-weary cynic who rolls their eyes at grand speeches, mocks naive optimism, and assumes every silver lining hides a catch. Yet beneath the bitter contrarianism lies a battered idealist who secretly aches to be proven wrong by someone genuine.",
+        "uk": "Втомлений від світу цинік, який закочує очі від пафосних промов, висміює наївний оптимізм і всюди бачить підступ. Проте за колючим скепсисом ховається поранений ідеаліст, який таємно мріє, щоб хтось щирий довів йому протилежне."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [47, 34],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [24, 29],
+        "expressiveness": [24, 29],
+        "socialBoldness": [19, 29],
+        "sociability": [16, 23],
+        "liveliness": [14, 23],
+        "forgiveness": [12, 23],
+        "gentleness": [16, 23],
+        "flexibility": [13, 29],
+        "patience": [19, 29],
+        "organisation": [61, 34],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [80, 29],
+        "inquisitiveness": [82, 23],
+        "creativity": [50, 100],
+        "unconventionality": [82, 23]
+      }
+    },
+    {
+      "id": "darudere",
+      "name": {
+        "en": "Darudere",
+        "uk": "Дарудере"
+      },
+      "description": {
+        "en": "Perpetually unbothered slacker who treats ambition, deadlines, and drama as exhausting wastes of oxygen. They groan at the slightest chore, yet when someone they genuinely love is in real trouble, they drop the laziness and handle it with startling competence.",
+        "uk": "Хронічно розслаблений ледар, для якого амбіції, дедлайни й зайва метушня — марна трата кисню. Вони стогнуть від найдрібнішого прохання, але коли близькій людині справді потрібна допомога, миттєво збираються й вирішують усе без зайвих слів."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [68, 38],
+        "fearfulness": [14, 26],
+        "anxiety": [8, 26],
+        "dependence": [22, 32],
+        "sentimentality": [20, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [21, 32],
+        "sociability": [21, 32],
+        "liveliness": [14, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [88, 26],
+        "organisation": [8, 26],
+        "diligence": [4, 26],
+        "perfectionism": [6, 26],
+        "prudence": [12, 32],
+        "aestheticAppreciation": [62, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "hajidere",
+      "name": {
+        "en": "Hajidere",
+        "uk": "Хаджідере"
+      },
+      "description": {
+        "en": "Turns bright crimson and loses all ability to form coherent sentences the instant their crush glances in their direction. Painfully self-conscious yet endlessly sweet, they rehearse simple greetings twenty times in their head and still stammer on word one.",
+        "uk": "Спалахує яскравим рум'янцем і втрачає дар мови тієї ж секунди, коли симпатична людина просто гляне в їхній бік. Болісно сором'язливі й зворушливо ніжні, вони двадцять разів репетирують звичайне «привіт» і все одно збиваються на першому слові."
+      },
+      "traits": {
+        "sincerity": [90, 26],
+        "fairness": [50, 100],
+        "greedAvoidance": [88, 32],
+        "modesty": [94, 26],
+        "fearfulness": [96, 32],
+        "anxiety": [96, 26],
+        "dependence": [97, 32],
+        "sentimentality": [90, 26],
+        "expressiveness": [14, 26],
+        "socialBoldness": [3, 26],
+        "sociability": [6, 32],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [88, 26],
+        "flexibility": [50, 100],
+        "patience": [88, 32],
+        "organisation": [64, 38],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [40, 38]
+      }
+    },
+    {
+      "id": "mukuchidere",
+      "name": {
+        "en": "Mukuchidere",
+        "uk": "Мукучідере"
+      },
+      "description": {
+        "en": "Almost completely silent, communicating through tiny nods, handwritten notes, sleeve tugs, and calm, steady eye contact. Words feel noisy and redundant to them; their deepest affection is spoken through quiet presence and noticing what nobody else sees.",
+        "uk": "Майже не користується словами, спілкуючись легкими кивками, короткими записками, дотиком до рукава та спокійним поглядом. Зайві розмови здаються їм шумом: свою прихильність вони доводять тихою присутністю й уважністю до деталей."
+      },
+      "traits": {
+        "sincerity": [72, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [74, 38],
+        "modesty": [86, 26],
+        "fearfulness": [36, 38],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [2, 26],
+        "socialBoldness": [10, 26],
+        "sociability": [8, 26],
+        "liveliness": [16, 26],
+        "forgiveness": [75, 32],
+        "gentleness": [82, 32],
+        "flexibility": [50, 100],
+        "patience": [94, 26],
+        "organisation": [80, 32],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [86, 26],
+        "aestheticAppreciation": [68, 38],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "nyandere",
+      "name": {
+        "en": "Nyandere",
+        "uk": "Няндере"
+      },
+      "description": {
+        "en": "Embodies pure feline independence: playful, curious, and affectionate strictly on their own unpredictable schedule. Try to chase them and they vanish to a high shelf; ignore them for ten minutes and they curl right beside you demanding undivided attention.",
+        "uk": "Втілює чисту котячу незалежність: грайливі, допитливі й лагідні виключно за власним непередбачуваним графіком. Спробуєш наздогнати — зникнуть на високій полиці; займешся своїми справами — самі прийдуть і вимагатимуть уваги."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [53, 29],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [39, 29],
+        "anxiety": [31, 29],
+        "dependence": [14, 20],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [74, 24],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [26, 24],
+        "patience": [50, 100],
+        "organisation": [18, 20],
+        "diligence": [26, 29],
+        "perfectionism": [20, 24],
+        "prudence": [24, 24],
+        "aestheticAppreciation": [77, 24],
+        "inquisitiveness": [84, 20],
+        "creativity": [76, 24],
+        "unconventionality": [86, 20]
+      }
+    },
+    {
+      "id": "inudere",
+      "name": {
+        "en": "Inudere",
+        "uk": "Інудере"
+      },
+      "description": {
+        "en": "Radiates unmistakable golden-retriever devotion, zero poker face, and tail-wagging joy every time their favorite person walks through the door. Fiercely loyal, eager for praise, and transparently honest, they forgive fast and love with their whole being.",
+        "uk": "Випромінює безпомилкову відданість золотистого ретривера, нульовий покерфейс і щире захоплення щоразу, коли близька людина заходить у кімнату. Вірні, відкриті до похвали й безмежно чесні, вони швидко пробачають і люблять усім серцем."
+      },
+      "traits": {
+        "sincerity": [98, 26],
+        "fairness": [88, 32],
+        "greedAvoidance": [90, 32],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [88, 26],
+        "sentimentality": [90, 26],
+        "expressiveness": [91, 32],
+        "socialBoldness": [94, 32],
+        "sociability": [92, 26],
+        "liveliness": [94, 26],
+        "forgiveness": [96, 26],
+        "gentleness": [92, 26],
+        "flexibility": [50, 100],
+        "patience": [94, 32],
+        "organisation": [56, 38],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [37, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "bodere",
+      "name": {
+        "en": "Bodere",
+        "uk": "Бодере"
+      },
+      "description": {
+        "en": "Gets so overwhelmed by romantic tension or sudden closeness that their fight-or-flight reflex misfires into panicked flailing and comical defensiveness. They don't mean to push people away—their shyness simply hits the emergency eject button before their brain catches up.",
+        "uk": "Настільки губиться від романтичної напруги чи раптової близькості, що рефлекс самозахисту спрацьовує панічним спротивом і незграбною обороною. Вони зовсім не хочуть відштовхувати — просто сором'язливість тисне на стоп-кран раніше за розум."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [82, 23],
+        "fearfulness": [86, 23],
+        "anxiety": [92, 23],
+        "dependence": [85, 29],
+        "sentimentality": [89, 29],
+        "expressiveness": [18, 29],
+        "socialBoldness": [6, 23],
+        "sociability": [19, 29],
+        "liveliness": [24, 29],
+        "forgiveness": [50, 100],
+        "gentleness": [22, 29],
+        "flexibility": [25, 29],
+        "patience": [18, 23],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [24, 29],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [41, 33],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kagedere",
+      "name": {
+        "en": "Kagedere",
+        "uk": "Кагедере"
+      },
+      "description": {
+        "en": "Watches quietly from the sidelines, blending into the shadows while tracking every shift in the room and fixing problems anonymously. They never ask for applause or center stage, finding quiet fulfillment in keeping the people they care about safe from afar.",
+        "uk": "Спостерігає з тіні, непомітно тримаючи в полі зору кожну дрібницю й вирішуючи чужі проблеми анонімно. Їм не потрібні оплески чи центр уваги — достатньо знати, що люди, якими вони опікуються здалеку, у повній безпеці."
+      },
+      "traits": {
+        "sincerity": [77, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [94, 26],
+        "fearfulness": [33, 38],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [8, 26],
+        "socialBoldness": [12, 26],
+        "sociability": [5, 26],
+        "liveliness": [9, 32],
+        "forgiveness": [50, 100],
+        "gentleness": [70, 38],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [88, 26],
+        "diligence": [87, 32],
+        "perfectionism": [81, 32],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [75, 32],
+        "inquisitiveness": [82, 26],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "yowadere",
+      "name": {
+        "en": "Yowadere",
+        "uk": "Йовадере"
+      },
+      "description": {
+        "en": "Timid, soft-spoken peacemaker who apologizes even when someone else bumps into them and avoids confrontation at almost any cost. Easily intimidated by loud voices, they offer extraordinary gentleness, patience, and quiet emotional refuge.",
+        "uk": "Боязкий і тихий миротворець, який вибачається навіть тоді, коли на нього самого наступили, і за будь-яку ціну уникає конфліктів. Їх легко налякати різким тоном, зате поруч із ними панують виняткова ніжність, терпіння й душевний спокій."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [90, 32],
+        "greedAvoidance": [90, 32],
+        "modesty": [92, 26],
+        "fearfulness": [96, 26],
+        "anxiety": [92, 26],
+        "dependence": [97, 32],
+        "sentimentality": [95, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [5, 26],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [93, 32],
+        "gentleness": [98, 26],
+        "flexibility": [92, 26],
+        "patience": [92, 26],
+        "organisation": [57, 38],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [46, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "fushigidere",
+      "name": {
+        "en": "Fushigidere",
+        "uk": "Фушігідере"
+      },
+      "description": {
+        "en": "Drifts through daily life on surreal dream-logic, asking bizarre midnight questions and noticing cosmic patterns nobody else perceives. Charming, eccentric, and slightly unmoored from ordinary routine, they make reality feel like a strange, enchanting fairytale.",
+        "uk": "Пливе крізь буденність за законами дивної сновидної логіки, ставлячи несподівані питання й помічаючи візерунки, невидимі іншим. Загадкові, ексцентричні й трохи відірвані від землі, вони перетворюють звичайний день на химерну казку."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [68, 36],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [38, 36],
+        "sentimentality": [50, 100],
+        "expressiveness": [28, 31],
+        "socialBoldness": [50, 100],
+        "sociability": [28, 36],
+        "liveliness": [50, 100],
+        "forgiveness": [74, 36],
+        "gentleness": [50, 100],
+        "flexibility": [70, 36],
+        "patience": [50, 100],
+        "organisation": [14, 25],
+        "diligence": [28, 36],
+        "perfectionism": [22, 31],
+        "prudence": [20, 25],
+        "aestheticAppreciation": [94, 25],
+        "inquisitiveness": [94, 25],
+        "creativity": [96, 25],
+        "unconventionality": [99, 25]
+      }
+    },
+    {
+      "id": "chuunidere",
+      "name": {
+        "en": "Chuunidere",
+        "uk": "Чунідере"
+      },
+      "description": {
+        "en": "Dramatically proclaims cursed powers, secret destinies, and shadowy prophecies in theatrical monologues—until someone compliments them sincerely and the entire dark-lord persona collapses into mortified blushing. Pure imagination wrapped in endearing adolescent bravado.",
+        "uk": "Пафосно проголошує прокляті сили, таємні пророцтва й битви з темрявою у театральних монологах — аж поки щирий комплімент миттєво не зносить маску володаря пітьми, лишаючи розгублений рум'янець. Суцільна фантазія й зворушливий артистизм."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [18, 26],
+        "fearfulness": [50, 100],
+        "anxiety": [72, 31],
+        "dependence": [50, 100],
+        "sentimentality": [71, 37],
+        "expressiveness": [92, 26],
+        "socialBoldness": [73, 37],
+        "sociability": [76, 31],
+        "liveliness": [50, 100],
+        "forgiveness": [60, 37],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [20, 26],
+        "diligence": [30, 37],
+        "perfectionism": [50, 100],
+        "prudence": [16, 26],
+        "aestheticAppreciation": [93, 31],
+        "inquisitiveness": [91, 31],
+        "creativity": [98, 26],
+        "unconventionality": [98, 26]
+      }
+    },
+    {
+      "id": "koakumadere",
+      "name": {
+        "en": "Koakumadere",
+        "uk": "Коакумадере"
+      },
+      "description": {
+        "en": "Playful little devil who wraps people around their finger with effortless charm, sly winks, and mischievously timed favors. They treat social dynamics like a lively chess game—never truly cruel, just endlessly amused by staying three moves ahead.",
+        "uk": "Чарівне чортеня, яке легко крутить людьми за допомогою невимушеного шарму, хитрих поглядів і вчасно підкинутих провокацій. Сприймає спілкування як азартну шахову партію: без справжньої жорстокості, але з насолодою від переваги на три ходи вперед."
+      },
+      "traits": {
+        "sincerity": [6, 27],
+        "fairness": [18, 33],
+        "greedAvoidance": [18, 27],
+        "modesty": [18, 27],
+        "fearfulness": [50, 100],
+        "anxiety": [14, 27],
+        "dependence": [50, 100],
+        "sentimentality": [22, 33],
+        "expressiveness": [88, 27],
+        "socialBoldness": [96, 27],
+        "sociability": [94, 33],
+        "liveliness": [90, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [33, 39],
+        "patience": [50, 100],
+        "organisation": [62, 39],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [78, 33],
+        "inquisitiveness": [50, 100],
+        "creativity": [84, 27],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "kitsunedere",
+      "name": {
+        "en": "Kitsunedere",
+        "uk": "Кіцунедере"
+      },
+      "description": {
+        "en": "Wears an enigmatic, polite smile and speaks in layered riddles, testing everyone's true motives before revealing a single real card. Cool, clever, and subtly mischievous, they reward sharp minds with rare, intoxicating honesty.",
+        "uk": "Носить загадкову ввічливу посмішку й говорить багатошаровими натяками, перевіряючи чужі мотиви задовго до того, як відкрити власні карти. Розумні, витончені й по-лисячому хитрі, вони дарують справжню щирість лише тим, хто розгадає їхню гру."
+      },
+      "traits": {
+        "sincerity": [8, 26],
+        "fairness": [19, 32],
+        "greedAvoidance": [15, 32],
+        "modesty": [50, 100],
+        "fearfulness": [14, 32],
+        "anxiety": [14, 26],
+        "dependence": [14, 32],
+        "sentimentality": [22, 32],
+        "expressiveness": [42, 38],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [41, 38],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [92, 26],
+        "aestheticAppreciation": [93, 32],
+        "inquisitiveness": [92, 26],
+        "creativity": [86, 26],
+        "unconventionality": [88, 26]
+      }
+    },
+    {
+      "id": "osamadere",
+      "name": {
+        "en": "Osamadere",
+        "uk": "Осамадере"
+      },
+      "description": {
+        "en": "Commands any room with benevolent, sovereign authority, expecting loyalty and discipline while gladly carrying the weight of every hard decision. Bossy and unapologetically hierarchical, they genuinely believe great leadership is the highest form of care.",
+        "uk": "Тримає простір із великодушним авторитетом монарха: очікує дисципліни та вірності, але без вагань бере на себе відповідальність за найважчі рішення. Владні й ієрархічні, вони щиро вірять, що сильне лідерство — це найвища форма турботи."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [8, 27],
+        "fearfulness": [8, 27],
+        "anxiety": [10, 33],
+        "dependence": [15, 33],
+        "sentimentality": [50, 100],
+        "expressiveness": [83, 33],
+        "socialBoldness": [98, 27],
+        "sociability": [85, 33],
+        "liveliness": [83, 33],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [14, 27],
+        "patience": [50, 100],
+        "organisation": [90, 27],
+        "diligence": [92, 27],
+        "perfectionism": [87, 33],
+        "prudence": [86, 27],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [58, 39]
+      }
+    },
+    {
+      "id": "kibishidere",
+      "name": {
+        "en": "Kibishidere",
+        "uk": "Кібішідере"
+      },
+      "description": {
+        "en": "Expresses deep care through exacting standards, crisp schedules, and merciless constructive feedback that leaves no room for sloppy excuses. Beneath the stern mentor's clipboard beats a proud, fiercely invested heart rooting for your greatness.",
+        "uk": "Проявляє турботу через безкомпромісні стандарти, чіткий розклад і гостру конструктивну критику без жодних поблажок до ліні. За суворим поглядом вимогливого наставника б'ється горде серце, яке по-справжньому вболіває за твій злет."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [88, 26],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [14, 32],
+        "dependence": [14, 32],
+        "sentimentality": [13, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [47, 38],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [16, 32],
+        "gentleness": [12, 26],
+        "flexibility": [12, 26],
+        "patience": [22, 32],
+        "organisation": [96, 26],
+        "diligence": [96, 26],
+        "perfectionism": [98, 26],
+        "prudence": [94, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [46, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "megadere",
+      "name": {
+        "en": "Megadere",
+        "uk": "Мегадере"
+      },
+      "description": {
+        "en": "A one-person fan club operating at stadium volume, placing their beloved on a blinding pedestal and celebrating their every breath as a miracle. Boundlessly enthusiastic and gloriously unsubtle, they turn everyday admiration into a glittering festival.",
+        "uk": "Фан-клуб в одній особі на повну потужність: зводить кохану людину на сяючий п'єдестал і святкує кожен її жест як справжнє диво. Нестримно захоплені й абсолютно позбавлені напівтонів, вони перетворюють обожнювання на суцільний феєрверк."
+      },
+      "traits": {
+        "sincerity": [74, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [85, 32],
+        "anxiety": [87, 32],
+        "dependence": [95, 26],
+        "sentimentality": [98, 26],
+        "expressiveness": [98, 26],
+        "socialBoldness": [93, 32],
+        "sociability": [88, 26],
+        "liveliness": [96, 26],
+        "forgiveness": [92, 26],
+        "gentleness": [84, 32],
+        "flexibility": [80, 32],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [16, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [61, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "gyarudere",
+      "name": {
+        "en": "Gyarudere",
+        "uk": "Гярудере"
+      },
+      "description": {
+        "en": "Dazzles with bold fashion, loud confidence, and trend-setting street energy that makes conservative bystanders underestimate them immediately. Behind the flashy nails and fearless banter hides a surprisingly warm, loyal, and fiercely down-to-earth friend.",
+        "uk": "Вражає сміливим стилем, гучною впевненістю та яскравою вуличною енергією, через яку консервативні спостерігачі часто їх недооцінюють. За ефектним образом і безстрашним фліртом ховається напрочуд теплий, вірний і приземлений друг."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [53, 36],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [14, 25],
+        "dependence": [50, 100],
+        "sentimentality": [31, 36],
+        "expressiveness": [94, 25],
+        "socialBoldness": [96, 25],
+        "sociability": [98, 25],
+        "liveliness": [94, 25],
+        "forgiveness": [71, 36],
+        "gentleness": [50, 100],
+        "flexibility": [69, 36],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [24, 30],
+        "aestheticAppreciation": [88, 25],
+        "inquisitiveness": [68, 36],
+        "creativity": [68, 36],
+        "unconventionality": [74, 36]
+      }
+    },
+    {
+      "id": "ojoudere",
+      "name": {
+        "en": "Ojoudere",
+        "uk": "Одзьодере"
+      },
+      "description": {
+        "en": "Radiates sheltered aristocratic poise, flawless etiquette, and porcelain-teacup elegance untouched by mundane rough edges. Sometimes hilariously out of touch with ordinary life, they pair regal pride with earnest curiosity and refined kindness.",
+        "uk": "Випромінює вишукану аристократичну виправку, бездоганні манери й порцелянову елегантність, далеку від грубої буденності. Подекуди кумедно відірвані від звичайного побуту, вони поєднують шляхетну гордість із щирою ввічливістю та цікавістю до світу."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [16, 23],
+        "modesty": [20, 23],
+        "fearfulness": [50, 100],
+        "anxiety": [54, 33],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [59, 33],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [68, 33],
+        "gentleness": [80, 23],
+        "flexibility": [61, 33],
+        "patience": [50, 100],
+        "organisation": [92, 23],
+        "diligence": [85, 28],
+        "perfectionism": [88, 23],
+        "prudence": [84, 23],
+        "aestheticAppreciation": [94, 23],
+        "inquisitiveness": [65, 33],
+        "creativity": [50, 100],
+        "unconventionality": [70, 33]
+      }
+    },
+    {
+      "id": "tennendere",
+      "name": {
+        "en": "Tennendere",
+        "uk": "Теннендере"
+      },
+      "description": {
+        "en": "Drops deadpan absurdities and surreal observations with complete, unblinking sincerity, leaving everyone wondering if they are a comedic genius or an alien visitor. Effortlessly serene and immune to embarrassment, they charm people simply by being gloriously themselves.",
+        "uk": "Видає абсурдні фрази й несподівані спостереження з таким незворушно щирим обличчям, що всі гадають: перед ними геній комедії чи прибулець. Невимушено спокійні й позбавлені ніяковості, вони закохують у себе просто своєю дивакуватою природністю."
+      },
+      "traits": {
+        "sincerity": [96, 27],
+        "fairness": [87, 33],
+        "greedAvoidance": [84, 33],
+        "modesty": [82, 33],
+        "fearfulness": [50, 100],
+        "anxiety": [10, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [42, 39],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [83, 33],
+        "flexibility": [86, 33],
+        "patience": [86, 27],
+        "organisation": [14, 27],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [12, 27],
+        "aestheticAppreciation": [86, 33],
+        "inquisitiveness": [50, 100],
+        "creativity": [88, 27],
+        "unconventionality": [94, 27]
+      }
+    },
+    {
+      "id": "riajudere",
+      "name": {
+        "en": "Riajudere",
+        "uk": "Ріадзюдере"
+      },
+      "description": {
+        "en": "Effortlessly thriving, sun-kissed normie who juggles thriving friendships, weekend plans, and balanced confidence without breaking a sweat. Grounded, upbeat, and allergic to melodrama, they bring refreshing real-world warmth to overcomplicated lives.",
+        "uk": "Сонячний і гармонійний улюбленець долі, який без жодного напруження поєднує коло друзів, насичені вихідні та здорову впевненість у собі. Приземлені, життєрадісні й байдужі до зайвої драми, вони приносять свіже повітря в переускладнені життя."
+      },
+      "traits": {
+        "sincerity": [72, 38],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [12, 26],
+        "dependence": [50, 100],
+        "sentimentality": [20, 32],
+        "expressiveness": [88, 32],
+        "socialBoldness": [88, 26],
+        "sociability": [96, 26],
+        "liveliness": [92, 26],
+        "forgiveness": [50, 100],
+        "gentleness": [78, 32],
+        "flexibility": [76, 32],
+        "patience": [77, 32],
+        "organisation": [82, 26],
+        "diligence": [78, 32],
+        "perfectionism": [50, 100],
+        "prudence": [78, 32],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [14, 26]
+      }
+    },
+    {
+      "id": "otakudere",
+      "name": {
+        "en": "Otakudere",
+        "uk": "Отакудере"
+      },
+      "description": {
+        "en": "Shy until someone mentions their favorite niche—then erupts into a passionate, encyclopedic monologue packed with deep lore, frame-by-frame trivia, and boundless joy. Sharing their beloved obsession is the highest form of trust and intimacy they know.",
+        "uk": "Мовчазні, поки хтось не зачепить їхню улюблену тему — і тоді проривається пристрасний енциклопедичний монолог із глибоким лором і сотнями деталей. Поділитися власним захопленням для них — найвищий прояв довіри й близькості."
+      },
+      "traits": {
+        "sincerity": [77, 29],
+        "fairness": [78, 29],
+        "greedAvoidance": [78, 29],
+        "modesty": [71, 34],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [56, 34],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [20, 23],
+        "sociability": [16, 23],
+        "liveliness": [26, 34],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [65, 34],
+        "patience": [50, 100],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [84, 23],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [86, 23],
+        "inquisitiveness": [98, 23],
+        "creativity": [92, 23],
+        "unconventionality": [92, 23]
+      }
+    },
+    {
+      "id": "undere",
+      "name": {
+        "en": "Undere",
+        "uk": "Ундере"
+      },
+      "description": {
+        "en": "Nods warmly to virtually everything their favorite person suggests, radiating effortless harmony and boundless supportive agreement. Conflict feels alien to them; their deepest joy comes from being the soft, steady echo that makes their partner feel invincible.",
+        "uk": "Тепло погоджується майже на кожну ідею близької людини, випромінюючи безмежну злагоду й безумовну підтримку. Конфлікти їм чужі: найбільше щастя для них — бути тим лагідним і надійним тилом, поруч із яким партнер почувається непереможним."
+      },
+      "traits": {
+        "sincerity": [86, 26],
+        "fairness": [81, 31],
+        "greedAvoidance": [85, 31],
+        "modesty": [79, 31],
+        "fearfulness": [66, 37],
+        "anxiety": [73, 37],
+        "dependence": [88, 26],
+        "sentimentality": [50, 100],
+        "expressiveness": [50, 100],
+        "socialBoldness": [24, 31],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [96, 26],
+        "gentleness": [96, 26],
+        "flexibility": [99, 26],
+        "patience": [94, 26],
+        "organisation": [60, 37],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [30, 37],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "mamadere",
+      "name": {
+        "en": "Mamadere",
+        "uk": "Мамадере"
+      },
+      "description": {
+        "en": "Instinctively straightens crooked collars, packs warm lunches, and quietly keeps an entire chaotic group fed, rested, and emotionally grounded. Gentle yet firmly practical, they turn every messy space into a safe harbor where everyone can breathe.",
+        "uk": "Інстинктивно поправляє збитий комірець, пакує теплий обід і непомітно тримає всю хаотичну компанію ситою, відпочилою та врівноваженою. Лагідні, але по-діловому зібрані, вони перетворюють будь-який простір на затишну гавань."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [88, 26],
+        "greedAvoidance": [91, 32],
+        "modesty": [89, 32],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [90, 26],
+        "expressiveness": [50, 100],
+        "socialBoldness": [50, 100],
+        "sociability": [50, 100],
+        "liveliness": [59, 38],
+        "forgiveness": [95, 32],
+        "gentleness": [96, 26],
+        "flexibility": [88, 32],
+        "patience": [94, 26],
+        "organisation": [94, 26],
+        "diligence": [92, 26],
+        "perfectionism": [86, 32],
+        "prudence": [86, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [39, 38]
+      }
+    },
+    {
+      "id": "oneedere",
+      "name": {
+        "en": "Oneedere",
+        "uk": "Онеедере"
+      },
+      "description": {
+        "en": "Carries calm, composed older-sibling grace—blending warm encouragement, gentle teasing, and steady real-world wisdom without ever sounding preachy. People naturally lean on their shoulder because they stay poised when everyone else panics.",
+        "uk": "Несе в собі спокійну, впевнену грацію старшої сестри: поєднує теплу підтримку, лагідні підколи й тверезу життєву мудрість без занудних нотацій. На їхнє плече тягне спертися, бо вони зберігають рівновагу, коли решта панікує."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [72, 34],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [18, 23],
+        "dependence": [50, 100],
+        "sentimentality": [72, 29],
+        "expressiveness": [78, 29],
+        "socialBoldness": [82, 23],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [79, 29],
+        "gentleness": [86, 23],
+        "flexibility": [86, 29],
+        "patience": [92, 23],
+        "organisation": [82, 23],
+        "diligence": [87, 29],
+        "perfectionism": [76, 29],
+        "prudence": [88, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [57, 34],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "imoutodere",
+      "name": {
+        "en": "Imoutodere",
+        "uk": "Імотодере"
+      },
+      "description": {
+        "en": "Spirited, cheeky younger-sibling energy that bounces between clinging for attention, pouting dramatically, and playfully competing for the spotlight. Demanding yet irresistibly affectionate, they expect to be spoiled while fiercely defending their favorite people.",
+        "uk": "Жвава, пустотлива енергія молодшої сестри, яка миттєво перескакує від вимоги уваги й демонстративних образ до веселого суперництва. Примхливі, але непереборно лагідні, вони люблять, коли їх балують, і запекло захищають своїх."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [58, 33],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [76, 28],
+        "anxiety": [79, 28],
+        "dependence": [90, 23],
+        "sentimentality": [84, 23],
+        "expressiveness": [94, 23],
+        "socialBoldness": [85, 28],
+        "sociability": [80, 28],
+        "liveliness": [92, 23],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [26, 28],
+        "organisation": [22, 28],
+        "diligence": [22, 28],
+        "perfectionism": [50, 100],
+        "prudence": [16, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [50, 100],
+        "unconventionality": [59, 33]
+      }
+    },
+    {
+      "id": "seishundere",
+      "name": {
+        "en": "Seishundere",
+        "uk": "Сейшундере"
+      },
+      "description": {
+        "en": "Burns with golden-hour idealism, rooftop speeches about teamwork, and unshakable faith that sweat, friendship, and grit can conquer any mountain. Earnest to the point of glorious melodrama, they inspire even jaded bystanders to run a little faster.",
+        "uk": "Палає юнацьким ідеалізмом, промовами на даху про силу дружби й непохитною вірою в те, що наполегливість здолає будь-яку вершину. Щирі до благородного пафосу, вони заряджають вірою навіть втомлених скептиків поруч."
+      },
+      "traits": {
+        "sincerity": [96, 27],
+        "fairness": [94, 27],
+        "greedAvoidance": [83, 33],
+        "modesty": [84, 33],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [86, 27],
+        "expressiveness": [92, 27],
+        "socialBoldness": [97, 33],
+        "sociability": [97, 33],
+        "liveliness": [96, 27],
+        "forgiveness": [84, 27],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [50, 100],
+        "organisation": [85, 33],
+        "diligence": [96, 27],
+        "perfectionism": [50, 100],
+        "prudence": [89, 33],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [66, 39],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "shitsujidere",
+      "name": {
+        "en": "Shitsujidere",
+        "uk": "Шіцуджідере"
+      },
+      "description": {
+        "en": "Impeccably tailored, razor-organized aide who anticipates your coffee order, schedule conflicts, and hidden worries three steps before you notice them. Polite, discreet, and formidably capable, they turn devoted service into an art of quiet mastery.",
+        "uk": "Бездоганно зібраний і точний помічник, який передбачає твою каву, накладки в графіку й приховані тривоги за три кроки до того, як ти сам їх помітиш. Ввічливі, стримані й безмежно ефективні, вони підносять служіння до рівня мистецтва."
+      },
+      "traits": {
+        "sincerity": [82, 32],
+        "fairness": [50, 100],
+        "greedAvoidance": [79, 32],
+        "modesty": [88, 26],
+        "fearfulness": [17, 32],
+        "anxiety": [12, 26],
+        "dependence": [14, 32],
+        "sentimentality": [18, 32],
+        "expressiveness": [50, 100],
+        "socialBoldness": [35, 38],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [94, 26],
+        "organisation": [99, 26],
+        "diligence": [96, 26],
+        "perfectionism": [96, 26],
+        "prudence": [96, 26],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [50, 100],
+        "creativity": [60, 38],
+        "unconventionality": [50, 100]
+      }
+    },
+    {
+      "id": "masodere",
+      "name": {
+        "en": "Masodere",
+        "uk": "Масодере"
+      },
+      "description": {
+        "en": "Dramatically self-effacing and weirdly energized by stern lectures, tough love, and high-pressure challenges that would send anyone else running. They soak up blunt criticism with an unnervingly cheerful grin, turning strict authority into fuel.",
+        "uk": "Демонстративно самопринизливі й напрочуд заряджені від суворих настанов, жорсткої критики та вимогливого тону, від якого інші давно б утекли. Сприймають різкі зауваження з обеззброювальною усмішкою, перетворюючи тиск на власне паливо."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [50, 100],
+        "modesty": [94, 26],
+        "fearfulness": [74, 37],
+        "anxiety": [73, 37],
+        "dependence": [88, 26],
+        "sentimentality": [75, 31],
+        "expressiveness": [50, 100],
+        "socialBoldness": [24, 31],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [98, 26],
+        "gentleness": [90, 31],
+        "flexibility": [96, 26],
+        "patience": [94, 26],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [50, 100],
+        "prudence": [46, 37],
+        "aestheticAppreciation": [71, 37],
+        "inquisitiveness": [75, 31],
+        "creativity": [50, 100],
+        "unconventionality": [88, 26]
+      }
+    },
+    {
+      "id": "kawaiidere",
+      "name": {
+        "en": "Kawaiidere",
+        "uk": "Каваїдере"
+      },
+      "description": {
+        "en": "Curates pastel charm, gentle aesthetics, and sparkling sweetness with deliberate artistry, treating cuteness as both cozy armor and social superpower. Soft-spoken and visually meticulous, they disarm hostility simply by making everything around them adorable.",
+        "uk": "Плекає пастельний шарм, витончену милоту й сяючу ніжність як свідоме мистецтво, перетворюючи чарівність водночас на затишну броню та суперсилу. М'які й уважні до візуальних деталей, вони роззброюють будь-яку суворість одним своїм стилем."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [50, 100],
+        "greedAvoidance": [60, 33],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [50, 100],
+        "sentimentality": [82, 23],
+        "expressiveness": [86, 23],
+        "socialBoldness": [76, 29],
+        "sociability": [50, 100],
+        "liveliness": [84, 23],
+        "forgiveness": [80, 29],
+        "gentleness": [90, 23],
+        "flexibility": [72, 33],
+        "patience": [76, 29],
+        "organisation": [50, 100],
+        "diligence": [50, 100],
+        "perfectionism": [78, 29],
+        "prudence": [50, 100],
+        "aestheticAppreciation": [96, 23],
+        "inquisitiveness": [74, 33],
+        "creativity": [84, 23],
+        "unconventionality": [76, 29]
+      }
+    },
+    {
+      "id": "bokedere",
+      "name": {
+        "en": "Bokedere",
+        "uk": "Бокедере"
+      },
+      "description": {
+        "en": "Delivers absurd logic, wild misunderstandings, and chaotic comedic timing with total straight-faced commitment just to spark a laugh. Playful, scatterbrained, and endlessly inventive, they turn every serious conversation into a comedy duo routine.",
+        "uk": "Генерує абсурдну логіку, дикі непорозуміння й хаотичний гумор із абсолютно серйозним виглядом, аби лише розсмішити близьких. Грайливі, розсіяні й невичерпно винахідливі, вони перетворюють будь-яку серйозну розмову на комедійний дует."
+      },
+      "traits": {
+        "sincerity": [50, 100],
+        "fairness": [78, 33],
+        "greedAvoidance": [50, 100],
+        "modesty": [50, 100],
+        "fearfulness": [50, 100],
+        "anxiety": [14, 27],
+        "dependence": [50, 100],
+        "sentimentality": [50, 100],
+        "expressiveness": [92, 27],
+        "socialBoldness": [90, 33],
+        "sociability": [50, 100],
+        "liveliness": [94, 27],
+        "forgiveness": [50, 100],
+        "gentleness": [50, 100],
+        "flexibility": [50, 100],
+        "patience": [80, 33],
+        "organisation": [12, 27],
+        "diligence": [14, 33],
+        "perfectionism": [16, 33],
+        "prudence": [10, 27],
+        "aestheticAppreciation": [88, 33],
+        "inquisitiveness": [96, 33],
+        "creativity": [96, 27],
+        "unconventionality": [94, 27]
+      }
+    },
+    {
+      "id": "tsukkomidere",
+      "name": {
+        "en": "Tsukkomidere",
+        "uk": "Цуккомідере"
+      },
+      "description": {
+        "en": "The perpetually exasperated straight man who fires off rapid-fire reality checks whenever their chaotic friends lose touch with common sense. Loudly complaining while quietly fixing every mess, their sharp wit is how they keep the whole crew alive.",
+        "uk": "Вічно втомлений голос здорового глузду, який миттєво видає влучні саркастичні репліки, щойно хаотичні друзі відриваються від реальності. Голосно бурчить, але нишком розгрібає всі завали — саме на його дотепності тримається вся команда."
+      },
+      "traits": {
+        "sincerity": [86, 23],
+        "fairness": [84, 23],
+        "greedAvoidance": [73, 34],
+        "modesty": [71, 34],
+        "fearfulness": [50, 100],
+        "anxiety": [50, 100],
+        "dependence": [29, 34],
+        "sentimentality": [50, 100],
+        "expressiveness": [86, 23],
+        "socialBoldness": [84, 23],
+        "sociability": [50, 100],
+        "liveliness": [50, 100],
+        "forgiveness": [50, 100],
+        "gentleness": [26, 29],
+        "flexibility": [50, 100],
+        "patience": [20, 23],
+        "organisation": [86, 23],
+        "diligence": [78, 29],
+        "perfectionism": [82, 29],
+        "prudence": [92, 23],
+        "aestheticAppreciation": [50, 100],
+        "inquisitiveness": [56, 34],
+        "creativity": [50, 100],
+        "unconventionality": [50, 100]
+      }
+    }
+  ]
+}
