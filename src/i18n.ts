@@ -130,6 +130,9 @@ const messages = {
   sourceKey: ['Published IPIP key', 'Опублікований ключ IPIP'],
   sourceTable: ['Published scale comparison', 'Опубліковане порівняння шкал'],
   sources: ['Sources & method', 'Джерела й методика'],
+  githubRepository: ['GitHub repository', 'Репозиторій GitHub'],
+  archetypeMethodLink: ['Archetype matching method', 'Методика зіставлення з архетипами'],
+  personalMethodLink: ['Personal comparison method', 'Методика порівняння профілів'],
   questionnaireMethod: ['Questionnaire', 'Опитувальник'],
   questionnaireMethodText: [
     'The quiz uses the 240-item IPIP–HEXACO questionnaire published by Ashton, Lee and Goldberg in 2007. The study evaluated the original English instrument. This app clarifies some English wording and provides its own Ukrainian translation.',
@@ -151,6 +154,8 @@ const messages = {
     'Для кожної риси архетип має цільовий бал і допуск. Що далі твої бали від цільових, то нижча схожість. Ширший допуск зменшує вплив тієї самої різниці. За показником схожості застосунок упорядковує архетипи в наборі.',
   ],
   matchingSpec: ['Affinity formula and implementation notes', 'Формула схожості та примітки до реалізації'],
+  prototypeMatchingResearch: ['Research on matching personality prototypes with Euclidean distance', 'Дослідження зіставлення з прототипами особистості за евклідовою відстанню'],
+  hexacoProfileResearch: ['Research on empirical HEXACO personality profiles', 'Дослідження емпіричних профілів особистості HEXACO'],
   catalogueNotes: ['Notes on supplied maps', 'Примітки до наданих наборів'],
   personalityTypesMethod: ['Myers–Briggs and 16Personalities', 'Маєрс–Бріґґс і 16Personalities'],
   personalityTypesMethodText: [

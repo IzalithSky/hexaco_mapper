@@ -8,7 +8,7 @@ import { MatchHighlights } from './components/MatchHighlights'
 import { PersonalComparison } from './components/PersonalComparison'
 import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
-import { Sources } from './components/Sources'
+import { Sources, projectRepository } from './components/Sources'
 import { localized } from './core/mapping'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
 import type { ScoreSource, Scores } from './core/traits'
@@ -28,13 +28,13 @@ const navigation = [
 ] as const
 type Store = { data: PersonalData; notices: ImportResult[] }
 
-function route(): { page: string; id?: string; archetype?: string; shared?: SharedProfile } {
+function route(): { page: string; id?: string; archetype?: string; shared?: SharedProfile; sourceSection?: string } {
   const [pathname, query = ''] = location.hash.replace(/^#\/?/, '').split('?')
   const [path, id, archetype] = pathname.split('/').map(part => {
     try { return decodeURIComponent(part) } catch { return part }
   })
   if (!path) return { page: 'home' }
-  if (path === 'sources') return { page: 'sources' }
+  if (path === 'sources') return { page: 'sources', sourceSection: id }
   if (path === 'comparison') return { page: 'comparison' }
   // Existing catalogue and collection links still open the corresponding page.
   if (path === 'browse' || path === 'results' || path === 'matches') {
@@ -63,7 +63,7 @@ function App() {
   const [comparisonClearError, setComparisonClearError] = useState(false)
   const [resetCount, setResetCount] = useState(0)
   const [cleared, setCleared] = useState(false)
-  const [{ page, id, archetype, shared }, setRoute] = useState(route)
+  const [{ page, id, archetype, shared, sourceSection }, setRoute] = useState(route)
   const [lastMappingId, setLastMappingId] = useState(() => readCookie(cookieNames.browse) ?? defaultMappingId)
   const importGeneration = useRef(0)
   const i = translator(language)
@@ -97,9 +97,15 @@ function App() {
     if (page === 'matches' && mapping && !shared) setLastMappingId(mapping.id)
   }, [page, mapping, shared])
   useEffect(() => {
+    const heading = sourceSection && document.getElementById(`source-${sourceSection}`)
+    if (heading) {
+      heading.focus({ preventScroll: true })
+      heading.scrollIntoView()
+      return
+    }
     window.scrollTo(0, 0)
     document.querySelector<HTMLElement>('main')?.focus({ preventScroll: true })
-  }, [page])
+  }, [page, sourceSection])
   useEffect(() => {
     document.documentElement.lang = language
     document.title = title ? `${i.t(title)} · ${i.t('title')}` : i.t('title')
@@ -265,6 +271,7 @@ function App() {
         profile={savedScores ? profile : undefined} save={updateComparisons} /> :
       <>
         <h1>{i.t('matches')}</h1>
+        <p><a href="#/sources/archetypes">{i.t('archetypeMethodLink')}</a></p>
         {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
         <details className="panel match-filters">
           <summary>{i.t('availableMappings')} ({visibleMappings.length}/{mappings.length})</summary>
@@ -317,7 +324,10 @@ function App() {
         </section>
       </>}
       <footer className="privacy">
-        {page !== 'sources' && <a href="#/sources">{i.t('sources')}</a>}
+        <div className="footer-links">
+          {page !== 'sources' && <a href="#/sources">{i.t('sources')}</a>}
+          <a href={projectRepository}>{i.t('githubRepository')}</a>
+        </div>
         {page !== 'home' && <details>
           <summary>{i.t('privacy')}</summary>
           <label><input type="checkbox" checked={saving} onChange={event => { setSaving(event.target.checked); setCleared(false) }} /> {i.t('save')}</label>

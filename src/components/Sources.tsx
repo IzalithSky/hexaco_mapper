@@ -1,8 +1,10 @@
 import type { I18n, Message } from '../i18n'
 
-const projectDocs = 'https://github.com/IzalithSky/hexaco_mapper/blob/main/docs/'
-const sections: { heading: Message; body: Message; links: [Message, string][] }[] = [
+export const projectRepository = 'https://github.com/IzalithSky/hexaco_mapper'
+const projectDocs = `${projectRepository}/blob/main/docs/`
+const sections: { id: string; heading: Message; body: Message; links: [Message, string][] }[] = [
   {
+    id: 'questionnaire',
     heading: 'questionnaireMethod',
     body: 'questionnaireMethodText',
     links: [
@@ -13,6 +15,7 @@ const sections: { heading: Message; body: Message; links: [Message, string][] }[
     ],
   },
   {
+    id: 'scores',
     heading: 'scoreMethod',
     body: 'scoreMethodText',
     links: [
@@ -22,14 +25,18 @@ const sections: { heading: Message; body: Message; links: [Message, string][] }[
     ],
   },
   {
+    id: 'archetypes',
     heading: 'matchingMethod',
     body: 'matchingMethodText',
     links: [
       ['matchingSpec', projectDocs + 'HEXACO-Archetypes-Spec.md#5-affinity-and-explanation'],
+      ['prototypeMatchingResearch', 'https://doi.org/10.1371/journal.pone.0244849'],
+      ['hexacoProfileResearch', 'https://doi.org/10.1038/s41562-020-0853-6'],
       ['catalogueNotes', projectDocs + 'supplied-mappings.md'],
     ],
   },
   {
+    id: 'personal',
     heading: 'personalComparison',
     body: 'personalComparisonMethod',
     links: [
@@ -37,6 +44,7 @@ const sections: { heading: Message; body: Message; links: [Message, string][] }[
     ],
   },
   {
+    id: 'personality-types',
     heading: 'personalityTypesMethod',
     body: 'personalityTypesMethodText',
     links: [
@@ -49,8 +57,8 @@ const sections: { heading: Message; body: Message; links: [Message, string][] }[
 export function Sources({ i }: { i: I18n }) {
   return <article className="panel sources">
     <h1>{i.t('sources')}</h1>
-    {sections.map(({ heading, body, links }) => <section key={heading} aria-labelledby={heading}>
-      <h2 id={heading}>{i.t(heading)}</h2>
+    {sections.map(({ id, heading, body, links }) => <section key={id} aria-labelledby={`source-${id}`}>
+      <h2 id={`source-${id}`} tabIndex={-1}>{i.t(heading)}</h2>
       <p>{i.t(body)}</p>
       <ul>{links.map(([label, url]) => <li key={label}><a href={url}>{i.t(label)}</a></li>)}</ul>
     </section>)}

@@ -152,6 +152,7 @@ small { font-size: .875rem; }
 .comparison-people button { width: 100%; justify-content: space-between; gap: .7rem; text-align: left; overflow-wrap: anywhere; }
 .score-summary, .quiz, .sources { max-width: 58rem; margin-inline: auto; }
 .sources section + section { margin-top: 1.5rem; }
+.sources h2 { scroll-margin-top: 1rem; }
 .sources li + li { margin-top: .4rem; }
 .summary-highlights { margin-top: 1rem; }
 .match-filters .mapping-selector { margin-top: .75rem; }
@@ -239,6 +240,7 @@ summary { color: var(--gold); cursor: pointer; padding: .4rem 0; }
 .file-label { display: block; margin: .55rem 0 .35rem; }
 .workspace input[type="file"] { max-width: 100%; }
 .privacy { border-top: 1px solid var(--line); margin-top: 1.25rem; padding: 1rem 0; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
 .privacy label { display: inline-flex; gap: .4rem; align-items: center; min-height: 2.75rem; }
 .downloads { gap: .45rem 1rem; }
 .error { color: var(--error); }

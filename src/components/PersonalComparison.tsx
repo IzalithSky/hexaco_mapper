@@ -69,7 +69,7 @@ export function PersonalComparison({ i, profile, entries, save }: {
 
   return <section aria-labelledby="comparison-heading">
     <h1 id="comparison-heading">{i.t('personalComparison')}</h1>
-    <p className="muted">{i.t('comparisonIntro')}</p>
+    <p className="muted">{i.t('comparisonIntro')} <a href="#/sources/personal">{i.t('personalMethodLink')}</a></p>
     {!profile && <p className="muted">{i.t('comparisonNeedsProfile')} <a href="#/scores">{i.t('scoreSummary')}</a></p>}
     {selected && profile && <p className="muted">{i.t('personalComparisonMethod')}</p>}
     <div className="browse-grid">
