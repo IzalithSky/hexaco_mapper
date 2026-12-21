@@ -8,7 +8,7 @@ import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
-import { match, rank, summaryMatches } from '../src/core/scoring'
+import { compareProfiles, match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
@@ -154,6 +154,17 @@ test('quiz scores neutrals, keyed extremes, individual edits and incomplete answ
   }
   delete neutral[items[0].id]
   expect(quizProfile(neutral)).toBeUndefined()
+})
+
+test('personal comparison uses absolute facet gaps and is symmetric across profiles', () => {
+  const middle = defaults(facetModel)
+  const mixed = { ...middle, sincerity: 80, anxiety: 20 }
+  const low = Object.fromEntries(facets.map(facet => [facet, 0]))
+  const high = Object.fromEntries(facets.map(facet => [facet, 100]))
+  expect(compareProfiles(middle, middle)).toEqual({ averageGap: 0, similarity: 100 })
+  expect(compareProfiles(middle, mixed)).toEqual({ averageGap: 2.5, similarity: 97.5 })
+  expect(compareProfiles(mixed, middle)).toEqual(compareProfiles(middle, mixed))
+  expect(compareProfiles(low, high)).toEqual({ averageGap: 100, similarity: 0 })
 })
 
 test('the bundled collections have clear names and rank independently', () => {

@@ -38,6 +38,9 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
       </label>
       {(!quizScores || !manualScores) && <p className="muted">{i.t('comparisonNeedsScores')}</p>}
     </div>
-    <ScoreChart i={i} scores={comparison?.quizScores ?? scores} manualScores={comparison?.manualScores} />
+    <ScoreChart i={i} scores={comparison?.quizScores ?? scores} comparison={comparison && {
+      scores: comparison.manualScores, label: i.t('manualSource'), profileLabel: i.t('quizNav'),
+      differenceLabel: i.t('manualMinusQuiz'), title: i.t('compareScores'),
+    }} />
   </section>
 }

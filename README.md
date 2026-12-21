@@ -22,7 +22,7 @@ The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **
 
 On **My scores**, enable **Compare quiz and manual scores** to overlay both saved results on the same graph. Hover over a facet's row to see both values and the manual-minus-quiz difference.
 
-On **Personal comparison**, add people by name and paste their match links. The page ranks them against your active scores and charts one comparison at a time. The app uses a tolerance of 20 points on every facet and saves the list in a browser cookie. **Clear local data** removes those entries.
+On **Personal comparison**, add people by name and paste their match links. The page plots both profiles and ranks people by similarity, calculated as 100 minus the average absolute gap across the 24 facets. The app saves the list in a browser cookie. **Clear local data** removes those entries.
 
 **Archetypes** lists the five closest and five least similar matches across the viewer's enabled categories. Each category contributes its closest archetype to the first ranking and its least similar archetype to the second. Each row links to its archetype. **Copy match link** creates an Archetypes link with only the 24 facet scores in its URL fragment. The compact encoding covers quiz and slider scores and preserves exact precision for imported scores. Viewers use their local category selections, and opening a link leaves their saved scores and answers intact. Older summary links open the same Archetypes view using the viewer's selections.
 

@@ -30,6 +30,13 @@ const sections: { heading: Message; body: Message; links: [Message, string][] }[
     ],
   },
   {
+    heading: 'personalComparison',
+    body: 'personalComparisonMethod',
+    links: [
+      ['profileDistanceResearch', 'https://doi.org/10.3389/fpsyg.2018.01009'],
+    ],
+  },
+  {
     heading: 'personalityTypesMethod',
     body: 'personalityTypesMethodText',
     links: [

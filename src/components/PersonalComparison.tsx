@@ -1,13 +1,12 @@
 import { useMemo, useState, type FormEvent } from 'react'
 import { readComparisonLink, type ComparisonEntry, type saveComparisons } from '../comparisons'
-import { compareTraits } from '../core/scoring'
+import { compareProfiles } from '../core/scoring'
 import { profileShareLink } from '../core/share-link'
-import { facetModel, facets, type Pair, type Profile } from '../core/traits'
+import type { Profile } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { ScoreChart } from './Chart'
 import { CopyableText } from './CopyableText'
 
-const tolerance = 20
 const blankEntry = { name: '', link: '' }
 
 export function PersonalComparison({ i, profile, entries, save }: {
@@ -18,10 +17,9 @@ export function PersonalComparison({ i, profile, entries, save }: {
   const [editing, setEditing] = useState<number>()
   const [selectedIndex, setSelectedIndex] = useState<number>()
   const [error, setError] = useState<Message>()
-  const ranked = useMemo(() => entries.map((entry, index) => {
-    const traits = Object.fromEntries(facets.map(facet => [facet, [entry.scores[facet], tolerance] as Pair]))
-    return { entry, index, traits, affinity: profile ? compareTraits(profile, facetModel, traits).affinity : undefined }
-  }).sort((a, b) => (b.affinity ?? 0) - (a.affinity ?? 0)), [entries, profile])
+  const ranked = useMemo(() => entries.map((entry, index) => ({
+    entry, index, result: profile ? compareProfiles(profile.values, entry.scores) : undefined,
+  })).sort((a, b) => (b.result?.similarity ?? 0) - (a.result?.similarity ?? 0)), [entries, profile])
   const selected = ranked.find(row => row.index === selectedIndex) ?? ranked[0]
   const selectedMatchLink = selected ? profileShareLink(selected.entry.scores, location.href) : ''
 
@@ -73,7 +71,7 @@ export function PersonalComparison({ i, profile, entries, save }: {
     <h1 id="comparison-heading">{i.t('personalComparison')}</h1>
     <p className="muted">{i.t('comparisonIntro')}</p>
     {!profile && <p className="muted">{i.t('comparisonNeedsProfile')} <a href="#/scores">{i.t('scoreSummary')}</a></p>}
-    {selected && profile && <p className="muted">{i.t('personalComparisonMethod', { tolerance })}</p>}
+    {selected && profile && <p className="muted">{i.t('personalComparisonMethod')}</p>}
     <div className="browse-grid">
       <div className="panel comparison-sidebar">
         <form className="comparison-form" onSubmit={submit}>
@@ -90,10 +88,10 @@ export function PersonalComparison({ i, profile, entries, save }: {
           {error && <p className="error" role="alert">{i.t(error)}</p>}
         </form>
         {ranked.length > 0 && <ul className="comparison-people">
-          {ranked.map(({ entry, index, affinity }) => <li key={index}>
+          {ranked.map(({ entry, index, result }) => <li key={index}>
             <button type="button" aria-pressed={selected?.index === index} onClick={() => setSelectedIndex(index)}>
               <span>{entry.name}</span>
-              {affinity !== undefined && <span className="match-score">{i.affinity(affinity)}</span>}
+              {result && <span className="match-score">{i.affinity(result.similarity)}</span>}
             </button>
           </li>)}
         </ul>}
@@ -101,15 +99,23 @@ export function PersonalComparison({ i, profile, entries, save }: {
       {selected && <article className="panel sheet">
         <div className="section-header">
           <h2>{selected.entry.name}</h2>
-          {selected.affinity !== undefined && <span className="match-score">{i.affinity(selected.affinity)}</span>}
+          {selected.result && <span className="match-score">
+            {i.t('profileSimilarity', { score: i.affinity(selected.result.similarity) })}
+          </span>}
         </div>
+        {selected.result && <p className="muted">
+          {i.t('averageFacetGap', { difference: i.number(Math.round(selected.result.averageGap * 10) / 10) })}
+        </p>}
         <div className="actions">
           <a className="button primary" href={selectedMatchLink}>{i.t('viewMatches')}</a>
           <button type="button" onClick={() => edit(selected.index)}>{i.t('comparisonEdit')}</button>
           <button type="button" onClick={() => remove(selected.index)}>{i.t('remove', { name: selected.entry.name })}</button>
         </div>
         <CopyableText key={selectedMatchLink} i={i} label="matchLink" action="copyMatchLink" text={selectedMatchLink} />
-        {profile && <ScoreChart i={i} scores={profile.values} traits={selected.traits} targetLabel={selected.entry.name} />}
+        {profile && <ScoreChart i={i} scores={profile.values} comparison={{
+          scores: selected.entry.scores, label: selected.entry.name, profileLabel: i.t('player'),
+          differenceLabel: i.t('personMinusYou'), title: i.t('personalComparison'),
+        }} />}
       </article>}
     </div>
   </section>
