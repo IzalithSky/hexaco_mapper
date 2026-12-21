@@ -53,6 +53,8 @@ Extend the language type and detection in `src/core/mapping.ts` and `src/state.t
 
 ## Questionnaire provenance
 
+The app’s **Sources & method** page covers the questionnaire, score calculation, archetype affinity and the 16Personalities A/T map.
+
 The source is the public-domain [preliminary IPIP scales for HEXACO-PI](https://ipip.ori.org/newHEXACO_PI_key.htm), corresponding to Ashton, Lee and Goldberg (2007). The [local instrument data](src/data/ipip-hexaco.json) records the version, source, retrieval date and per-item directions. The original 240 English texts and directions were checked against the published key, including items sharing the preceding scoring heading. The [wording review](docs/quiz-wording-review.md) clarifies selected English and Ukrainian statements while retaining previous wording in `originalText` and preserving item IDs and scoring. Ukrainian statements and anchors are project translations. See the [IPIP scoring instructions](https://ipip.ori.org/newScoringInstructions.htm) and [published scale comparison](https://ipip.ori.org/newHEXACO_PI_table.htm).
 
 ## Original catalogue audit

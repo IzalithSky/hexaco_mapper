@@ -37,6 +37,7 @@ import dereDownload from './dere-archetypes-hexaco.json?url'
 import myersBriggsDownload from './myers-briggs-types-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
+export const personalityTypesMappingId = myersBriggs.id
 export const bundledCatalogues = [
   { source: dnd, download: dndDownload, legacyIds: ['dnd-5e-2014', 'dnd-5e-2014-unbalanced'] },
   { source: wow, download: wowDownload, legacyIds: ['wow-wotlk', 'wow-wotlk-unbalanced'] },

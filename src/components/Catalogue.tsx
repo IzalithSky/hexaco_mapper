@@ -2,6 +2,7 @@ import { useLayoutEffect, useMemo, useRef } from 'react'
 import { localized, type Localized, type Mapping } from '../core/mapping'
 import { rank } from '../core/scoring'
 import { domainModel, expandDomains, type Profile } from '../core/traits'
+import { personalityTypesMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
 import { ScoreChart } from './Chart'
 
@@ -20,7 +21,11 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
 }) {
   const list = useRef<HTMLOListElement>(null)
   const candidates = useMemo(() => rank(profile, mapping), [profile, mapping])
-  const selected = candidates.find(candidate => candidate.archetype.id === archetypeId) ?? candidates[0]
+  const isPersonalityTypesMap = mapping.id === personalityTypesMappingId
+  const selected = candidates.find(candidate => candidate.archetype.id === archetypeId) ??
+    (isPersonalityTypesMap && archetypeId ? candidates.find(({ archetype }) =>
+      archetype.id === `${archetypeId}-a` || archetype.id === `${archetypeId}-t`) : undefined) ??
+    candidates[0]
   const { archetype } = selected
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits
@@ -52,6 +57,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
         <span><LocalizedName i={i} text={candidate.name} /></span>
       </a>)}
     </nav>
+    {isPersonalityTypesMap && <p className="muted">{i.t('personalityTypesNote')} <a href="#/sources">{i.t('sources')}</a></p>}
     <section className="browse-grid" aria-labelledby={`mapping-${mapping.id}`}>
       <div className="panel index" key={mapping.id}>
         <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('affinity')}</span></div>

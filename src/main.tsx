@@ -7,6 +7,7 @@ import { MappingPrompt } from './components/MappingPrompt'
 import { MatchHighlights } from './components/MatchHighlights'
 import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
+import { Sources } from './components/Sources'
 import { localized } from './core/mapping'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
 import type { ScoreSource, Scores } from './core/traits'
@@ -30,6 +31,7 @@ function route(): { page: string; id?: string; archetype?: string; shared?: Shar
     try { return decodeURIComponent(part) } catch { return part }
   })
   if (!path) return { page: 'home' }
+  if (path === 'sources') return { page: 'sources' }
   // Existing catalogue and collection links still open the corresponding page.
   if (path === 'browse' || path === 'results' || path === 'matches') {
     return { page: 'matches', id, archetype, shared: readSharedProfile(query) }
@@ -78,7 +80,7 @@ function App() {
   const profile = useMemo(() => ({ source: activeSource, values }), [activeSource, values])
   const sharedQuery = shared?.scores ? `?${profileQuery(shared.scores)}` : ''
   const browseHref = (mappingId?: string, archetypeId?: string) => matchesHref(mappingId, archetypeId) + sharedQuery
-  const title = navigation.find(([path]) => path === page)?.[1]
+  const title = page === 'sources' ? 'sources' : navigation.find(([path]) => path === page)?.[1]
 
   useEffect(() => {
     const listener = () => setRoute(route())
@@ -240,6 +242,7 @@ function App() {
         quizScores={data.scores.quiz} manualScores={data.scores.manual24}
         select={source => update(previous => ({ ...previous, source }))}
         load={scores => saveScores('import', scores)} /> :
+      page === 'sources' ? <Sources i={i} /> :
       <>
         <h1>{i.t('matches')}</h1>
         {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
@@ -293,16 +296,17 @@ function App() {
           </details>
         </section>
       </>}
-      {page !== 'home' && <footer className="privacy">
-        <details>
+      <footer className="privacy">
+        {page !== 'sources' && <a href="#/sources">{i.t('sources')}</a>}
+        {page !== 'home' && <details>
           <summary>{i.t('privacy')}</summary>
           <label><input type="checkbox" checked={saving} onChange={event => { setSaving(event.target.checked); setCleared(false) }} /> {i.t('save')}</label>
           <p className="muted">{i.t('saveInfo')}</p>
           <button onClick={clear}>{i.t('clear')}</button>
-        </details>
+        </details>}
         {cleared && <p role="status">{i.t('cleared')}</p>}
         {(storageError || preferenceError) && <p role="status" className="error">{i.t('saveError')}</p>}
-      </footer>}
+      </footer>
     </main>
   </>
 }

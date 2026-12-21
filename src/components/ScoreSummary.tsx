@@ -17,6 +17,7 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
   const comparison = compare && quizScores && manualScores ? { quizScores, manualScores } : undefined
   return <section className="panel score-summary">
     <h1>{i.t('scoreSummary')}</h1>
+    <a href="#/sources">{i.t('sources')}</a>
     <fieldset className="score-sources">
       <legend>{i.t('source')}</legend>
       {scoreSources.map(key => <label key={key}>

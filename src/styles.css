@@ -144,7 +144,9 @@ small { font-size: .875rem; }
 .match-score { color: var(--teal); font-size: .875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sheet-heading { padding-bottom: .55rem; }
 .sheet-heading h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
-.score-summary, .quiz { max-width: 58rem; margin-inline: auto; }
+.score-summary, .quiz, .sources { max-width: 58rem; margin-inline: auto; }
+.sources section + section { margin-top: 1.5rem; }
+.sources li + li { margin-top: .4rem; }
 .summary-highlights { margin-top: 1rem; }
 .match-filters .mapping-selector { margin-top: .75rem; }
 .summary-match-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }

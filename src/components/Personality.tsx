@@ -19,7 +19,7 @@ export function Quiz({ i, answers, setAnswer, page, setPage, finish }: {
   return <section className="panel quiz">
     <h1 id="quiz-heading" tabIndex={-1}>{i.t('quiz')}</h1>
     <p>{i.t('quizIntro')}</p>
-    <p className="muted">{i.t('translation')} <a href="https://ipip.ori.org/newHEXACO_PI_key.htm">{i.t('sourceKey')}</a> · <a href="https://ipip.ori.org/newHEXACO_PI_table.htm">{i.t('sourceTable')}</a></p>
+    <p className="muted">{i.t('translation')} <a href="#/sources">{i.t('sources')}</a></p>
     <div className="section-header">
       <span id="quiz-progress">{i.t('progress', { answered, total: items.length })}</span>
       <span>{i.t('page', { index: page + 1, total: pageCount })}</span>
