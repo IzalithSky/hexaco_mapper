@@ -32,6 +32,8 @@ const sections: { id: string; heading: Message; body: Message; links: [Message, 
       ['matchingSpec', projectDocs + 'HEXACO-Archetypes-Spec.md#5-affinity-and-explanation'],
       ['prototypeMatchingResearch', 'https://doi.org/10.1371/journal.pone.0244849'],
       ['hexacoProfileResearch', 'https://doi.org/10.1038/s41562-020-0853-6'],
+      ['compositeIndicators', 'https://doi.org/10.1787/9789264043466-en'],
+      ['evidenceDiscounting', 'https://doi.org/10.1007/s10115-016-0978-0'],
       ['catalogueNotes', projectDocs + 'supplied-mappings.md'],
     ],
   },
@@ -60,6 +62,7 @@ export function Sources({ i }: { i: I18n }) {
     {sections.map(({ id, heading, body, links }) => <section key={id} aria-labelledby={`source-${id}`}>
       <h2 id={`source-${id}`} tabIndex={-1}>{i.t(heading)}</h2>
       <p>{i.t(body)}</p>
+      {id === 'archetypes' && <p>{i.t('qualityMethodText')}</p>}
       <ul>{links.map(([label, url]) => <li key={label}><a href={url}>{i.t(label)}</a></li>)}</ul>
     </section>)}
   </article>

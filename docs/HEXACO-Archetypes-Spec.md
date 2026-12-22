@@ -166,6 +166,21 @@ affinity = 100 × exp(-0.5 × meanSquaredDeviation)
 - Display the exact trait, player value and class centre ± spread behind each explanation. A 24-facet chart can distinguish profiles with identical domain averages. For comparisons across resolutions, offer a six-domain chart for both plotted layers and a facet chart for the layer with facet values.
 - Broad spreads can favour generalists. Before release, inspect the bundled catalogue for near-duplicate profiles and classes that dominate a diverse test set. Document any tuning. Do not imply empirical calibration.
 
+### Archetype quality and top-five highlights
+
+Quality is the mean of `100 − tolerance` over the map's native axes. Each facet in a facet map or domain in a domain map contributes equally. The score uses fixed endpoints, so it depends only on the archetype. It is 0 when every tolerance is 100 and tends to 100 as tolerances approach zero. Version 1 accepts positive tolerances. Quality reflects the precision specified by the map author. It does not establish that the author's trait estimates are accurate.
+
+For each eligible archetype, calculate both highlight scores.
+
+```text
+closest score = affinity × (quality / 100)
+least-similar score = (100 − affinity) × (quality / 100)
+```
+
+The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Profiles with zero quality are omitted. Each selected map contributes its highest scorer in each direction. The app then shows up to five maps per list. Sort descending on full precision, breaking ties by map ID and archetype ID.
+
+The quality calculation uses fixed-range linear normalization and equal weighting. The ranking calculation adapts the reliability-discounting principle to the app's affinity scale. [OECD/JRC composite indicators handbook](https://doi.org/10.1787/9789264043466-en) · [Reliability discounting](https://doi.org/10.1007/s10115-016-0978-0)
+
 ## 6. Visual design
 
 Make the radar chart the focal point of a readable fantasy character sheet. Use restrained ornamentation, legible numbers and no game artwork dependency.

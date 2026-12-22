@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef } from 'react'
-import { localized, type Localized, type Mapping } from '../core/mapping'
-import { rank } from '../core/scoring'
+import { localized, type Archetype, type Localized, type Mapping } from '../core/mapping'
+import { archetypeQuality, rank } from '../core/scoring'
 import { domainModel, expandDomains, type Profile } from '../core/traits'
 import { personalityTypesMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
@@ -21,6 +21,7 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
 }) {
   const list = useRef<HTMLOListElement>(null)
   const candidates = useMemo(() => rank(profile, mapping), [profile, mapping])
+  const quality = (archetype: Archetype) => i.affinity(archetypeQuality(archetype, mapping.model))
   const isPersonalityTypesMap = mapping.id === personalityTypesMappingId
   const selected = candidates.find(candidate => candidate.archetype.id === archetypeId) ??
     (isPersonalityTypesMap && archetypeId ? candidates.find(({ archetype }) =>
@@ -60,20 +61,29 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
     {isPersonalityTypesMap && <p className="muted">{i.t('personalityTypesNote')} <a href="#/sources">{i.t('sources')}</a></p>}
     <section className="browse-grid" aria-labelledby={`mapping-${mapping.id}`}>
       <div className="panel index" key={mapping.id}>
-        <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('affinity')}</span></div>
+        <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('affinity')}</span><span>{i.t('quality')}</span></div>
         <ol className="archetype-list" ref={list}>
-          {candidates.map(entry => <li key={entry.archetype.id}>
-            <a href={browseHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
-              <LocalizedName i={i} text={entry.archetype.name} />
-              <span className="match-score">{i.affinity(entry.affinity)}</span>
-            </a>
-          </li>)}
+          {candidates.map(entry => {
+            const affinityScore = i.affinity(entry.affinity)
+            const qualityScore = quality(entry.archetype)
+            return <li key={entry.archetype.id}>
+              <a href={browseHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
+                <span><LocalizedName i={i} text={entry.archetype.name} /></span>
+                <span className="match-score" aria-label={i.t('affinityScore', { score: affinityScore })}>{affinityScore}</span>
+                <span className="quality-score" aria-label={i.t('qualityScore', { score: qualityScore })}>{qualityScore}</span>
+              </a>
+            </li>
+          })}
         </ol>
       </div>
       <article className="panel sheet">
         <header className="sheet-heading">
           <h2><LocalizedName i={i} text={archetype.name} /></h2>
           <p><LocalizedName i={i} text={archetype.description} /></p>
+          <p className="archetype-scores">
+            <span className="match-score">{i.t('affinityScore', { score: i.affinity(selected.affinity) })}</span>
+            <span className="quality-score">{i.t('qualityScore', { score: quality(archetype) })}</span>
+          </p>
           {googleSearch && <a className="button" href={`https://www.google.com/search?${googleSearch}`}
             target="_blank" rel="noopener noreferrer" aria-label={i.t('searchGoogleNewTab')}>
             {i.t('searchGoogle')} <span aria-hidden="true">↗</span>

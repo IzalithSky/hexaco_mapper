@@ -11,6 +11,8 @@ export function MatchHighlights({ i, profile, mappings, browseHref }: {
 }) {
   const highlights = useMemo(() => summaryMatches(profile, mappings), [profile, mappings])
   return <section className="panel summary-highlights summary-match-grid" aria-label={i.t('summaryHighlights')}>
+    <p className="muted summary-method">{i.t('highlightMethod')} <a href="#/sources/archetypes">{i.t('sources')}</a></p>
+    {highlights.closest.length === 0 && <p className="summary-method">{i.t('noQualityHighlights')}</p>}
     {(['closest', 'least'] as const).map(kind => <section key={kind}>
       <h2>{i.t(kind === 'closest' ? 'closestMatches' : 'leastMatches')}</h2>
       <ol className="summary-match-list">{highlights[kind].map(entry => <li key={`${entry.mapping.id}/${entry.archetype.id}`}>
@@ -18,7 +20,7 @@ export function MatchHighlights({ i, profile, mappings, browseHref }: {
           <span><LocalizedName i={i} text={entry.archetype.name} />
             <small className="summary-category"><LocalizedName i={i} text={entry.mapping.name} /></small>
           </span>
-          <span className="match-score">{i.affinity(entry.affinity)}</span>
+          <span className="match-score">{i.affinity(entry.score)}</span>
         </a>
       </li>)}</ol>
     </section>)}

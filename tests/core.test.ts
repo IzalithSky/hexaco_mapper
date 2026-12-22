@@ -8,7 +8,7 @@ import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
-import { compareProfiles, match, rank, summaryMatches } from '../src/core/scoring'
+import { archetypeQuality, compareProfiles, match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
@@ -189,7 +189,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['dere-archetypes', 'Anime Dere Archetypes', 60],
       ['myers-briggs-types', '16Personalities A/T Variants', 32],
       ['valve-universe-archetypes', 'Valve Universe Archetypes', 64],
-      ['guilty-gear', 'Guilty Gear', 59],
+      ['guilty-gear', 'Guilty Gear', 52],
       ['apex-legends', 'Apex Legends', 28],
       ['signalis-replikas', 'SIGNALIS Replikas', 9],
     ])
@@ -305,32 +305,52 @@ test('archetype share links are short, retain exact scores, and omit viewer sett
   expect(readSharedProfile('p=broken')?.scores).toBeUndefined()
 })
 
-test('summary extremes combine categories, exclude unselected maps and resolve ties deterministically', () => {
-  const archetype = validated(riverward).archetypes[0]
-  const exact = { ...catalogue, id: 'exact', archetypes: [{ ...horizon, id: 'same-id' }] }
-  const distant = { ...catalogue, id: 'distant', archetypes: [{ ...archetype, id: 'same-id', traits:
-    Object.fromEntries(facets.map(facet => [facet, [detailed.values[facet] < 50 ? 100 : 0, 1] as [number, number]])) }] }
-  const middle = { ...exact, id: 'middle', archetypes: [{ ...horizon, id: 'middle', traits:
-    Object.fromEntries(facets.map(facet => [facet, [50, 100] as [number, number]])) }] }
-  const extremes = summaryMatches(detailed, [middle, distant, exact])
-  expect(extremes.closest.map(entry => entry.mapping.id)).toEqual(['exact', 'middle', 'distant'])
-  expect(extremes.least.map(entry => entry.mapping.id)).toEqual(['distant', 'middle', 'exact'])
-  expect(summaryMatches(detailed, [exact]).least[0].mapping.id).toBe('exact')
+test('archetype quality averages inverse tolerances on the native mapping axes', () => {
+  const uniform = (dimensions: readonly string[], tolerance: number) => ({
+    ...horizon,
+    traits: Object.fromEntries(dimensions.map(axis => [axis, [50, tolerance] as [number, number]])),
+  })
+  expect(archetypeQuality(uniform(facets, 0), facetModel)).toBe(100)
+  expect(archetypeQuality(uniform(domains, 100), domainModel)).toBe(0)
+  const mixed = uniform(facets, 20)
+  for (const key of facets.slice(12)) mixed.traits[key] = [85, 100]
+  expect(archetypeQuality(mixed, facetModel)).toBe(40)
+  expect(archetypeQuality(uniform(domains, 25), domainModel)).toBe(75)
+})
+
+test('summary extremes discount affinity and mismatch by quality before picking one per map', () => {
+  const neutral: Profile = { source: 'manual24', values: defaults(facetModel) }
+  const archetype = (id: string, centre: number, tolerance: number) => ({
+    ...horizon, id,
+    traits: Object.fromEntries(facets.map(facet => [facet, [centre, tolerance] as [number, number]])),
+  })
+  const unknown = archetype('unknown', 50, 100)
+  const broad = archetype('broad-match', 50, 90)
+  const close = archetype('close', 60, 20)
+  const broadMismatch = archetype('broad-mismatch', 0, 90)
+  broadMismatch.traits[facets[0]] = [0, 1]
+  const distant = archetype('distant', 0, 20)
+  const mixed = { ...catalogue, id: 'mixed', archetypes: [broad, close, broadMismatch, distant] }
+  const omitted = { ...catalogue, id: 'omitted', archetypes: [unknown] }
+  const ranked = rank(neutral, mixed)
+  expect(ranked[0].archetype.id).toBe('broad-match')
+  expect(ranked.at(-1)?.archetype.id).toBe('broad-mismatch')
+  const highlights = summaryMatches(neutral, [omitted, mixed])
+  expect(highlights.closest.map(entry => entry.archetype.id)).toEqual(['close'])
+  expect(highlights.closest[0].score).toBeCloseTo(match(neutral, facetModel, close).affinity * 0.8)
+  expect(highlights.least.map(entry => entry.archetype.id)).toEqual(['distant'])
+  expect(highlights.least[0].score).toBeCloseTo((100 - match(neutral, facetModel, distant).affinity) * 0.8)
+  expect(summaryMatches(neutral, [omitted])).toEqual({ closest: [], least: [] })
+  const tied = { ...mixed, id: 'a', archetypes: [close, { ...close, id: 'a' }] }
+  expect(summaryMatches(neutral, [mixed, tied]).closest.map(entry => [entry.mapping.id, entry.archetype.id]))
+    .toEqual([['a', 'a'], ['mixed', 'close']])
   expect(summaryMatches(detailed, [])).toEqual({ closest: [], least: [] })
   const all = summaryMatches(detailed, [...bundledMappings.values()])
-  expect(all.closest).toHaveLength(5)
-  expect(all.least).toHaveLength(5)
-  expect(new Set(all.closest.map(entry => entry.mapping.id)).size).toBe(5)
-  expect(new Set(all.least.map(entry => entry.mapping.id)).size).toBe(5)
-  for (const entry of all.closest) {
-    expect(entry.affinity).toBe(rank(detailed, entry.mapping)[0].affinity)
+  for (const entries of [all.closest, all.least]) {
+    expect(entries).toHaveLength(5)
+    expect(new Set(entries.map(entry => entry.mapping.id)).size).toBe(5)
+    expect(entries.map(entry => entry.score)).toEqual(entries.map(entry => entry.score).sort((a, b) => b - a))
   }
-  for (const entry of all.least) {
-    expect(entry.affinity).toBe(rank(detailed, entry.mapping).at(-1)?.affinity)
-  }
-  expect(all.closest[0].affinity).toBeGreaterThanOrEqual(all.closest[4].affinity)
-  expect(all.least[0].affinity).toBeLessThanOrEqual(all.least[4].affinity)
-  expect(summaryMatches(detailed, [exact, { ...exact, id: 'a' }]).closest.map(entry => entry.mapping.id)).toEqual(['a', 'exact'])
 })
 
 test('the copyable AI prompt includes a valid mapping for each language', () => {

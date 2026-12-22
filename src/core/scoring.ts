@@ -21,6 +21,12 @@ export function match(profile: Profile, model: Model, archetype: Archetype) {
 }
 export type Match = ReturnType<typeof match>
 
+export function archetypeQuality(archetype: Archetype, model: Model) {
+  const dimensions = axes(model)
+  const total = dimensions.reduce((sum, axis) => sum + (100 - archetype.traits[axis][1]), 0)
+  return total / dimensions.length
+}
+
 export function compareProfiles(first: Scores, second: Scores) {
   const totalGap = facets.reduce((sum, facet) => sum + Math.abs(first[facet] - second[facet]), 0)
   const averageGap = totalGap / facets.length
@@ -40,16 +46,25 @@ export function rank(profile: Profile, mapping: Mapping) {
 }
 
 export function summaryMatches(profile: Profile, mappings: Mapping[]) {
-  const extremes = mappings.map(mapping => {
-    const ranked = rank(profile, mapping)
-    const lowest = ranked[ranked.length - 1].affinity
-    const least = ranked.find(entry => entry.affinity === lowest)!
-    return { closest: { ...ranked[0], mapping }, least: { ...least, mapping } }
-  })
-  const byMapping = (a: typeof extremes[number]['closest'], b: typeof extremes[number]['closest']) =>
-    a.mapping.id.localeCompare(b.mapping.id, 'en')
-  return {
-    closest: extremes.map(entry => entry.closest).sort((a, b) => b.affinity - a.affinity || byMapping(a, b)).slice(0, 5),
-    least: extremes.map(entry => entry.least).sort((a, b) => a.affinity - b.affinity || byMapping(a, b)).slice(0, 5),
+  type Highlight = ReturnType<typeof rank>[number] & { mapping: Mapping; score: number }
+  const byScore = (a: Highlight, b: Highlight) =>
+    b.score - a.score || a.mapping.id.localeCompare(b.mapping.id, 'en') ||
+    a.archetype.id.localeCompare(b.archetype.id, 'en')
+  const closest: Highlight[] = []
+  const least: Highlight[] = []
+  for (const mapping of mappings) {
+    let bestMatch: Highlight | undefined
+    let bestMismatch: Highlight | undefined
+    for (const entry of rank(profile, mapping)) {
+      const quality = archetypeQuality(entry.archetype, mapping.model) / 100
+      if (quality === 0) continue
+      const matching = { ...entry, mapping, score: quality * entry.affinity }
+      const mismatching = { ...entry, mapping, score: quality * (100 - entry.affinity) }
+      if (!bestMatch || byScore(matching, bestMatch) < 0) bestMatch = matching
+      if (!bestMismatch || byScore(mismatching, bestMismatch) < 0) bestMismatch = mismatching
+    }
+    if (bestMatch) closest.push(bestMatch)
+    if (bestMismatch) least.push(bestMismatch)
   }
+  return { closest: closest.sort(byScore).slice(0, 5), least: least.sort(byScore).slice(0, 5) }
 }
