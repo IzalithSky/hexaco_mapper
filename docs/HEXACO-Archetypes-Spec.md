@@ -160,8 +160,8 @@ meanSquaredDeviation = mean(deviation[i]²)
 affinity = 100 × exp(-0.5 × meanSquaredDeviation)
 ```
 
-- Display affinity on the 0–100 scale to one decimal. Retain full precision for ranking. Sort descending inside each mapping. For equal raw scores, show joint rank and use ascending ID for stable ordering. Locale changes cannot break ties.
-- The band has soft edges. Crossing it incurs no sudden penalty. A perfect match scores 100. Being one spread away on every axis scores about 60.65. Never rescale results to force a winner to 100.
+- Show affinity and quality in the selected archetype view. Display only the total score in ranked lists. Sort descending by unrounded total, display one decimal, and assign a joint rank to equal totals, using ascending archetype ID for stable ordering. Locale changes cannot break ties.
+- The band has soft edges. Crossing it incurs no sudden penalty. An exact match to the centres has affinity 100. Being one spread away on every axis scores about 60.65. Never rescale results to force a winner to 100.
 - Explain matches using the most distinctive aligned trait and largest absolute standardised difference. For the aligned trait, choose the smallest spread among axes within one spread, breaking ties by smallest absolute deviation and then canonical order. If none qualifies, report the closest trait. Suppress mismatch wording on a perfect match.
 - Display the exact trait, player value and class centre ± spread behind each explanation. A 24-facet chart can distinguish profiles with identical domain averages. For comparisons across resolutions, offer a six-domain chart for both plotted layers and a facet chart for the layer with facet values.
 - Broad spreads can favour generalists. Before release, inspect the bundled catalogue for near-duplicate profiles and classes that dominate a diverse test set. Document any tuning. Do not imply empirical calibration.
@@ -172,14 +172,14 @@ Quality is the mean of `100 − tolerance` over the map's native axes. Each face
 
 A map's overall quality is the arithmetic mean of its archetypes' quality scores. Each archetype contributes equally, including those with zero quality.
 
-For each eligible archetype, calculate both highlight scores.
+The catalogue, shared results and closest highlights all use the same total score. The least-similar highlights use the mismatch score.
 
 ```text
-closest score = affinity × (quality / 100)
+total score = affinity × (quality / 100)
 least-similar score = (100 − affinity) × (quality / 100)
 ```
 
-The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Profiles with zero quality are omitted. Each selected map contributes its highest scorer in each direction. The app then shows up to five maps per list. Sort descending on full precision, breaking ties by map ID and archetype ID.
+The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Zero-quality archetypes have a catalogue total of zero and are omitted from the cross-map highlights. Each selected map contributes its highest scorer in each direction. The app then shows up to five maps per list. Sort descending on full precision, breaking ties by map ID and archetype ID.
 
 The quality calculation uses fixed-range linear normalization and equal weighting. The ranking calculation adapts the reliability-discounting principle to the app's affinity scale. [OECD/JRC composite indicators handbook](https://doi.org/10.1787/9789264043466-en) · [Reliability discounting](https://doi.org/10.1007/s10115-016-0978-0)
 
@@ -250,8 +250,8 @@ The bilingual descriptions and Ukrainian names are project interpretations. The 
 | A3 | Select D&D and an imported six-domain mapping with overlapping class IDs. | One ranking per mapping from one profile. Removing a mapping leaves the other ranking unchanged. |
 | A4 | Test the questionnaire key with all neutral responses, then with all keyed maxima and minima. | Every facet is 50, then 100, then 0. A single positive or reversed response changes only its own facet and parent domain. |
 | A5 | Leave one item unanswered, change language, navigate back and finish. | The missing item is identified. Existing answers, order, progress and scoring direction survive. |
-| A6 | Use the example centres as the detailed player profile. Move only inquisitiveness from 95 to 85. | The raw score moves from 100 to approximately 97.94. The displayed score becomes 97.9. |
-| A7 | Use the six example domain centres as a manual profile. | The example scores 100 at six-domain resolution. No player facet data appears. |
+| A6 | Use the example centres as the detailed player profile. Move only inquisitiveness from 95 to 85. | Affinity moves from 100 to approximately 97.94. The detail view displays affinity 97.9. |
+| A7 | Use the six example domain centres as a manual profile. | The example has affinity 100 at six-domain resolution. No player facet data appears. |
 | A8 | Import invalid JSON, a duplicate ID, an unknown facet and a zero spread alongside a valid mapping. | Each invalid file gives a localised actionable error. The valid file loads. Existing mappings stay intact. |
 | A9 | Switch between English and Ukrainian on each route. Test narrow mobile and desktop layouts, keyboard-only navigation and Ukrainian decimal entry. | All bundled content is translated. Labels remain legible, scores remain stable and every action is accessible. |
 | A10 | Load an English-only imported class in Ukrainian, then a class with markup in its name. | Fallback language is identified and markup displays as inert text. |

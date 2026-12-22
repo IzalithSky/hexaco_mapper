@@ -107,7 +107,7 @@ export function ShareMatches({ i, mappings, profile, neutral, theme }: {
             {results.map(({ mapping, matches }) => <section key={mapping.id}>
               <h3>{localized(mapping.name, i.language).value}</h3>
               <ol>{matches.map(entry => <li key={entry.archetype.id} value={entry.rank}>
-                {localized(entry.archetype.name, i.language).value} — {i.affinity(entry.affinity)}
+                {localized(entry.archetype.name, i.language).value} — {i.affinity(entry.totalScore)}
               </li>)}</ol>
             </section>)}
           </figcaption>

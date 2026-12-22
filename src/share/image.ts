@@ -131,9 +131,9 @@ export async function createShareImage(results: ShareResults, i: I18n, theme: Th
       const nameLines = lines(localized(entry.archetype.name, i.language).value, cardWidth - 238, 2)
       nameLines.forEach((line, n) => text(line, x + 84, rowY + (nameLines.length === 1 ? 42 : 28) + n * 30, palette.text))
       font(29, 600)
-      text(i.number(Math.round(entry.affinity * 10) / 10), x + cardWidth - 28, rowY + 42, palette.teal, 'right')
+      text(i.affinity(entry.totalScore), x + cardWidth - 28, rowY + 42, palette.teal, 'right')
       box(x + 84, rowY + 78, cardWidth - 112, 4, palette.raised, undefined, 2)
-      box(x + 84, rowY + 78, Math.max(1, (cardWidth - 112) * entry.affinity / 100), 4,
+      box(x + 84, rowY + 78, (cardWidth - 112) * entry.totalScore / 100, 4,
         first ? palette.gold : palette.teal, undefined, 2)
     })
   })

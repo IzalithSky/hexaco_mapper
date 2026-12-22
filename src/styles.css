@@ -134,7 +134,7 @@ small { font-size: .875rem; }
 .mapping-label { display: grid; gap: .15rem; min-width: 0; }
 .browse-grid { display: grid; grid-template-columns: minmax(18rem, 1fr) minmax(0, 2.25fr); gap: 1rem; align-items: start; }
 .index { position: sticky; top: 1rem; padding: .65rem; }
-.index-heading, .archetype-list a { display: grid; grid-template-columns: minmax(0, 1fr) repeat(2, clamp(3.75rem, 29%, 6rem)); align-items: baseline; gap: .5rem; overflow-wrap: anywhere; }
+.index-heading, .archetype-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .5rem; overflow-wrap: anywhere; }
 .index-heading > :nth-child(n+2), .archetype-list a > :nth-child(n+2) { text-align: end; }
 .index-heading, .archetype-list { scrollbar-gutter: stable; }
 .index-heading { overflow: hidden; }

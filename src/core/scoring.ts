@@ -12,11 +12,13 @@ export function match(profile: Profile, model: Model, archetype: Archetype) {
     return { axis, centre, spread, value, distance }
   })
   const affinity = 100 * Math.exp(-0.5 * mean(deviations.map(entry => entry.distance ** 2)))
+  const quality = archetypeQuality(archetype, model)
+  const totalScore = affinity * (quality / 100)
   const closest = [...deviations].sort((a, b) => a.distance - b.distance)[0]
   const aligned = deviations.filter(entry => entry.distance <= 1)
     .sort((a, b) => a.spread - b.spread || a.distance - b.distance)[0]
   const largest = [...deviations].sort((a, b) => b.distance - a.distance)[0]
-  return { archetype, resolution, affinity, aligned: aligned ?? closest, withinBand: Boolean(aligned),
+  return { archetype, resolution, affinity, quality, totalScore, aligned: aligned ?? closest, withinBand: Boolean(aligned),
     mismatch: largest.distance > 0 ? largest : undefined }
 }
 export type Match = ReturnType<typeof match>
@@ -41,11 +43,11 @@ export function compareProfiles(first: Scores, second: Scores) {
 
 export function rank(profile: Profile, mapping: Mapping) {
   const sorted = mapping.archetypes.map(archetype => match(profile, mapping.model, archetype))
-    .sort((a, b) => b.affinity - a.affinity || (a.archetype.id < b.archetype.id ? -1 : 1))
+    .sort((a, b) => b.totalScore - a.totalScore || (a.archetype.id < b.archetype.id ? -1 : 1))
   let rankNumber = 1
   return sorted.map((entry, index) => {
-    if (index && entry.affinity !== sorted[index - 1].affinity) rankNumber = index + 1
-    const joint = entry.affinity === sorted[index - 1]?.affinity || entry.affinity === sorted[index + 1]?.affinity
+    if (index && entry.totalScore !== sorted[index - 1].totalScore) rankNumber = index + 1
+    const joint = entry.totalScore === sorted[index - 1]?.totalScore || entry.totalScore === sorted[index + 1]?.totalScore
     return { ...entry, rank: rankNumber, joint }
   })
 }
@@ -61,10 +63,9 @@ export function summaryMatches(profile: Profile, mappings: Mapping[]) {
     let bestMatch: Highlight | undefined
     let bestMismatch: Highlight | undefined
     for (const entry of rank(profile, mapping)) {
-      const quality = archetypeQuality(entry.archetype, mapping.model) / 100
-      if (quality === 0) continue
-      const matching = { ...entry, mapping, score: quality * entry.affinity }
-      const mismatching = { ...entry, mapping, score: quality * (100 - entry.affinity) }
+      if (entry.quality === 0) continue
+      const matching = { ...entry, mapping, score: entry.totalScore }
+      const mismatching = { ...entry, mapping, score: (entry.quality / 100) * (100 - entry.affinity) }
       if (!bestMatch || byScore(matching, bestMatch) < 0) bestMatch = matching
       if (!bestMismatch || byScore(mismatching, bestMismatch) < 0) bestMismatch = mismatching
     }

@@ -334,14 +334,22 @@ test('summary extremes discount affinity and mismatch by quality before picking 
   const mixed = { ...catalogue, id: 'mixed', archetypes: [broad, close, broadMismatch, distant] }
   const omitted = { ...catalogue, id: 'omitted', archetypes: [unknown] }
   const ranked = rank(neutral, mixed)
-  expect(ranked[0].archetype.id).toBe('broad-match')
+  expect(match(neutral, facetModel, broad).affinity).toBe(100)
+  expect(ranked[0].archetype.id).toBe('close')
+  expect(ranked[0].totalScore).toBeCloseTo(100 * Math.exp(-0.125) * 0.8)
+  expect(shareResults(neutral, [mixed])[0].matches[0]).toEqual(ranked[0])
   expect(ranked.at(-1)?.archetype.id).toBe('broad-mismatch')
   const highlights = summaryMatches(neutral, [omitted, mixed])
   expect(highlights.closest.map(entry => entry.archetype.id)).toEqual(['close'])
+  expect(highlights.closest[0].score).toBe(ranked[0].totalScore)
   expect(highlights.closest[0].score).toBeCloseTo(match(neutral, facetModel, close).affinity * 0.8)
   expect(highlights.least.map(entry => entry.archetype.id)).toEqual(['distant'])
   expect(highlights.least[0].score).toBeCloseTo((100 - match(neutral, facetModel, distant).affinity) * 0.8)
   expect(summaryMatches(neutral, [omitted])).toEqual({ closest: [], least: [] })
+  const zeroQuality = { ...omitted, archetypes: [unknown, archetype('another', 0, 100)] }
+  const unrated = rank(neutral, zeroQuality)
+  expect(unrated[0].affinity).toBeLessThan(unrated[1].affinity)
+  expect(unrated.every(entry => entry.totalScore === 0 && entry.joint && entry.rank === 1)).toBe(true)
   const tied = { ...mixed, id: 'a', archetypes: [close, { ...close, id: 'a' }] }
   expect(summaryMatches(neutral, [mixed, tied]).closest.map(entry => [entry.mapping.id, entry.archetype.id]))
     .toEqual([['a', 'a'], ['mixed', 'close']])
