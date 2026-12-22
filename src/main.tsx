@@ -10,6 +10,7 @@ import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
 import { Sources, projectRepository } from './components/Sources'
 import { localized } from './core/mapping'
+import { mappingQuality } from './core/scoring'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
@@ -68,6 +69,9 @@ function App() {
   const importGeneration = useRef(0)
   const i = translator(language)
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
+  const mappingOptions = useMemo(() => mappings
+    .map(mapping => ({ mapping, quality: mappingQuality(mapping) }))
+    .sort((a, b) => b.quality - a.quality), [mappings])
   const visibleMappings = useMemo(() => mappings.filter(mapping => !data.hiddenMappings.includes(mapping.id)), [mappings, data.hiddenMappings])
   function findMapping(key?: string) {
     if (!key) return
@@ -276,10 +280,10 @@ function App() {
         <details className="panel match-filters">
           <summary>{i.t('availableMappings')} ({visibleMappings.length}/{mappings.length})</summary>
           <fieldset className="mapping-selector" aria-label={i.t('availableMappings')}>
-            {mappings.map(option => <label key={option.id}>
+            {mappingOptions.map(({ mapping: option, quality }) => <label key={option.id}>
               <input type="checkbox" checked={visibleMappings.includes(option)}
                 onChange={event => showMapping(option.id, event.target.checked)} />
-              <MappingLabel i={i} mapping={option} />
+              <MappingLabel i={i} mapping={option} quality={quality} />
             </label>)}
           </fieldset>
         </details>
@@ -290,7 +294,7 @@ function App() {
         {hiddenMapping && <p className="muted" role="status">
           {i.t('hiddenMapping', { name: localized(hiddenMapping.name, language).value })}
         </p>}
-        {mapping ? <Catalogue i={i} mappings={visibleMappings} mapping={mapping}
+        {mapping ? <Catalogue i={i} options={mappingOptions.filter(option => visibleMappings.includes(option.mapping))} mapping={mapping}
           browseHref={browseHref}
           archetypeId={mapping === requested ? archetype : undefined} profile={profile} neutral={!savedScores} /> :
           <p className="muted" role="status">{i.t('noVisibleMappings')}</p>}

@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef } from 'react'
 import { localized, type Localized, type Mapping } from '../core/mapping'
-import { mappingQuality, rank } from '../core/scoring'
+import { rank } from '../core/scoring'
 import { domainModel, expandDomains, type Profile } from '../core/traits'
 import { personalityTypesMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
@@ -11,18 +11,20 @@ export function LocalizedName({ i, text }: { i: I18n; text: Localized }) {
   return <><span lang={locale}>{value}</span>{locale !== i.language && <small className="muted"> ({locale})</small>}</>
 }
 
-export function MappingLabel({ i, mapping }: { i: I18n; mapping: Mapping }) {
+type MappingOption = { mapping: Mapping; quality: number }
+
+export function MappingLabel({ i, mapping, quality }: MappingOption & { i: I18n }) {
   return <span className="mapping-label">
     <span><LocalizedName i={i} text={mapping.name} /></span>
-    <small className="quality-score mapping-quality">{i.t('averageQualityScore', { score: i.affinity(mappingQuality(mapping)) })}</small>
+    <small className="quality-score mapping-quality">{i.t('averageQualityScore', { score: i.affinity(quality) })}</small>
   </span>
 }
 
 export const matchesHref = (mapping?: string, archetype?: string) =>
   `#/matches${mapping ? `/${encodeURIComponent(mapping)}` : ''}${archetype ? `/${encodeURIComponent(archetype)}` : ''}`
 
-export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral, browseHref = matchesHref }: {
-  i: I18n; mappings: Mapping[]; mapping: Mapping; archetypeId?: string
+export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, browseHref = matchesHref }: {
+  i: I18n; options: MappingOption[]; mapping: Mapping; archetypeId?: string
   profile: Profile; neutral: boolean
   browseHref?: (mappingId?: string, archetypeId?: string) => string
 }) {
@@ -59,9 +61,9 @@ export function Catalogue({ i, mappings, mapping, archetypeId, profile, neutral,
   return <>
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
     <nav className="mapping-grid" aria-label={i.t('collection')}>
-      {mappings.map(candidate => <a key={candidate.id} id={`mapping-${candidate.id}`}
+      {options.map(({ mapping: candidate, quality }) => <a key={candidate.id} id={`mapping-${candidate.id}`}
         aria-current={candidate.id === mapping.id ? 'true' : undefined} href={browseHref(candidate.id)}>
-        <MappingLabel i={i} mapping={candidate} />
+        <MappingLabel i={i} mapping={candidate} quality={quality} />
       </a>)}
     </nav>
     {isPersonalityTypesMap && <p className="muted">{i.t('personalityTypesNote')} <a href="#/sources">{i.t('sources')}</a></p>}
