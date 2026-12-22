@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "apex-legends",
+  "name": {
+    "en": "Apex Legends",
+    "uk": "Apex Legends"
+  },
+  "archetypes": [
+    {
+      "id": "alter",
+      "name": {
+        "en": "Alter",
+        "uk": "Альтер"
+      },
+      "description": {
+        "en": "Ask Alter about her childhood twice and you may get two completely different stories. She seeks out worlds on the brink of disaster, fascinated by the choices people make when their usual rules fall away.",
+        "uk": "Запитайте Альтер про дитинство двічі й можете почути дві геть різні історії. Її ваблять світи на межі катастрофи й те, як поводяться люди, коли звичні правила втрачають силу."
+      },
+      "traits": {
+        "sincerity": [8, 13],
+        "fairness": [14, 17],
+        "greedAvoidance": [59, 28],
+        "modesty": [23, 21],
+        "fearfulness": [10, 15],
+        "anxiety": [14, 18],
+        "dependence": [12, 19],
+        "sentimentality": [25, 27],
+        "expressiveness": [85, 19],
+        "socialBoldness": [94, 14],
+        "sociability": [68, 25],
+        "liveliness": [91, 16],
+        "forgiveness": [46, 31],
+        "gentleness": [16, 17],
+        "flexibility": [38, 25],
+        "patience": [48, 28],
+        "organisation": [37, 26],
+        "diligence": [66, 26],
+        "perfectionism": [62, 27],
+        "prudence": [31, 24],
+        "aestheticAppreciation": [72, 24],
+        "inquisitiveness": [95, 14],
+        "creativity": [93, 15],
+        "unconventionality": [98, 12]
+      }
+    },
+    {
+      "id": "ash",
+      "name": {
+        "en": "Ash",
+        "uk": "Еш"
+      },
+      "description": {
+        "en": "Ash dissects a mistake with the same precision she once brought to a laboratory. She demands complete control of her performance and treats even a flicker of human hesitation as a flaw to eliminate.",
+        "uk": "Еш розбирає помилки з тією ж точністю, з якою колись працювала в лабораторії. Вона прагне цілковитого самоконтролю й вважає навіть мить людського вагання вадою, яку треба усунути."
+      },
+      "traits": {
+        "sincerity": [23, 22],
+        "fairness": [19, 19],
+        "greedAvoidance": [76, 26],
+        "modesty": [13, 17],
+        "fearfulness": [10, 15],
+        "anxiety": [26, 27],
+        "dependence": [7, 13],
+        "sentimentality": [20, 29],
+        "expressiveness": [12, 17],
+        "socialBoldness": [79, 21],
+        "sociability": [14, 17],
+        "liveliness": [17, 19],
+        "forgiveness": [16, 19],
+        "gentleness": [8, 13],
+        "flexibility": [11, 15],
+        "patience": [66, 26],
+        "organisation": [95, 14],
+        "diligence": [95, 14],
+        "perfectionism": [98, 12],
+        "prudence": [86, 19],
+        "aestheticAppreciation": [43, 30],
+        "inquisitiveness": [87, 19],
+        "creativity": [80, 23],
+        "unconventionality": [77, 24]
+      }
+    },
+    {
+      "id": "axle",
+      "name": {
+        "en": "Axle",
+        "uk": "Аксель"
+      },
+      "description": {
+        "en": "Axle measures a good day by the limit she managed to push past. The motorcycle racer wears her body modifications like trophies, speaks bluntly about competition and keeps her grief to herself.",
+        "uk": "Аксель вважає день вдалим, якщо вдалося перевершити себе. Мотогонщиця носить модифікації тіла як трофеї, прямо говорить про суперництво й тримає свій біль при собі."
+      },
+      "traits": {
+        "sincerity": [81, 21],
+        "fairness": [58, 29],
+        "greedAvoidance": [49, 30],
+        "modesty": [28, 22],
+        "fearfulness": [9, 14],
+        "anxiety": [41, 29],
+        "dependence": [16, 20],
+        "sentimentality": [69, 26],
+        "expressiveness": [31, 23],
+        "socialBoldness": [76, 23],
+        "sociability": [33, 26],
+        "liveliness": [59, 28],
+        "forgiveness": [42, 29],
+        "gentleness": [29, 23],
+        "flexibility": [21, 20],
+        "patience": [34, 24],
+        "organisation": [72, 25],
+        "diligence": [96, 14],
+        "perfectionism": [89, 18],
+        "prudence": [38, 26],
+        "aestheticAppreciation": [56, 30],
+        "inquisitiveness": [71, 26],
+        "creativity": [82, 22],
+        "unconventionality": [92, 16]
+      }
+    },
+    {
+      "id": "ballistic",
+      "name": {
+        "en": "Ballistic",
+        "uk": "Балістик"
+      },
+      "description": {
+        "en": "Ballistic loves an elegant display of skill and remembers the cost of playing to the crowd. When his son qualified for the Games, he negotiated a return to the arena to take his place.",
+        "uk": "Балістик любить ефектно показати свою майстерність і пам’ятає, чого йому коштувала гра на публіку. Коли його син пройшов відбір на Ігри, він домовився повернутися на арену замість нього."
+      },
+      "traits": {
+        "sincerity": [53, 27],
+        "fairness": [58, 27],
+        "greedAvoidance": [24, 22],
+        "modesty": [20, 19],
+        "fearfulness": [22, 21],
+        "anxiety": [67, 25],
+        "dependence": [21, 23],
+        "sentimentality": [83, 21],
+        "expressiveness": [49, 28],
+        "socialBoldness": [91, 16],
+        "sociability": [46, 30],
+        "liveliness": [52, 29],
+        "forgiveness": [46, 28],
+        "gentleness": [38, 25],
+        "flexibility": [27, 22],
+        "patience": [55, 28],
+        "organisation": [82, 21],
+        "diligence": [84, 21],
+        "perfectionism": [93, 15],
+        "prudence": [62, 29],
+        "aestheticAppreciation": [88, 18],
+        "inquisitiveness": [62, 27],
+        "creativity": [74, 24],
+        "unconventionality": [60, 28]
+      }
+    },
+    {
+      "id": "bangalore",
+      "name": {
+        "en": "Bangalore",
+        "uk": "Бангалор"
+      },
+      "description": {
+        "en": "Bangalore turns a hurried question about equipment into a precise field briefing. She expects every squadmate to know the drill, and her determination to bring her family back together outlasts every setback.",
+        "uk": "Бангалор перетворює коротке запитання про спорядження на докладний інструктаж. Вона вимагає від кожного в загоні знання порядку дій і вперто долає перешкоди на шляху до возз’єднання родини."
+      },
+      "traits": {
+        "sincerity": [87, 18],
+        "fairness": [81, 21],
+        "greedAvoidance": [76, 23],
+        "modesty": [61, 25],
+        "fearfulness": [18, 19],
+        "anxiety": [58, 26],
+        "dependence": [19, 20],
+        "sentimentality": [84, 19],
+        "expressiveness": [34, 22],
+        "socialBoldness": [86, 18],
+        "sociability": [45, 26],
+        "liveliness": [48, 25],
+        "forgiveness": [38, 24],
+        "gentleness": [31, 23],
+        "flexibility": [24, 20],
+        "patience": [45, 25],
+        "organisation": [96, 13],
+        "diligence": [95, 14],
+        "perfectionism": [92, 16],
+        "prudence": [87, 18],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [68, 25],
+        "creativity": [52, 27],
+        "unconventionality": [32, 22]
+      }
+    },
+    {
+      "id": "bloodhound",
+      "name": {
+        "en": "Bloodhound",
+        "uk": "Бладгаунд"
+      },
+      "description": {
+        "en": "Bloodhound reads the smallest signs in a landscape and gives thanks for a successful hunt. They honour the old ways of their people while finding a place for technology in those traditions.",
+        "uk": "Бладгаунд помічають найдрібніші сліди на місцевості й складають подяку за вдале полювання. Вони шанують давні звичаї свого народу й знаходять у цих традиціях місце для технологій."
+      },
+      "traits": {
+        "sincerity": [89, 17],
+        "fairness": [85, 20],
+        "greedAvoidance": [90, 17],
+        "modesty": [79, 21],
+        "fearfulness": [21, 20],
+        "anxiety": [48, 27],
+        "dependence": [27, 24],
+        "sentimentality": [84, 20],
+        "expressiveness": [30, 21],
+        "socialBoldness": [57, 26],
+        "sociability": [26, 22],
+        "liveliness": [38, 24],
+        "forgiveness": [69, 25],
+        "gentleness": [69, 24],
+        "flexibility": [60, 26],
+        "patience": [87, 18],
+        "organisation": [79, 21],
+        "diligence": [90, 17],
+        "perfectionism": [92, 15],
+        "prudence": [88, 18],
+        "aestheticAppreciation": [92, 17],
+        "inquisitiveness": [87, 19],
+        "creativity": [74, 24],
+        "unconventionality": [69, 26]
+      }
+    },
+    {
+      "id": "catalyst",
+      "name": {
+        "en": "Catalyst",
+        "uk": "Каталіст"
+      },
+      "description": {
+        "en": "Catalyst brings the same devotion to a tarot reading for a friend and a shift restoring her adopted moon, Cleo. She is slow to trust anyone who treats her community’s home as a business opportunity.",
+        "uk": "Каталіст з однаковою відданістю ворожить друзям на картах таро й працює над відновленням Клео, супутника, що став її домівкою. Їй важко довіряти тим, хто бачить у домі її громади нагоду для заробітку."
+      },
+      "traits": {
+        "sincerity": [80, 21],
+        "fairness": [87, 18],
+        "greedAvoidance": [86, 20],
+        "modesty": [68, 24],
+        "fearfulness": [43, 26],
+        "anxiety": [61, 25],
+        "dependence": [48, 28],
+        "sentimentality": [88, 19],
+        "expressiveness": [57, 26],
+        "socialBoldness": [62, 25],
+        "sociability": [50, 28],
+        "liveliness": [43, 25],
+        "forgiveness": [34, 23],
+        "gentleness": [67, 25],
+        "flexibility": [42, 25],
+        "patience": [74, 22],
+        "organisation": [74, 22],
+        "diligence": [88, 18],
+        "perfectionism": [79, 22],
+        "prudence": [77, 23],
+        "aestheticAppreciation": [93, 15],
+        "inquisitiveness": [82, 21],
+        "creativity": [88, 18],
+        "unconventionality": [95, 14]
+      }
+    },
+    {
+      "id": "caustic",
+      "name": {
+        "en": "Caustic",
+        "uk": "Каустик"
+      },
+      "description": {
+        "en": "Caustic treats a battle as a chance to collect data. He insists on precise observations and will put people in danger to satisfy a scientific curiosity he regards as more important than their objections.",
+        "uk": "Каустик сприймає бій як нагоду зібрати дані. Він вимагає точності в спостереженнях і готовий поставити людей під загрозу, бо цінує власну наукову цікавість вище за їхні заперечення."
+      },
+      "traits": {
+        "sincerity": [24, 21],
+        "fairness": [6, 12],
+        "greedAvoidance": [74, 25],
+        "modesty": [8, 13],
+        "fearfulness": [13, 17],
+        "anxiety": [30, 25],
+        "dependence": [9, 15],
+        "sentimentality": [19, 25],
+        "expressiveness": [29, 22],
+        "socialBoldness": [74, 23],
+        "sociability": [12, 16],
+        "liveliness": [19, 21],
+        "forgiveness": [16, 19],
+        "gentleness": [7, 13],
+        "flexibility": [13, 16],
+        "patience": [63, 25],
+        "organisation": [91, 16],
+        "diligence": [96, 13],
+        "perfectionism": [96, 13],
+        "prudence": [82, 21],
+        "aestheticAppreciation": [46, 31],
+        "inquisitiveness": [98, 12],
+        "creativity": [90, 16],
+        "unconventionality": [91, 17]
+      }
+    },
+    {
+      "id": "conduit",
+      "name": {
+        "en": "Conduit",
+        "uk": "Кондуїт"
+      },
+      "description": {
+        "en": "Conduit knows the Legends like a lifelong fan and can barely contain her delight at joining them. She took a dangerous gamble on a damaged Titan battery to give her family a more secure future.",
+        "uk": "Кондуїт роками стежила за Легендами й ледь стримує захват, опинившись серед них. Заради надійнішого майбутнього для родини вона наважилася ризикнути здоров’ям і використати пошкоджену батарею Титана."
+      },
+      "traits": {
+        "sincerity": [79, 23],
+        "fairness": [82, 22],
+        "greedAvoidance": [76, 24],
+        "modesty": [77, 22],
+        "fearfulness": [31, 24],
+        "anxiety": [54, 28],
+        "dependence": [58, 26],
+        "sentimentality": [95, 14],
+        "expressiveness": [92, 16],
+        "socialBoldness": [79, 21],
+        "sociability": [94, 15],
+        "liveliness": [97, 12],
+        "forgiveness": [80, 21],
+        "gentleness": [86, 18],
+        "flexibility": [74, 24],
+        "patience": [71, 24],
+        "organisation": [63, 26],
+        "diligence": [87, 19],
+        "perfectionism": [67, 26],
+        "prudence": [32, 24],
+        "aestheticAppreciation": [69, 26],
+        "inquisitiveness": [80, 22],
+        "creativity": [87, 20],
+        "unconventionality": [81, 22]
+      }
+    },
+    {
+      "id": "crypto",
+      "name": {
+        "en": "Crypto",
+        "uk": "Крипто"
+      },
+      "description": {
+        "en": "Crypto checks who can see a message before he decides what to say. His search for Mila drives him to revisit tiny inconsistencies in the evidence, even when sharing the burden would make the work easier.",
+        "uk": "Крипто спершу перевіряє, хто може прочитати повідомлення, а тоді вирішує, що написати. У пошуках Міли він раз у раз повертається до найдрібніших розбіжностей у доказах і неохоче ділиться цим тягарем з іншими."
+      },
+      "traits": {
+        "sincerity": [41, 26],
+        "fairness": [72, 24],
+        "greedAvoidance": [78, 23],
+        "modesty": [61, 26],
+        "fearfulness": [51, 27],
+        "anxiety": [86, 19],
+        "dependence": [13, 16],
+        "sentimentality": [80, 22],
+        "expressiveness": [14, 16],
+        "socialBoldness": [36, 24],
+        "sociability": [15, 17],
+        "liveliness": [25, 21],
+        "forgiveness": [27, 21],
+        "gentleness": [42, 26],
+        "flexibility": [33, 24],
+        "patience": [75, 23],
+        "organisation": [92, 16],
+        "diligence": [94, 15],
+        "perfectionism": [96, 13],
+        "prudence": [97, 12],
+        "aestheticAppreciation": [55, 29],
+        "inquisitiveness": [94, 15],
+        "creativity": [89, 18],
+        "unconventionality": [81, 21]
+      }
+    },
+    {
+      "id": "fuse",
+      "name": {
+        "en": "Fuse",
+        "uk": "Ф’юз"
+      },
+      "description": {
+        "en": "Fuse makes a party out of a scrap and soon has strangers singing along to his guitar. He takes a hit with a laugh, though the price of leaving an old friend behind weighs on him.",
+        "uk": "Ф’юз перетворює сутичку на вечірку, і вже за мить незнайомці підспівують йому під гітару. Він зі сміхом приймає удари, хоча розрив із давньою подругою досі лежить каменем на серці."
+      },
+      "traits": {
+        "sincerity": [77, 21],
+        "fairness": [55, 28],
+        "greedAvoidance": [53, 28],
+        "modesty": [40, 24],
+        "fearfulness": [8, 13],
+        "anxiety": [25, 23],
+        "dependence": [35, 25],
+        "sentimentality": [75, 22],
+        "expressiveness": [91, 16],
+        "socialBoldness": [95, 14],
+        "sociability": [94, 15],
+        "liveliness": [94, 14],
+        "forgiveness": [79, 22],
+        "gentleness": [54, 27],
+        "flexibility": [65, 25],
+        "patience": [68, 25],
+        "organisation": [26, 22],
+        "diligence": [68, 24],
+        "perfectionism": [44, 27],
+        "prudence": [18, 17],
+        "aestheticAppreciation": [79, 21],
+        "inquisitiveness": [55, 28],
+        "creativity": [79, 22],
+        "unconventionality": [84, 20]
+      }
+    },
+    {
+      "id": "gibraltar",
+      "name": {
+        "en": "Gibraltar",
+        "uk": "Ґібралтар"
+      },
+      "description": {
+        "en": "Gibraltar learned what a rescue can cost when his father lost an arm saving him and his boyfriend. Now he keeps an eye on whoever is falling behind and makes newcomers feel welcome with an easy laugh.",
+        "uk": "Ґібралтар знає ціну порятунку з того дня, коли батько втратив руку, рятуючи його та його хлопця. Тепер він пильнує, хто відстає, а новачкам допомагає освоїтися своїм добродушним сміхом."
+      },
+      "traits": {
+        "sincerity": [91, 15],
+        "fairness": [92, 16],
+        "greedAvoidance": [83, 20],
+        "modesty": [79, 21],
+        "fearfulness": [23, 20],
+        "anxiety": [46, 27],
+        "dependence": [53, 27],
+        "sentimentality": [93, 15],
+        "expressiveness": [86, 18],
+        "socialBoldness": [88, 17],
+        "sociability": [94, 14],
+        "liveliness": [90, 16],
+        "forgiveness": [89, 17],
+        "gentleness": [92, 16],
+        "flexibility": [79, 21],
+        "patience": [90, 16],
+        "organisation": [70, 23],
+        "diligence": [87, 18],
+        "perfectionism": [69, 24],
+        "prudence": [78, 22],
+        "aestheticAppreciation": [65, 26],
+        "inquisitiveness": [55, 28],
+        "creativity": [60, 26],
+        "unconventionality": [66, 25]
+      }
+    },
+    {
+      "id": "horizon",
+      "name": {
+        "en": "Horizon",
+        "uk": "Горайзон"
+      },
+      "description": {
+        "en": "Horizon can lose track of a conversation when a new idea strikes, then explain the physics with infectious delight. Behind her experiments with time travel is a promise to get home to her son, Newton.",
+        "uk": "Коли Горайзон осяює нова ідея, вона може загубити нитку розмови, а потім із заразливим захватом пояснити фізику явища. До експериментів із подорожами в часі її спонукає обіцянка повернутися додому до сина Ньютона."
+      },
+      "traits": {
+        "sincerity": [81, 21],
+        "fairness": [79, 23],
+        "greedAvoidance": [84, 22],
+        "modesty": [66, 25],
+        "fearfulness": [32, 24],
+        "anxiety": [62, 27],
+        "dependence": [38, 27],
+        "sentimentality": [96, 13],
+        "expressiveness": [84, 20],
+        "socialBoldness": [72, 23],
+        "sociability": [71, 23],
+        "liveliness": [89, 17],
+        "forgiveness": [65, 27],
+        "gentleness": [83, 21],
+        "flexibility": [70, 24],
+        "patience": [79, 22],
+        "organisation": [41, 26],
+        "diligence": [97, 12],
+        "perfectionism": [89, 18],
+        "prudence": [63, 27],
+        "aestheticAppreciation": [83, 20],
+        "inquisitiveness": [99, 11],
+        "creativity": [98, 12],
+        "unconventionality": [95, 14]
+      }
+    },
+    {
+      "id": "lifeline",
+      "name": {
+        "en": "Lifeline",
+        "uk": "Лайфлайн"
+      },
+      "description": {
+        "en": "Lifeline walked away from a family fortune made through war and put her medical training to work for people caught in it. She can patch up a reckless friend while giving them a very pointed lecture.",
+        "uk": "Лайфлайн відмовилася від родинних статків, нажитих на війні, й узялася лікувати постраждалих від неї. Вона може одночасно перев’язувати безрозсудного друга й добряче вичитувати йому за необачність."
+      },
+      "traits": {
+        "sincerity": [89, 18],
+        "fairness": [92, 15],
+        "greedAvoidance": [96, 13],
+        "modesty": [79, 21],
+        "fearfulness": [26, 22],
+        "anxiety": [50, 28],
+        "dependence": [30, 24],
+        "sentimentality": [86, 18],
+        "expressiveness": [78, 21],
+        "socialBoldness": [85, 19],
+        "sociability": [74, 23],
+        "liveliness": [81, 20],
+        "forgiveness": [62, 26],
+        "gentleness": [50, 26],
+        "flexibility": [40, 24],
+        "patience": [35, 24],
+        "organisation": [76, 22],
+        "diligence": [92, 16],
+        "perfectionism": [85, 20],
+        "prudence": [69, 24],
+        "aestheticAppreciation": [82, 21],
+        "inquisitiveness": [70, 24],
+        "creativity": [78, 22],
+        "unconventionality": [87, 18]
+      }
+    },
+    {
+      "id": "loba",
+      "name": {
+        "en": "Loba",
+        "uk": "Лоба"
+      },
+      "description": {
+        "en": "Loba studies a mark’s tastes as closely as the security around a jewel. She delights in beautiful things, guards the few people she loves and remembers a betrayal for years.",
+        "uk": "Лоба вивчає смаки майбутньої жертви так само уважно, як і охорону коштовності. Вона обожнює красиві речі, оберігає небагатьох близьких людей і роками пам’ятає зраду."
+      },
+      "traits": {
+        "sincerity": [18, 17],
+        "fairness": [19, 18],
+        "greedAvoidance": [6, 12],
+        "modesty": [17, 17],
+        "fearfulness": [28, 22],
+        "anxiety": [60, 27],
+        "dependence": [28, 23],
+        "sentimentality": [86, 20],
+        "expressiveness": [66, 25],
+        "socialBoldness": [96, 13],
+        "sociability": [75, 23],
+        "liveliness": [72, 23],
+        "forgiveness": [9, 14],
+        "gentleness": [34, 22],
+        "flexibility": [29, 22],
+        "patience": [54, 26],
+        "organisation": [89, 17],
+        "diligence": [90, 17],
+        "perfectionism": [93, 15],
+        "prudence": [76, 23],
+        "aestheticAppreciation": [97, 12],
+        "inquisitiveness": [78, 23],
+        "creativity": [89, 18],
+        "unconventionality": [84, 20]
+      }
+    },
+    {
+      "id": "mad-maggie",
+      "name": {
+        "en": "Mad Maggie",
+        "uk": "Шалена Меґґі"
+      },
+      "description": {
+        "en": "Maggie will stand up to an army for Salvo and expects her friends to show the same loyalty. She says exactly what she thinks, takes desertion personally and has a very short fuse.",
+        "uk": "Меґґі готова виступити проти цілої армії заради Салво й чекає такої самої відданості від друзів. Вона прямо каже, що думає, болісно сприймає відступництво й миттю спалахує гнівом."
+      },
+      "traits": {
+        "sincerity": [91, 16],
+        "fairness": [39, 28],
+        "greedAvoidance": [77, 24],
+        "modesty": [27, 22],
+        "fearfulness": [7, 13],
+        "anxiety": [31, 25],
+        "dependence": [15, 18],
+        "sentimentality": [81, 21],
+        "expressiveness": [95, 14],
+        "socialBoldness": [97, 13],
+        "sociability": [66, 26],
+        "liveliness": [83, 19],
+        "forgiveness": [8, 13],
+        "gentleness": [11, 14],
+        "flexibility": [9, 13],
+        "patience": [5, 12],
+        "organisation": [48, 28],
+        "diligence": [92, 16],
+        "perfectionism": [48, 28],
+        "prudence": [23, 20],
+        "aestheticAppreciation": [54, 30],
+        "inquisitiveness": [53, 28],
+        "creativity": [78, 22],
+        "unconventionality": [91, 17]
+      }
+    },
+    {
+      "id": "mirage",
+      "name": {
+        "en": "Mirage",
+        "uk": "Міраж"
+      },
+      "description": {
+        "en": "Mirage fills awkward silences with jokes, sometimes losing his way through his own punchline. He craves applause, yet his most treasured audience is the mother who taught him to build holograms.",
+        "uk": "Міраж заповнює незручні паузи жартами, часом сам заплутуючись у них під кінець. Він жадає оплесків, та найдорожча для нього глядачка — мама, яка навчила його створювати голограми."
+      },
+      "traits": {
+        "sincerity": [59, 26],
+        "fairness": [69, 24],
+        "greedAvoidance": [35, 24],
+        "modesty": [17, 17],
+        "fearfulness": [56, 28],
+        "anxiety": [81, 21],
+        "dependence": [77, 22],
+        "sentimentality": [93, 15],
+        "expressiveness": [94, 14],
+        "socialBoldness": [83, 22],
+        "sociability": [95, 14],
+        "liveliness": [88, 19],
+        "forgiveness": [75, 23],
+        "gentleness": [73, 23],
+        "flexibility": [67, 25],
+        "patience": [49, 26],
+        "organisation": [32, 24],
+        "diligence": [65, 25],
+        "perfectionism": [61, 27],
+        "prudence": [30, 22],
+        "aestheticAppreciation": [73, 24],
+        "inquisitiveness": [74, 23],
+        "creativity": [94, 15],
+        "unconventionality": [83, 21]
+      }
+    },
+    {
+      "id": "newcastle",
+      "name": {
+        "en": "Newcastle",
+        "uk": "Ньюкасл"
+      },
+      "description": {
+        "en": "Newcastle invents voices for his children’s bedtime stories and risks his life to save his town from a gang of debt collectors. He thinks several steps ahead about keeping people safe, even when that means hiding part of his life from them.",
+        "uk": "Ньюкасл щовечора читає дітям казки на різні голоси й ризикує життям, щоб урятувати своє містечко від банди вимагачів. Заради безпеки близьких він продумує все на кілька кроків уперед і часом приховує від них частину свого життя."
+      },
+      "traits": {
+        "sincerity": [49, 27],
+        "fairness": [82, 21],
+        "greedAvoidance": [83, 20],
+        "modesty": [79, 22],
+        "fearfulness": [28, 22],
+        "anxiety": [68, 24],
+        "dependence": [36, 25],
+        "sentimentality": [95, 14],
+        "expressiveness": [64, 25],
+        "socialBoldness": [81, 20],
+        "sociability": [79, 22],
+        "liveliness": [72, 23],
+        "forgiveness": [77, 23],
+        "gentleness": [84, 20],
+        "flexibility": [68, 24],
+        "patience": [86, 18],
+        "organisation": [87, 18],
+        "diligence": [93, 15],
+        "perfectionism": [81, 21],
+        "prudence": [86, 19],
+        "aestheticAppreciation": [61, 28],
+        "inquisitiveness": [60, 27],
+        "creativity": [80, 22],
+        "unconventionality": [67, 25]
+      }
+    },
+    {
+      "id": "octane",
+      "name": {
+        "en": "Octane",
+        "uk": "Октейн"
+      },
+      "description": {
+        "en": "Octane starts planning the next stunt before the last one has healed. A cheering audience makes the risk sweeter, and he often assumes his friends will be as excited about his latest shortcut as he is.",
+        "uk": "Октейн уже планує наступний трюк, поки ще гояться рани від попереднього. Вигуки публіки додають азарту, і він часто вважає, що друзі поділятимуть його захват від чергової ризикованої вигадки."
+      },
+      "traits": {
+        "sincerity": [62, 26],
+        "fairness": [44, 26],
+        "greedAvoidance": [38, 26],
+        "modesty": [22, 19],
+        "fearfulness": [4, 11],
+        "anxiety": [16, 17],
+        "dependence": [31, 25],
+        "sentimentality": [61, 27],
+        "expressiveness": [94, 14],
+        "socialBoldness": [97, 12],
+        "sociability": [85, 19],
+        "liveliness": [99, 11],
+        "forgiveness": [75, 23],
+        "gentleness": [46, 27],
+        "flexibility": [33, 23],
+        "patience": [12, 15],
+        "organisation": [15, 16],
+        "diligence": [65, 28],
+        "perfectionism": [35, 24],
+        "prudence": [3, 10],
+        "aestheticAppreciation": [55, 29],
+        "inquisitiveness": [68, 25],
+        "creativity": [89, 19],
+        "unconventionality": [94, 15]
+      }
+    },
+    {
+      "id": "pathfinder",
+      "name": {
+        "en": "Pathfinder",
+        "uk": "Патфайндер"
+      },
+      "description": {
+        "en": "Pathfinder greets an opponent as a potential friend and treats each new job as a chance to learn. His long search for his creators has left him eager to find family wherever he goes.",
+        "uk": "Патфайндер у кожному суперникові бачить майбутнього друга, а в кожній новій роботі — нагоду чогось навчитися. Після довгих пошуків своїх творців він усюди сподівається знайти рідних."
+      },
+      "traits": {
+        "sincerity": [96, 13],
+        "fairness": [86, 19],
+        "greedAvoidance": [91, 18],
+        "modesty": [73, 24],
+        "fearfulness": [15, 18],
+        "anxiety": [23, 22],
+        "dependence": [66, 27],
+        "sentimentality": [91, 16],
+        "expressiveness": [94, 14],
+        "socialBoldness": [92, 16],
+        "sociability": [98, 12],
+        "liveliness": [98, 12],
+        "forgiveness": [96, 13],
+        "gentleness": [92, 16],
+        "flexibility": [83, 20],
+        "patience": [90, 17],
+        "organisation": [62, 26],
+        "diligence": [91, 17],
+        "perfectionism": [70, 24],
+        "prudence": [37, 25],
+        "aestheticAppreciation": [55, 30],
+        "inquisitiveness": [93, 15],
+        "creativity": [79, 22],
+        "unconventionality": [86, 19]
+      }
+    },
+    {
+      "id": "rampart",
+      "name": {
+        "en": "Rampart",
+        "uk": "Рампарт"
+      },
+      "description": {
+        "en": "Rampart will roast a customer’s taste in weapons and then spend the night building the perfect modification for them. She gives her favourite creations names and takes a rival’s challenge as an invitation to experiment.",
+        "uk": "Рампарт висміє смак клієнта у виборі зброї, а потім цілу ніч майструватиме для нього ідеальну модифікацію. Вона дає імена улюбленим витворам і сприймає виклик суперника як нагоду для експерименту."
+      },
+      "traits": {
+        "sincerity": [80, 21],
+        "fairness": [58, 27],
+        "greedAvoidance": [39, 25],
+        "modesty": [19, 18],
+        "fearfulness": [21, 20],
+        "anxiety": [29, 23],
+        "dependence": [24, 22],
+        "sentimentality": [64, 25],
+        "expressiveness": [92, 15],
+        "socialBoldness": [95, 14],
+        "sociability": [85, 18],
+        "liveliness": [92, 15],
+        "forgiveness": [61, 26],
+        "gentleness": [25, 21],
+        "flexibility": [44, 26],
+        "patience": [37, 24],
+        "organisation": [49, 28],
+        "diligence": [89, 18],
+        "perfectionism": [94, 14],
+        "prudence": [42, 26],
+        "aestheticAppreciation": [80, 22],
+        "inquisitiveness": [85, 20],
+        "creativity": [98, 12],
+        "unconventionality": [90, 17]
+      }
+    },
+    {
+      "id": "revenant",
+      "name": {
+        "en": "Revenant",
+        "uk": "Ревенант"
+      },
+      "description": {
+        "en": "Revenant remembers exactly who took control of his existence. He can pursue a grudge for decades, choosing his words to unsettle whoever stands between him and the people responsible.",
+        "uk": "Ревенант чудово пам’ятає, хто позбавив його влади над власним існуванням. Він здатен десятиліттями виношувати помсту й точно добирає слова, щоб вивести з рівноваги тих, хто стає на шляху до винних."
+      },
+      "traits": {
+        "sincerity": [22, 20],
+        "fairness": [9, 13],
+        "greedAvoidance": [83, 23],
+        "modesty": [18, 19],
+        "fearfulness": [6, 12],
+        "anxiety": [48, 30],
+        "dependence": [6, 13],
+        "sentimentality": [14, 22],
+        "expressiveness": [51, 28],
+        "socialBoldness": [85, 20],
+        "sociability": [6, 12],
+        "liveliness": [10, 15],
+        "forgiveness": [3, 10],
+        "gentleness": [5, 11],
+        "flexibility": [8, 13],
+        "patience": [26, 24],
+        "organisation": [70, 25],
+        "diligence": [96, 13],
+        "perfectionism": [86, 20],
+        "prudence": [72, 24],
+        "aestheticAppreciation": [43, 31],
+        "inquisitiveness": [68, 26],
+        "creativity": [73, 24],
+        "unconventionality": [81, 23]
+      }
+    },
+    {
+      "id": "seer",
+      "name": {
+        "en": "Seer",
+        "uk": "Сіар"
+      },
+      "description": {
+        "en": "Seer grew up hearing that his gaze brought misfortune. He turns the very thing people feared into a performance, choreographing his microdrones to give fellow outsiders a moment in the spotlight.",
+        "uk": "Змалку Сіар чув, що його погляд приносить нещастя. Те, чого боялися люди, він перетворив на мистецтво. Через танець і рух мікродронів він допомагає іншим відчути, що для них теж є місце серед людей."
+      },
+      "traits": {
+        "sincerity": [85, 19],
+        "fairness": [85, 20],
+        "greedAvoidance": [62, 28],
+        "modesty": [59, 26],
+        "fearfulness": [32, 23],
+        "anxiety": [42, 26],
+        "dependence": [45, 27],
+        "sentimentality": [84, 20],
+        "expressiveness": [92, 15],
+        "socialBoldness": [95, 14],
+        "sociability": [78, 21],
+        "liveliness": [79, 22],
+        "forgiveness": [83, 20],
+        "gentleness": [88, 18],
+        "flexibility": [75, 23],
+        "patience": [87, 18],
+        "organisation": [76, 23],
+        "diligence": [89, 18],
+        "perfectionism": [91, 16],
+        "prudence": [74, 23],
+        "aestheticAppreciation": [99, 11],
+        "inquisitiveness": [84, 21],
+        "creativity": [97, 13],
+        "unconventionality": [97, 12]
+      }
+    },
+    {
+      "id": "sparrow",
+      "name": {
+        "en": "Sparrow",
+        "uk": "Спарроу"
+      },
+      "description": {
+        "en": "Sparrow jokes his way through a difficult shot and questions the rigid code of the archers who trained him. He misses his family deeply and still hopes they will accept the life he has chosen.",
+        "uk": "Спарроу жартує навіть під час складного пострілу й ставить під сумнів суворий кодекс лучників, які його навчали. Він дуже сумує за родиною й досі сподівається, що рідні приймуть його вибір."
+      },
+      "traits": {
+        "sincerity": [77, 23],
+        "fairness": [74, 25],
+        "greedAvoidance": [58, 28],
+        "modesty": [43, 26],
+        "fearfulness": [25, 22],
+        "anxiety": [53, 28],
+        "dependence": [60, 27],
+        "sentimentality": [89, 18],
+        "expressiveness": [87, 18],
+        "socialBoldness": [86, 19],
+        "sociability": [82, 21],
+        "liveliness": [92, 15],
+        "forgiveness": [76, 23],
+        "gentleness": [71, 24],
+        "flexibility": [65, 25],
+        "patience": [39, 25],
+        "organisation": [39, 26],
+        "diligence": [77, 23],
+        "perfectionism": [85, 21],
+        "prudence": [24, 20],
+        "aestheticAppreciation": [67, 27],
+        "inquisitiveness": [78, 23],
+        "creativity": [84, 21],
+        "unconventionality": [93, 15]
+      }
+    },
+    {
+      "id": "valkyrie",
+      "name": {
+        "en": "Valkyrie",
+        "uk": "Валькірія"
+      },
+      "description": {
+        "en": "Valkyrie talks a big game over drinks and backs it up in the air. She had her father’s Titan rebuilt into a jetpack, carrying a piece of his legacy into a flying career of her own.",
+        "uk": "Валькірія за келихом любить похизуватися, а в повітрі підкріплює слова ділом. З деталей батькового Титана їй змайстрували реактивний ранець. Тепер у кожному польоті з нею частинка батькової спадщини."
+      },
+      "traits": {
+        "sincerity": [73, 23],
+        "fairness": [58, 27],
+        "greedAvoidance": [44, 27],
+        "modesty": [25, 20],
+        "fearfulness": [11, 15],
+        "anxiety": [42, 27],
+        "dependence": [27, 23],
+        "sentimentality": [85, 20],
+        "expressiveness": [81, 20],
+        "socialBoldness": [94, 15],
+        "sociability": [83, 20],
+        "liveliness": [88, 17],
+        "forgiveness": [48, 28],
+        "gentleness": [43, 25],
+        "flexibility": [33, 23],
+        "patience": [35, 23],
+        "organisation": [51, 28],
+        "diligence": [79, 22],
+        "perfectionism": [78, 23],
+        "prudence": [35, 24],
+        "aestheticAppreciation": [73, 24],
+        "inquisitiveness": [71, 25],
+        "creativity": [78, 23],
+        "unconventionality": [87, 19]
+      }
+    },
+    {
+      "id": "vantage",
+      "name": {
+        "en": "Vantage",
+        "uk": "Вентедж"
+      },
+      "description": {
+        "en": "Vantage can read a trail far more easily than a hint in conversation. She volunteers startlingly frank observations and brings the patience she learned in the wild to the search for a way to free her mother.",
+        "uk": "Вентедж значно легше читає сліди на землі, ніж натяки в розмові. Вона дивує людей відвертістю своїх спостережень і з терпінням, набутим у дикій природі, шукає спосіб визволити матір."
+      },
+      "traits": {
+        "sincerity": [95, 14],
+        "fairness": [77, 24],
+        "greedAvoidance": [89, 18],
+        "modesty": [67, 25],
+        "fearfulness": [29, 22],
+        "anxiety": [53, 27],
+        "dependence": [47, 28],
+        "sentimentality": [91, 16],
+        "expressiveness": [69, 24],
+        "socialBoldness": [54, 28],
+        "sociability": [42, 28],
+        "liveliness": [71, 23],
+        "forgiveness": [72, 25],
+        "gentleness": [58, 27],
+        "flexibility": [56, 27],
+        "patience": [89, 18],
+        "organisation": [79, 22],
+        "diligence": [91, 16],
+        "perfectionism": [94, 15],
+        "prudence": [82, 21],
+        "aestheticAppreciation": [84, 21],
+        "inquisitiveness": [94, 15],
+        "creativity": [82, 21],
+        "unconventionality": [85, 21]
+      }
+    },
+    {
+      "id": "wattson",
+      "name": {
+        "en": "Wattson",
+        "uk": "Ваттсон"
+      },
+      "description": {
+        "en": "Wattson first opened her father’s engineering manuals to be close to him and ended up designing the Ring. She can spend hours chasing a tiny fault in a circuit and lights up when a friend appreciates an electrical pun.",
+        "uk": "Ваттсон спершу читала батькові інженерні посібники, щоб бути ближче до нього, а згодом сама спроєктувала Кільце. Вона годинами шукає крихітну несправність у схемі й сяє, коли друзі розуміють її жарти про електрику."
+      },
+      "traits": {
+        "sincerity": [92, 16],
+        "fairness": [87, 19],
+        "greedAvoidance": [84, 20],
+        "modesty": [82, 21],
+        "fearfulness": [51, 28],
+        "anxiety": [63, 26],
+        "dependence": [72, 23],
+        "sentimentality": [95, 14],
+        "expressiveness": [77, 24],
+        "socialBoldness": [42, 26],
+        "sociability": [60, 28],
+        "liveliness": [82, 21],
+        "forgiveness": [67, 26],
+        "gentleness": [89, 18],
+        "flexibility": [62, 25],
+        "patience": [84, 20],
+        "organisation": [75, 24],
+        "diligence": [93, 15],
+        "perfectionism": [97, 13],
+        "prudence": [78, 23],
+        "aestheticAppreciation": [79, 22],
+        "inquisitiveness": [98, 12],
+        "creativity": [96, 13],
+        "unconventionality": [85, 20]
+      }
+    },
+    {
+      "id": "wraith",
+      "name": {
+        "en": "Wraith",
+        "uk": "Рейф"
+      },
+      "description": {
+        "en": "Wraith pauses to listen for warnings that only she can hear. She pieces together her lost history one clue at a time and quietly makes sure the people she trusts have a way out.",
+        "uk": "Рейф завмирає, дослухаючись до застережень, які чує лише вона. Зачіпка за зачіпкою вона відновлює власне минуле й непомітно дбає про шлях відступу для тих, кому довіряє."
+      },
+      "traits": {
+        "sincerity": [70, 25],
+        "fairness": [79, 23],
+        "greedAvoidance": [85, 21],
+        "modesty": [76, 23],
+        "fearfulness": [38, 26],
+        "anxiety": [77, 23],
+        "dependence": [17, 18],
+        "sentimentality": [74, 24],
+        "expressiveness": [19, 17],
+        "socialBoldness": [49, 27],
+        "sociability": [22, 20],
+        "liveliness": [28, 22],
+        "forgiveness": [39, 25],
+        "gentleness": [55, 27],
+        "flexibility": [51, 27],
+        "patience": [72, 23],
+        "organisation": [76, 23],
+        "diligence": [91, 17],
+        "perfectionism": [85, 20],
+        "prudence": [92, 16],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [92, 17],
+        "creativity": [82, 21],
+        "unconventionality": [89, 18]
+      }
+    }
+  ]
+}

@@ -189,6 +189,9 @@ test('the bundled collections have clear names and rank independently', () => {
       ['dere-archetypes', 'Anime Dere Archetypes', 60],
       ['myers-briggs-types', '16Personalities A/T Variants', 32],
       ['valve-universe-archetypes', 'Valve Universe Archetypes', 64],
+      ['guilty-gear', 'Guilty Gear', 59],
+      ['apex-legends', 'Apex Legends', 28],
+      ['signalis-replikas', 'SIGNALIS Replikas', 9],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {

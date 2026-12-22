@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "signalis-replikas",
+  "name": {
+    "en": "SIGNALIS Replikas",
+    "uk": "Репліки SIGNALIS"
+  },
+  "archetypes": [
+    {
+      "id": "lstr",
+      "name": {
+        "en": "LSTR (Elster)",
+        "uk": "LSTR (Ельстер)"
+      },
+      "description": {
+        "en": "Elster can spend months in near solitude, keeping a ship running with whatever parts are at hand. She reveals little of what she feels, but a promise to someone close can sustain her through extraordinary hardship.",
+        "uk": "Ельстер здатна місяцями працювати майже на самоті й підтримувати корабель на ходу за допомогою підручних деталей. Вона рідко показує свої почуття, та обіцянка близькій людині додає їй сил навіть за найтяжчих обставин."
+      },
+      "traits": {
+        "sincerity": [82, 21],
+        "fairness": [73, 26],
+        "greedAvoidance": [83, 25],
+        "modesty": [79, 23],
+        "fearfulness": [22, 20],
+        "anxiety": [45, 29],
+        "dependence": [17, 18],
+        "sentimentality": [93, 19],
+        "expressiveness": [17, 15],
+        "socialBoldness": [39, 25],
+        "sociability": [14, 16],
+        "liveliness": [26, 21],
+        "forgiveness": [55, 30],
+        "gentleness": [62, 26],
+        "flexibility": [31, 23],
+        "patience": [80, 21],
+        "organisation": [78, 22],
+        "diligence": [97, 13],
+        "perfectionism": [80, 21],
+        "prudence": [72, 24],
+        "aestheticAppreciation": [71, 26],
+        "inquisitiveness": [75, 24],
+        "creativity": [86, 20],
+        "unconventionality": [69, 25]
+      }
+    },
+    {
+      "id": "arar",
+      "name": {
+        "en": "ARAR (Ara)",
+        "uk": "ARAR (Ара)"
+      },
+      "description": {
+        "en": "Ara says little when someone is rude, but the rest of her maintenance crew will hear about it. She finds peace tending plants and building hidden passages where she can work undisturbed.",
+        "uk": "Ара рідко відповідає на грубість уголос, але про неї неодмінно дізнається решта ремонтної бригади. Вона знаходить спокій у догляді за рослинами й облаштовує потайні проходи, де ніхто не завадить їй працювати."
+      },
+      "traits": {
+        "sincerity": [73, 25],
+        "fairness": [76, 25],
+        "greedAvoidance": [82, 25],
+        "modesty": [80, 23],
+        "fearfulness": [39, 27],
+        "anxiety": [53, 28],
+        "dependence": [33, 25],
+        "sentimentality": [65, 26],
+        "expressiveness": [8, 13],
+        "socialBoldness": [16, 18],
+        "sociability": [23, 22],
+        "liveliness": [32, 23],
+        "forgiveness": [25, 22],
+        "gentleness": [32, 23],
+        "flexibility": [38, 25],
+        "patience": [76, 22],
+        "organisation": [74, 23],
+        "diligence": [87, 19],
+        "perfectionism": [83, 22],
+        "prudence": [75, 23],
+        "aestheticAppreciation": [84, 20],
+        "inquisitiveness": [74, 24],
+        "creativity": [91, 16],
+        "unconventionality": [80, 22]
+      }
+    },
+    {
+      "id": "eulr",
+      "name": {
+        "en": "EULR (Eule)",
+        "uk": "EULR (Ойле)"
+      },
+      "description": {
+        "en": "Eule can tell from a tiny change in an Ara’s expression that she needs a sympathetic ear. Music and dancing draw her into a crowd, and she makes it easy for quieter people to join in.",
+        "uk": "Ойле за ледь помітною зміною виразу обличчя Ари вгадує, що тій потрібно виговоритися. Музика й танці збирають навколо неї цілу компанію, а вона допомагає призвичаїтися навіть найсором’язливішим."
+      },
+      "traits": {
+        "sincerity": [84, 21],
+        "fairness": [78, 24],
+        "greedAvoidance": [59, 29],
+        "modesty": [58, 27],
+        "fearfulness": [64, 25],
+        "anxiety": [62, 26],
+        "dependence": [81, 20],
+        "sentimentality": [91, 16],
+        "expressiveness": [91, 16],
+        "socialBoldness": [77, 22],
+        "sociability": [97, 12],
+        "liveliness": [91, 16],
+        "forgiveness": [79, 22],
+        "gentleness": [91, 16],
+        "flexibility": [82, 20],
+        "patience": [87, 18],
+        "organisation": [65, 26],
+        "diligence": [72, 24],
+        "perfectionism": [66, 26],
+        "prudence": [57, 27],
+        "aestheticAppreciation": [97, 13],
+        "inquisitiveness": [53, 29],
+        "creativity": [79, 22],
+        "unconventionality": [59, 28]
+      }
+    },
+    {
+      "id": "star",
+      "name": {
+        "en": "STAR (Star)",
+        "uk": "STAR (Штар)"
+      },
+      "description": {
+        "en": "Star is easy company between patrols and pays close attention to who has earned the squad’s respect. She can enforce an unwritten rule more firmly than an official order, especially when someone challenges the group’s pecking order.",
+        "uk": "Між патрулюваннями зі Штар легко спілкуватися. Вона добре знає, хто заслужив повагу загону, і часом суворіше стежить за неписаними правилами, ніж за наказами, особливо коли хтось ставить під сумнів усталену ієрархію."
+      },
+      "traits": {
+        "sincerity": [66, 26],
+        "fairness": [45, 27],
+        "greedAvoidance": [56, 30],
+        "modesty": [42, 26],
+        "fearfulness": [22, 22],
+        "anxiety": [33, 24],
+        "dependence": [43, 28],
+        "sentimentality": [65, 26],
+        "expressiveness": [55, 26],
+        "socialBoldness": [77, 22],
+        "sociability": [75, 23],
+        "liveliness": [66, 25],
+        "forgiveness": [40, 25],
+        "gentleness": [29, 21],
+        "flexibility": [34, 23],
+        "patience": [70, 23],
+        "organisation": [74, 23],
+        "diligence": [78, 23],
+        "perfectionism": [64, 26],
+        "prudence": [71, 24],
+        "aestheticAppreciation": [50, 33],
+        "inquisitiveness": [55, 29],
+        "creativity": [46, 28],
+        "unconventionality": [36, 25]
+      }
+    },
+    {
+      "id": "stcr",
+      "name": {
+        "en": "STCR (Storch)",
+        "uk": "STCR (Шторх)"
+      },
+      "description": {
+        "en": "Storch takes charge quickly and bristles when people question her instructions. An experienced Star can help her learn restraint. Off duty, she settles down with a hot shower and a book of myths.",
+        "uk": "Шторх швидко перебирає командування й дратується, коли хтось оскаржує її вказівки. Досвідчена Штар може навчити її стриманості. Після зміни Шторх заспокоюють гарячий душ і книжка міфів."
+      },
+      "traits": {
+        "sincerity": [76, 24],
+        "fairness": [43, 29],
+        "greedAvoidance": [50, 33],
+        "modesty": [29, 23],
+        "fearfulness": [17, 20],
+        "anxiety": [47, 29],
+        "dependence": [32, 26],
+        "sentimentality": [41, 28],
+        "expressiveness": [74, 23],
+        "socialBoldness": [89, 17],
+        "sociability": [47, 28],
+        "liveliness": [58, 27],
+        "forgiveness": [22, 20],
+        "gentleness": [15, 17],
+        "flexibility": [20, 19],
+        "patience": [11, 15],
+        "organisation": [80, 21],
+        "diligence": [81, 21],
+        "perfectionism": [74, 23],
+        "prudence": [42, 26],
+        "aestheticAppreciation": [74, 24],
+        "inquisitiveness": [83, 20],
+        "creativity": [52, 29],
+        "unconventionality": [43, 28]
+      }
+    },
+    {
+      "id": "mnhr",
+      "name": {
+        "en": "MNHR (Mynah)",
+        "uk": "MNHR (Майна)"
+      },
+      "description": {
+        "en": "Mynah keeps a crew working together even when the machinery is dangerous and the pressure is rising. She looks after smaller teammates with quiet affection and treasures the comfort of a little stuffed animal.",
+        "uk": "Майна підтримує злагоджену роботу бригади навіть біля небезпечних машин, коли напруга зростає. Вона з ніжністю опікується меншими за себе колегами й знаходить розраду в маленькій м’якій іграшці."
+      },
+      "traits": {
+        "sincerity": [88, 19],
+        "fairness": [83, 22],
+        "greedAvoidance": [86, 21],
+        "modesty": [90, 18],
+        "fearfulness": [24, 21],
+        "anxiety": [19, 18],
+        "dependence": [46, 28],
+        "sentimentality": [88, 19],
+        "expressiveness": [52, 27],
+        "socialBoldness": [37, 25],
+        "sociability": [74, 22],
+        "liveliness": [62, 25],
+        "forgiveness": [88, 18],
+        "gentleness": [95, 14],
+        "flexibility": [90, 17],
+        "patience": [95, 14],
+        "organisation": [72, 24],
+        "diligence": [88, 19],
+        "perfectionism": [76, 23],
+        "prudence": [85, 20],
+        "aestheticAppreciation": [65, 28],
+        "inquisitiveness": [50, 33],
+        "creativity": [55, 29],
+        "unconventionality": [46, 29]
+      }
+    },
+    {
+      "id": "adlr",
+      "name": {
+        "en": "ADLR (Adler)",
+        "uk": "ADLR (Адлер)"
+      },
+      "description": {
+        "en": "Adler works best alone with his records, checking small details against the previous day’s entries. He tires of familiar diversions quickly, yet his attachment to his commander can come to govern every decision he makes.",
+        "uk": "Адлер найкраще працює наодинці з документами, звіряючи дрібниці зі вчорашніми записами. Звичні розваги швидко йому набридають, а от прив’язаність до командирки може визначати кожне його рішення."
+      },
+      "traits": {
+        "sincerity": [44, 27],
+        "fairness": [45, 29],
+        "greedAvoidance": [53, 31],
+        "modesty": [38, 26],
+        "fearfulness": [43, 28],
+        "anxiety": [76, 24],
+        "dependence": [92, 16],
+        "sentimentality": [84, 22],
+        "expressiveness": [29, 22],
+        "socialBoldness": [65, 25],
+        "sociability": [15, 17],
+        "liveliness": [27, 22],
+        "forgiveness": [29, 24],
+        "gentleness": [32, 24],
+        "flexibility": [23, 22],
+        "patience": [50, 29],
+        "organisation": [97, 12],
+        "diligence": [90, 18],
+        "perfectionism": [95, 14],
+        "prudence": [83, 22],
+        "aestheticAppreciation": [68, 25],
+        "inquisitiveness": [86, 19],
+        "creativity": [63, 26],
+        "unconventionality": [40, 28]
+      }
+    },
+    {
+      "id": "klbr",
+      "name": {
+        "en": "KLBR (Kolibri)",
+        "uk": "KLBR (Колібрі)"
+      },
+      "description": {
+        "en": "Kolibri picks up the mood of a room so readily that she can pass it back to everyone around her with twice the force. Sharing memories with her cadre helps her stay grounded, as does time in a well-stocked library.",
+        "uk": "Колібрі так легко вловлює настрій присутніх, що може мимоволі передати його всім навколо з подвоєною силою. Зберігати рівновагу їй допомагають обмін спогадами в загоні й години серед книжок у бібліотеці."
+      },
+      "traits": {
+        "sincerity": [62, 28],
+        "fairness": [58, 29],
+        "greedAvoidance": [69, 28],
+        "modesty": [55, 29],
+        "fearfulness": [65, 27],
+        "anxiety": [85, 20],
+        "dependence": [90, 17],
+        "sentimentality": [94, 15],
+        "expressiveness": [73, 26],
+        "socialBoldness": [47, 28],
+        "sociability": [75, 24],
+        "liveliness": [48, 30],
+        "forgiveness": [59, 29],
+        "gentleness": [65, 27],
+        "flexibility": [76, 24],
+        "patience": [44, 28],
+        "organisation": [74, 24],
+        "diligence": [80, 22],
+        "perfectionism": [84, 21],
+        "prudence": [72, 24],
+        "aestheticAppreciation": [81, 23],
+        "inquisitiveness": [93, 16],
+        "creativity": [77, 24],
+        "unconventionality": [76, 24]
+      }
+    },
+    {
+      "id": "fklr",
+      "name": {
+        "en": "FKLR (Falke)",
+        "uk": "FKLR (Фальке)"
+      },
+      "description": {
+        "en": "Falke commands a facility with the assurance of someone accustomed to unquestioned authority. She can sense a subordinate’s intentions before they speak, but the feelings she absorbs can also shake her own sense of identity.",
+        "uk": "Фальке керує комплексом із упевненістю людини, яка звикла до беззаперечного авторитету. Вона відчуває наміри підлеглих ще до того, як ті заговорять, проте чужі переживання можуть похитнути й її власне відчуття себе."
+      },
+      "traits": {
+        "sincerity": [54, 30],
+        "fairness": [43, 30],
+        "greedAvoidance": [50, 34],
+        "modesty": [16, 22],
+        "fearfulness": [15, 21],
+        "anxiety": [53, 32],
+        "dependence": [34, 29],
+        "sentimentality": [79, 26],
+        "expressiveness": [33, 25],
+        "socialBoldness": [96, 14],
+        "sociability": [34, 27],
+        "liveliness": [40, 28],
+        "forgiveness": [37, 27],
+        "gentleness": [36, 27],
+        "flexibility": [16, 19],
+        "patience": [73, 24],
+        "organisation": [89, 19],
+        "diligence": [89, 20],
+        "perfectionism": [86, 21],
+        "prudence": [82, 22],
+        "aestheticAppreciation": [73, 27],
+        "inquisitiveness": [78, 25],
+        "creativity": [72, 26],
+        "unconventionality": [68, 28]
+      }
+    }
+  ]
+}

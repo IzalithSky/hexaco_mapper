@@ -1,0 +1,2194 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "guilty-gear",
+  "name": {
+    "en": "Guilty Gear",
+    "uk": "Guilty Gear"
+  },
+  "archetypes": [
+    {
+      "id": "sol-badguy",
+      "name": {
+        "en": "Sol Badguy",
+        "uk": "Сол Бедґай"
+      },
+      "description": {
+        "en": "Sol cuts a long argument short with a grunt and goes to fix the problem himself. He can spend hours tinkering with a weapon, and his friends usually learn how much he cares when he turns up to help. Playable in Guilty Gear Strive.",
+        "uk": "Сол обриває довгу суперечку бурчанням і сам береться до справи. Він годинами вдосконалює зброю, а друзі зазвичай розуміють, як багато важать для нього, коли він приходить на допомогу. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [82, 18],
+        "fairness": [64, 24],
+        "greedAvoidance": [77, 23],
+        "modesty": [62, 27],
+        "fearfulness": [14, 17],
+        "anxiety": [35, 25],
+        "dependence": [12, 16],
+        "sentimentality": [76, 21],
+        "expressiveness": [21, 16],
+        "socialBoldness": [64, 24],
+        "sociability": [17, 17],
+        "liveliness": [34, 23],
+        "forgiveness": [31, 23],
+        "gentleness": [23, 18],
+        "flexibility": [20, 18],
+        "patience": [19, 16],
+        "organisation": [32, 24],
+        "diligence": [72, 25],
+        "perfectionism": [79, 22],
+        "prudence": [36, 24],
+        "aestheticAppreciation": [78, 20],
+        "inquisitiveness": [83, 18],
+        "creativity": [88, 17],
+        "unconventionality": [84, 19]
+      }
+    },
+    {
+      "id": "ky-kiske",
+      "name": {
+        "en": "Ky Kiske",
+        "uk": "Кай Кіске"
+      },
+      "description": {
+        "en": "Ky holds himself to the rules he asks others to follow. He takes criticism of his judgment seriously, especially when his duties as a king clash with his obligations to his family. Playable in Guilty Gear Strive.",
+        "uk": "Кай сам дотримується правил, яких вимагає від інших. Він серйозно сприймає критику своїх рішень, особливо коли королівський обов’язок суперечить родинному. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [92, 15],
+        "fairness": [94, 14],
+        "greedAvoidance": [77, 21],
+        "modesty": [71, 22],
+        "fearfulness": [23, 21],
+        "anxiety": [65, 23],
+        "dependence": [39, 26],
+        "sentimentality": [83, 19],
+        "expressiveness": [53, 25],
+        "socialBoldness": [84, 18],
+        "sociability": [60, 25],
+        "liveliness": [56, 26],
+        "forgiveness": [68, 25],
+        "gentleness": [64, 22],
+        "flexibility": [42, 25],
+        "patience": [70, 21],
+        "organisation": [89, 17],
+        "diligence": [92, 15],
+        "perfectionism": [85, 17],
+        "prudence": [82, 19],
+        "aestheticAppreciation": [65, 24],
+        "inquisitiveness": [61, 25],
+        "creativity": [53, 28],
+        "unconventionality": [46, 26]
+      }
+    },
+    {
+      "id": "may",
+      "name": {
+        "en": "May",
+        "uk": "Мей"
+      },
+      "description": {
+        "en": "May lets the whole ship know when she has an idea. Her enthusiasm carries the crew along, especially when Johnny needs help, and she often commits everyone to a plan before thinking through the consequences. Playable in Guilty Gear Strive.",
+        "uk": "Щойно в Мей виникає ідея, про неї знає весь корабель. Її запал захоплює команду, особливо коли Джонні потрібна допомога. Про наслідки вона часто замислюється вже після того, як усіх залучила до справи. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [84, 19],
+        "fairness": [56, 29],
+        "greedAvoidance": [64, 27],
+        "modesty": [54, 27],
+        "fearfulness": [20, 20],
+        "anxiety": [33, 23],
+        "dependence": [69, 23],
+        "sentimentality": [93, 15],
+        "expressiveness": [94, 14],
+        "socialBoldness": [83, 18],
+        "sociability": [89, 16],
+        "liveliness": [96, 13],
+        "forgiveness": [76, 22],
+        "gentleness": [68, 23],
+        "flexibility": [40, 22],
+        "patience": [38, 23],
+        "organisation": [34, 25],
+        "diligence": [74, 22],
+        "perfectionism": [39, 25],
+        "prudence": [16, 16],
+        "aestheticAppreciation": [53, 30],
+        "inquisitiveness": [52, 28],
+        "creativity": [69, 24],
+        "unconventionality": [74, 23]
+      }
+    },
+    {
+      "id": "axl-low",
+      "name": {
+        "en": "Axl Low",
+        "uk": "Аксель Лоу"
+      },
+      "description": {
+        "en": "Axl makes friends wherever time drops him. He collects maps of different eras, worries about getting back to Megumi and still finds time to talk an opponent out of a fight. Playable in Guilty Gear Strive.",
+        "uk": "Аксель легко знаходить друзів, хоч у яку епоху потрапляє. Він колекціонує мапи різних часів, мріє повернутися до Меґумі й завжди знаходить хвилину, щоб відмовити суперника від бійки. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [81, 19],
+        "fairness": [82, 21],
+        "greedAvoidance": [73, 24],
+        "modesty": [71, 23],
+        "fearfulness": [32, 24],
+        "anxiety": [35, 26],
+        "dependence": [52, 28],
+        "sentimentality": [88, 16],
+        "expressiveness": [83, 20],
+        "socialBoldness": [86, 19],
+        "sociability": [90, 16],
+        "liveliness": [91, 15],
+        "forgiveness": [87, 18],
+        "gentleness": [85, 18],
+        "flexibility": [83, 18],
+        "patience": [81, 20],
+        "organisation": [24, 18],
+        "diligence": [53, 27],
+        "perfectionism": [29, 22],
+        "prudence": [43, 25],
+        "aestheticAppreciation": [61, 26],
+        "inquisitiveness": [79, 21],
+        "creativity": [69, 24],
+        "unconventionality": [87, 18]
+      }
+    },
+    {
+      "id": "chipp-zanuff",
+      "name": {
+        "en": "Chipp Zanuff",
+        "uk": "Чіпп Занафф"
+      },
+      "description": {
+        "en": "Chipp will pitch his political ambitions to a stranger and take their problems personally five minutes later. He gets impatient with procedure, so Answer has plenty to do once the speeches are over. Playable in Guilty Gear Strive.",
+        "uk": "Чіпп охоче розповість незнайомцю про свої політичні амбіції, а за п’ять хвилин уже перейматиметься його проблемами. На формальності Чіппові бракує терпіння, тож після промов Енсер має чимало роботи. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [79, 19],
+        "fairness": [76, 22],
+        "greedAvoidance": [50, 31],
+        "modesty": [30, 22],
+        "fearfulness": [14, 16],
+        "anxiety": [31, 25],
+        "dependence": [34, 26],
+        "sentimentality": [78, 21],
+        "expressiveness": [90, 16],
+        "socialBoldness": [96, 13],
+        "sociability": [86, 18],
+        "liveliness": [94, 14],
+        "forgiveness": [66, 24],
+        "gentleness": [47, 24],
+        "flexibility": [34, 23],
+        "patience": [23, 18],
+        "organisation": [27, 19],
+        "diligence": [86, 17],
+        "perfectionism": [38, 25],
+        "prudence": [19, 16],
+        "aestheticAppreciation": [56, 28],
+        "inquisitiveness": [68, 24],
+        "creativity": [73, 22],
+        "unconventionality": [89, 16]
+      }
+    },
+    {
+      "id": "potemkin",
+      "name": {
+        "en": "Potemkin",
+        "uk": "Потьомкін"
+      },
+      "description": {
+        "en": "Potemkin handles a pencil with the same care he brings to protecting a civilian. He respects ceremony, speaks plainly and stands his ground when someone makes an unreasonable demand. Playable in Guilty Gear Strive.",
+        "uk": "Потьомкін так само дбайливо береться за олівець, як і за захист мирних людей. Він шанує звичаї, говорить відверто й твердо стоїть на своєму, коли від нього вимагають чогось несправедливого. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [93, 15],
+        "fairness": [92, 16],
+        "greedAvoidance": [86, 18],
+        "modesty": [84, 18],
+        "fearfulness": [16, 18],
+        "anxiety": [39, 26],
+        "dependence": [31, 25],
+        "sentimentality": [79, 20],
+        "expressiveness": [43, 25],
+        "socialBoldness": [57, 24],
+        "sociability": [44, 27],
+        "liveliness": [46, 26],
+        "forgiveness": [71, 23],
+        "gentleness": [87, 17],
+        "flexibility": [39, 21],
+        "patience": [86, 17],
+        "organisation": [81, 19],
+        "diligence": [88, 16],
+        "perfectionism": [81, 20],
+        "prudence": [84, 18],
+        "aestheticAppreciation": [90, 16],
+        "inquisitiveness": [54, 28],
+        "creativity": [78, 21],
+        "unconventionality": [36, 23]
+      }
+    },
+    {
+      "id": "faust",
+      "name": {
+        "en": "Faust",
+        "uk": "Фауст"
+      },
+      "description": {
+        "en": "Faust will interrupt his own rambling to notice a stranger in pain. His remedies can look absurd, yet he is painstaking about finding the cause of an illness and takes a failed treatment deeply to heart. Playable in Guilty Gear Strive.",
+        "uk": "Фауст уриває власні незв’язні балачки, щойно помічає, що комусь боляче. Його ліки часом здаються безглуздими, проте він ретельно шукає причину хвороби й тяжко переживає кожну невдачу в лікуванні. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [82, 23],
+        "fairness": [88, 18],
+        "greedAvoidance": [92, 16],
+        "modesty": [89, 18],
+        "fearfulness": [25, 24],
+        "anxiety": [73, 25],
+        "dependence": [22, 23],
+        "sentimentality": [91, 16],
+        "expressiveness": [64, 30],
+        "socialBoldness": [62, 28],
+        "sociability": [47, 30],
+        "liveliness": [43, 31],
+        "forgiveness": [81, 21],
+        "gentleness": [92, 15],
+        "flexibility": [76, 24],
+        "patience": [74, 23],
+        "organisation": [38, 29],
+        "diligence": [93, 15],
+        "perfectionism": [88, 19],
+        "prudence": [49, 30],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [93, 15],
+        "creativity": [97, 13],
+        "unconventionality": [98, 12]
+      }
+    },
+    {
+      "id": "millia-rage",
+      "name": {
+        "en": "Millia Rage",
+        "uk": "Міллія Рейдж"
+      },
+      "description": {
+        "en": "Millia studies a room before she speaks and gives very little away. Everyday friendships have softened her judgment of others, though earning her trust still takes time. Playable in Guilty Gear Strive.",
+        "uk": "Міллія спершу придивляється до присутніх і мало розповідає про себе. Завдяки дружбі поза гільдією вона стала поблажливішою до людей, хоча заслужити її довіру досі непросто. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [53, 28],
+        "fairness": [69, 25],
+        "greedAvoidance": [75, 24],
+        "modesty": [67, 25],
+        "fearfulness": [30, 23],
+        "anxiety": [58, 26],
+        "dependence": [17, 18],
+        "sentimentality": [62, 26],
+        "expressiveness": [17, 15],
+        "socialBoldness": [59, 23],
+        "sociability": [24, 20],
+        "liveliness": [29, 21],
+        "forgiveness": [37, 24],
+        "gentleness": [55, 26],
+        "flexibility": [48, 26],
+        "patience": [77, 21],
+        "organisation": [85, 18],
+        "diligence": [87, 18],
+        "perfectionism": [90, 17],
+        "prudence": [89, 16],
+        "aestheticAppreciation": [62, 27],
+        "inquisitiveness": [59, 26],
+        "creativity": [72, 22],
+        "unconventionality": [70, 23]
+      }
+    },
+    {
+      "id": "zato-1",
+      "name": {
+        "en": "Zato-1",
+        "uk": "Зато-1"
+      },
+      "description": {
+        "en": "Zato weighs several ways a conversation could unfold before he answers. Since his return to life, very little stirs him, though he still notices the smallest change in Millia’s mood. Playable in Guilty Gear Strive.",
+        "uk": "Зато зважує кілька можливих поворотів розмови, перш ніж відповісти. Відколи він повернувся до життя, мало що його хвилює, хоча найменшу зміну настрою Міллії він досі помічає. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [38, 27],
+        "fairness": [37, 28],
+        "greedAvoidance": [68, 28],
+        "modesty": [45, 28],
+        "fearfulness": [10, 17],
+        "anxiety": [17, 21],
+        "dependence": [15, 19],
+        "sentimentality": [32, 30],
+        "expressiveness": [9, 13],
+        "socialBoldness": [76, 21],
+        "sociability": [23, 21],
+        "liveliness": [10, 14],
+        "forgiveness": [53, 32],
+        "gentleness": [42, 26],
+        "flexibility": [59, 25],
+        "patience": [89, 17],
+        "organisation": [85, 18],
+        "diligence": [79, 22],
+        "perfectionism": [85, 19],
+        "prudence": [92, 15],
+        "aestheticAppreciation": [55, 31],
+        "inquisitiveness": [73, 22],
+        "creativity": [76, 22],
+        "unconventionality": [80, 22]
+      }
+    },
+    {
+      "id": "ramlethal-valentine",
+      "name": {
+        "en": "Ramlethal Valentine",
+        "uk": "Рамлетал Валентайн"
+      },
+      "description": {
+        "en": "Ramlethal asks disarmingly literal questions about the things people value. A meal with friends or a stray puppy can hold her attention long after a conversation ends, even when her face gives little away. Playable in Guilty Gear Strive.",
+        "uk": "Рамлетал із дивовижною прямотою розпитує людей про те, що вони цінують. Спільна вечеря чи безпритульне цуценя ще довго займають її думки, хоча з виразу обличчя цього й не вгадаєш. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [91, 16],
+        "fairness": [77, 24],
+        "greedAvoidance": [87, 19],
+        "modesty": [76, 22],
+        "fearfulness": [19, 19],
+        "anxiety": [41, 27],
+        "dependence": [48, 29],
+        "sentimentality": [79, 23],
+        "expressiveness": [21, 17],
+        "socialBoldness": [51, 28],
+        "sociability": [42, 26],
+        "liveliness": [32, 22],
+        "forgiveness": [72, 24],
+        "gentleness": [74, 23],
+        "flexibility": [68, 24],
+        "patience": [80, 21],
+        "organisation": [73, 23],
+        "diligence": [85, 19],
+        "perfectionism": [71, 24],
+        "prudence": [75, 22],
+        "aestheticAppreciation": [64, 27],
+        "inquisitiveness": [92, 15],
+        "creativity": [59, 27],
+        "unconventionality": [84, 20]
+      }
+    },
+    {
+      "id": "leo-whitefang",
+      "name": {
+        "en": "Leo Whitefang",
+        "uk": "Лео Вайтфенґ"
+      },
+      "description": {
+        "en": "Leo makes a competition out of almost anything. Behind the boasting is a commander who checks the risks himself and keeps a private dictionary full of definitions drawn from people he knows. Playable in Guilty Gear Strive.",
+        "uk": "Лео майже все перетворює на змагання. За хвастощами ховається командир, який сам перевіряє ризики й веде власний словник, пояснюючи слова на прикладах із життя знайомих. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [73, 22],
+        "fairness": [77, 21],
+        "greedAvoidance": [41, 27],
+        "modesty": [13, 15],
+        "fearfulness": [26, 22],
+        "anxiety": [66, 25],
+        "dependence": [23, 21],
+        "sentimentality": [72, 24],
+        "expressiveness": [83, 21],
+        "socialBoldness": [94, 15],
+        "sociability": [73, 22],
+        "liveliness": [80, 21],
+        "forgiveness": [43, 25],
+        "gentleness": [32, 21],
+        "flexibility": [30, 22],
+        "patience": [34, 23],
+        "organisation": [79, 20],
+        "diligence": [92, 15],
+        "perfectionism": [81, 20],
+        "prudence": [83, 18],
+        "aestheticAppreciation": [55, 29],
+        "inquisitiveness": [73, 22],
+        "creativity": [78, 22],
+        "unconventionality": [61, 26]
+      }
+    },
+    {
+      "id": "nagoriyuki",
+      "name": {
+        "en": "Nagoriyuki",
+        "uk": "Наґоріюкі"
+      },
+      "description": {
+        "en": "Nagoriyuki measures his words as carefully as his sword strokes. He builds safeguards around his own appetite and takes time to pass on a lesson, even to someone facing him in battle. Playable in Guilty Gear Strive.",
+        "uk": "Наґоріюкі добирає слова так само ретельно, як і рухи меча. Він завчасно вживає заходів, щоб стримати власну спрагу, і знаходить час поділитися досвідом навіть із супротивником. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [86, 18],
+        "fairness": [88, 18],
+        "greedAvoidance": [86, 20],
+        "modesty": [76, 22],
+        "fearfulness": [17, 19],
+        "anxiety": [53, 28],
+        "dependence": [19, 20],
+        "sentimentality": [57, 28],
+        "expressiveness": [26, 19],
+        "socialBoldness": [57, 24],
+        "sociability": [28, 22],
+        "liveliness": [30, 22],
+        "forgiveness": [73, 23],
+        "gentleness": [66, 23],
+        "flexibility": [49, 26],
+        "patience": [88, 17],
+        "organisation": [86, 19],
+        "diligence": [91, 16],
+        "perfectionism": [90, 16],
+        "prudence": [92, 14],
+        "aestheticAppreciation": [76, 23],
+        "inquisitiveness": [68, 23],
+        "creativity": [57, 27],
+        "unconventionality": [47, 28]
+      }
+    },
+    {
+      "id": "giovanna",
+      "name": {
+        "en": "Giovanna",
+        "uk": "Джованна"
+      },
+      "description": {
+        "en": "Giovanna can make a carefully worded briefing sound like a casual dismissal. She does her job on her own terms, then drops the distance around children, animals and her wolf companion Rei. Playable in Guilty Gear Strive.",
+        "uk": "Навіть ретельно підготовлена доповідь Джованни може прозвучати як недбала відмовка. Вона працює на власних умовах, а поруч із дітьми, тваринами та своєю вовчицею Рей одразу теплішає. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [75, 23],
+        "fairness": [70, 24],
+        "greedAvoidance": [62, 27],
+        "modesty": [55, 27],
+        "fearfulness": [24, 20],
+        "anxiety": [26, 22],
+        "dependence": [24, 21],
+        "sentimentality": [65, 25],
+        "expressiveness": [40, 25],
+        "socialBoldness": [80, 19],
+        "sociability": [47, 27],
+        "liveliness": [50, 28],
+        "forgiveness": [56, 28],
+        "gentleness": [43, 26],
+        "flexibility": [44, 25],
+        "patience": [63, 24],
+        "organisation": [61, 25],
+        "diligence": [73, 23],
+        "perfectionism": [65, 25],
+        "prudence": [76, 21],
+        "aestheticAppreciation": [69, 24],
+        "inquisitiveness": [50, 32],
+        "creativity": [61, 26],
+        "unconventionality": [74, 23]
+      }
+    },
+    {
+      "id": "anji-mito",
+      "name": {
+        "en": "Anji Mito",
+        "uk": "Анджі Міто"
+      },
+      "description": {
+        "en": "Anji follows a promising lead across borders and uses a teasing question to draw out a guarded stranger. His curiosity about the Gear Maker regularly outruns his sense of caution. Playable in Guilty Gear Strive.",
+        "uk": "Анджі перетинає кордони заради цікавої зачіпки й жартівливим запитанням розговорює навіть замкнутого незнайомця. У пошуках Творця Ґірів його цікавість раз у раз бере гору над обережністю. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [55, 26],
+        "fairness": [66, 25],
+        "greedAvoidance": [74, 24],
+        "modesty": [51, 27],
+        "fearfulness": [24, 21],
+        "anxiety": [29, 23],
+        "dependence": [32, 25],
+        "sentimentality": [68, 23],
+        "expressiveness": [78, 21],
+        "socialBoldness": [89, 17],
+        "sociability": [81, 19],
+        "liveliness": [85, 18],
+        "forgiveness": [74, 23],
+        "gentleness": [66, 24],
+        "flexibility": [72, 23],
+        "patience": [59, 26],
+        "organisation": [43, 26],
+        "diligence": [79, 22],
+        "perfectionism": [53, 27],
+        "prudence": [23, 18],
+        "aestheticAppreciation": [86, 18],
+        "inquisitiveness": [95, 14],
+        "creativity": [82, 20],
+        "unconventionality": [93, 15]
+      }
+    },
+    {
+      "id": "i-no",
+      "name": {
+        "en": "I-No",
+        "uk": "І-Но"
+      },
+      "description": {
+        "en": "I-No can strike up an intimate conversation in seconds and put that familiarity to work just as quickly. She needles people to see what they will do and chafes at any future that seems predetermined. Playable in Guilty Gear Strive.",
+        "uk": "І-Но за лічені секунди переходить на довірливий тон і так само швидко користується цією близькістю. Вона підколює людей, щоб побачити їхню реакцію, і не терпить думки про наперед визначене майбутнє. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [13, 14],
+        "fairness": [22, 19],
+        "greedAvoidance": [66, 28],
+        "modesty": [23, 20],
+        "fearfulness": [15, 18],
+        "anxiety": [42, 29],
+        "dependence": [16, 18],
+        "sentimentality": [44, 31],
+        "expressiveness": [80, 21],
+        "socialBoldness": [96, 14],
+        "sociability": [60, 26],
+        "liveliness": [74, 23],
+        "forgiveness": [24, 20],
+        "gentleness": [15, 16],
+        "flexibility": [19, 19],
+        "patience": [23, 19],
+        "organisation": [39, 27],
+        "diligence": [74, 24],
+        "perfectionism": [51, 29],
+        "prudence": [43, 27],
+        "aestheticAppreciation": [94, 14],
+        "inquisitiveness": [76, 22],
+        "creativity": [89, 18],
+        "unconventionality": [96, 13]
+      }
+    },
+    {
+      "id": "goldlewis-dickinson",
+      "name": {
+        "en": "Goldlewis Dickinson",
+        "uk": "Ґолдльюїс Дікінсон"
+      },
+      "description": {
+        "en": "Goldlewis makes hard calls without losing the trust of the people carrying them out. Off duty he can happily spend an evening with a Miles Davis record or a lead on a mysterious creature. Playable in Guilty Gear Strive.",
+        "uk": "Ґолдльюїс ухвалює складні рішення й зберігає довіру тих, хто їх виконує. У вільний вечір він залюбки слухає платівку Майлза Девіса або йде слідом за загадковою істотою. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [80, 20],
+        "fairness": [81, 21],
+        "greedAvoidance": [61, 27],
+        "modesty": [67, 24],
+        "fearfulness": [19, 18],
+        "anxiety": [38, 24],
+        "dependence": [33, 25],
+        "sentimentality": [69, 23],
+        "expressiveness": [62, 25],
+        "socialBoldness": [87, 17],
+        "sociability": [72, 22],
+        "liveliness": [68, 23],
+        "forgiveness": [61, 25],
+        "gentleness": [56, 25],
+        "flexibility": [57, 24],
+        "patience": [76, 21],
+        "organisation": [83, 19],
+        "diligence": [86, 19],
+        "perfectionism": [74, 23],
+        "prudence": [87, 17],
+        "aestheticAppreciation": [78, 20],
+        "inquisitiveness": [81, 21],
+        "creativity": [61, 26],
+        "unconventionality": [57, 29]
+      }
+    },
+    {
+      "id": "jack-o-valentine",
+      "name": {
+        "en": "Jack-O' Valentine",
+        "uk": "Джек-О’ Валентайн"
+      },
+      "description": {
+        "en": "Jack-O’ can go from explaining a delicate plan to playing a prank in the same breath. She uses her mask to steady herself and thinks carefully about what kind of life she wants with Sol. Playable in Guilty Gear Strive.",
+        "uk": "Джек-О’ може за мить перейти від пояснення хитромудрого плану до розіграшу. Маска допомагає їй опанувати себе, а про спільне майбутнє із Солом вона розмірковує дуже серйозно. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [76, 24],
+        "fairness": [81, 21],
+        "greedAvoidance": [79, 24],
+        "modesty": [72, 23],
+        "fearfulness": [32, 24],
+        "anxiety": [62, 26],
+        "dependence": [59, 26],
+        "sentimentality": [87, 19],
+        "expressiveness": [88, 21],
+        "socialBoldness": [73, 23],
+        "sociability": [76, 22],
+        "liveliness": [89, 19],
+        "forgiveness": [80, 20],
+        "gentleness": [76, 22],
+        "flexibility": [71, 24],
+        "patience": [54, 27],
+        "organisation": [48, 28],
+        "diligence": [72, 24],
+        "perfectionism": [65, 26],
+        "prudence": [58, 29],
+        "aestheticAppreciation": [74, 23],
+        "inquisitiveness": [81, 20],
+        "creativity": [91, 16],
+        "unconventionality": [94, 15]
+      }
+    },
+    {
+      "id": "happy-chaos",
+      "name": {
+        "en": "Happy Chaos",
+        "uk": "Хеппі Хаос"
+      },
+      "description": {
+        "en": "Happy Chaos sets a crisis in motion just to see what people will invent under pressure. He can abandon a winning plan the moment a more interesting possibility occurs to him. Playable in Guilty Gear Strive.",
+        "uk": "Хеппі Хаос влаштовує кризу з цікавості до того, що вигадають люди під тиском. Він здатен полишити переможний план, щойно на думку спаде цікавіша можливість. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [17, 17],
+        "fairness": [8, 13],
+        "greedAvoidance": [88, 20],
+        "modesty": [32, 26],
+        "fearfulness": [8, 14],
+        "anxiety": [9, 14],
+        "dependence": [10, 16],
+        "sentimentality": [27, 27],
+        "expressiveness": [88, 18],
+        "socialBoldness": [97, 13],
+        "sociability": [79, 21],
+        "liveliness": [92, 16],
+        "forgiveness": [76, 27],
+        "gentleness": [26, 23],
+        "flexibility": [48, 31],
+        "patience": [56, 30],
+        "organisation": [16, 19],
+        "diligence": [36, 29],
+        "perfectionism": [39, 29],
+        "prudence": [14, 16],
+        "aestheticAppreciation": [86, 19],
+        "inquisitiveness": [98, 12],
+        "creativity": [98, 12],
+        "unconventionality": [99, 11]
+      }
+    },
+    {
+      "id": "baiken",
+      "name": {
+        "en": "Baiken",
+        "uk": "Байкен"
+      },
+      "description": {
+        "en": "Baiken answers a provocation immediately and can carry a grievance for years. She will concede a good point even in a heated argument, and her protectiveness comes out in the way she looks after Delilah. Playable in Guilty Gear Strive.",
+        "uk": "Байкен миттєво реагує на провокації й може роками пам’ятати кривду. Навіть у запалі суперечки вона визнає слушний аргумент, а свою турботу виявляє в тому, як опікується Делілою. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [87, 17],
+        "fairness": [69, 24],
+        "greedAvoidance": [81, 21],
+        "modesty": [63, 26],
+        "fearfulness": [12, 16],
+        "anxiety": [50, 30],
+        "dependence": [12, 16],
+        "sentimentality": [78, 22],
+        "expressiveness": [62, 25],
+        "socialBoldness": [83, 19],
+        "sociability": [22, 20],
+        "liveliness": [36, 25],
+        "forgiveness": [10, 14],
+        "gentleness": [20, 17],
+        "flexibility": [29, 22],
+        "patience": [9, 13],
+        "organisation": [40, 26],
+        "diligence": [88, 18],
+        "perfectionism": [65, 25],
+        "prudence": [21, 17],
+        "aestheticAppreciation": [55, 30],
+        "inquisitiveness": [51, 29],
+        "creativity": [61, 27],
+        "unconventionality": [79, 21]
+      }
+    },
+    {
+      "id": "testament",
+      "name": {
+        "en": "Testament",
+        "uk": "Тестамент"
+      },
+      "description": {
+        "en": "Testament once kept a solitary watch over Dizzy. These days they make room for a remarkable range of hobbies, from taking tea to building models, and quietly enjoy sharing that peaceful life with others. Playable in Guilty Gear Strive.",
+        "uk": "Колись Тестамент на самоті стояли на варті, оберігаючи Діззі. Тепер вони знаходять час для безлічі захоплень, від чаювання до моделювання, і радо діляться цим спокоєм з іншими. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [84, 20],
+        "fairness": [84, 20],
+        "greedAvoidance": [83, 20],
+        "modesty": [79, 22],
+        "fearfulness": [32, 25],
+        "anxiety": [51, 28],
+        "dependence": [40, 27],
+        "sentimentality": [84, 20],
+        "expressiveness": [42, 24],
+        "socialBoldness": [55, 26],
+        "sociability": [49, 28],
+        "liveliness": [56, 26],
+        "forgiveness": [79, 23],
+        "gentleness": [83, 20],
+        "flexibility": [77, 23],
+        "patience": [86, 18],
+        "organisation": [73, 23],
+        "diligence": [78, 22],
+        "perfectionism": [82, 20],
+        "prudence": [79, 22],
+        "aestheticAppreciation": [95, 14],
+        "inquisitiveness": [94, 15],
+        "creativity": [89, 17],
+        "unconventionality": [93, 16]
+      }
+    },
+    {
+      "id": "bridget",
+      "name": {
+        "en": "Bridget",
+        "uk": "Бріджит"
+      },
+      "description": {
+        "en": "Bridget brings a performer’s confidence to bounty hunting. She once tried to settle a whole village’s fears through her own success, then started asking what she wanted for herself. Playable in Guilty Gear Strive.",
+        "uk": "Бріджит полює за головами з упевненістю досвідченої артистки. Спершу вона намагалася власними успіхами розвіяти страхи цілого села, а згодом замислилася, чого прагне сама. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [78, 22],
+        "fairness": [80, 21],
+        "greedAvoidance": [64, 26],
+        "modesty": [74, 22],
+        "fearfulness": [33, 23],
+        "anxiety": [62, 25],
+        "dependence": [53, 26],
+        "sentimentality": [84, 19],
+        "expressiveness": [81, 21],
+        "socialBoldness": [82, 19],
+        "sociability": [85, 18],
+        "liveliness": [89, 16],
+        "forgiveness": [83, 20],
+        "gentleness": [85, 18],
+        "flexibility": [73, 22],
+        "patience": [74, 23],
+        "organisation": [61, 26],
+        "diligence": [85, 18],
+        "perfectionism": [75, 22],
+        "prudence": [59, 25],
+        "aestheticAppreciation": [73, 23],
+        "inquisitiveness": [72, 23],
+        "creativity": [86, 18],
+        "unconventionality": [89, 17]
+      }
+    },
+    {
+      "id": "sin-kiske",
+      "name": {
+        "en": "Sin Kiske",
+        "uk": "Сін Кіске"
+      },
+      "description": {
+        "en": "Sin asks the question everyone else is too embarrassed to voice. He warms to people quickly, shares his excitement over small discoveries and trusts his instincts when a friend needs him. Playable in Guilty Gear Strive.",
+        "uk": "Сін запитує вголос те, про що інші соромляться навіть згадати. Він швидко прихиляється до людей, захоплено ділиться маленькими відкриттями й довіряє інстинктам, коли другові потрібна допомога. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [92, 15],
+        "fairness": [77, 22],
+        "greedAvoidance": [77, 23],
+        "modesty": [59, 26],
+        "fearfulness": [17, 17],
+        "anxiety": [22, 20],
+        "dependence": [57, 27],
+        "sentimentality": [88, 17],
+        "expressiveness": [95, 14],
+        "socialBoldness": [88, 17],
+        "sociability": [92, 15],
+        "liveliness": [97, 12],
+        "forgiveness": [88, 17],
+        "gentleness": [74, 22],
+        "flexibility": [62, 26],
+        "patience": [43, 24],
+        "organisation": [19, 17],
+        "diligence": [59, 26],
+        "perfectionism": [26, 20],
+        "prudence": [13, 15],
+        "aestheticAppreciation": [50, 32],
+        "inquisitiveness": [75, 23],
+        "creativity": [63, 25],
+        "unconventionality": [81, 20]
+      }
+    },
+    {
+      "id": "bedman-question",
+      "name": {
+        "en": "Bedman?",
+        "uk": "Бедмен?"
+      },
+      "description": {
+        "en": "The bed acts on a final instruction to keep Delilah safe. It notices threats immediately and can take a protective response much further than she wants. Its motives beyond that task are hard to read. Playable in Guilty Gear Strive.",
+        "uk": "Ліжко виконує останню настанову берегти Делілу. Воно миттєво помічає загрозу й часом оберігає дівчину значно завзятіше, ніж їй хотілося б. Про інші його спонуки судити складно. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [50, 38],
+        "fairness": [50, 38],
+        "greedAvoidance": [50, 38],
+        "modesty": [50, 38],
+        "fearfulness": [12, 24],
+        "anxiety": [50, 38],
+        "dependence": [18, 28],
+        "sentimentality": [78, 30],
+        "expressiveness": [11, 20],
+        "socialBoldness": [50, 38],
+        "sociability": [15, 24],
+        "liveliness": [18, 25],
+        "forgiveness": [50, 38],
+        "gentleness": [38, 30],
+        "flexibility": [12, 20],
+        "patience": [35, 29],
+        "organisation": [50, 38],
+        "diligence": [97, 15],
+        "perfectionism": [77, 26],
+        "prudence": [27, 24],
+        "aestheticAppreciation": [50, 38],
+        "inquisitiveness": [50, 38],
+        "creativity": [54, 32],
+        "unconventionality": [50, 38]
+      }
+    },
+    {
+      "id": "asuka-r-sharp",
+      "name": {
+        "en": "Asuka R♯",
+        "uk": "Аска R♯"
+      },
+      "description": {
+        "en": "Asuka R♯ shares his creator’s memories and questions the conclusions drawn from them. He talks through ideas eagerly and challenges the original Asuka to take his own feelings seriously. Playable in Guilty Gear Strive.",
+        "uk": "Аска R♯ поділяє спогади свого творця й ставить під сумнів зроблені з них висновки. Він охоче обговорює ідеї та спонукає самого Аску серйозно поставитися до власних почуттів. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [83, 21],
+        "fairness": [75, 24],
+        "greedAvoidance": [82, 24],
+        "modesty": [61, 25],
+        "fearfulness": [36, 28],
+        "anxiety": [39, 25],
+        "dependence": [40, 27],
+        "sentimentality": [75, 22],
+        "expressiveness": [70, 23],
+        "socialBoldness": [66, 24],
+        "sociability": [71, 23],
+        "liveliness": [76, 21],
+        "forgiveness": [80, 22],
+        "gentleness": [71, 24],
+        "flexibility": [77, 22],
+        "patience": [80, 21],
+        "organisation": [78, 22],
+        "diligence": [84, 19],
+        "perfectionism": [86, 20],
+        "prudence": [72, 23],
+        "aestheticAppreciation": [59, 29],
+        "inquisitiveness": [98, 12],
+        "creativity": [92, 15],
+        "unconventionality": [93, 15]
+      }
+    },
+    {
+      "id": "asuka-r-kreutz",
+      "name": {
+        "en": "Asuka R. Kreutz",
+        "uk": "Аска Р. Кройц"
+      },
+      "description": {
+        "en": "Asuka spends years working through the consequences of a single decision. Even his carefully rehearsed explanations can leave friends confused. He shares a character slot with his more outgoing double, Asuka R♯. Playable in Guilty Gear Strive.",
+        "uk": "Аска роками розбирається з наслідками одного рішення. Навіть ретельно продумані пояснення часом збивають друзів з пантелику. У меню вибору він ділить місце зі своїм товариськішим двійником Аскою R♯. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [63, 26],
+        "fairness": [61, 29],
+        "greedAvoidance": [86, 21],
+        "modesty": [83, 20],
+        "fearfulness": [42, 28],
+        "anxiety": [82, 22],
+        "dependence": [21, 22],
+        "sentimentality": [74, 24],
+        "expressiveness": [22, 18],
+        "socialBoldness": [32, 22],
+        "sociability": [20, 18],
+        "liveliness": [26, 21],
+        "forgiveness": [72, 23],
+        "gentleness": [71, 22],
+        "flexibility": [44, 25],
+        "patience": [87, 18],
+        "organisation": [90, 17],
+        "diligence": [95, 14],
+        "perfectionism": [96, 13],
+        "prudence": [88, 21],
+        "aestheticAppreciation": [65, 28],
+        "inquisitiveness": [96, 14],
+        "creativity": [97, 13],
+        "unconventionality": [92, 16]
+      }
+    },
+    {
+      "id": "johnny",
+      "name": {
+        "en": "Johnny",
+        "uk": "Джонні"
+      },
+      "description": {
+        "en": "Johnny can disarm an angry crowd with a joke and loves an appreciative audience. He gives war orphans a home aboard his ship and takes his responsibilities as captain seriously when the crew is in danger. Playable in Guilty Gear Strive.",
+        "uk": "Джонні вміє вгамувати розлючений натовп жартом і обожнює вдячну публіку. На своєму кораблі він дає прихисток сиротам війни, а в час небезпеки серйозно ставиться до капітанських обов’язків. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [44, 25],
+        "fairness": [54, 29],
+        "greedAvoidance": [57, 28],
+        "modesty": [23, 18],
+        "fearfulness": [15, 17],
+        "anxiety": [19, 18],
+        "dependence": [26, 23],
+        "sentimentality": [79, 21],
+        "expressiveness": [80, 20],
+        "socialBoldness": [97, 12],
+        "sociability": [91, 15],
+        "liveliness": [87, 18],
+        "forgiveness": [73, 23],
+        "gentleness": [67, 25],
+        "flexibility": [68, 24],
+        "patience": [88, 17],
+        "organisation": [42, 26],
+        "diligence": [68, 24],
+        "perfectionism": [77, 23],
+        "prudence": [67, 25],
+        "aestheticAppreciation": [83, 19],
+        "inquisitiveness": [61, 27],
+        "creativity": [79, 21],
+        "unconventionality": [86, 18]
+      }
+    },
+    {
+      "id": "elphelt-valentine",
+      "name": {
+        "en": "Elphelt Valentine",
+        "uk": "Ельфельт Валентайн"
+      },
+      "description": {
+        "en": "Elphelt spots the person standing alone and rushes over with an invitation. A passing crush can turn into elaborate wedding plans, and she pours the same wholehearted enthusiasm into her band. Playable in Guilty Gear Strive.",
+        "uk": "Ельфельт помічає того, хто стоїть осторонь, і відразу запрошує до гурту. Миттєве захоплення може вилитися в докладні весільні плани. З таким самим запалом вона береться й до музики. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [86, 18],
+        "fairness": [81, 21],
+        "greedAvoidance": [67, 25],
+        "modesty": [63, 25],
+        "fearfulness": [35, 24],
+        "anxiety": [46, 28],
+        "dependence": [75, 22],
+        "sentimentality": [96, 13],
+        "expressiveness": [98, 12],
+        "socialBoldness": [90, 16],
+        "sociability": [97, 12],
+        "liveliness": [96, 13],
+        "forgiveness": [86, 19],
+        "gentleness": [90, 16],
+        "flexibility": [61, 26],
+        "patience": [55, 26],
+        "organisation": [46, 27],
+        "diligence": [76, 22],
+        "perfectionism": [58, 27],
+        "prudence": [17, 16],
+        "aestheticAppreciation": [95, 14],
+        "inquisitiveness": [65, 26],
+        "creativity": [91, 16],
+        "unconventionality": [87, 18]
+      }
+    },
+    {
+      "id": "aba",
+      "name": {
+        "en": "A.B.A",
+        "uk": "А.Б.А"
+      },
+      "description": {
+        "en": "A.B.A rehearses elaborate speeches to hide how nervous strangers make her. She reads the slightest interest in Paracelsus as a threat, yet will go to extraordinary lengths to understand what is happening to him. Playable in Guilty Gear Strive.",
+        "uk": "А.Б.А готує пишномовні промови, щоб приховати, як сильно ніяковіє перед незнайомцями. Найменший інтерес до Парацельса вона сприймає як загрозу й готова на все, щоб зрозуміти, що з ним відбувається. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [57, 28],
+        "fairness": [47, 28],
+        "greedAvoidance": [69, 26],
+        "modesty": [42, 27],
+        "fearfulness": [67, 25],
+        "anxiety": [94, 14],
+        "dependence": [95, 14],
+        "sentimentality": [96, 13],
+        "expressiveness": [90, 18],
+        "socialBoldness": [31, 24],
+        "sociability": [21, 20],
+        "liveliness": [39, 28],
+        "forgiveness": [17, 17],
+        "gentleness": [37, 26],
+        "flexibility": [16, 17],
+        "patience": [12, 15],
+        "organisation": [46, 28],
+        "diligence": [88, 18],
+        "perfectionism": [69, 24],
+        "prudence": [25, 21],
+        "aestheticAppreciation": [68, 25],
+        "inquisitiveness": [80, 21],
+        "creativity": [74, 22],
+        "unconventionality": [94, 15]
+      }
+    },
+    {
+      "id": "slayer",
+      "name": {
+        "en": "Slayer",
+        "uk": "Слеєр"
+      },
+      "description": {
+        "en": "Slayer enjoys a finely phrased haiku and an opponent who can surprise him. Centuries of experience have made him slow to take offence and endlessly interested in the passions of people with much shorter lives. Playable in Guilty Gear Strive.",
+        "uk": "Слеєр цінує влучне хайку й суперника, здатного його здивувати. За довгі століття він навчився не ображатися на дрібниці й зберіг живий інтерес до пристрастей тих, кому відведено значно менше часу. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [77, 22],
+        "fairness": [76, 23],
+        "greedAvoidance": [53, 28],
+        "modesty": [36, 23],
+        "fearfulness": [7, 13],
+        "anxiety": [12, 15],
+        "dependence": [22, 22],
+        "sentimentality": [71, 24],
+        "expressiveness": [72, 22],
+        "socialBoldness": [93, 15],
+        "sociability": [80, 21],
+        "liveliness": [76, 22],
+        "forgiveness": [87, 18],
+        "gentleness": [77, 21],
+        "flexibility": [68, 23],
+        "patience": [96, 13],
+        "organisation": [71, 24],
+        "diligence": [70, 24],
+        "perfectionism": [83, 20],
+        "prudence": [80, 21],
+        "aestheticAppreciation": [97, 12],
+        "inquisitiveness": [84, 19],
+        "creativity": [88, 18],
+        "unconventionality": [81, 21]
+      }
+    },
+    {
+      "id": "queen-dizzy",
+      "name": {
+        "en": "Queen Dizzy",
+        "uk": "Королева Діззі"
+      },
+      "description": {
+        "en": "Dizzy remembers the kindness of the people who sheltered her. She listens for a peaceful way through a dispute, speaks up for those who fear her and fiercely protects the family she has made. Playable in Guilty Gear Strive.",
+        "uk": "Діззі пам’ятає доброту тих, хто дав їй прихисток. Вона шукає мирного виходу із суперечок, заступається за тих, хто її боїться, і рішуче захищає свою родину. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [95, 14],
+        "fairness": [93, 15],
+        "greedAvoidance": [91, 17],
+        "modesty": [90, 16],
+        "fearfulness": [54, 27],
+        "anxiety": [68, 23],
+        "dependence": [64, 23],
+        "sentimentality": [96, 13],
+        "expressiveness": [60, 25],
+        "socialBoldness": [52, 27],
+        "sociability": [67, 24],
+        "liveliness": [67, 23],
+        "forgiveness": [94, 15],
+        "gentleness": [97, 12],
+        "flexibility": [83, 19],
+        "patience": [89, 16],
+        "organisation": [70, 23],
+        "diligence": [81, 21],
+        "perfectionism": [72, 24],
+        "prudence": [83, 19],
+        "aestheticAppreciation": [87, 18],
+        "inquisitiveness": [74, 23],
+        "creativity": [66, 25],
+        "unconventionality": [76, 23]
+      }
+    },
+    {
+      "id": "venom",
+      "name": {
+        "en": "Venom",
+        "uk": "Веном"
+      },
+      "description": {
+        "en": "Venom speaks with painstaking formality and finds even a convenient lie difficult. He quietly takes on extra work to repay Robo-Ky and brings a chess player’s attention to running his bakery. Playable in Guilty Gear Strive.",
+        "uk": "Веном ретельно добирає слова, і навіть невинна брехня дається йому важко. Він без зайвих слів береться за додаткову роботу, щоб віддячити Робо-Каю, і веде пекарню з уважністю шахіста. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [96, 13],
+        "fairness": [85, 20],
+        "greedAvoidance": [85, 19],
+        "modesty": [91, 15],
+        "fearfulness": [25, 22],
+        "anxiety": [58, 26],
+        "dependence": [39, 25],
+        "sentimentality": [90, 17],
+        "expressiveness": [24, 18],
+        "socialBoldness": [43, 25],
+        "sociability": [36, 23],
+        "liveliness": [37, 23],
+        "forgiveness": [52, 29],
+        "gentleness": [83, 20],
+        "flexibility": [49, 25],
+        "patience": [88, 17],
+        "organisation": [96, 13],
+        "diligence": [94, 14],
+        "perfectionism": [93, 15],
+        "prudence": [89, 17],
+        "aestheticAppreciation": [75, 23],
+        "inquisitiveness": [81, 20],
+        "creativity": [81, 22],
+        "unconventionality": [68, 25]
+      }
+    },
+    {
+      "id": "unika",
+      "name": {
+        "en": "Unika",
+        "uk": "Уніка"
+      },
+      "description": {
+        "en": "Unika approaches a mission with absolute seriousness. Meeting Sin and Bridget prompts her to question the orders she grew up obeying, and she acts on the new evidence even at a personal cost. Playable in Guilty Gear Strive.",
+        "uk": "Уніка ставиться до завдань украй серйозно. Знайомство із Сіном і Бріджит спонукає її засумніватися в наказах, які вона змалку звикла виконувати. Нові факти змінюють її вчинки навіть ціною власного добробуту. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [83, 20],
+        "fairness": [78, 23],
+        "greedAvoidance": [82, 23],
+        "modesty": [70, 25],
+        "fearfulness": [27, 23],
+        "anxiety": [72, 24],
+        "dependence": [54, 28],
+        "sentimentality": [81, 21],
+        "expressiveness": [37, 24],
+        "socialBoldness": [51, 28],
+        "sociability": [32, 23],
+        "liveliness": [34, 24],
+        "forgiveness": [52, 29],
+        "gentleness": [50, 29],
+        "flexibility": [57, 30],
+        "patience": [45, 26],
+        "organisation": [82, 20],
+        "diligence": [92, 16],
+        "perfectionism": [79, 22],
+        "prudence": [59, 28],
+        "aestheticAppreciation": [50, 33],
+        "inquisitiveness": [67, 25],
+        "creativity": [55, 29],
+        "unconventionality": [55, 30]
+      }
+    },
+    {
+      "id": "lucy",
+      "name": {
+        "en": "Lucy",
+        "uk": "Люсі"
+      },
+      "description": {
+        "en": "Lucy shares information sparingly and keeps an escape route in mind. She takes great risks alone to protect someone she trusts, often leaving that person guessing about her intentions. Playable in Guilty Gear Strive.",
+        "uk": "Люсі дозує інформацію й завжди пам’ятає про шлях відступу. Заради близької людини вона наодинці йде на великий ризик, часто залишаючи її здогадуватися про свої наміри. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [36, 23],
+        "fairness": [45, 27],
+        "greedAvoidance": [72, 24],
+        "modesty": [65, 25],
+        "fearfulness": [41, 26],
+        "anxiety": [78, 22],
+        "dependence": [16, 18],
+        "sentimentality": [86, 19],
+        "expressiveness": [24, 18],
+        "socialBoldness": [62, 25],
+        "sociability": [21, 19],
+        "liveliness": [33, 23],
+        "forgiveness": [32, 23],
+        "gentleness": [46, 27],
+        "flexibility": [32, 24],
+        "patience": [73, 23],
+        "organisation": [81, 21],
+        "diligence": [88, 18],
+        "perfectionism": [89, 18],
+        "prudence": [84, 21],
+        "aestheticAppreciation": [80, 21],
+        "inquisitiveness": [81, 20],
+        "creativity": [82, 20],
+        "unconventionality": [84, 20]
+      }
+    },
+    {
+      "id": "jam-kuradoberi",
+      "name": {
+        "en": "Jam Kuradoberi",
+        "uk": "Джам Курадобері"
+      },
+      "description": {
+        "en": "Jam can pick apart a recipe in seconds and has little patience for a customer who cannot decide. Each setback sends her back to the kitchen with another plan for making her restaurant a success. Playable in Guilty Gear Strive.",
+        "uk": "Джам миттю розбирається в тонкощах рецепта й дратується, коли клієнт ніяк не визначиться. Після кожної невдачі вона повертається на кухню з новим планом, як привести свій ресторан до успіху. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [70, 24],
+        "fairness": [56, 26],
+        "greedAvoidance": [33, 23],
+        "modesty": [24, 19],
+        "fearfulness": [23, 20],
+        "anxiety": [44, 27],
+        "dependence": [27, 23],
+        "sentimentality": [59, 26],
+        "expressiveness": [93, 15],
+        "socialBoldness": [92, 15],
+        "sociability": [80, 21],
+        "liveliness": [90, 16],
+        "forgiveness": [43, 25],
+        "gentleness": [26, 20],
+        "flexibility": [18, 17],
+        "patience": [13, 15],
+        "organisation": [67, 24],
+        "diligence": [96, 13],
+        "perfectionism": [91, 16],
+        "prudence": [42, 24],
+        "aestheticAppreciation": [83, 20],
+        "inquisitiveness": [85, 18],
+        "creativity": [92, 16],
+        "unconventionality": [75, 22]
+      }
+    },
+    {
+      "id": "robo-ky",
+      "name": {
+        "en": "Robo-Ky",
+        "uk": "Робо-Кай"
+      },
+      "description": {
+        "en": "Robo-Ky brags about his construction, flirts shamelessly and demands recognition for his individuality. His loyalty to Venom has survived the loss of nearly every part he used to boast about. Playable in Guilty Gear Strive.",
+        "uk": "Робо-Кай вихваляється своєю конструкцією, безсоромно фліртує й вимагає визнання власної неповторності. Його відданість Веному пережила втрату майже всіх деталей, якими він так пишався. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [44, 25],
+        "fairness": [49, 28],
+        "greedAvoidance": [35, 24],
+        "modesty": [9, 13],
+        "fearfulness": [23, 22],
+        "anxiety": [35, 26],
+        "dependence": [42, 28],
+        "sentimentality": [75, 24],
+        "expressiveness": [94, 15],
+        "socialBoldness": [93, 16],
+        "sociability": [74, 22],
+        "liveliness": [84, 19],
+        "forgiveness": [44, 27],
+        "gentleness": [22, 18],
+        "flexibility": [27, 21],
+        "patience": [18, 17],
+        "organisation": [40, 27],
+        "diligence": [73, 24],
+        "perfectionism": [56, 29],
+        "prudence": [32, 24],
+        "aestheticAppreciation": [50, 33],
+        "inquisitiveness": [70, 24],
+        "creativity": [77, 22],
+        "unconventionality": [83, 20]
+      }
+    },
+    {
+      "id": "ragna-the-bloodedge",
+      "name": {
+        "en": "Ragna the Bloodedge",
+        "uk": "Раґна Бладедж"
+      },
+      "description": {
+        "en": "Ragna has a sharp tongue and a habit of charging straight at trouble. He is quick to complain about an unexpected responsibility and just as quick to put himself in danger for someone else. Playable in Guilty Gear Strive.",
+        "uk": "Раґна гострий на язик і звик іти просто назустріч неприємностям. Він охоче бурчить через несподівані обов’язки й так само охоче ризикує собою заради інших. Можна грати в Guilty Gear Strive."
+      },
+      "traits": {
+        "sincerity": [85, 19],
+        "fairness": [71, 23],
+        "greedAvoidance": [83, 21],
+        "modesty": [72, 24],
+        "fearfulness": [25, 24],
+        "anxiety": [42, 26],
+        "dependence": [19, 20],
+        "sentimentality": [79, 21],
+        "expressiveness": [65, 24],
+        "socialBoldness": [71, 23],
+        "sociability": [32, 23],
+        "liveliness": [41, 24],
+        "forgiveness": [43, 26],
+        "gentleness": [33, 23],
+        "flexibility": [32, 22],
+        "patience": [19, 17],
+        "organisation": [38, 25],
+        "diligence": [84, 20],
+        "perfectionism": [52, 28],
+        "prudence": [20, 17],
+        "aestheticAppreciation": [52, 30],
+        "inquisitiveness": [57, 28],
+        "creativity": [63, 25],
+        "unconventionality": [78, 23]
+      }
+    },
+    {
+      "id": "bedman",
+      "name": {
+        "en": "Bedman",
+        "uk": "Бедмен"
+      },
+      "description": {
+        "en": "Bedman can turn a simple objection into a lecture on every flaw in his opponent’s reasoning. He plans several moves ahead, convinced that the world he imagines will give his sister a chance to live freely. Playable in Guilty Gear Xrd Rev 2.",
+        "uk": "Бедмен здатен перетворити просте заперечення на лекцію про всі вади в міркуваннях опонента. Він прораховує події на кілька кроків уперед і вірить, що в омріяному світі його сестра зможе жити вільно. Можна грати в Guilty Gear Xrd Rev 2."
+      },
+      "traits": {
+        "sincerity": [35, 24],
+        "fairness": [21, 20],
+        "greedAvoidance": [77, 26],
+        "modesty": [9, 14],
+        "fearfulness": [24, 22],
+        "anxiety": [55, 29],
+        "dependence": [12, 19],
+        "sentimentality": [69, 28],
+        "expressiveness": [71, 24],
+        "socialBoldness": [84, 19],
+        "sociability": [21, 20],
+        "liveliness": [46, 27],
+        "forgiveness": [26, 23],
+        "gentleness": [12, 15],
+        "flexibility": [14, 16],
+        "patience": [32, 24],
+        "organisation": [90, 17],
+        "diligence": [91, 17],
+        "perfectionism": [96, 13],
+        "prudence": [89, 18],
+        "aestheticAppreciation": [61, 28],
+        "inquisitiveness": [95, 14],
+        "creativity": [97, 13],
+        "unconventionality": [96, 14]
+      }
+    },
+    {
+      "id": "kum-haehyun",
+      "name": {
+        "en": "Kum Haehyun",
+        "uk": "Ким Хехьон"
+      },
+      "description": {
+        "en": "Haehyun leads a family that bars women from its highest office by operating a mechanical elder. She listens for the slightest imbalance in a person’s energy and takes responsibility for putting it right. Playable in Guilty Gear Xrd Rev 2.",
+        "uk": "Хехьон керує родиною, яка забороняє жінкам очолювати рід, за допомогою механічного старійшини. Вона помічає найменший розлад у людській енергії й бере на себе відповідальність за відновлення рівноваги. Можна грати в Guilty Gear Xrd Rev 2."
+      },
+      "traits": {
+        "sincerity": [65, 27],
+        "fairness": [85, 20],
+        "greedAvoidance": [76, 23],
+        "modesty": [78, 22],
+        "fearfulness": [38, 26],
+        "anxiety": [56, 27],
+        "dependence": [37, 26],
+        "sentimentality": [81, 21],
+        "expressiveness": [42, 26],
+        "socialBoldness": [68, 24],
+        "sociability": [54, 27],
+        "liveliness": [55, 27],
+        "forgiveness": [76, 24],
+        "gentleness": [82, 21],
+        "flexibility": [64, 25],
+        "patience": [84, 20],
+        "organisation": [89, 18],
+        "diligence": [92, 16],
+        "perfectionism": [95, 14],
+        "prudence": [87, 19],
+        "aestheticAppreciation": [83, 21],
+        "inquisitiveness": [82, 20],
+        "creativity": [86, 20],
+        "unconventionality": [78, 24]
+      }
+    },
+    {
+      "id": "raven",
+      "name": {
+        "en": "Raven",
+        "uk": "Рейвен"
+      },
+      "description": {
+        "en": "Raven has lived long enough for ordinary pleasures to lose their pull. He seeks out intense sensations, yet he can devote centuries to a promise and listen patiently to another person’s troubles. Playable in Guilty Gear Xrd Rev 2.",
+        "uk": "Рейвен живе так довго, що звичні радощі втратили для нього привабливість. Він шукає гострих відчуттів, але здатен століттями берегти вірність обіцянці й терпляче вислуховувати чужі турботи. Можна грати в Guilty Gear Xrd Rev 2."
+      },
+      "traits": {
+        "sincerity": [60, 27],
+        "fairness": [51, 29],
+        "greedAvoidance": [92, 18],
+        "modesty": [73, 24],
+        "fearfulness": [5, 12],
+        "anxiety": [18, 20],
+        "dependence": [16, 20],
+        "sentimentality": [60, 29],
+        "expressiveness": [68, 28],
+        "socialBoldness": [70, 23],
+        "sociability": [25, 22],
+        "liveliness": [25, 24],
+        "forgiveness": [65, 26],
+        "gentleness": [55, 29],
+        "flexibility": [64, 26],
+        "patience": [90, 17],
+        "organisation": [55, 29],
+        "diligence": [87, 20],
+        "perfectionism": [63, 26],
+        "prudence": [60, 29],
+        "aestheticAppreciation": [66, 27],
+        "inquisitiveness": [87, 19],
+        "creativity": [76, 23],
+        "unconventionality": [97, 13]
+      }
+    },
+    {
+      "id": "answer",
+      "name": {
+        "en": "Answer",
+        "uk": "Енсер"
+      },
+      "description": {
+        "en": "Answer keeps Chipp’s government running while fielding calls in the middle of a fight. He remembers details other people forget and can turn a wild promise into a schedule someone can actually follow. Playable in Guilty Gear Xrd Rev 2.",
+        "uk": "Енсер підтримує роботу уряду Чіппа й відповідає на дзвінки навіть посеред бою. Він пам’ятає подробиці, які інші забувають, і вміє перетворити шалену обіцянку на здійсненний план. Можна грати в Guilty Gear Xrd Rev 2."
+      },
+      "traits": {
+        "sincerity": [66, 25],
+        "fairness": [75, 23],
+        "greedAvoidance": [64, 27],
+        "modesty": [59, 26],
+        "fearfulness": [24, 21],
+        "anxiety": [47, 27],
+        "dependence": [27, 23],
+        "sentimentality": [68, 24],
+        "expressiveness": [48, 25],
+        "socialBoldness": [84, 18],
+        "sociability": [70, 23],
+        "liveliness": [62, 25],
+        "forgiveness": [57, 26],
+        "gentleness": [43, 25],
+        "flexibility": [66, 24],
+        "patience": [73, 23],
+        "organisation": [98, 12],
+        "diligence": [97, 13],
+        "perfectionism": [94, 14],
+        "prudence": [90, 16],
+        "aestheticAppreciation": [50, 32],
+        "inquisitiveness": [88, 18],
+        "creativity": [82, 20],
+        "unconventionality": [74, 23]
+      }
+    },
+    {
+      "id": "kliff-undersn",
+      "name": {
+        "en": "Kliff Undersn",
+        "uk": "Кліфф Андерсн"
+      },
+      "description": {
+        "en": "Kliff keeps an eye on the people who will succeed him, even in retirement. He readily gives a promising youngster a chance and holds himself responsible for the dangers his students face. Playable in Guilty Gear XX Accent Core Plus R.",
+        "uk": "Кліфф і на пенсії пильнує за тими, хто продовжить його справу. Він охоче дає шанс здібній молоді й почувається відповідальним за небезпеки, з якими стикаються його учні. Можна грати в Guilty Gear XX Accent Core Plus R."
+      },
+      "traits": {
+        "sincerity": [86, 19],
+        "fairness": [89, 17],
+        "greedAvoidance": [79, 23],
+        "modesty": [72, 24],
+        "fearfulness": [19, 19],
+        "anxiety": [51, 28],
+        "dependence": [30, 25],
+        "sentimentality": [86, 20],
+        "expressiveness": [59, 26],
+        "socialBoldness": [84, 19],
+        "sociability": [68, 24],
+        "liveliness": [69, 24],
+        "forgiveness": [71, 24],
+        "gentleness": [67, 24],
+        "flexibility": [54, 27],
+        "patience": [76, 22],
+        "organisation": [80, 21],
+        "diligence": [94, 15],
+        "perfectionism": [79, 22],
+        "prudence": [80, 21],
+        "aestheticAppreciation": [63, 27],
+        "inquisitiveness": [62, 26],
+        "creativity": [65, 25],
+        "unconventionality": [49, 29]
+      }
+    },
+    {
+      "id": "justice",
+      "name": {
+        "en": "Justice",
+        "uk": "Джастіс"
+      },
+      "description": {
+        "en": "Justice speaks with the certainty of a commander who expects every order to be carried out. Her campaign against humanity leaves little room for compromise, yet fragments of an earlier life still surface. Playable in Guilty Gear XX Accent Core Plus R.",
+        "uk": "Джастіс говорить із непохитною впевненістю командирки, яка очікує виконання кожного наказу. У війні проти людства вона майже не йде на поступки, хоча спогади про колишнє життя ще виринають у її свідомості. Можна грати в Guilty Gear XX Accent Core Plus R."
+      },
+      "traits": {
+        "sincerity": [73, 25],
+        "fairness": [25, 26],
+        "greedAvoidance": [83, 24],
+        "modesty": [14, 18],
+        "fearfulness": [9, 15],
+        "anxiety": [25, 26],
+        "dependence": [13, 21],
+        "sentimentality": [35, 31],
+        "expressiveness": [45, 29],
+        "socialBoldness": [92, 17],
+        "sociability": [16, 20],
+        "liveliness": [23, 24],
+        "forgiveness": [8, 15],
+        "gentleness": [13, 16],
+        "flexibility": [7, 13],
+        "patience": [39, 27],
+        "organisation": [91, 17],
+        "diligence": [95, 15],
+        "perfectionism": [78, 24],
+        "prudence": [71, 24],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [57, 30],
+        "creativity": [65, 28],
+        "unconventionality": [59, 31]
+      }
+    },
+    {
+      "id": "zappa",
+      "name": {
+        "en": "Zappa",
+        "uk": "Заппа"
+      },
+      "description": {
+        "en": "Zappa keeps a diary of the strange gaps in his memory and searches for someone who can explain them. Even his most alarming discoveries go into the same earnest account of his day. Playable in Guilty Gear XX Accent Core Plus R.",
+        "uk": "Заппа занотовує у щоденнику дивні провали в пам’яті й шукає того, хто зможе їх пояснити. Навіть найтривожніші відкриття він вплітає у щиру розповідь про свій день. Можна грати в Guilty Gear XX Accent Core Plus R."
+      },
+      "traits": {
+        "sincerity": [89, 18],
+        "fairness": [78, 24],
+        "greedAvoidance": [67, 27],
+        "modesty": [83, 20],
+        "fearfulness": [92, 16],
+        "anxiety": [95, 14],
+        "dependence": [81, 21],
+        "sentimentality": [82, 21],
+        "expressiveness": [53, 28],
+        "socialBoldness": [23, 20],
+        "sociability": [42, 26],
+        "liveliness": [34, 24],
+        "forgiveness": [75, 23],
+        "gentleness": [84, 19],
+        "flexibility": [78, 23],
+        "patience": [68, 25],
+        "organisation": [68, 24],
+        "diligence": [79, 22],
+        "perfectionism": [68, 25],
+        "prudence": [62, 26],
+        "aestheticAppreciation": [57, 29],
+        "inquisitiveness": [81, 22],
+        "creativity": [66, 26],
+        "unconventionality": [74, 26]
+      }
+    },
+    {
+      "id": "eddie",
+      "name": {
+        "en": "Eddie",
+        "uk": "Едді"
+      },
+      "description": {
+        "en": "With control of Zato’s body, Eddie searches urgently for a way to survive on his own. He probes potential hosts for weaknesses and treats each new encounter as a bargain he needs to win. Playable in Guilty Gear XX Accent Core Plus R.",
+        "uk": "Заволодівши тілом Зато, Едді гарячково шукає спосіб вижити самотужки. Він вишукує слабкості потенційних носіїв і розглядає кожну зустріч як угоду, з якої має вийти переможцем. Можна грати в Guilty Gear XX Accent Core Plus R."
+      },
+      "traits": {
+        "sincerity": [21, 20],
+        "fairness": [12, 16],
+        "greedAvoidance": [50, 34],
+        "modesty": [26, 24],
+        "fearfulness": [75, 26],
+        "anxiety": [87, 19],
+        "dependence": [20, 25],
+        "sentimentality": [12, 21],
+        "expressiveness": [69, 26],
+        "socialBoldness": [77, 23],
+        "sociability": [26, 23],
+        "liveliness": [55, 28],
+        "forgiveness": [19, 21],
+        "gentleness": [11, 16],
+        "flexibility": [28, 23],
+        "patience": [22, 20],
+        "organisation": [39, 28],
+        "diligence": [90, 18],
+        "perfectionism": [65, 26],
+        "prudence": [47, 28],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [75, 24],
+        "creativity": [87, 19],
+        "unconventionality": [90, 18]
+      }
+    },
+    {
+      "id": "order-sol",
+      "name": {
+        "en": "Order-Sol",
+        "uk": "Сол із Ордену"
+      },
+      "description": {
+        "en": "As a young recruit in the Sacred Order, Sol deflects questions about his past and ignores the chain of command when it gets in his way. He treats a challenge from Ky as a potential threat to his secret. Playable in Guilty Gear XX Accent Core Plus R.",
+        "uk": "У перші роки служби у Священному ордені Сол ухиляється від розпитувань про минуле й обходить командування, коли воно заважає. У виклику Кая на двобій він вбачає загрозу викриття своєї таємниці. Можна грати в Guilty Gear XX Accent Core Plus R."
+      },
+      "traits": {
+        "sincerity": [48, 27],
+        "fairness": [55, 28],
+        "greedAvoidance": [83, 21],
+        "modesty": [55, 27],
+        "fearfulness": [26, 25],
+        "anxiety": [62, 25],
+        "dependence": [9, 15],
+        "sentimentality": [68, 25],
+        "expressiveness": [18, 17],
+        "socialBoldness": [57, 26],
+        "sociability": [11, 15],
+        "liveliness": [24, 20],
+        "forgiveness": [19, 19],
+        "gentleness": [19, 18],
+        "flexibility": [11, 15],
+        "patience": [15, 15],
+        "organisation": [32, 24],
+        "diligence": [88, 19],
+        "perfectionism": [72, 24],
+        "prudence": [45, 26],
+        "aestheticAppreciation": [75, 24],
+        "inquisitiveness": [84, 20],
+        "creativity": [87, 18],
+        "unconventionality": [89, 17]
+      }
+    },
+    {
+      "id": "dr-paradigm",
+      "name": {
+        "en": "Dr. Paradigm",
+        "uk": "Доктор Парадигм"
+      },
+      "description": {
+        "en": "Paradigm is eager to revise a magical theory when new evidence arrives. Changing his mind about humans takes considerably more work, especially when the safety of the Gears on his islands is at stake. Playable in Guilty Gear 2: Overture.",
+        "uk": "Парадигм охоче переглядає магічну теорію, щойно з’являються нові докази. Змінити його думку про людей значно важче, особливо коли на кону безпека Ґірів на його островах. Можна грати в Guilty Gear 2: Overture."
+      },
+      "traits": {
+        "sincerity": [77, 22],
+        "fairness": [71, 25],
+        "greedAvoidance": [78, 25],
+        "modesty": [32, 22],
+        "fearfulness": [39, 26],
+        "anxiety": [61, 26],
+        "dependence": [26, 23],
+        "sentimentality": [66, 25],
+        "expressiveness": [49, 27],
+        "socialBoldness": [77, 22],
+        "sociability": [36, 24],
+        "liveliness": [43, 26],
+        "forgiveness": [32, 22],
+        "gentleness": [34, 22],
+        "flexibility": [27, 20],
+        "patience": [65, 25],
+        "organisation": [91, 17],
+        "diligence": [92, 16],
+        "perfectionism": [94, 15],
+        "prudence": [91, 17],
+        "aestheticAppreciation": [64, 27],
+        "inquisitiveness": [98, 12],
+        "creativity": [90, 17],
+        "unconventionality": [70, 26]
+      }
+    },
+    {
+      "id": "izuna",
+      "name": {
+        "en": "Izuna",
+        "uk": "Ідзуна"
+      },
+      "description": {
+        "en": "Izuna wanders from place to place comparing local fried tofu and collecting stories. He can bring old enemies to the same table with a joke, then quietly steer the conversation toward a solution. Playable in Guilty Gear 2: Overture.",
+        "uk": "Ідзуна мандрує світом, порівнює смак місцевого смаженого тофу й збирає історії. Він здатен жартом посадити за один стіл давніх ворогів, а тоді непомітно скерувати розмову до порозуміння. Можна грати в Guilty Gear 2: Overture."
+      },
+      "traits": {
+        "sincerity": [64, 26],
+        "fairness": [74, 24],
+        "greedAvoidance": [81, 22],
+        "modesty": [67, 25],
+        "fearfulness": [21, 21],
+        "anxiety": [20, 20],
+        "dependence": [32, 24],
+        "sentimentality": [73, 24],
+        "expressiveness": [76, 23],
+        "socialBoldness": [82, 20],
+        "sociability": [87, 18],
+        "liveliness": [88, 18],
+        "forgiveness": [81, 21],
+        "gentleness": [77, 22],
+        "flexibility": [89, 17],
+        "patience": [85, 20],
+        "organisation": [34, 23],
+        "diligence": [65, 26],
+        "perfectionism": [51, 29],
+        "prudence": [62, 26],
+        "aestheticAppreciation": [89, 17],
+        "inquisitiveness": [88, 18],
+        "creativity": [84, 19],
+        "unconventionality": [94, 15]
+      }
+    },
+    {
+      "id": "valentine",
+      "name": {
+        "en": "Valentine",
+        "uk": "Валентайн"
+      },
+      "description": {
+        "en": "Valentine states her orders with unsettling candour and follows them with little interest in anyone’s objections. Repeated setbacks bring out a fierce frustration that eventually competes with her loyalty to Mother. Playable in Guilty Gear 2: Overture.",
+        "uk": "Валентайн із моторошною відвертістю переказує отримані накази й виконує їх без огляду на чужі заперечення. Низка невдач викликає в неї таку лють, що та врешті починає змагатися з відданістю Матері. Можна грати в Guilty Gear 2: Overture."
+      },
+      "traits": {
+        "sincerity": [94, 17],
+        "fairness": [33, 29],
+        "greedAvoidance": [84, 25],
+        "modesty": [52, 31],
+        "fearfulness": [20, 23],
+        "anxiety": [32, 28],
+        "dependence": [57, 32],
+        "sentimentality": [24, 29],
+        "expressiveness": [16, 20],
+        "socialBoldness": [58, 27],
+        "sociability": [9, 15],
+        "liveliness": [12, 17],
+        "forgiveness": [18, 21],
+        "gentleness": [15, 19],
+        "flexibility": [8, 14],
+        "patience": [29, 28],
+        "organisation": [83, 21],
+        "diligence": [94, 16],
+        "perfectionism": [79, 24],
+        "prudence": [55, 30],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [31, 26],
+        "creativity": [44, 31],
+        "unconventionality": [34, 29]
+      }
+    },
+    {
+      "id": "dr-baldhead",
+      "name": {
+        "en": "Dr. Baldhead",
+        "uk": "Доктор Болдгед"
+      },
+      "description": {
+        "en": "A surgeon who once staked his identity on saving every patient, Baldhead unravels after a death on the operating table. Grief consumes his attention and the precision of his old craft takes a violent turn. Playable in Guilty Gear (1998).",
+        "uk": "Хірург Болдгед вважав своїм покликанням рятувати кожного пацієнта. Після смерті дівчинки на операційному столі горе поглинає його, а колишня хірургічна точність обертається жорстокістю. Можна грати в Guilty Gear (1998)."
+      },
+      "traits": {
+        "sincerity": [47, 30],
+        "fairness": [24, 27],
+        "greedAvoidance": [76, 27],
+        "modesty": [46, 30],
+        "fearfulness": [25, 24],
+        "anxiety": [92, 18],
+        "dependence": [27, 26],
+        "sentimentality": [88, 20],
+        "expressiveness": [77, 25],
+        "socialBoldness": [57, 28],
+        "sociability": [14, 20],
+        "liveliness": [22, 24],
+        "forgiveness": [14, 17],
+        "gentleness": [17, 20],
+        "flexibility": [18, 20],
+        "patience": [9, 14],
+        "organisation": [38, 30],
+        "diligence": [76, 25],
+        "perfectionism": [92, 17],
+        "prudence": [13, 17],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [85, 22],
+        "creativity": [80, 22],
+        "unconventionality": [84, 21]
+      }
+    },
+    {
+      "id": "fanny",
+      "name": {
+        "en": "Fanny",
+        "uk": "Фанні"
+      },
+      "description": {
+        "en": "Fanny looks after patients with enormous care and can turn a sniffle into a medical emergency in her imagination. She eagerly re-enacts conversations with the doctor who once saved her life. Playable in Guilty Gear Petit.",
+        "uk": "Фанні надзвичайно дбайливо доглядає за хворими й у своїй уяві може перетворити нежить на загрозу життю. Вона залюбки розігрує сценки з розмов із лікарем, який колись її врятував. Можна грати в Guilty Gear Petit."
+      },
+      "traits": {
+        "sincerity": [89, 19],
+        "fairness": [80, 25],
+        "greedAvoidance": [70, 28],
+        "modesty": [70, 26],
+        "fearfulness": [62, 28],
+        "anxiety": [85, 20],
+        "dependence": [64, 27],
+        "sentimentality": [92, 17],
+        "expressiveness": [95, 15],
+        "socialBoldness": [77, 23],
+        "sociability": [84, 20],
+        "liveliness": [89, 17],
+        "forgiveness": [75, 26],
+        "gentleness": [87, 20],
+        "flexibility": [61, 27],
+        "patience": [52, 29],
+        "organisation": [66, 27],
+        "diligence": [90, 18],
+        "perfectionism": [64, 28],
+        "prudence": [19, 19],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [68, 26],
+        "creativity": [81, 23],
+        "unconventionality": [74, 24]
+      }
+    },
+    {
+      "id": "judgment",
+      "name": {
+        "en": "Judgment",
+        "uk": "Джаджмент"
+      },
+      "description": {
+        "en": "Raymond hides the purpose of his experiments from his fellow scientists. As Judgment, he pursues his conviction that only he has the vision to remake a broken world, whatever the cost to the people around him. Playable in Guilty Gear Judgment.",
+        "uk": "Реймонд приховує мету своїх дослідів від колег-науковців. Ставши Джаджментом, він вірить, що лише йому до снаги перебудувати недосконалий світ, хоч би якою була ціна для інших. Можна грати в Guilty Gear Judgment."
+      },
+      "traits": {
+        "sincerity": [10, 15],
+        "fairness": [7, 13],
+        "greedAvoidance": [15, 21],
+        "modesty": [5, 12],
+        "fearfulness": [21, 23],
+        "anxiety": [41, 29],
+        "dependence": [10, 18],
+        "sentimentality": [12, 18],
+        "expressiveness": [67, 27],
+        "socialBoldness": [87, 20],
+        "sociability": [25, 24],
+        "liveliness": [57, 28],
+        "forgiveness": [18, 23],
+        "gentleness": [10, 16],
+        "flexibility": [6, 13],
+        "patience": [33, 24],
+        "organisation": [81, 22],
+        "diligence": [96, 14],
+        "perfectionism": [86, 20],
+        "prudence": [34, 26],
+        "aestheticAppreciation": [50, 35],
+        "inquisitiveness": [96, 14],
+        "creativity": [93, 16],
+        "unconventionality": [97, 13]
+      }
+    },
+    {
+      "id": "chimaki",
+      "name": {
+        "en": "Chimaki",
+        "uk": "Чімакі"
+      },
+      "description": {
+        "en": "Chimaki drifts through commotion in near silence. Advice seems to pass straight through this little traveller, who sets off again with a towel and an air of complete unconcern. Playable in Pro Jumper! Guilty Gear Tangent!?",
+        "uk": "Чімакі майже мовчки проходить крізь будь-яку метушню. Здається, цей маленький мандрівник пропускає всі поради повз вуха й цілком безтурботно рушає далі з рушником у руках. Можна грати в Pro Jumper! Guilty Gear Tangent!?"
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [71, 30],
+        "modesty": [67, 30],
+        "fearfulness": [27, 26],
+        "anxiety": [9, 17],
+        "dependence": [24, 27],
+        "sentimentality": [26, 30],
+        "expressiveness": [7, 15],
+        "socialBoldness": [35, 29],
+        "sociability": [27, 28],
+        "liveliness": [22, 25],
+        "forgiveness": [73, 29],
+        "gentleness": [50, 35],
+        "flexibility": [64, 32],
+        "patience": [89, 22],
+        "organisation": [21, 26],
+        "diligence": [50, 35],
+        "perfectionism": [23, 25],
+        "prudence": [15, 22],
+        "aestheticAppreciation": [50, 36],
+        "inquisitiveness": [12, 21],
+        "creativity": [50, 35],
+        "unconventionality": [67, 30]
+      }
+    },
+    {
+      "id": "robo-ky-ii",
+      "name": {
+        "en": "Robo-Ky II",
+        "uk": "Робо-Кай II"
+      },
+      "description": {
+        "en": "Robo-Ky II borrows techniques from all over the roster and rebuilds them around his own machinery. Even a badly damaged unit keeps after the original Robo-Ky with single-minded determination. Playable in Guilty Gear Isuka.",
+        "uk": "Робо-Кай II запозичує прийоми в найрізноманітніших бійців і пристосовує їх до власної механіки. Навіть сильно пошкоджений робот наполегливо переслідує оригінального Робо-Кая. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [43, 30],
+        "fairness": [39, 29],
+        "greedAvoidance": [50, 34],
+        "modesty": [26, 25],
+        "fearfulness": [16, 22],
+        "anxiety": [27, 28],
+        "dependence": [22, 27],
+        "sentimentality": [24, 28],
+        "expressiveness": [76, 26],
+        "socialBoldness": [77, 25],
+        "sociability": [47, 31],
+        "liveliness": [77, 25],
+        "forgiveness": [35, 28],
+        "gentleness": [32, 28],
+        "flexibility": [25, 25],
+        "patience": [33, 27],
+        "organisation": [62, 29],
+        "diligence": [92, 19],
+        "perfectionism": [79, 24],
+        "prudence": [34, 26],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [79, 25],
+        "creativity": [91, 20],
+        "unconventionality": [84, 22]
+      }
+    },
+    {
+      "id": "leopaldon",
+      "name": {
+        "en": "Leopaldon",
+        "uk": "Леопальдон"
+      },
+      "description": {
+        "en": "A sorcerer beats a drum from the mouth of a giant Gear he shares with a dog. This reading of the trio draws on their strange coordination and the relentless rhythm of their attacks. Playable in Guilty Gear Isuka.",
+        "uk": "Чаклун б’є в барабан у пащі велетенського Ґіра, яку ділить із собакою. Основою цього образу трійці стали її дивовижна злагодженість і невпинний ритм атак. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [50, 35],
+        "fairness": [50, 35],
+        "greedAvoidance": [50, 35],
+        "modesty": [50, 35],
+        "fearfulness": [18, 25],
+        "anxiety": [50, 35],
+        "dependence": [50, 35],
+        "sentimentality": [50, 35],
+        "expressiveness": [65, 30],
+        "socialBoldness": [72, 30],
+        "sociability": [50, 35],
+        "liveliness": [71, 30],
+        "forgiveness": [50, 35],
+        "gentleness": [32, 29],
+        "flexibility": [24, 28],
+        "patience": [50, 35],
+        "organisation": [74, 29],
+        "diligence": [83, 25],
+        "perfectionism": [71, 30],
+        "prudence": [42, 31],
+        "aestheticAppreciation": [70, 31],
+        "inquisitiveness": [50, 35],
+        "creativity": [81, 25],
+        "unconventionality": [93, 21]
+      }
+    },
+    {
+      "id": "kakusei-sol",
+      "name": {
+        "en": "Kakusei Sol",
+        "uk": "Пробуджений Сол"
+      },
+      "description": {
+        "en": "Sol in his awakened state pours all his energy into the next opening, even when the effort will leave him exhausted. His usual impatience and fierce independence are at their most visible here. Playable in Guilty Gear Isuka.",
+        "uk": "У пробудженому стані Сол кидає всі сили на найближчу нагоду для атаки, навіть якщо це виснажить його вщент. Тут особливо помітні його нетерплячість і затята незалежність. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [76, 24],
+        "fairness": [57, 29],
+        "greedAvoidance": [77, 26],
+        "modesty": [54, 29],
+        "fearfulness": [8, 15],
+        "anxiety": [27, 27],
+        "dependence": [9, 17],
+        "sentimentality": [67, 28],
+        "expressiveness": [53, 31],
+        "socialBoldness": [65, 26],
+        "sociability": [13, 19],
+        "liveliness": [54, 31],
+        "forgiveness": [21, 25],
+        "gentleness": [14, 19],
+        "flexibility": [10, 17],
+        "patience": [6, 12],
+        "organisation": [24, 26],
+        "diligence": [86, 21],
+        "perfectionism": [52, 31],
+        "prudence": [9, 14],
+        "aestheticAppreciation": [78, 26],
+        "inquisitiveness": [76, 26],
+        "creativity": [85, 23],
+        "unconventionality": [87, 21]
+      }
+    },
+    {
+      "id": "kakusei-ky",
+      "name": {
+        "en": "Kakusei Ky",
+        "uk": "Пробуджений Кай"
+      },
+      "description": {
+        "en": "Ky’s awakened form brings his uncompromising side to the fore. He commits fully to a carefully timed sequence and keeps pressing his advantage once he has made up his mind. Playable in Guilty Gear Isuka.",
+        "uk": "У пробудженого Кая на перший план виходить безкомпромісність. Він цілком зосереджується на точно вивіреній послідовності дій і, ухваливши рішення, невпинно розвиває свою перевагу. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [89, 20],
+        "fairness": [90, 19],
+        "greedAvoidance": [76, 25],
+        "modesty": [64, 28],
+        "fearfulness": [14, 19],
+        "anxiety": [52, 30],
+        "dependence": [28, 27],
+        "sentimentality": [74, 26],
+        "expressiveness": [56, 29],
+        "socialBoldness": [88, 21],
+        "sociability": [50, 31],
+        "liveliness": [67, 27],
+        "forgiveness": [41, 29],
+        "gentleness": [37, 28],
+        "flexibility": [18, 21],
+        "patience": [46, 29],
+        "organisation": [89, 21],
+        "diligence": [95, 16],
+        "perfectionism": [94, 17],
+        "prudence": [65, 27],
+        "aestheticAppreciation": [64, 30],
+        "inquisitiveness": [59, 29],
+        "creativity": [60, 29],
+        "unconventionality": [40, 28]
+      }
+    },
+    {
+      "id": "zako-a",
+      "name": {
+        "en": "Zako-A",
+        "uk": "Зако-A"
+      },
+      "description": {
+        "en": "Zako-A leaps into trouble with a punch or a kick and no way to block the reply. His brief appearances suggest a straightforward risk-taker who commits to the first opening. Playable in Guilty Gear Isuka.",
+        "uk": "Зако-A стрибає просто в гущу сутички з ударом кулака чи ноги й не може заблокувати відповідь. У коротких епізодах він справляє враження прямолінійного сміливця, що хапається за першу нагоду. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [50, 34],
+        "fairness": [50, 34],
+        "greedAvoidance": [50, 34],
+        "modesty": [50, 34],
+        "fearfulness": [14, 23],
+        "anxiety": [34, 30],
+        "dependence": [50, 34],
+        "sentimentality": [50, 34],
+        "expressiveness": [65, 30],
+        "socialBoldness": [71, 28],
+        "sociability": [50, 34],
+        "liveliness": [80, 26],
+        "forgiveness": [50, 34],
+        "gentleness": [42, 31],
+        "flexibility": [32, 29],
+        "patience": [26, 26],
+        "organisation": [35, 30],
+        "diligence": [67, 29],
+        "perfectionism": [28, 28],
+        "prudence": [13, 22],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [50, 34],
+        "creativity": [32, 29],
+        "unconventionality": [50, 34]
+      }
+    },
+    {
+      "id": "zako-b",
+      "name": {
+        "en": "Zako-B",
+        "uk": "Зако-B"
+      },
+      "description": {
+        "en": "Zako-B plants his feet, blocks and waits for a chance to kick. His narrow repertoire suggests a patient specialist who trusts a familiar routine and lets opponents come to him. Playable in Guilty Gear Isuka.",
+        "uk": "Зако-B твердо стоїть на місці, блокує удари й вичікує нагоди вдарити ногою. За скромним набором прийомів вгадується терплячий фахівець, який довіряє звичному порядку дій і чекає, доки суперник підійде сам. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [50, 34],
+        "fairness": [50, 34],
+        "greedAvoidance": [50, 34],
+        "modesty": [50, 34],
+        "fearfulness": [48, 32],
+        "anxiety": [50, 34],
+        "dependence": [50, 34],
+        "sentimentality": [50, 34],
+        "expressiveness": [32, 30],
+        "socialBoldness": [44, 32],
+        "sociability": [50, 34],
+        "liveliness": [31, 29],
+        "forgiveness": [50, 34],
+        "gentleness": [50, 34],
+        "flexibility": [23, 27],
+        "patience": [83, 24],
+        "organisation": [72, 29],
+        "diligence": [74, 27],
+        "perfectionism": [68, 29],
+        "prudence": [77, 26],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [50, 34],
+        "creativity": [24, 28],
+        "unconventionality": [32, 29]
+      }
+    },
+    {
+      "id": "zako-c",
+      "name": {
+        "en": "Zako-C",
+        "uk": "Зако-C"
+      },
+      "description": {
+        "en": "Zako-C shifts from a distant volley to a close aerial attack at a moment’s notice. Her varied approach suggests an improviser who enjoys trying several ways around the same obstacle. Playable in Guilty Gear Isuka.",
+        "uk": "Зако-C миттєво переходить від обстрілу здалеку до атаки зблизька з повітря. У розмаїтті її прийомів вгадується хист до імпровізації й бажання випробувати кілька способів подолати одну перешкоду. Можна грати в Guilty Gear Isuka."
+      },
+      "traits": {
+        "sincerity": [50, 34],
+        "fairness": [50, 34],
+        "greedAvoidance": [50, 34],
+        "modesty": [50, 34],
+        "fearfulness": [28, 27],
+        "anxiety": [50, 34],
+        "dependence": [50, 34],
+        "sentimentality": [50, 34],
+        "expressiveness": [60, 31],
+        "socialBoldness": [69, 29],
+        "sociability": [50, 34],
+        "liveliness": [81, 25],
+        "forgiveness": [50, 34],
+        "gentleness": [50, 34],
+        "flexibility": [72, 28],
+        "patience": [50, 34],
+        "organisation": [54, 31],
+        "diligence": [73, 28],
+        "perfectionism": [74, 27],
+        "prudence": [59, 31],
+        "aestheticAppreciation": [50, 34],
+        "inquisitiveness": [68, 30],
+        "creativity": [86, 24],
+        "unconventionality": [76, 26]
+      }
+    }
+  ]
+}
