@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from 'react'
-import { readComparisonLink, type ComparisonEntry, type saveComparisons } from '../comparisons'
+import { type ComparisonEntry, type saveComparisons } from '../comparisons'
 import { compareProfiles } from '../core/scoring'
-import { profileShareLink } from '../core/share-link'
+import { profileShareLink, readProfileLink } from '../core/share-link'
 import type { Profile } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { ScoreChart } from './Chart'
@@ -32,7 +32,7 @@ export function PersonalComparison({ i, profile, entries, save }: {
   function submit(event: FormEvent) {
     event.preventDefault()
     const name = draft.name.trim()
-    const scores = readComparisonLink(draft.link.trim(), location.href)
+    const scores = readProfileLink(draft.link, location.href)
     if (!name || !scores) {
       setError(name ? 'invalidMatchLink' : 'comparisonNameRequired')
       return

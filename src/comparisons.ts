@@ -4,18 +4,6 @@ import type { Scores } from './core/traits'
 
 export type ComparisonEntry = { name: string; scores: Scores }
 
-export function readComparisonLink(link: string, base: string) {
-  try {
-    const url = new URL(link, base)
-    if (url.protocol !== 'https:' && url.protocol !== 'http:') return
-    const [path, query] = url.hash.replace(/^#\/?/, '').split('?')
-    const [page, section] = path.split('/')
-    const sharedPage = page === 'collections' && section === 'scores' ? 'scores' : page
-    if (!['matches', 'browse', 'results', 'scores'].includes(sharedPage)) return
-    if (query) return readSharedProfile(query)?.scores
-  } catch { return undefined }
-}
-
 export function readComparisons(): ComparisonEntry[] {
   try {
     const entries: unknown = JSON.parse(readCookie(cookieNames.comparisons) ?? '[]')

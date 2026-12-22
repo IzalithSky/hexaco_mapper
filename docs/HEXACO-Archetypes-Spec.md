@@ -45,7 +45,7 @@ The personality questionnaire measures traits. The archetypes are authored inter
 - Default to detailed entry with four facets under each domain. Offer six-domain entry. Both modes use labelled sliders with adjacent editable numeric fields. Accept 0–100 inclusive, including decimals. Show 50 as the editable starting point and require an explicit action to use the values.
 - Six-domain entry creates a six-value profile. Never invent 24 measured values from six scores. When opening detailed entry for the first time, label its 50s as editable defaults. Keep separate drafts for the two modes.
 - Detailed entry and completed quizzes produce 24 scores and a read-only six-domain summary. Allow copying a summary to a separate six-slider draft and copying quiz scores to a detailed draft. Do not overwrite original answers.
-- Allow copying a versioned 24-facet score string from the draft or results. Validate pasted strings and load them into the draft for review.
+- Use the same match link on My scores and Archetypes. Load scores from pasted links and accept versioned score strings for compatibility.
 - The comparison preview responds immediately to slider or number changes. The result page must identify the active profile source. Switching the visual between summary and details does not change the scoring method.
 
 ## 3. Measurement contract
@@ -179,7 +179,7 @@ total score = affinity × (quality / 100)
 least-similar score = (100 − affinity) × (quality / 100)
 ```
 
-The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Zero-quality archetypes have a catalogue total of zero and are omitted from the cross-map highlights. Each selected map contributes its highest scorer in each direction. The app then shows up to five maps per list. Sort descending on full precision, breaking ties by map ID and archetype ID.
+The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Zero-quality archetypes have a catalogue total of zero and are omitted from the cross-map highlights. Each selected map contributes its highest scorer in each direction. The app shows up to the chosen number of maps per list, with five as the default. Sort descending on full precision, breaking ties by map ID and archetype ID.
 
 The quality calculation uses fixed-range linear normalization and equal weighting. The ranking calculation adapts the reliability-discounting principle to the app's affinity scale. [OECD/JRC composite indicators handbook](https://doi.org/10.1787/9789264043466-en) · [Reliability discounting](https://doi.org/10.1007/s10115-016-0978-0)
 

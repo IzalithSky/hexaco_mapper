@@ -14,7 +14,7 @@ import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
 import { dataKey, fresh, languageKey, progressKey, saveProgress, start, startLanguage } from '../src/state'
 import { formatScoreString, parseScoreString, scoreStringPrefix } from '../src/core/score-string'
-import { profileShareLink, readSharedProfile } from '../src/core/share-link'
+import { profileShareLink, readProfileLink, readSharedProfile } from '../src/core/share-link'
 import { startTheme, themeKey } from '../src/theme'
 import { translator } from '../src/i18n'
 import { shareResults } from '../src/share/results'
@@ -171,6 +171,7 @@ test('the bundled collections have clear names and rank independently', () => {
   expect([...bundledMappings.values()].map(mapping => [mapping.id, mapping.name.en, mapping.archetypes.length]))
     .toEqual([
       ['dungeons-and-dragons-5e', 'Dungeons and Dragons 5e', 118],
+      ['dungeons-and-dragons-35e', 'Dungeons and Dragons 3.5e', 80],
       ['world-of-warcraft', 'World of Warcraft: Wrath of the Lich King', 30],
       ['lineage2-kamael-classes', 'Lineage 2: The Kamael', 35],
       ['final-fantasy-14-jobs', 'Final Fantasy XIV Jobs', 23],
@@ -192,6 +193,7 @@ test('the bundled collections have clear names and rank independently', () => {
       ['guilty-gear', 'Guilty Gear', 52],
       ['apex-legends', 'Apex Legends', 28],
       ['signalis-replikas', 'SIGNALIS Replikas', 9],
+      ['eve-online-ships', 'EVE Online Ships', 48],
     ])
   expect(bundledMappings.has(defaultMappingId)).toBe(true)
   for (const mapping of bundledMappings.values()) {
@@ -293,6 +295,9 @@ test('archetype share links are short, retain exact scores, and omit viewer sett
     expect(url.hash).toMatch(/^#\/matches\?p=[ab][A-Za-z0-9_-]+$/)
     const query = url.hash.split('?')[1]
     expect(readSharedProfile(query)).toEqual({ scores })
+    expect(readProfileLink(`  ${link}\n`, href)).toEqual(scores)
+    expect(readProfileLink(url.hash, href)).toEqual(scores)
+    expect(readProfileLink(link.replace('#/matches', '#/quiz'), href)).toBeUndefined()
     expect(profileShareLink(scores, link)).toBe(link)
     expect(readSharedProfile(query.slice(0, -1))?.scores).toBeUndefined()
     expect(link.length).toBeLessThan(scores === preciseScores ? 310 : 110)
@@ -355,6 +360,13 @@ test('summary extremes discount affinity and mismatch by quality before picking 
     .toEqual([['a', 'a'], ['mixed', 'close']])
   expect(summaryMatches(detailed, [])).toEqual({ closest: [], least: [] })
   const all = summaryMatches(detailed, [...bundledMappings.values()])
+  const three = summaryMatches(detailed, [...bundledMappings.values()], 3)
+  const seven = summaryMatches(detailed, [...bundledMappings.values()], 7)
+  for (const kind of ['closest', 'least'] as const) {
+    expect(three[kind]).toEqual(all[kind].slice(0, 3))
+    expect(seven[kind]).toHaveLength(7)
+    expect(seven[kind].slice(0, 5)).toEqual(all[kind])
+  }
   for (const entries of [all.closest, all.least]) {
     expect(entries).toHaveLength(5)
     expect(new Set(entries.map(entry => entry.mapping.id)).size).toBe(5)

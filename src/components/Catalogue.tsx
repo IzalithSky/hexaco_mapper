@@ -60,14 +60,17 @@ export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, 
 
   return <>
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
-    <nav className="mapping-grid" aria-label={i.t('collection')}>
-      {options.map(({ mapping: candidate, quality }) => <a key={candidate.id} id={`mapping-${candidate.id}`}
-        aria-current={candidate.id === mapping.id ? 'true' : undefined} href={browseHref(candidate.id)}>
-        <MappingLabel i={i} mapping={candidate} quality={quality} />
-      </a>)}
-    </nav>
+    <details className="panel map-picker">
+      <summary id="map-picker-label">{i.t('chooseMapping')} · <LocalizedName i={i} text={mapping.name} /></summary>
+      <nav className="mapping-grid" aria-label={i.t('chooseMapping')}>
+        {options.map(({ mapping: candidate, quality }) => <a key={candidate.id} id={`mapping-${candidate.id}`}
+          aria-current={candidate.id === mapping.id ? 'true' : undefined} href={browseHref(candidate.id)}>
+          <MappingLabel i={i} mapping={candidate} quality={quality} />
+        </a>)}
+      </nav>
+    </details>
     {isPersonalityTypesMap && <p className="muted">{i.t('personalityTypesNote')} <a href="#/sources">{i.t('sources')}</a></p>}
-    <section className="browse-grid" aria-labelledby={`mapping-${mapping.id}`}>
+    <section className="browse-grid" aria-labelledby="map-picker-label">
       <div className="panel index" key={mapping.id}>
         <div className="index-heading"><span>{i.t('archetypes')}</span><span>{i.t('totalScore')}</span></div>
         <ol className="archetype-list" ref={list}>

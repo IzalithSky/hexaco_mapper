@@ -1,5 +1,6 @@
 import { validateMapping } from '../core/mapping'
 import dnd from './dungeons-and-dragons-5e-hexaco.json'
+import dnd35 from './dungeons-and-dragons-35e-hexaco.json'
 import wow from './world-of-warcraft-hexaco.json'
 import lineage from './lineage2-kamael-classes-hexaco.json'
 import finalFantasyJobs from './final-fantasy-14-jobs-hexaco.json'
@@ -21,7 +22,9 @@ import valve from './valve-universe-hexaco.json'
 import guiltyGear from './guilty-gear-hexaco.json'
 import apexLegends from './apex-legends-hexaco.json'
 import signalis from './signalis-replikas-hexaco.json'
+import eveOnline from './eve-online-ships-hexaco.json'
 import dndDownload from './dungeons-and-dragons-5e-hexaco.json?url'
+import dnd35Download from './dungeons-and-dragons-35e-hexaco.json?url'
 import wowDownload from './world-of-warcraft-hexaco.json?url'
 import lineageDownload from './lineage2-kamael-classes-hexaco.json?url'
 import finalFantasyJobsDownload from './final-fantasy-14-jobs-hexaco.json?url'
@@ -43,11 +46,13 @@ import valveDownload from './valve-universe-hexaco.json?url'
 import guiltyGearDownload from './guilty-gear-hexaco.json?url'
 import apexLegendsDownload from './apex-legends-hexaco.json?url'
 import signalisDownload from './signalis-replikas-hexaco.json?url'
+import eveOnlineDownload from './eve-online-ships-hexaco.json?url'
 
 export const defaultMappingId = dnd.id
 export const personalityTypesMappingId = myersBriggs.id
 export const bundledCatalogues = [
   { source: dnd, download: dndDownload, legacyIds: ['dnd-5e-2014', 'dnd-5e-2014-unbalanced'] },
+  { source: dnd35, download: dnd35Download, legacyIds: [] },
   { source: wow, download: wowDownload, legacyIds: ['wow-wotlk', 'wow-wotlk-unbalanced'] },
   { source: lineage, download: lineageDownload, legacyIds: ['lineage-2-interlude', 'lineage-2-c6', 'lineage-2-c6-unbalanced'] },
   { source: finalFantasyJobs, download: finalFantasyJobsDownload, legacyIds: ['ffxiv-jobs-unbalanced'] },
@@ -69,6 +74,7 @@ export const bundledCatalogues = [
   { source: guiltyGear, download: guiltyGearDownload, legacyIds: [] },
   { source: apexLegends, download: apexLegendsDownload, legacyIds: [] },
   { source: signalis, download: signalisDownload, legacyIds: [] },
+  { source: eveOnline, download: eveOnlineDownload, legacyIds: [] },
 ].map(({ source, download, legacyIds }) => {
   const { mapping, issue } = validateMapping(source, true)
   if (!mapping) throw new Error(`Invalid bundled mapping ${source.id}: ${JSON.stringify(issue)}`)

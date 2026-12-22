@@ -52,7 +52,9 @@ export function rank(profile: Profile, mapping: Mapping) {
   })
 }
 
-export function summaryMatches(profile: Profile, mappings: Mapping[]) {
+export const defaultHighlightLimit = 5
+
+export function summaryMatches(profile: Profile, mappings: Mapping[], limit = defaultHighlightLimit) {
   type Highlight = ReturnType<typeof rank>[number] & { mapping: Mapping; score: number }
   const byScore = (a: Highlight, b: Highlight) =>
     b.score - a.score || a.mapping.id.localeCompare(b.mapping.id, 'en') ||
@@ -72,5 +74,5 @@ export function summaryMatches(profile: Profile, mappings: Mapping[]) {
     if (bestMatch) closest.push(bestMatch)
     if (bestMismatch) least.push(bestMismatch)
   }
-  return { closest: closest.sort(byScore).slice(0, 5), least: least.sort(byScore).slice(0, 5) }
+  return { closest: closest.sort(byScore).slice(0, limit), least: least.sort(byScore).slice(0, limit) }
 }

@@ -58,3 +58,16 @@ export function profileShareLink(scores: Scores, href: string) {
   url.hash = `/matches?${profileQuery(scores)}`
   return url.href
 }
+
+export function readProfileLink(link: string, base: string) {
+  try {
+    const url = new URL(link.trim(), base)
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return
+    const [path, query] = url.hash.replace(/^#\/?/, '').split('?')
+    const [page, section] = path.split('/')
+    const sharedPage = page === 'collections' && section === 'scores' ? 'scores' : page
+    if (query && ['matches', 'browse', 'results', 'scores'].includes(sharedPage)) {
+      return readSharedProfile(query)?.scores
+    }
+  } catch { return undefined }
+}

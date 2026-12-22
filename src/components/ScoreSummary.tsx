@@ -1,9 +1,11 @@
 import { useState } from 'react'
+import { profileShareLink } from '../core/share-link'
 import type { ScoreSource, Scores } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 import { scoreSources } from '../state'
 import { ScoreChart } from './Chart'
-import { ScoreExport, ScoreImport } from './ScoreString'
+import { CopyableText } from './CopyableText'
+import { ScoreImport } from './ScoreImport'
 
 const sourceLabels = { quiz: 'quizNav', manual24: 'manualSource', import: 'importSource' } satisfies Record<ScoreSource, Message>
 
@@ -15,6 +17,7 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
   const [compare, setCompare] = useState(false)
   const inputPage = source === 'quiz' ? '#/quiz' : '#/manual'
   const comparison = compare && quizScores && manualScores ? { quizScores, manualScores } : undefined
+  const link = neutral ? undefined : profileShareLink(scores, location.href)
   return <section className="panel score-summary">
     <h1>{i.t('scoreSummary')}</h1>
     <a href="#/sources">{i.t('sources')}</a>
@@ -28,8 +31,10 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, manualSco
     {source === 'import' ? <ScoreImport i={i} load={load} /> :
       <a href={inputPage}>{i.t(source === 'quiz' ? 'quiz' : 'enter')}</a>}
     {neutral && <p className="muted">{i.t('neutralScores')}</p>}
-    <ScoreExport key={source + JSON.stringify(scores)} i={i} scores={scores} />
-    {!neutral && <a className="button" href="#/matches">{i.t('viewMatches')}</a>}
+    {link && <>
+      <CopyableText key={link} i={i} label="matchLink" action="copyMatchLink" text={link} />
+      <a className="button" href="#/matches">{i.t('viewMatches')}</a>
+    </>}
     <div className="score-comparison">
       <label>
         <input type="checkbox" checked={Boolean(comparison)} disabled={!quizScores || !manualScores}

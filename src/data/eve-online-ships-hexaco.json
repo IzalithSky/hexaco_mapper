@@ -1,0 +1,1787 @@
+{
+  "schemaVersion": 1,
+  "model": "ipip-hexaco-24-v1",
+  "id": "eve-online-ships",
+  "name": {
+    "en": "EVE Online Ships",
+    "uk": "Кораблі EVE Online"
+  },
+  "archetypes": [
+    {
+      "id": "venture",
+      "name": {
+        "en": "Venture",
+        "uk": "Venture"
+      },
+      "description": {
+        "en": "Likes quick, low-commitment mining trips and earning a little on their own schedule. Keeps an exit in mind when mining somewhere risky.",
+        "uk": "Любить короткі вильоти на видобуток і заробляє у власному темпі. У небезпечному місці заздалегідь думає, як відлетіти."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [42, 33],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [33, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [32, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [65, 33],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [68, 27],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "prospect",
+      "name": {
+        "en": "Prospect",
+        "uk": "Prospect"
+      },
+      "description": {
+        "en": "Likes slipping into quieter pockets of dangerous space to mine alone. Enjoys planning a route that keeps the operation discreet.",
+        "uk": "Любить непомітно діставатися тихих куточків небезпечного космосу й видобувати ресурси наодинці. Охоче планує маршрут так, щоб не привертати уваги."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [25, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [73, 33],
+        "organisation": [66, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [67, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "endurance",
+      "name": {
+        "en": "Endurance",
+        "uk": "Endurance"
+      },
+      "description": {
+        "en": "Likes a self-sufficient ice mining trip and the steady rhythm of working a site while keeping an eye on local traffic.",
+        "uk": "Любить самостійно літати по лід і видобувати його в рівному темпі, стежачи за рухом у системі."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [30, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [29, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [79, 25],
+        "organisation": [50, 40],
+        "diligence": [68, 33],
+        "perfectionism": [50, 40],
+        "prudence": [69, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "retriever",
+      "name": {
+        "en": "Retriever",
+        "uk": "Retriever"
+      },
+      "description": {
+        "en": "Likes staying on a belt for a while without frequent trips to unload. Enjoys a calm session with a predictable return.",
+        "uk": "Любить довше працювати в поясі без частих рейсів на розвантаження. Цінує спокійну сесію з передбачуваним заробітком."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [41, 33],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [39, 27],
+        "liveliness": [33, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [79, 25],
+        "organisation": [50, 40],
+        "diligence": [65, 33],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "procurer",
+      "name": {
+        "en": "Procurer",
+        "uk": "Procurer"
+      },
+      "description": {
+        "en": "Likes mining with a margin for trouble. Would trade some convenience for enough time to react when someone shows up.",
+        "uk": "Любить видобувати ресурси із запасом міцності. Готовий поступитися зручністю, аби виграти час на реакцію, коли хтось з'явиться."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [66, 27],
+        "anxiety": [50, 40],
+        "dependence": [37, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [73, 33],
+        "organisation": [65, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "hulk",
+      "name": {
+        "en": "Hulk",
+        "uk": "Hulk"
+      },
+      "description": {
+        "en": "Likes maximising yield and working to a shared rhythm when someone else handles boosts and hauling. Checks small improvements in each cycle.",
+        "uk": "Любить максимізувати видобуток і працювати в спільному ритмі, коли інші посилюють флот і вивозять вантаж. Перевіряє, що можна покращити в кожному циклі."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [40, 33],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [65, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [72, 25],
+        "diligence": [75, 33],
+        "perfectionism": [81, 25],
+        "prudence": [68, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "orca",
+      "name": {
+        "en": "Orca",
+        "uk": "Orca"
+      },
+      "description": {
+        "en": "Likes organising a mining session, keeping boosts running and making room for newcomers in the fleet.",
+        "uk": "Любить організовувати видобуток, підтримувати посилення й знаходити місце у флоті для новачків."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [62, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [72, 25],
+        "sociability": [75, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [72, 33],
+        "organisation": [82, 25],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "nereus",
+      "name": {
+        "en": "Nereus",
+        "uk": "Nereus"
+      },
+      "description": {
+        "en": "Likes getting cargo through with a plan that can change at the next gate. Enjoys fitting a hauler to the actual route.",
+        "uk": "Любить доправляти вантаж за планом, який можна змінити біля наступної брами. Підбирає оснащення вантажівки під конкретний маршрут."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [38, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [70, 27],
+        "patience": [50, 40],
+        "organisation": [67, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [75, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [66, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "prowler",
+      "name": {
+        "en": "Prowler",
+        "uk": "Prowler"
+      },
+      "description": {
+        "en": "Likes planning solo deliveries through hostile space and timing each leg so the cargo barely registers on anyone's radar.",
+        "uk": "Любить самостійно планувати доставку через ворожий космос і вивіряти час кожного відрізка, щоб вантаж лишався непоміченим."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [27, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [71, 33],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [81, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "charon",
+      "name": {
+        "en": "Charon",
+        "uk": "Charon"
+      },
+      "description": {
+        "en": "Likes scheduling bulk freight, keeping records straight and making a long chain of routine trips pay off.",
+        "uk": "Любить планувати перевезення великих вантажів, вести точний облік і отримувати зиск із довгої серії рутинних рейсів."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [34, 33],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [33, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [79, 25],
+        "organisation": [84, 25],
+        "diligence": [77, 25],
+        "perfectionism": [75, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "heron",
+      "name": {
+        "en": "Heron",
+        "uk": "Heron"
+      },
+      "description": {
+        "en": "Likes inexpensive exploration, puzzling out signatures and heading somewhere unfamiliar without needing to coordinate a fleet.",
+        "uk": "Любить недороге дослідження, розгадування сигналів і польоти в незнайомі місця без узгодження з флотом."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [32, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [29, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [66, 33],
+        "patience": [69, 33],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [81, 25],
+        "creativity": [65, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "astero",
+      "name": {
+        "en": "Astero",
+        "uk": "Astero"
+      },
+      "description": {
+        "en": "Likes exploring alone and deciding on the spot whether to slip past another explorer or engage. Enjoys a ship with a distinctive look.",
+        "uk": "Любить досліджувати космос наодинці й на місці вирішувати, чи оминути іншого дослідника, чи вступити з ним у бій. Цінує виразний вигляд корабля."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [40, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [27, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [71, 33],
+        "aestheticAppreciation": [71, 33],
+        "inquisitiveness": [79, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "stratios",
+      "name": {
+        "en": "Stratios",
+        "uk": "Stratios"
+      },
+      "description": {
+        "en": "Likes long trips away from home, scouting wormholes and refitting to deal with whatever turns up.",
+        "uk": "Любить довгі вильоти далеко від бази, розвідку в червоточинах і зміну оснащення під те, що трапиться дорогою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [27, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [33, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [73, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [76, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [78, 25],
+        "creativity": [69, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "buzzard",
+      "name": {
+        "en": "Buzzard",
+        "uk": "Buzzard"
+      },
+      "description": {
+        "en": "Likes scanning methodically, keeping good bookmarks and quietly giving others a route or a useful scout report.",
+        "uk": "Любить методично сканувати, вести точні закладки й непомітно допомагати іншим маршрутом або розвідданими."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [38, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [52, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [73, 33],
+        "organisation": [80, 25],
+        "diligence": [50, 40],
+        "perfectionism": [78, 25],
+        "prudence": [77, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "helios",
+      "name": {
+        "en": "Helios",
+        "uk": "Helios"
+      },
+      "description": {
+        "en": "Likes probing a chain of wormholes alone and following interesting leads even when the rest of the group is docked.",
+        "uk": "Любить самостійно сканувати ланцюжки червоточин і йти за цікавими сигналами, навіть коли решта групи лишається на станції."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [32, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [28, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [74, 33],
+        "organisation": [71, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [68, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [82, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "cheetah",
+      "name": {
+        "en": "Cheetah",
+        "uk": "Cheetah"
+      },
+      "description": {
+        "en": "Likes ranging ahead of a fleet and checking the next system quickly. Enjoys feeding useful reports to people who can act on them.",
+        "uk": "Любить летіти попереду флоту й швидко перевіряти наступну систему. Охоче передає корисні розвіддані тим, хто може ними скористатися."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [63, 33],
+        "socialBoldness": [62, 33],
+        "sociability": [60, 33],
+        "liveliness": [68, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [74, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "purifier",
+      "name": {
+        "en": "Purifier",
+        "uk": "Purifier"
+      },
+      "description": {
+        "en": "Likes studying a target and holding fire until a bomber wing is ready. Enjoys a short, coordinated attack after a long wait.",
+        "uk": "Любить вивчати ціль і чекати з атакою, доки група бомбардувальників не буде готова. Цінує короткий злагоджений удар після довгого очікування."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [61, 33],
+        "liveliness": [41, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [80, 25],
+        "organisation": [67, 33],
+        "diligence": [50, 40],
+        "perfectionism": [73, 33],
+        "prudence": [78, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "rifter",
+      "name": {
+        "en": "Rifter",
+        "uk": "Rifter"
+      },
+      "description": {
+        "en": "Likes cheap fights, fast decisions and learning by taking another undock after a loss.",
+        "uk": "Любить недорогі сутички й швидкі рішення. Після втрати корабля охоче вилітає знову, щоб навчитися на помилці."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [29, 27],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [47, 33],
+        "liveliness": [77, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [73, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [67, 33],
+        "perfectionism": [50, 40],
+        "prudence": [45, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "merlin",
+      "name": {
+        "en": "Merlin",
+        "uk": "Merlin"
+      },
+      "description": {
+        "en": "Likes a compact brawler and practising the same matchup until range and timing feel natural.",
+        "uk": "Любить невеликий корабель для ближнього бою й повторює знайому дуель, доки дистанція й час не відчуваються природно."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [37, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [46, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [68, 33],
+        "organisation": [50, 40],
+        "diligence": [74, 25],
+        "perfectionism": [76, 25],
+        "prudence": [65, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "punisher",
+      "name": {
+        "en": "Punisher",
+        "uk": "Punisher"
+      },
+      "description": {
+        "en": "Likes an inexpensive, sturdy hull and a fitting they know well. Enjoys staying calm while a close fight drags on.",
+        "uk": "Любить недорогий міцний корпус і добре знайоме оснащення. Зберігає спокій, коли ближній бій затягується."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [49, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [78, 25],
+        "organisation": [50, 40],
+        "diligence": [70, 33],
+        "perfectionism": [68, 33],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [41, 33]
+      }
+    },
+    {
+      "id": "atron",
+      "name": {
+        "en": "Atron",
+        "uk": "Atron"
+      },
+      "description": {
+        "en": "Likes taking the first tackle, committing quickly and trusting the fleet to catch up.",
+        "uk": "Любить першим утримати ціль, швидко зважитися на атаку й довіритися флоту, що летить слідом."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [26, 25],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [73, 25],
+        "sociability": [66, 33],
+        "liveliness": [79, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [66, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [45, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "dramiel",
+      "name": {
+        "en": "Dramiel",
+        "uk": "Dramiel"
+      },
+      "description": {
+        "en": "Likes fast solo roams and winning through manual piloting. Enjoys taking responsibility for every mistake in a close fight.",
+        "uk": "Любить швидкі самостійні вильоти й перемоги завдяки ручному пілотуванню. Готовий відповідати за кожну помилку у близькій сутичці."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [30, 33],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [30, 27],
+        "liveliness": [80, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [71, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [77, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "garmur",
+      "name": {
+        "en": "Garmur",
+        "uk": "Garmur"
+      },
+      "description": {
+        "en": "Likes controlling range and making opponents commit on unfavourable terms. Has the patience to disengage and try again later.",
+        "uk": "Любить контролювати дистанцію й змушувати суперника вступати в бій на невигідних умовах. Має терпіння відійти й спробувати знову пізніше."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [33, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [39, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [66, 33],
+        "patience": [74, 25],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [77, 25],
+        "prudence": [81, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "sabre",
+      "name": {
+        "en": "Sabre",
+        "uk": "Sabre"
+      },
+      "description": {
+        "en": "Likes reading a grid and placing a bubble at the instant it will matter. Enjoys a fleet role where one decision can change the fight.",
+        "uk": "Любить читати поле бою й ставити бульбашку в момент, коли вона найбільше завадить супернику. Цінує роль, де одне рішення змінює бій."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [32, 27],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [74, 25],
+        "sociability": [65, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [75, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [71, 33],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "stiletto",
+      "name": {
+        "en": "Stiletto",
+        "uk": "Stiletto"
+      },
+      "description": {
+        "en": "Likes holding a target while staying just out of danger. Enjoys scouting ahead and keeping voice comms useful and brief.",
+        "uk": "Любить утримувати ціль, залишаючись на безпечній відстані. Охоче розвідує шлях і говорить у голосовому чаті коротко й по суті."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [35, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [66, 33],
+        "sociability": [60, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [80, 25],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "svipul",
+      "name": {
+        "en": "Svipul",
+        "uk": "Svipul"
+      },
+      "description": {
+        "en": "Likes changing modes to solve a fight and trying a different approach as soon as the first one stops working.",
+        "uk": "Любить перемикати режими під час бою й одразу пробувати інший підхід, щойно перший перестає працювати."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [44, 33],
+        "liveliness": [74, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [80, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [69, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [73, 33],
+        "creativity": [68, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "rupture",
+      "name": {
+        "en": "Rupture",
+        "uk": "Rupture"
+      },
+      "description": {
+        "en": "Likes a practical, affordable cruiser for learning which fights to take and what fits hold up outside a simulator.",
+        "uk": "Любить практичний недорогий крейсер, щоб навчитися вибирати сутички й перевіряти, яке оснащення працює поза симулятором."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [40, 33],
+        "modesty": [50, 40],
+        "fearfulness": [40, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [68, 33],
+        "perfectionism": [50, 40],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [74, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "caracal",
+      "name": {
+        "en": "Caracal",
+        "uk": "Caracal"
+      },
+      "description": {
+        "en": "Likes bringing dependable ranged damage to a group without spending the whole session tuning a complicated fit.",
+        "uk": "Любить давати групі надійну шкоду здалеку без потреби витрачати весь вечір на налаштування складного оснащення."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [43, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [65, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [64, 33],
+        "organisation": [62, 33],
+        "diligence": [50, 40],
+        "perfectionism": [44, 33],
+        "prudence": [69, 27],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "vexor",
+      "name": {
+        "en": "Vexor",
+        "uk": "Vexor"
+      },
+      "description": {
+        "en": "Likes clearing sites alone and making practical choices about drones and aggro. Enjoys improving a steady routine over time.",
+        "uk": "Любить самостійно проходити бойові локації й вирішувати, як керувати дронами та увагою ворогів. Поступово вдосконалює сталий порядок дій."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [32, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [31, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [75, 25],
+        "organisation": [50, 40],
+        "diligence": [71, 33],
+        "perfectionism": [50, 40],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [66, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "ishtar",
+      "name": {
+        "en": "Ishtar",
+        "uk": "Ishtar"
+      },
+      "description": {
+        "en": "Likes repeatable solo ratting and a ship that rewards choosing the right site, drone loadout and escape plan.",
+        "uk": "Любить повторюваний самостійний фарм NPC й цінує можливість підібрати локацію, набір дронів і шлях відступу."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [29, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [26, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [79, 25],
+        "organisation": [73, 33],
+        "diligence": [72, 33],
+        "perfectionism": [50, 40],
+        "prudence": [71, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "orthrus",
+      "name": {
+        "en": "Orthrus",
+        "uk": "Orthrus"
+      },
+      "description": {
+        "en": "Likes fast skirmishing and pulling small groups apart through movement. Enjoys frequent decisions about when to press or peel away.",
+        "uk": "Любить швидкі сутички й розтягує невеликі групи ворогів рухом. Охоче вирішує на ходу, коли натиснути, а коли відійти."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [34, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [43, 33],
+        "liveliness": [76, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [79, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [73, 33],
+        "prudence": [70, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "gila",
+      "name": {
+        "en": "Gila",
+        "uk": "Gila"
+      },
+      "description": {
+        "en": "Likes independent PvE with a reliable drone fit. Enjoys refining a repeatable approach before trying a harder Abyssal tier.",
+        "uk": "Любить самостійне PvE з надійним оснащенням під дронів. Відточує повторюваний підхід, перш ніж іти на складніший рівень Безодні."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [31, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [72, 33],
+        "organisation": [50, 40],
+        "diligence": [74, 33],
+        "perfectionism": [76, 25],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "cynabal",
+      "name": {
+        "en": "Cynabal",
+        "uk": "Cynabal"
+      },
+      "description": {
+        "en": "Likes solo or small-gang roaming and picking the engagement rather than waiting for a fleet anchor to set the pace.",
+        "uk": "Любить літати наодинці або малою групою й сам обирати момент бою без очікування команди ведучого флоту."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [34, 33],
+        "anxiety": [50, 40],
+        "dependence": [26, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [38, 27],
+        "liveliness": [77, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [76, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [63, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "loki",
+      "name": {
+        "en": "Loki",
+        "uk": "Loki"
+      },
+      "description": {
+        "en": "Likes designing a fit for a specific hunt and changing it as they learn more about the target or route.",
+        "uk": "Любить підбирати оснащення під конкретне полювання й змінювати його, коли дізнається більше про ціль або маршрут."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [77, 25],
+        "patience": [50, 40],
+        "organisation": [73, 33],
+        "diligence": [50, 40],
+        "perfectionism": [75, 33],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [81, 25],
+        "creativity": [78, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "tengu",
+      "name": {
+        "en": "Tengu",
+        "uk": "Tengu"
+      },
+      "description": {
+        "en": "Likes planning solo expeditions and having a fit they can adapt between travel and combat. Enjoys knowing what the ship can handle before committing.",
+        "uk": "Любить планувати самостійні експедиції й міняти оснащення між перельотами та боєм. Цінує можливість заздалегідь знати межі корабля."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [27, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [72, 33],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [81, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [75, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "legion",
+      "name": {
+        "en": "Legion",
+        "uk": "Legion"
+      },
+      "description": {
+        "en": "Likes tailoring a fit to a small group's plan and working out how to apply pressure without wasting capacitor.",
+        "uk": "Любить підбирати оснащення під задум малої групи й шукати спосіб тиснути на ворога, не марнуючи енергію конденсатора."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [61, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [73, 33],
+        "diligence": [50, 40],
+        "perfectionism": [76, 25],
+        "prudence": [75, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [74, 25],
+        "creativity": [67, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "basilisk",
+      "name": {
+        "en": "Basilisk",
+        "uk": "Basilisk"
+      },
+      "description": {
+        "en": "Likes dependable fleet support and practising capacitor chains until they hold up under pressure.",
+        "uk": "Любить надійну підтримку флоту й відпрацьовує передачу енергії, доки ланцюжок не витримує тиску справжнього бою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [62, 33],
+        "sociability": [77, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [75, 33],
+        "organisation": [82, 25],
+        "diligence": [50, 40],
+        "perfectionism": [78, 25],
+        "prudence": [76, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "scimitar",
+      "name": {
+        "en": "Scimitar",
+        "uk": "Scimitar"
+      },
+      "description": {
+        "en": "Likes fast-moving logistics and making triage decisions without losing position in a skirmish.",
+        "uk": "Любить рухливу логістику й вирішує, кого ремонтувати першим, не втрачаючи позиції у сутичці."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [63, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [74, 25],
+        "liveliness": [68, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [79, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [75, 33],
+        "prudence": [75, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "guardian",
+      "name": {
+        "en": "Guardian",
+        "uk": "Guardian"
+      },
+      "description": {
+        "en": "Likes a trusted logistics team, clear capacitor chain assignments and staying focused while the rest of the fleet takes damage.",
+        "uk": "Любить зіграну групу логістів, чіткий розподіл передачі енергії й зберігає увагу, коли решта флоту отримує шкоду."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [62, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [80, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [77, 25],
+        "organisation": [84, 25],
+        "diligence": [50, 40],
+        "perfectionism": [77, 33],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "falcon",
+      "name": {
+        "en": "Falcon",
+        "uk": "Falcon"
+      },
+      "description": {
+        "en": "Likes gathering information quietly and choosing the moment a jam can disrupt the opposing fleet's plan.",
+        "uk": "Любить тихо збирати відомості й вибирати момент, коли радіоперешкоди можуть зірвати план ворожого флоту."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [38, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [52, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [78, 25],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [72, 33],
+        "prudence": [80, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [68, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "deimos",
+      "name": {
+        "en": "Deimos",
+        "uk": "Deimos"
+      },
+      "description": {
+        "en": "Likes committing to a close-range fight and practising repair timing under real pressure.",
+        "uk": "Любить рішуче вступати в ближній бій і відпрацьовувати час ремонту під справжнім тиском."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [28, 25],
+        "anxiety": [50, 40],
+        "dependence": [36, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [70, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [70, 33],
+        "perfectionism": [77, 25],
+        "prudence": [68, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "paladin",
+      "name": {
+        "en": "Paladin",
+        "uk": "Paladin"
+      },
+      "description": {
+        "en": "Likes planning solo mission or site runs around Bastion windows and refining the fit for consistent clears.",
+        "uk": "Любить планувати самостійні бойові вильоти навколо циклів Bastion і вдосконалювати оснащення для стабільного проходження."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [28, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [29, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [76, 25],
+        "diligence": [74, 33],
+        "perfectionism": [78, 33],
+        "prudence": [77, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "vargur",
+      "name": {
+        "en": "Vargur",
+        "uk": "Vargur"
+      },
+      "description": {
+        "en": "Likes the independence of a marauder and learning when to commit to Bastion or keep moving. Enjoys a fit with some room to improvise.",
+        "uk": "Любить самодостатність мародера й вивчає, коли вмикати Bastion, а коли зберігати рух. Цінує оснащення, що залишає простір для імпровізації."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [27, 25],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [31, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [71, 27],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [71, 33],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [67, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "machariel",
+      "name": {
+        "en": "Machariel",
+        "uk": "Machariel"
+      },
+      "description": {
+        "en": "Likes moving quickly between fights in a large hull and making mileage, positioning and tempo part of the plan.",
+        "uk": "Любить швидко переходити між боями на великому кораблі й враховує маршрут, позицію та темп у своєму плані."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [40, 33],
+        "modesty": [50, 40],
+        "fearfulness": [36, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [77, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 25],
+        "patience": [50, 40],
+        "organisation": [65, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "nestor",
+      "name": {
+        "en": "Nestor",
+        "uk": "Nestor"
+      },
+      "description": {
+        "en": "Likes a small team that can shift between repairs, combat and refitting. Enjoys being the person with a useful answer ready.",
+        "uk": "Любить малу зіграну групу, що перемикається між ремонтом, боєм та переоснащенням. Охоче готує корисну відповідь на випадок несподіванки."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [63, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [70, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [77, 25],
+        "patience": [50, 40],
+        "organisation": [73, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [72, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "naglfar",
+      "name": {
+        "en": "Naglfar",
+        "uk": "Naglfar"
+      },
+      "description": {
+        "en": "Likes learning the timing of siege cycles and committing a capital at the moment the fleet can make it count.",
+        "uk": "Любить вивчати час циклів облоги й вводити капітальний корабель у бій, коли флот може скористатися його ударом."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [34, 33],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [65, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [69, 33],
+        "organisation": [76, 25],
+        "diligence": [50, 40],
+        "perfectionism": [75, 33],
+        "prudence": [82, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "apostle",
+      "name": {
+        "en": "Apostle",
+        "uk": "Apostle"
+      },
+      "description": {
+        "en": "Likes playing a high-responsibility fleet support role and staying useful under pressure, with triage and capacitor decisions planned in advance.",
+        "uk": "Любить відповідальну підтримку флоту й зберігає ефективність під тиском, заздалегідь плануючи режим тріажу й витрати енергії."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [68, 33],
+        "sociability": [72, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [78, 25],
+        "organisation": [84, 25],
+        "diligence": [50, 40],
+        "perfectionism": [77, 33],
+        "prudence": [84, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "ragnarok",
+      "name": {
+        "en": "Ragnarok",
+        "uk": "Ragnarok"
+      },
+      "description": {
+        "en": "Likes being part of a coordinated capital operation and preparing patiently for a commitment that affects the entire fleet.",
+        "uk": "Любить брати участь у злагодженій операції капітального флоту й довго готуватися до рішення, яке вплине на всіх."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [71, 33],
+        "sociability": [72, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [75, 33],
+        "organisation": [83, 25],
+        "diligence": [74, 33],
+        "perfectionism": [50, 40],
+        "prudence": [82, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    }
+  ]
+}

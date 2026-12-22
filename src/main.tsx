@@ -10,7 +10,7 @@ import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
 import { Sources, projectRepository } from './components/Sources'
 import { localized } from './core/mapping'
-import { mappingQuality } from './core/scoring'
+import { defaultHighlightLimit, mappingQuality } from './core/scoring'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
 import type { ScoreSource, Scores } from './core/traits'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
@@ -66,6 +66,7 @@ function App() {
   const [cleared, setCleared] = useState(false)
   const [{ page, id, archetype, shared, sourceSection }, setRoute] = useState(route)
   const [lastMappingId, setLastMappingId] = useState(() => readCookie(cookieNames.browse) ?? defaultMappingId)
+  const [highlightLimit, setHighlightLimit] = useState(defaultHighlightLimit)
   const importGeneration = useRef(0)
   const i = translator(language)
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
@@ -210,13 +211,14 @@ function App() {
     }))
   }
 
-  function showMapping(mappingId: string, visible: boolean) {
+  function showMappings(mappingIds: string[], visible: boolean) {
+    const selectedIds = new Set(mappingIds)
     update(previous => ({
       ...previous,
-      hiddenMappings: visible ? previous.hiddenMappings.filter(id => id !== mappingId) :
-        [...new Set([...previous.hiddenMappings, mappingId])],
+      hiddenMappings: visible ? previous.hiddenMappings.filter(id => !selectedIds.has(id)) :
+        [...new Set([...previous.hiddenMappings, ...mappingIds])],
     }))
-    if (!visible && requested?.id === mappingId) location.hash = browseHref()
+    if (!visible && requested && selectedIds.has(requested.id)) location.hash = browseHref()
   }
 
   return <>
@@ -279,16 +281,23 @@ function App() {
         {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
         <details className="panel match-filters">
           <summary>{i.t('availableMappings')} ({visibleMappings.length}/{mappings.length})</summary>
+          <div className="actions">
+            <button type="button" disabled={visibleMappings.length === mappings.length}
+              onClick={() => showMappings(mappings.map(option => option.id), true)}>{i.t('selectAllMappings')}</button>
+            <button type="button" disabled={visibleMappings.length === 0}
+              onClick={() => showMappings(mappings.map(option => option.id), false)}>{i.t('deselectAllMappings')}</button>
+          </div>
           <fieldset className="mapping-selector" aria-label={i.t('availableMappings')}>
             {mappingOptions.map(({ mapping: option, quality }) => <label key={option.id}>
               <input type="checkbox" checked={visibleMappings.includes(option)}
-                onChange={event => showMapping(option.id, event.target.checked)} />
+                onChange={event => showMappings([option.id], event.target.checked)} />
               <MappingLabel i={i} mapping={option} quality={quality} />
             </label>)}
           </fieldset>
         </details>
         {savedScores && visibleMappings.length > 0 &&
-          <MatchHighlights i={i} profile={profile} mappings={visibleMappings} browseHref={browseHref} />}
+          <MatchHighlights i={i} profile={profile} mappings={visibleMappings} limit={highlightLimit}
+            setLimit={setHighlightLimit} browseHref={browseHref} />}
         <ShareMatches i={i} mappings={visibleMappings} profile={profile} neutral={!savedScores} theme={theme} />
         {missingMapping && <p className="muted" role="status">{i.t('missingMapping', { id: missingMapping })}</p>}
         {hiddenMapping && <p className="muted" role="status">

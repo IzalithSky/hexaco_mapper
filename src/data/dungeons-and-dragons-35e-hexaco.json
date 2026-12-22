@@ -1,0 +1,2971 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeons-and-dragons-35e",
+  "model": "ipip-hexaco-24-v1",
+  "name": {
+    "en": "Dungeons and Dragons 3.5e",
+    "uk": "Dungeons and Dragons 3.5e"
+  },
+  "archetypes": [
+    {
+      "id": "abjurant-champion",
+      "name": {
+        "en": "Abjurant Champion",
+        "uk": "Abjurant Champion"
+      },
+      "description": {
+        "en": "Prestige class. Likes planning the details of a hybrid build and using defensive magic without giving up a decisive martial turn.",
+        "uk": "Престиж-клас. Любить планувати деталі змішаної збірки й застосовувати захисну магію, зберігаючи можливість для вирішального бойового ходу."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [76, 25],
+        "diligence": [70, 33],
+        "perfectionism": [81, 25],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [73, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "arcane-archer",
+      "name": {
+        "en": "Arcane Archer",
+        "uk": "Arcane Archer"
+      },
+      "description": {
+        "en": "Prestige class. Likes making archery and magic work together and setting up a shot that changes the shape of an encounter.",
+        "uk": "Престиж-клас. Любить поєднувати стрільбу й магію та готувати постріл, який змінить перебіг сутички."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [73, 33],
+        "aestheticAppreciation": [69, 33],
+        "inquisitiveness": [72, 25],
+        "creativity": [76, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "arcane-trickster",
+      "name": {
+        "en": "Arcane Trickster",
+        "uk": "Arcane Trickster"
+      },
+      "description": {
+        "en": "Prestige class. Likes plans with more than one route in. Enjoys mixing skills and spells to improvise when the dice ruin the first approach.",
+        "uk": "Престиж-клас. Любить плани з кількома шляхами. Поєднує навички й закляття, щоб імпровізувати, коли кубики псують перший задум."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [62, 33],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [82, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [62, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [74, 33],
+        "creativity": [84, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "archivist",
+      "name": {
+        "en": "Archivist",
+        "uk": "Archivist"
+      },
+      "description": {
+        "en": "Base class. Likes finding an obscure prayer in the setting and turning careful research into a useful resource for the whole table.",
+        "uk": "Базовий клас. Любить знаходити у світі гри рідкісні молитви й перетворювати ретельне дослідження на корисний ресурс для всієї групи."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [62, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [75, 33],
+        "organisation": [80, 25],
+        "diligence": [76, 33],
+        "perfectionism": [79, 25],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [87, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "archmage",
+      "name": {
+        "en": "Archmage",
+        "uk": "Archmage"
+      },
+      "description": {
+        "en": "Prestige class. Likes the late-game payoff of long preparation and getting deep into how a small change in a spell can alter an encounter.",
+        "uk": "Престиж-клас. Любить винагороду за тривалу підготовку й досліджує, як дрібна зміна в заклятті може вплинути на сутичку."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [79, 25],
+        "diligence": [78, 33],
+        "perfectionism": [84, 25],
+        "prudence": [77, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [83, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "artificer",
+      "name": {
+        "en": "Artificer",
+        "uk": "Artificer"
+      },
+      "description": {
+        "en": "Base class. Likes doing preparation between sessions, turning spare resources into useful gear and discussing item plans with the party.",
+        "uk": "Базовий клас. Любить готуватися між сесіями, перетворювати ресурси на корисні предмети й обговорювати спорядження з групою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [62, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [83, 25],
+        "diligence": [77, 33],
+        "perfectionism": [84, 25],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [78, 25],
+        "creativity": [81, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "assassin",
+      "name": {
+        "en": "Assassin",
+        "uk": "Assassin"
+      },
+      "description": {
+        "en": "Prestige class. Likes planning a precise infiltration and discussing the risks before a short payoff. Often enjoys tension and secrecy in a scene.",
+        "uk": "Престиж-клас. Любить планувати точне проникнення й обговорювати ризики перед короткою вирішальною дією. Цінує напругу й таємницю в сцені."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [35, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [40, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [79, 25],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [76, 25],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [67, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "barbarian",
+      "name": {
+        "en": "Barbarian",
+        "uk": "Barbarian"
+      },
+      "description": {
+        "en": "Base class. Likes making a bold choice when the table is stuck and getting straight into the action. Enjoys a turn that moves quickly.",
+        "uk": "Базовий клас. Любить рішуче діяти, коли гра зайшла в глухий кут, і одразу переходити до справи. Цінує швидкі ходи."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [32, 27],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [68, 33],
+        "sociability": [50, 40],
+        "liveliness": [77, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [61, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [37, 27],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "bard",
+      "name": {
+        "en": "Bard",
+        "uk": "Bard"
+      },
+      "description": {
+        "en": "Base class. Likes drawing quieter players into a scene, improvising dialogue, and finding a way to help in and out of combat.",
+        "uk": "Базовий клас. Любить залучати тихіших гравців до сцени, імпровізувати діалоги й допомагати і в бою, і поза ним."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [78, 25],
+        "socialBoldness": [69, 33],
+        "sociability": [80, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [65, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [76, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "beguiler",
+      "name": {
+        "en": "Beguiler",
+        "uk": "Beguiler"
+      },
+      "description": {
+        "en": "Base class. Likes using illusions and dialogue to redirect a whole scene. Enjoys negotiating creative uses of spells with the GM.",
+        "uk": "Базовий клас. Любить змінювати перебіг цілої сцени ілюзіями й діалогом. Охоче обговорює з ведучим творчі застосування заклять."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [68, 33],
+        "socialBoldness": [70, 33],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [78, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [72, 33],
+        "creativity": [83, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "binder",
+      "name": {
+        "en": "Binder",
+        "uk": "Binder"
+      },
+      "description": {
+        "en": "Base class. Likes showing up to each session with a different toolbox and roleplaying the consequences of unusual bargains.",
+        "uk": "Базовий клас. Любить приходити на кожну сесію з іншим набором умінь і відігрувати наслідки незвичних угод."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [61, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [80, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [68, 33],
+        "inquisitiveness": [78, 33],
+        "creativity": [78, 25],
+        "unconventionality": [84, 25]
+      }
+    },
+    {
+      "id": "blackguard",
+      "name": {
+        "en": "Blackguard",
+        "uk": "Blackguard"
+      },
+      "description": {
+        "en": "Prestige class. Likes an antagonist-themed player character and wants to explore ambition or a fall from grace within the group's agreed tone.",
+        "uk": "Престиж-клас. Любить персонажів з антагоністичною тематикою й досліджує амбіції або падіння героя в межах узгодженого тону групи."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [60, 33],
+        "expressiveness": [67, 33],
+        "socialBoldness": [67, 33],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [75, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [71, 33],
+        "unconventionality": [81, 25]
+      }
+    },
+    {
+      "id": "cerebremancer",
+      "name": {
+        "en": "Cerebremancer",
+        "uk": "Cerebremancer"
+      },
+      "description": {
+        "en": "Prestige class. Likes building across two rules systems and comparing what a spell and a power each bring to the same problem.",
+        "uk": "Престиж-клас. Любить будувати персонажа на перетині двох систем правил і порівнює, що дають закляття та псіонічна сила в тій самій ситуації."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [71, 33],
+        "organisation": [82, 25],
+        "diligence": [50, 40],
+        "perfectionism": [82, 25],
+        "prudence": [76, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [85, 25],
+        "creativity": [74, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "chameleon",
+      "name": {
+        "en": "Chameleon",
+        "uk": "Chameleon"
+      },
+      "description": {
+        "en": "Prestige class. Likes redefining what they bring from one session to the next and plugging whichever gap the party discovers.",
+        "uk": "Престиж-клас. Любить змінювати свій внесок від сесії до сесії й підхоплювати завдання, для якого групі бракує фахівця."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [64, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [86, 25],
+        "patience": [50, 40],
+        "organisation": [71, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [79, 25],
+        "creativity": [83, 25],
+        "unconventionality": [73, 33]
+      }
+    },
+    {
+      "id": "cleric",
+      "name": {
+        "en": "Cleric",
+        "uk": "Cleric"
+      },
+      "description": {
+        "en": "Base class. Likes having a prepared answer to the party's problems and enjoys discussing how a character's faith shapes choices.",
+        "uk": "Базовий клас. Любить мати підготовлену відповідь на проблеми групи й обговорювати, як віра персонажа впливає на його рішення."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [67, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [69, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [76, 25],
+        "diligence": [66, 33],
+        "perfectionism": [50, 40],
+        "prudence": [74, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [67, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "crusader",
+      "name": {
+        "en": "Crusader",
+        "uk": "Crusader"
+      },
+      "description": {
+        "en": "Base class. Likes protecting other players while responding to whatever manoeuvre is available this turn. Enjoys a plan with room for improvisation.",
+        "uk": "Базовий клас. Любить захищати інших гравців і реагувати на те, який маневр доступний цього ходу. Цінує план із простором для імпровізації."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [65, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [67, 33],
+        "sociability": [70, 27],
+        "liveliness": [66, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [78, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [69, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "dragon-disciple",
+      "name": {
+        "en": "Dragon Disciple",
+        "uk": "Dragon Disciple"
+      },
+      "description": {
+        "en": "Prestige class. Likes a visible transformation unfolding across levels and enjoys roleplaying how the character and party adjust to it.",
+        "uk": "Престиж-клас. Любить помітне перевтілення з рівня на рівень і відіграє, як до нього пристосовуються персонаж і група."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [67, 33],
+        "expressiveness": [69, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [59, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [81, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [67, 33],
+        "unconventionality": [73, 25]
+      }
+    },
+    {
+      "id": "dragon-shaman",
+      "name": {
+        "en": "Dragon Shaman",
+        "uk": "Dragon Shaman"
+      },
+      "description": {
+        "en": "Base class. Likes a strong draconic theme and supporting allies through auras. Enjoys picking the right boost as the party's priorities shift.",
+        "uk": "Базовий клас. Любить виразну драконячу тему й підтримку союзників аурами. Підбирає посилення, коли пріоритети групи змінюються."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [62, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [73, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [76, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [68, 33]
+      }
+    },
+    {
+      "id": "dragonfire-adept",
+      "name": {
+        "en": "Dragonfire Adept",
+        "uk": "Dragonfire Adept"
+      },
+      "description": {
+        "en": "Base class. Likes an at-will ability with varied applications and a strong theme that stays visible from session to session.",
+        "uk": "Базовий клас. Любить постійно доступне вміння з різними застосуваннями й виразну тему, помітну від сесії до сесії."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [34, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [72, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [74, 25],
+        "inquisitiveness": [70, 33],
+        "creativity": [74, 25],
+        "unconventionality": [67, 33]
+      }
+    },
+    {
+      "id": "dread-necromancer",
+      "name": {
+        "en": "Dread Necromancer",
+        "uk": "Dread Necromancer"
+      },
+      "description": {
+        "en": "Base class. Likes a strong horror theme and keeping track of minions and resources. Enjoys making the concept work within the group's tone.",
+        "uk": "Базовий клас. Любить виразну тему жахів і облік підлеглих та ресурсів. Цінує можливість вписати задум у тон групи."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [49, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [77, 25],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [66, 33],
+        "aestheticAppreciation": [73, 25],
+        "inquisitiveness": [70, 33],
+        "creativity": [50, 40],
+        "unconventionality": [80, 25]
+      }
+    },
+    {
+      "id": "druid",
+      "name": {
+        "en": "Druid",
+        "uk": "Druid"
+      },
+      "description": {
+        "en": "Base class. Likes learning a wide toolkit and coming up with unexpected answers through spells, shapes or a companion.",
+        "uk": "Базовий клас. Любить опановувати різні можливості й знаходити несподівані рішення за допомогою заклять, перевтілень або супутника."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 25],
+        "patience": [50, 40],
+        "organisation": [69, 33],
+        "diligence": [50, 40],
+        "perfectionism": [66, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [65, 33],
+        "inquisitiveness": [79, 25],
+        "creativity": [76, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "duelist",
+      "name": {
+        "en": "Duelist",
+        "uk": "Duelist"
+      },
+      "description": {
+        "en": "Prestige class. Likes deliberate footwork and theatrical duels. Enjoys taking the spotlight for a brief, well-executed scene.",
+        "uk": "Престиж-клас. Любить продумане пересування й театральні дуелі. Цінує коротку, добре зіграну сцену в центрі уваги."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [71, 33],
+        "socialBoldness": [78, 25],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [76, 25],
+        "prudence": [69, 33],
+        "aestheticAppreciation": [74, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "duskblade",
+      "name": {
+        "en": "Duskblade",
+        "uk": "Duskblade"
+      },
+      "description": {
+        "en": "Base class. Likes combining a clear martial turn with a few decisive spell choices. Enjoys refining when to channel a spell through a strike.",
+        "uk": "Базовий клас. Любить поєднувати зрозумілий бойовий хід із кількома вирішальними закляттями. Відточує момент, коли варто провести закляття через удар."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [67, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [65, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [72, 33],
+        "perfectionism": [77, 25],
+        "prudence": [75, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [71, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "dwarven-defender",
+      "name": {
+        "en": "Dwarven Defender",
+        "uk": "Dwarven Defender"
+      },
+      "description": {
+        "en": "Prestige class. Likes creating a predictable point the party can rally around and studying where to hold ground so the plan works.",
+        "uk": "Престиж-клас. Любить створювати надійну опору для групи й продумує, де тримати позицію, щоб спрацював план."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [65, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [81, 25],
+        "organisation": [74, 25],
+        "diligence": [72, 33],
+        "perfectionism": [50, 40],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "eldritch-knight",
+      "name": {
+        "en": "Eldritch Knight",
+        "uk": "Eldritch Knight"
+      },
+      "description": {
+        "en": "Prestige class. Likes making a martial and arcane build fit together and weighing whether a spell or a weapon makes the better turn.",
+        "uk": "Престиж-клас. Любить поєднувати бойову й магічну збірку та зважувати, коли закляття дасть кращий хід, а коли варто вдатися до зброї."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [71, 33],
+        "patience": [50, 40],
+        "organisation": [76, 25],
+        "diligence": [50, 40],
+        "perfectionism": [79, 25],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [76, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "elocater",
+      "name": {
+        "en": "Elocater",
+        "uk": "Elocater"
+      },
+      "description": {
+        "en": "Prestige class. Likes bending assumptions about movement and turning awkward terrain into a tactical or roleplay opportunity.",
+        "uk": "Престиж-клас. Любить переосмислювати можливості руху й перетворювати незручну місцевість на тактичну або рольову нагоду."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [65, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [81, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [66, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [73, 33],
+        "creativity": [81, 25],
+        "unconventionality": [77, 25]
+      }
+    },
+    {
+      "id": "eternal-blade",
+      "name": {
+        "en": "Eternal Blade",
+        "uk": "Eternal Blade"
+      },
+      "description": {
+        "en": "Prestige class. Likes a long-term martial concept with a mentor in the story and enjoys planning the decisive turn several steps ahead.",
+        "uk": "Престиж-клас. Любить довгострокову ідею бійця з наставником у сюжеті й планує вирішальний хід на кілька кроків наперед."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [66, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [76, 25],
+        "perfectionism": [78, 25],
+        "prudence": [82, 25],
+        "aestheticAppreciation": [70, 33],
+        "inquisitiveness": [67, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "factotum",
+      "name": {
+        "en": "Factotum",
+        "uk": "Factotum"
+      },
+      "description": {
+        "en": "Base class. Likes solving different sorts of problems in the same evening. Enjoys spending a limited resource to jump in where it matters.",
+        "uk": "Базовий клас. Любить розв'язувати різні завдання за один вечір. Охоче витрачає обмежений ресурс, щоб допомогти в потрібний момент."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [61, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [84, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [70, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [82, 25],
+        "creativity": [84, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "favored-soul",
+      "name": {
+        "en": "Favored Soul",
+        "uk": "Favored Soul"
+      },
+      "description": {
+        "en": "Base class. Likes reactive support and roleplaying the question of what a divine calling means to their character.",
+        "uk": "Базовий клас. Любить реагувати на потреби групи та відігрувати, що божественне покликання означає для персонажа."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [71, 33],
+        "expressiveness": [60, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [69, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [65, 33],
+        "inquisitiveness": [66, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "fighter",
+      "name": {
+        "en": "Fighter",
+        "uk": "Fighter"
+      },
+      "description": {
+        "en": "Base class. Likes shaping a clear combat role through feat choices and practising a tactic until the party knows how to build on it.",
+        "uk": "Базовий клас. Любить вибудовувати зрозумілу бойову роль через вибір здібностей і відпрацьовує тактику, доки група не навчиться її доповнювати."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [56, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [74, 25],
+        "diligence": [74, 33],
+        "perfectionism": [77, 25],
+        "prudence": [69, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "fist-of-zuoken",
+      "name": {
+        "en": "Fist of Zuoken",
+        "uk": "Fist of Zuoken"
+      },
+      "description": {
+        "en": "Prestige class. Likes expanding a martial artist's options with psionics and finding the point where a small resource investment changes the turn.",
+        "uk": "Престиж-клас. Любить розширювати можливості бійця псіонікою й шукати момент, коли мала витрата ресурсу змінить хід."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [71, 33],
+        "patience": [69, 33],
+        "organisation": [50, 40],
+        "diligence": [74, 33],
+        "perfectionism": [76, 25],
+        "prudence": [77, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [78, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "frenzied-berserker",
+      "name": {
+        "en": "Frenzied Berserker",
+        "uk": "Frenzied Berserker"
+      },
+      "description": {
+        "en": "Prestige class. Likes a powerful choice with obvious consequences. Enjoys coordinating with the group about when to unleash it and how to contain a bad outcome.",
+        "uk": "Престиж-клас. Любить потужні рішення з відчутними наслідками. Узгоджує з групою, коли діяти й як стримати невдалий розвиток подій."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [28, 25],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [68, 33],
+        "socialBoldness": [72, 25],
+        "sociability": [62, 33],
+        "liveliness": [80, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [58, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "hexblade",
+      "name": {
+        "en": "Hexblade",
+        "uk": "Hexblade"
+      },
+      "description": {
+        "en": "Base class. Likes an unusual martial character and enjoys coordinating debuffs so another player's turn has a better chance of succeeding.",
+        "uk": "Базовий клас. Любить незвичного бійця й узгоджує ослаблення ворогів, щоб хід іншого гравця мав більше шансів на успіх."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [62, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [69, 33],
+        "prudence": [74, 25],
+        "aestheticAppreciation": [64, 33],
+        "inquisitiveness": [71, 33],
+        "creativity": [50, 40],
+        "unconventionality": [74, 25]
+      }
+    },
+    {
+      "id": "hierophant",
+      "name": {
+        "en": "Hierophant",
+        "uk": "Hierophant"
+      },
+      "description": {
+        "en": "Prestige class. Likes committing to a narrow high-level speciality and working with the party to give that choice a reason to matter.",
+        "uk": "Престиж-клас. Любить зосереджуватися на вузькій спеціалізації високого рівня й разом із групою шукати способи її застосувати."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [70, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [77, 25],
+        "diligence": [78, 25],
+        "perfectionism": [72, 33],
+        "prudence": [75, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [68, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "horizon-walker",
+      "name": {
+        "en": "Horizon Walker",
+        "uk": "Horizon Walker"
+      },
+      "description": {
+        "en": "Prestige class. Likes exploring how different landscapes change the party's options and building a traveller who can handle unexpected detours.",
+        "uk": "Престиж-клас. Любить досліджувати, як різна місцевість змінює можливості групи, і створює мандрівника, готового до несподіваних обхідних шляхів."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [35, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [77, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [66, 33],
+        "inquisitiveness": [81, 25],
+        "creativity": [67, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "incantatrix",
+      "name": {
+        "en": "Incantatrix",
+        "uk": "Incantatrix"
+      },
+      "description": {
+        "en": "Prestige class. Likes detailed metamagic planning and tracking exactly how much value each adjustment gets out of a shared plan.",
+        "uk": "Престиж-клас. Любить докладно планувати метамагію й точно відстежувати, що кожне коригування дає спільному плану."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [82, 25],
+        "diligence": [76, 33],
+        "perfectionism": [87, 25],
+        "prudence": [78, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [84, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "incarnate",
+      "name": {
+        "en": "Incarnate",
+        "uk": "Incarnate"
+      },
+      "description": {
+        "en": "Base class. Likes shifting a modular build to suit the group's needs and figuring out which combinations are useful in practice.",
+        "uk": "Базовий клас. Любить змінювати модульну збірку під потреби групи й перевіряти, які поєднання працюють на практиці."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [60, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [80, 25],
+        "patience": [50, 40],
+        "organisation": [75, 25],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [81, 25],
+        "creativity": [71, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "initiate-of-the-sevenfold-veil",
+      "name": {
+        "en": "Initiate of the Sevenfold Veil",
+        "uk": "Initiate of the Sevenfold Veil"
+      },
+      "description": {
+        "en": "Prestige class. Likes preparing layers of protection and understanding exactly which threats each layer handles. Enjoys a strong visual motif.",
+        "uk": "Престиж-клас. Любить готувати кілька рівнів захисту й точно знати, яку загрозу кожен рівень стримає. Цінує виразний візуальний мотив."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [81, 25],
+        "diligence": [50, 40],
+        "perfectionism": [82, 25],
+        "prudence": [85, 25],
+        "aestheticAppreciation": [76, 33],
+        "inquisitiveness": [77, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "jade-phoenix-mage",
+      "name": {
+        "en": "Jade Phoenix Mage",
+        "uk": "Jade Phoenix Mage"
+      },
+      "description": {
+        "en": "Prestige class. Likes weaving spell and manoeuvre choices into one turn and building a character around a dramatic recurring theme.",
+        "uk": "Престиж-клас. Любить поєднувати вибір закляття й маневру за один хід та вибудовує персонажа навколо виразної повторюваної теми."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [69, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [73, 33],
+        "diligence": [50, 40],
+        "perfectionism": [78, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [76, 25],
+        "inquisitiveness": [79, 25],
+        "creativity": [78, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "knight",
+      "name": {
+        "en": "Knight",
+        "uk": "Knight"
+      },
+      "description": {
+        "en": "Base class. Likes making the party's position safer by drawing attention and taking a visible stand. Enjoys playing out what a code demands at the table.",
+        "uk": "Базовий клас. Любить убезпечувати позицію групи, привертаючи до себе увагу. Охоче відіграє, чого вимагає кодекс у конкретній ситуації."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [65, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [76, 25],
+        "sociability": [71, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [73, 33],
+        "organisation": [50, 40],
+        "diligence": [67, 33],
+        "perfectionism": [50, 40],
+        "prudence": [72, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "loremaster",
+      "name": {
+        "en": "Loremaster",
+        "uk": "Loremaster"
+      },
+      "description": {
+        "en": "Prestige class. Likes taking notes on the setting, connecting old clues and building a character who has a reason to chase the next lead.",
+        "uk": "Престиж-клас. Любить занотовувати відомості про світ, пов'язувати старі підказки й створює персонажа з причиною шукати наступну зачіпку."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [53, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [77, 25],
+        "organisation": [79, 25],
+        "diligence": [72, 33],
+        "perfectionism": [76, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [87, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "malconvoker",
+      "name": {
+        "en": "Malconvoker",
+        "uk": "Malconvoker"
+      },
+      "description": {
+        "en": "Prestige class. Likes outwitting an unpredictable summoned ally, mixing roleplay with preparation, and checking a risky plan with the group.",
+        "uk": "Престиж-клас. Любить перехитрювати непередбачуваного викликаного союзника, поєднувати відіграш із підготовкою й узгоджувати ризикований план із групою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [69, 33],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [74, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [78, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [77, 33],
+        "creativity": [79, 25],
+        "unconventionality": [77, 25]
+      }
+    },
+    {
+      "id": "marshal",
+      "name": {
+        "en": "Marshal",
+        "uk": "Marshal"
+      },
+      "description": {
+        "en": "Base class. Likes drawing up a common plan and giving each other player a moment where their contribution makes the difference.",
+        "uk": "Базовий клас. Любить будувати спільний план і створювати для кожного гравця момент, коли саме його внесок вирішує ситуацію."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [64, 33],
+        "expressiveness": [72, 33],
+        "socialBoldness": [79, 25],
+        "sociability": [81, 25],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [68, 33],
+        "patience": [50, 40],
+        "organisation": [76, 25],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "master-of-many-forms",
+      "name": {
+        "en": "Master of Many Forms",
+        "uk": "Master of Many Forms"
+      },
+      "description": {
+        "en": "Prestige class. Likes reading creature entries for odd movement and utility options and finding an unexpected form for the next challenge.",
+        "uk": "Престиж-клас. Любить шукати в описах істот незвичні способи руху й корисні вміння та підбирати несподівану форму для наступного виклику."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [83, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [73, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [87, 25],
+        "creativity": [85, 25],
+        "unconventionality": [77, 33]
+      }
+    },
+    {
+      "id": "master-of-nine",
+      "name": {
+        "en": "Master of Nine",
+        "uk": "Master of Nine"
+      },
+      "description": {
+        "en": "Prestige class. Likes studying several martial styles and trading a straightforward build for flexible options in play.",
+        "uk": "Престиж-клас. Любить вивчати кілька бойових стилів і готовий ускладнити збірку заради гнучкіших можливостей у грі."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [80, 25],
+        "patience": [50, 40],
+        "organisation": [82, 25],
+        "diligence": [78, 33],
+        "perfectionism": [80, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [85, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "metamind",
+      "name": {
+        "en": "Metamind",
+        "uk": "Metamind"
+      },
+      "description": {
+        "en": "Prestige class. Likes finding efficiencies in a point budget and testing whether a specialised resource trick can pay off over a whole session.",
+        "uk": "Престиж-клас. Любить шукати економію в запасі очок і перевіряти, чи вузьке рішення для ресурсів окупиться за цілу сесію."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [74, 33],
+        "organisation": [83, 25],
+        "diligence": [50, 40],
+        "perfectionism": [82, 25],
+        "prudence": [77, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [80, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "monk",
+      "name": {
+        "en": "Monk",
+        "uk": "Monk"
+      },
+      "description": {
+        "en": "Base class. Likes an unusual martial concept and testing how movement, reach and timing change their options on the map.",
+        "uk": "Базовий клас. Любить незвичну ідею бійця й перевіряє, як рух, досяжність і час змінюють можливості на карті."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [66, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [70, 33],
+        "perfectionism": [67, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [71, 27],
+        "creativity": [66, 33],
+        "unconventionality": [70, 27]
+      }
+    },
+    {
+      "id": "mystic-theurge",
+      "name": {
+        "en": "Mystic Theurge",
+        "uk": "Mystic Theurge"
+      },
+      "description": {
+        "en": "Prestige class. Likes mapping two spell progressions and finding useful combinations despite the costs of getting them online.",
+        "uk": "Престиж-клас. Любить планувати розвиток двох видів магії й знаходити корисні поєднання попри витрати на їх відкриття."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [76, 33],
+        "organisation": [84, 25],
+        "diligence": [50, 40],
+        "perfectionism": [80, 25],
+        "prudence": [75, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [82, 25],
+        "creativity": [72, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "ninja",
+      "name": {
+        "en": "Ninja",
+        "uk": "Ninja"
+      },
+      "description": {
+        "en": "Base class. Likes planning an opening privately and emerging only when the timing makes a stealth play pay off.",
+        "uk": "Базовий клас. Любить самостійно готувати початок атаки й з'являтися лише тоді, коли прихований маневр дає перевагу."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [29, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [37, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [78, 25],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [68, 33],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "paladin",
+      "name": {
+        "en": "Paladin",
+        "uk": "Paladin"
+      },
+      "description": {
+        "en": "Base class. Likes playing through a commitment in front of the group and taking the lead when others need support. Enjoys clear stakes in a roleplay scene.",
+        "uk": "Базовий клас. Любить відігрувати взяте зобов'язання перед групою й брати ініціативу, коли іншим потрібна допомога. Цінує зрозумілі ставки в рольовій сцені."
+      },
+      "traits": {
+        "sincerity": [66, 27],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [67, 33],
+        "expressiveness": [50, 40],
+        "socialBoldness": [74, 25],
+        "sociability": [68, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [70, 33],
+        "perfectionism": [50, 40],
+        "prudence": [70, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "psion",
+      "name": {
+        "en": "Psion",
+        "uk": "Psion"
+      },
+      "description": {
+        "en": "Base class. Likes building around a resource budget and working out when augmenting a power is worth spending more.",
+        "uk": "Базовий клас. Любить планувати запас ресурсів і визначати, коли посилення здібності варте додаткових витрат."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [66, 33],
+        "organisation": [79, 25],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [81, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [77, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "psion-uncarnate",
+      "name": {
+        "en": "Psion Uncarnate",
+        "uk": "Psion Uncarnate"
+      },
+      "description": {
+        "en": "Prestige class. Likes a high-concept character who can approach obstacles in sideways ways. Enjoys discussing boundaries and surprises with the GM.",
+        "uk": "Престиж-клас. Любить незвичну ідею персонажа, який може обходити перешкоди несподіваними способами. Охоче обговорює межі й сюрпризи з ведучим."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [73, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [68, 33],
+        "inquisitiveness": [77, 25],
+        "creativity": [80, 25],
+        "unconventionality": [85, 25]
+      }
+    },
+    {
+      "id": "psychic-warrior",
+      "name": {
+        "en": "Psychic Warrior",
+        "uk": "Psychic Warrior"
+      },
+      "description": {
+        "en": "Base class. Likes tuning a martial build with powers and feats, then finding the right moment to commit resources in a fight.",
+        "uk": "Базовий клас. Любить налаштовувати бойову збірку через сили й здібності, а в бою вибирати слушний момент для витрат ресурсів."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [64, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [73, 33],
+        "perfectionism": [78, 25],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [71, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "pyrokineticist",
+      "name": {
+        "en": "Pyrokineticist",
+        "uk": "Pyrokineticist"
+      },
+      "description": {
+        "en": "Prestige class. Likes an obvious theme and dramatic moments, especially when a narrow toolkit forces an inventive choice.",
+        "uk": "Престиж-клас. Любить виразну тему й драматичні моменти, особливо коли обмежений набір умінь змушує шукати вигадливе рішення."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [74, 25],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [76, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [80, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [73, 33],
+        "unconventionality": [71, 33]
+      }
+    },
+    {
+      "id": "ranger",
+      "name": {
+        "en": "Ranger",
+        "uk": "Ranger"
+      },
+      "description": {
+        "en": "Base class. Likes taking charge of scouting and tracking, often with a short independent plan that gives the whole party useful information.",
+        "uk": "Базовий клас. Любить брати на себе розвідку й пошук слідів, часто діючи за власним коротким планом, який дає групі корисні відомості."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [31, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [43, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [63, 33],
+        "patience": [68, 33],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [72, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "rogue",
+      "name": {
+        "en": "Rogue",
+        "uk": "Rogue"
+      },
+      "description": {
+        "en": "Base class. Likes opening routes the party overlooked, scouting ahead, and turning a bad roll into a different plan.",
+        "uk": "Базовий клас. Любить знаходити шляхи, які пропустила група, розвідувати попереду й після невдалого кидка переходити до іншого плану."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [35, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [63, 33],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [79, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [66, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [68, 33],
+        "creativity": [76, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "ruby-knight-vindicator",
+      "name": {
+        "en": "Ruby Knight Vindicator",
+        "uk": "Ruby Knight Vindicator"
+      },
+      "description": {
+        "en": "Prestige class. Likes studying action timing and preparing ways to protect or enable allies within a strict round structure.",
+        "uk": "Престиж-клас. Любить вивчати порядок дій і готувати способи захистити або підтримати союзників у межах чіткої структури раунду."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [66, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [81, 25],
+        "diligence": [74, 33],
+        "perfectionism": [86, 25],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [77, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "scout",
+      "name": {
+        "en": "Scout",
+        "uk": "Scout"
+      },
+      "description": {
+        "en": "Base class. Likes moving around the battle map, sketching an approach before initiative and bringing back information others can use.",
+        "uk": "Базовий клас. Любить рухатися бойовою картою, продумувати підхід до початку бою й приносити відомості, які допоможуть іншим."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [33, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [54, 33],
+        "liveliness": [65, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [73, 25],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [73, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [70, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "shadowcaster",
+      "name": {
+        "en": "Shadowcaster",
+        "uk": "Shadowcaster"
+      },
+      "description": {
+        "en": "Base class. Likes a restrained, atmospheric concept and finding unconventional uses for a limited set of mysteries.",
+        "uk": "Базовий клас. Любить стриману атмосферну ідею персонажа й знаходить незвичні застосування обмеженому набору таємниць."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [37, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [71, 33],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [80, 25],
+        "inquisitiveness": [74, 33],
+        "creativity": [74, 25],
+        "unconventionality": [80, 25]
+      }
+    },
+    {
+      "id": "shadowdancer",
+      "name": {
+        "en": "Shadowdancer",
+        "uk": "Shadowdancer"
+      },
+      "description": {
+        "en": "Prestige class. Likes scenes built around movement, misdirection and partial information. Enjoys finding a quiet route that serves a shared plan.",
+        "uk": "Престиж-клас. Любить сцени з рухом, відволіканням і неповними відомостями. Охоче знаходить непомітний шлях, корисний для спільного плану."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [35, 33],
+        "sentimentality": [50, 40],
+        "expressiveness": [40, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [75, 25],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [73, 25],
+        "aestheticAppreciation": [71, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [77, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "shugenja",
+      "name": {
+        "en": "Shugenja",
+        "uk": "Shugenja"
+      },
+      "description": {
+        "en": "Base class. Likes using a chosen element as a constraint on a character's spell list and a recurring theme in the story.",
+        "uk": "Базовий клас. Любить, коли обрана стихія задає межі списку заклять і стає повторюваною темою історії персонажа."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [72, 25],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [78, 25],
+        "inquisitiveness": [72, 33],
+        "creativity": [75, 25],
+        "unconventionality": [68, 33]
+      }
+    },
+    {
+      "id": "slayer",
+      "name": {
+        "en": "Slayer",
+        "uk": "Slayer"
+      },
+      "description": {
+        "en": "Prestige class. Likes a build with a clear campaign foe and works with the GM and party to make that rivalry matter across sessions.",
+        "uk": "Престиж-клас. Любить збірку з чітким супротивником у кампанії й домовляється з ведучим та групою, щоб суперництво мало вагу від сесії до сесії."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [62, 33],
+        "sociability": [67, 27],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [70, 33],
+        "diligence": [78, 25],
+        "perfectionism": [50, 40],
+        "prudence": [75, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [66, 33],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "sorcerer",
+      "name": {
+        "en": "Sorcerer",
+        "uk": "Sorcerer"
+      },
+      "description": {
+        "en": "Base class. Likes committing to a few signature spells and improvising with them across many scenes. Enjoys making a strong concept visible at the table.",
+        "uk": "Базовий клас. Любить обирати кілька фірмових заклять та імпровізувати з ними в різних сценах. Цінує виразну ідею персонажа, яку видно за столом."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [71, 27],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [66, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [78, 25],
+        "patience": [50, 40],
+        "organisation": [43, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [68, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [71, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "soulknife",
+      "name": {
+        "en": "Soulknife",
+        "uk": "Soulknife"
+      },
+      "description": {
+        "en": "Base class. Likes a clear self-contained character concept with a signature weapon and a few deliberate choices about how it develops.",
+        "uk": "Базовий клас. Любить самодостатню ідею персонажа з фірмовою зброєю й кількома продуманими рішеннями щодо її розвитку."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [33, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [65, 33],
+        "perfectionism": [65, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [72, 25],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [67, 33]
+      }
+    },
+    {
+      "id": "spirit-shaman",
+      "name": {
+        "en": "Spirit Shaman",
+        "uk": "Spirit Shaman"
+      },
+      "description": {
+        "en": "Base class. Likes rethinking a spell selection from one day to the next and using spiritual encounters to explore the setting.",
+        "uk": "Базовий клас. Любить переглядати вибір заклять щодня й через зустрічі з духами досліджувати світ гри."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [76, 25],
+        "patience": [50, 40],
+        "organisation": [70, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [71, 33],
+        "inquisitiveness": [77, 25],
+        "creativity": [70, 33],
+        "unconventionality": [65, 33]
+      }
+    },
+    {
+      "id": "sublime-chord",
+      "name": {
+        "en": "Sublime Chord",
+        "uk": "Sublime Chord"
+      },
+      "description": {
+        "en": "Prestige class. Likes building from performance into high-level magic and keeping their character's musical identity visible as the rules change.",
+        "uk": "Престиж-клас. Любить розвивати виконавця до магії високого рівня й зберігати музичну ідентичність персонажа, коли змінюються його можливості."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [75, 25],
+        "socialBoldness": [50, 40],
+        "sociability": [68, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [73, 33],
+        "diligence": [69, 33],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [86, 25],
+        "inquisitiveness": [76, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "swashbuckler",
+      "name": {
+        "en": "Swashbuckler",
+        "uk": "Swashbuckler"
+      },
+      "description": {
+        "en": "Base class. Likes daring stunts, quick banter, and encounters where style and positioning matter alongside damage.",
+        "uk": "Базовий клас. Любить сміливі трюки, жваві репліки й сутички, де стиль і позиція важать нарівні зі шкодою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [32, 27],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [74, 25],
+        "socialBoldness": [78, 25],
+        "sociability": [50, 40],
+        "liveliness": [70, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [72, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [67, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "swordsage",
+      "name": {
+        "en": "Swordsage",
+        "uk": "Swordsage"
+      },
+      "description": {
+        "en": "Base class. Likes a varied set of manoeuvres and building a martial character with a distinct visual and tactical identity.",
+        "uk": "Базовий клас. Любить різноманіття маневрів і створює бійця з виразним виглядом та власною тактикою."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [73, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [74, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [73, 25],
+        "inquisitiveness": [78, 25],
+        "creativity": [76, 25],
+        "unconventionality": [67, 33]
+      }
+    },
+    {
+      "id": "thaumaturgist",
+      "name": {
+        "en": "Thaumaturgist",
+        "uk": "Thaumaturgist"
+      },
+      "description": {
+        "en": "Prestige class. Likes negotiating with summoned allies and deciding what help is appropriate for a problem. Enjoys playing out the bargain at the table.",
+        "uk": "Престиж-клас. Любить домовлятися з викликаними союзниками й вирішувати, яка допомога потрібна. Охоче відіграє угоду за столом."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [67, 33],
+        "sociability": [60, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [69, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [74, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [77, 25],
+        "creativity": [74, 25],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "thrallherd",
+      "name": {
+        "en": "Thrallherd",
+        "uk": "Thrallherd"
+      },
+      "description": {
+        "en": "Prestige class. Likes a campaign with followers, shifting loyalties and plans that run beyond the immediate encounter. Enjoys the bookkeeping that goes with it.",
+        "uk": "Престиж-клас. Любить кампанії з послідовниками, мінливою відданістю й планами за межами поточної сутички. Охоче веде відповідний облік."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [73, 25],
+        "sociability": [64, 33],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [82, 25],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [75, 33],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [74, 25],
+        "creativity": [69, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "totemist",
+      "name": {
+        "en": "Totemist",
+        "uk": "Totemist"
+      },
+      "description": {
+        "en": "Base class. Likes unusual creature-inspired builds and enjoys reconfiguring a martial toolkit between sessions.",
+        "uk": "Базовий клас. Любить незвичні збірки, натхненні істотами, й охоче перебудовує бойовий набір між сесіями."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 33],
+        "patience": [50, 40],
+        "organisation": [68, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [72, 33],
+        "inquisitiveness": [77, 25],
+        "creativity": [81, 25],
+        "unconventionality": [80, 25]
+      }
+    },
+    {
+      "id": "truenamer",
+      "name": {
+        "en": "Truenamer",
+        "uk": "Truenamer"
+      },
+      "description": {
+        "en": "Base class. Likes trying to make a notoriously demanding concept work. Enjoys tracking small bonuses and testing the build against the actual rules.",
+        "uk": "Базовий клас. Любить випробовувати складні в реалізації ідеї. Охоче стежить за дрібними бонусами й перевіряє збірку за правилами."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [77, 33],
+        "organisation": [50, 40],
+        "diligence": [82, 25],
+        "perfectionism": [85, 25],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [81, 25],
+        "creativity": [50, 40],
+        "unconventionality": [74, 33]
+      }
+    },
+    {
+      "id": "ur-priest",
+      "name": {
+        "en": "Ur-Priest",
+        "uk": "Ur-Priest"
+      },
+      "description": {
+        "en": "Prestige class. Likes a transgressive concept and plotting the mechanical trade-offs that get the build running. Enjoys bringing the premise into the campaign story.",
+        "uk": "Престиж-клас. Любить зухвалу ідею персонажа й продумує компроміси, потрібні для роботи збірки. Охоче вплітає задум у сюжет кампанії."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [80, 25],
+        "diligence": [50, 40],
+        "perfectionism": [77, 33],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [70, 33],
+        "inquisitiveness": [80, 25],
+        "creativity": [71, 33],
+        "unconventionality": [86, 25]
+      }
+    },
+    {
+      "id": "war-mind",
+      "name": {
+        "en": "War Mind",
+        "uk": "War Mind"
+      },
+      "description": {
+        "en": "Prestige class. Likes preparing a compact set of resources and committing them only when positioning makes the result worthwhile.",
+        "uk": "Престиж-клас. Любить готувати компактний набір ресурсів і використовувати їх, лише коли позиція виправдовує витрати."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [70, 33],
+        "organisation": [74, 25],
+        "diligence": [73, 33],
+        "perfectionism": [77, 25],
+        "prudence": [81, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "warblade",
+      "name": {
+        "en": "Warblade",
+        "uk": "Warblade"
+      },
+      "description": {
+        "en": "Base class. Likes discussing positioning, setting up a decisive manoeuvre and making the next martial turn more efficient.",
+        "uk": "Базовий клас. Любить обговорювати позиції, готувати вирішальний маневр і підвищувати ефективність наступного бойового ходу."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [70, 33],
+        "sociability": [50, 40],
+        "liveliness": [67, 33],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [72, 33],
+        "diligence": [76, 33],
+        "perfectionism": [80, 25],
+        "prudence": [76, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "warlock",
+      "name": {
+        "en": "Warlock",
+        "uk": "Warlock"
+      },
+      "description": {
+        "en": "Base class. Likes a small kit that is always available and finding inventive uses for the same invocations. Enjoys building a distinct theme.",
+        "uk": "Базовий клас. Любить невеликий набір умінь, доступних постійно, і знаходить нові застосування знайомим інвокаціям. Цінує виразну тему персонажа."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [32, 27],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [69, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [68, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [75, 25],
+        "unconventionality": [71, 27]
+      }
+    },
+    {
+      "id": "warmage",
+      "name": {
+        "en": "Warmage",
+        "uk": "Warmage"
+      },
+      "description": {
+        "en": "Base class. Likes a clear spellcasting role with immediate results and working out where to place a blast efficiently on the battle map.",
+        "uk": "Базовий клас. Любить зрозумілу роль заклинача зі швидким результатом і підбирає вигідне місце для вибуху на бойовій карті."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [72, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [61, 33],
+        "diligence": [50, 40],
+        "perfectionism": [71, 27],
+        "prudence": [67, 33],
+        "aestheticAppreciation": [61, 33],
+        "inquisitiveness": [50, 40],
+        "creativity": [59, 33],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "wilder",
+      "name": {
+        "en": "Wilder",
+        "uk": "Wilder"
+      },
+      "description": {
+        "en": "Base class. Likes a dramatic gamble and figuring out how to recover when pushing a power too far costs a turn.",
+        "uk": "Базовий клас. Любить драматичний ризик і вигадує, як відновитися, коли надмірне підсилення здібності коштує ходу."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [32, 27],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [66, 33],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [75, 25],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [74, 33],
+        "patience": [50, 40],
+        "organisation": [50, 40],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [36, 27],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [50, 40],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "wizard",
+      "name": {
+        "en": "Wizard",
+        "uk": "Wizard"
+      },
+      "description": {
+        "en": "Base class. Likes planning spell slots between sessions, looking up rules interactions and bringing the right tool to a hard encounter.",
+        "uk": "Базовий клас. Любить планувати закляття між сесіями, вивчати взаємодію правил і підбирати необхідний засіб для складної сутички."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [84, 25],
+        "diligence": [76, 33],
+        "perfectionism": [80, 25],
+        "prudence": [79, 25],
+        "aestheticAppreciation": [50, 40],
+        "inquisitiveness": [83, 25],
+        "creativity": [50, 40],
+        "unconventionality": [50, 40]
+      }
+    },
+    {
+      "id": "wu-jen",
+      "name": {
+        "en": "Wu Jen",
+        "uk": "Wu Jen"
+      },
+      "description": {
+        "en": "Base class. Likes building a distinctive spellcaster around elemental themes and finding ways to make roleplay taboos matter at the table.",
+        "uk": "Базовий клас. Любить створювати самобутнього заклинача зі стихійною тематикою й шукати, як рольові табу позначаться на грі."
+      },
+      "traits": {
+        "sincerity": [50, 40],
+        "fairness": [50, 40],
+        "greedAvoidance": [50, 40],
+        "modesty": [50, 40],
+        "fearfulness": [50, 40],
+        "anxiety": [50, 40],
+        "dependence": [50, 40],
+        "sentimentality": [50, 40],
+        "expressiveness": [50, 40],
+        "socialBoldness": [50, 40],
+        "sociability": [50, 40],
+        "liveliness": [50, 40],
+        "forgiveness": [50, 40],
+        "gentleness": [50, 40],
+        "flexibility": [50, 40],
+        "patience": [50, 40],
+        "organisation": [68, 33],
+        "diligence": [50, 40],
+        "perfectionism": [50, 40],
+        "prudence": [50, 40],
+        "aestheticAppreciation": [76, 25],
+        "inquisitiveness": [75, 33],
+        "creativity": [72, 33],
+        "unconventionality": [78, 25]
+      }
+    }
+  ]
+}
