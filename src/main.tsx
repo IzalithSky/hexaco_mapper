@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Catalogue, LocalizedName, matchesHref } from './components/Catalogue'
+import { Catalogue, MappingLabel, matchesHref } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { MappingPrompt } from './components/MappingPrompt'
 import { MatchHighlights } from './components/MatchHighlights'
@@ -279,7 +279,7 @@ function App() {
             {mappings.map(option => <label key={option.id}>
               <input type="checkbox" checked={visibleMappings.includes(option)}
                 onChange={event => showMapping(option.id, event.target.checked)} />
-              <span><LocalizedName i={i} text={option.name} /></span>
+              <MappingLabel i={i} mapping={option} />
             </label>)}
           </fieldset>
         </details>

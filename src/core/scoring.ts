@@ -27,6 +27,11 @@ export function archetypeQuality(archetype: Archetype, model: Model) {
   return total / dimensions.length
 }
 
+export function mappingQuality(mapping: Mapping) {
+  const total = mapping.archetypes.reduce((sum, archetype) => sum + archetypeQuality(archetype, mapping.model), 0)
+  return total / mapping.archetypes.length
+}
+
 export function compareProfiles(first: Scores, second: Scores) {
   const totalGap = facets.reduce((sum, facet) => sum + Math.abs(first[facet] - second[facet]), 0)
   const averageGap = totalGap / facets.length

@@ -8,7 +8,7 @@ import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
 import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
-import { archetypeQuality, compareProfiles, match, rank, summaryMatches } from '../src/core/scoring'
+import { archetypeQuality, compareProfiles, mappingQuality, match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
 import { cookieNames } from '../src/cookies'
@@ -316,6 +316,7 @@ test('archetype quality averages inverse tolerances on the native mapping axes',
   for (const key of facets.slice(12)) mixed.traits[key] = [85, 100]
   expect(archetypeQuality(mixed, facetModel)).toBe(40)
   expect(archetypeQuality(uniform(domains, 25), domainModel)).toBe(75)
+  expect(mappingQuality({ ...catalogue, archetypes: [mixed, uniform(facets, 100)] })).toBe(20)
 })
 
 test('summary extremes discount affinity and mismatch by quality before picking one per map', () => {

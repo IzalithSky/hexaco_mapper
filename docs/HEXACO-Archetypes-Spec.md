@@ -160,7 +160,7 @@ meanSquaredDeviation = mean(deviation[i]²)
 affinity = 100 × exp(-0.5 × meanSquaredDeviation)
 ```
 
-- Display affinity out of 100 to one decimal. Retain full precision for ranking. Sort descending inside each mapping. For equal raw scores, show joint rank and use ascending ID for stable ordering. Locale changes cannot break ties.
+- Display affinity on the 0–100 scale to one decimal. Retain full precision for ranking. Sort descending inside each mapping. For equal raw scores, show joint rank and use ascending ID for stable ordering. Locale changes cannot break ties.
 - The band has soft edges. Crossing it incurs no sudden penalty. A perfect match scores 100. Being one spread away on every axis scores about 60.65. Never rescale results to force a winner to 100.
 - Explain matches using the most distinctive aligned trait and largest absolute standardised difference. For the aligned trait, choose the smallest spread among axes within one spread, breaking ties by smallest absolute deviation and then canonical order. If none qualifies, report the closest trait. Suppress mismatch wording on a perfect match.
 - Display the exact trait, player value and class centre ± spread behind each explanation. A 24-facet chart can distinguish profiles with identical domain averages. For comparisons across resolutions, offer a six-domain chart for both plotted layers and a facet chart for the layer with facet values.
@@ -169,6 +169,8 @@ affinity = 100 × exp(-0.5 × meanSquaredDeviation)
 ### Archetype quality and top-five highlights
 
 Quality is the mean of `100 − tolerance` over the map's native axes. Each facet in a facet map or domain in a domain map contributes equally. The score uses fixed endpoints, so it depends only on the archetype. It is 0 when every tolerance is 100 and tends to 100 as tolerances approach zero. Version 1 accepts positive tolerances. Quality reflects the precision specified by the map author. It does not establish that the author's trait estimates are accurate.
+
+A map's overall quality is the arithmetic mean of its archetypes' quality scores. Each archetype contributes equally, including those with zero quality.
 
 For each eligible archetype, calculate both highlight scores.
 
@@ -248,7 +250,7 @@ The bilingual descriptions and Ukrainian names are project interpretations. The 
 | A3 | Select D&D and an imported six-domain mapping with overlapping class IDs. | One ranking per mapping from one profile. Removing a mapping leaves the other ranking unchanged. |
 | A4 | Test the questionnaire key with all neutral responses, then with all keyed maxima and minima. | Every facet is 50, then 100, then 0. A single positive or reversed response changes only its own facet and parent domain. |
 | A5 | Leave one item unanswered, change language, navigate back and finish. | The missing item is identified. Existing answers, order, progress and scoring direction survive. |
-| A6 | Use the example centres as the detailed player profile. Move only inquisitiveness from 95 to 85. | The raw score moves from 100 to approximately 97.94. The displayed score becomes 97.9/100. |
+| A6 | Use the example centres as the detailed player profile. Move only inquisitiveness from 95 to 85. | The raw score moves from 100 to approximately 97.94. The displayed score becomes 97.9. |
 | A7 | Use the six example domain centres as a manual profile. | The example scores 100 at six-domain resolution. No player facet data appears. |
 | A8 | Import invalid JSON, a duplicate ID, an unknown facet and a zero spread alongside a valid mapping. | Each invalid file gives a localised actionable error. The valid file loads. Existing mappings stay intact. |
 | A9 | Switch between English and Ukrainian on each route. Test narrow mobile and desktop layouts, keyboard-only navigation and Ukrainian decimal entry. | All bundled content is translated. Labels remain legible, scores remain stable and every action is accessible. |

@@ -162,8 +162,8 @@ const messages = {
     'Для кожної риси архетип має цільовий бал і допуск. Що далі твої бали від цільових, то нижча схожість. Ширший допуск зменшує вплив тієї самої різниці. За показником схожості застосунок упорядковує архетипи в наборі.',
   ],
   qualityMethodText: [
-    'Quality is 100 minus the average tolerance across an archetype’s traits. Narrower tolerances give higher quality. All tolerances of 100 give zero quality. This measures the precision specified in the map. For the top-five lists, the app multiplies affinity or mismatch (100 minus affinity) by quality divided by 100, and picks at most one archetype per map for each list.',
-    'Якість дорівнює 100 мінус середній допуск за рисами архетипу. Вужчі допуски дають вищу якість. Якщо всі допуски дорівнюють 100, якість дорівнює нулю. Цей показник відображає точність, задану в наборі. Для списків топ-5 застосунок множить схожість або відмінність (100 мінус схожість) на якість, поділену на 100, і вибирає щонайбільше один архетип із кожного набору для кожного списку.',
+    'Quality is 100 minus the average tolerance across an archetype’s traits. Narrower tolerances give higher quality. All tolerances of 100 give zero quality. A map’s quality is the average of its archetypes’ quality scores. For the top-five lists, the app multiplies affinity or mismatch (100 minus affinity) by quality divided by 100, and picks at most one archetype per map for each list.',
+    'Якість дорівнює 100 мінус середній допуск за рисами архетипу. Вужчі допуски дають вищу якість. Якщо всі допуски дорівнюють 100, якість дорівнює нулю. Якість набору — це середній бал якості його архетипів. Для списків топ-5 застосунок множить схожість або відмінність (100 мінус схожість) на якість, поділену на 100, і вибирає щонайбільше один архетип із кожного набору для кожного списку.',
   ],
   compositeIndicators: ['OECD and JRC handbook on composite indicators', 'Посібник ОЕСР і JRC зі зведених показників'],
   evidenceDiscounting: ['Research on discounting uncertain evidence', 'Дослідження зменшення ваги непевних свідчень'],
@@ -187,6 +187,7 @@ const messages = {
   quality: ['Quality', 'Якість'],
   affinityScore: ['Affinity {score}', 'Відповідність {score}'],
   qualityScore: ['Quality {score}', 'Якість {score}'],
+  averageQualityScore: ['Avg. quality {score}', 'Сер. якість {score}'],
   save: ['Keep imported mappings on this device', 'Зберігати імпортовані набори на цьому пристрої'],
   saveInfo: ['Language, theme, the last open mapping and personal comparisons are saved in cookies. Quiz answers, scores and tab preferences are saved in this browser. Select the option above to keep imported mapping files here too.', 'Мова, тема, останній відкритий набір і порівняння профілів зберігаються у файлах cookie. Відповіді тесту, бали й налаштування вкладок зберігаються в цьому браузері. Увімкніть параметр вище, щоб також залишити тут імпортовані файли наборів.'],
   clear: ['Clear local data', 'Очистити локальні дані'],
@@ -250,7 +251,7 @@ export function translator(language: Language) {
   const t = (key: Message, values: Record<string, string | number> = {}) =>
     messages[key][index].replace(/\{(\w+)\}/g, (_, token) => String(values[token]))
   return {
-    language, t, number: human.format, affinity: (value: number) => `${decimal.format(value)}/100`,
+    language, t, number: human.format, affinity: decimal.format,
     trait: (axis: Axis) => traits[axis][index], definition: (axis: Axis) => traits[axis][index + 2],
     issue: (code: IssueCode) => issues[code][index],
 
