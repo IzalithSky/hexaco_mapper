@@ -5,6 +5,7 @@ import { domainModel, expandDomains, type Profile } from '../core/traits'
 import { personalityTypesMappingId } from '../data/bundled'
 import type { I18n } from '../i18n'
 import { ScoreChart } from './Chart'
+import { AffinityIndicator, MatchIndicator, QualityIndicator } from './MatchIndicator'
 
 export function LocalizedName({ i, text }: { i: I18n; text: Localized }) {
   const { value, locale } = localized(text, i.language)
@@ -16,7 +17,10 @@ type MappingOption = { mapping: Mapping; quality: number }
 export function MappingLabel({ i, mapping, quality }: MappingOption & { i: I18n }) {
   return <span className="mapping-label">
     <span><LocalizedName i={i} text={mapping.name} /></span>
-    <small className="quality-score mapping-quality">{i.t('averageQualityScore', { score: i.affinity(quality) })}</small>
+    <span className="score-with-indicator">
+      <small className="quality-score mapping-quality">{i.t('averageQualityScore', { score: i.affinity(quality) })}</small>
+      <QualityIndicator i={i} quality={quality} />
+    </span>
   </span>
 }
 
@@ -76,7 +80,11 @@ export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, 
         <ol className="archetype-list" ref={list}>
           {candidates.map(entry => <li key={entry.archetype.id}>
             <a href={browseHref(mapping.id, entry.archetype.id)} aria-current={entry === selected ? 'true' : undefined}>
-              <span><LocalizedName i={i} text={entry.archetype.name} /></span>
+              <span className="score-with-indicator">
+                <span><LocalizedName i={i} text={entry.archetype.name} /></span>
+                {neutral ? <QualityIndicator i={i} quality={entry.quality} /> :
+                  <MatchIndicator i={i} affinity={entry.affinity} quality={entry.quality} />}
+              </span>
               <span className="match-score">{i.affinity(entry.totalScore)}</span>
             </a>
           </li>)}
@@ -87,8 +95,14 @@ export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, 
           <h2><LocalizedName i={i} text={archetype.name} /></h2>
           <p><LocalizedName i={i} text={archetype.description} /></p>
           <p className="archetype-scores">
-            <span className="match-score">{i.t('affinityScore', { score: i.affinity(selected.affinity) })}</span>
-            <span className="quality-score">{i.t('qualityScore', { score: i.affinity(selected.quality) })}</span>
+            <span className="score-with-indicator">
+              <span className="match-score">{i.t('affinityScore', { score: i.affinity(selected.affinity) })}</span>
+              {!neutral && <AffinityIndicator i={i} affinity={selected.affinity} />}
+            </span>
+            <span className="score-with-indicator">
+              <span className="quality-score">{i.t('qualityScore', { score: i.affinity(selected.quality) })}</span>
+              <QualityIndicator i={i} quality={selected.quality} />
+            </span>
           </p>
           {googleSearch && <a className="button" href={`https://www.google.com/search?${googleSearch}`}
             target="_blank" rel="noopener noreferrer" aria-label={i.t('searchGoogleNewTab')}>

@@ -14,6 +14,7 @@
   --gold: #edc87e;
   --teal: #7dd9c7;
   --error: #ffb4a8;
+  --score-high: #a7eba7;
   --control-border: #75644a;
   --primary-ink: #241b0d;
   --primary-hover: #f7daa0;
@@ -174,6 +175,11 @@ small { font-size: .875rem; }
 .summary-match-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: center; padding: .8rem .35rem; text-decoration: none; }
 .summary-match-list a:hover { background: var(--selected-bg); }
 .summary-category { display: block; margin-top: .25rem; line-height: 1.4; }
+.score-with-indicator { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .4rem; }
+.mapping-grid .score-with-indicator { justify-content: center; }
+.score-indicator { font-size: .75rem; line-height: 1.25; }
+.score-indicator[data-level="low"] { color: var(--error); }
+.score-indicator[data-level="high"] { color: var(--score-high); }
 @media (max-width: 650px) { .summary-match-grid { grid-template-columns: minmax(0, 1fr); } }
 .share-results { margin: 1rem 0; }
 .share-results h2 { font-size: 1.6rem; }

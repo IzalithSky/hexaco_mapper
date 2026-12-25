@@ -64,7 +64,10 @@ export function Sources({ i }: { i: I18n }) {
       <h2 id={`source-${id}`} tabIndex={-1}>{i.t(heading)}</h2>
       <p>{i.t(body)}</p>
       {id === 'questionnaire' && <p>{i.t('shortQuizMethod')}</p>}
-      {id === 'archetypes' && <p>{i.t('qualityMethodText')}</p>}
+      {id === 'archetypes' && <>
+        <p>{i.t('qualityMethodText')}</p>
+        <p>{i.t('scoreIndicatorMethod')}</p>
+      </>}
       <ul>{links.map(([label, url]) => <li key={label}><a href={url}>{i.t(label)}</a></li>)}</ul>
     </section>)}
   </article>

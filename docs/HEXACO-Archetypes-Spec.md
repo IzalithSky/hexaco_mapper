@@ -181,6 +181,8 @@ least-similar score = (100 − affinity) × (quality / 100)
 
 The product scales both directions by the same quality factor. Each score is capped at the archetype's quality. Zero-quality archetypes have a catalogue total of zero and are omitted from the cross-map highlights. Each selected map contributes its highest scorer in each direction. The app shows up to the chosen number of maps per list, with five as the default. Sort descending on full precision, breaking ties by map ID and archetype ID.
 
+Quality indicators flag scores below 40 or at least 70. For match indicators, an affinity below `100 × exp(−0.5)` marks a weak fit. Quality of at least 70 and affinity of at least `100 × exp(−0.125)` mark a strong match. Least-similar highlights use the same cutoffs on `100 − affinity`. These display rules use unrounded scores. They do not change ranking or imply statistical significance.
+
 The quality calculation uses fixed-range linear normalization and equal weighting. The ranking calculation adapts the reliability-discounting principle to the app's affinity scale. [OECD/JRC composite indicators handbook](https://doi.org/10.1787/9789264043466-en) · [Reliability discounting](https://doi.org/10.1007/s10115-016-0978-0)
 
 ## 6. Visual design

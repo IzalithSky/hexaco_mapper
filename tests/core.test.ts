@@ -7,6 +7,7 @@ import wow from '../src/data/world-of-warcraft-hexaco.json'
 import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
+import { affinityLevel, highAffinityThreshold, lowAffinityThreshold, matchStatus, qualityLevel } from '../src/core/match-indicators'
 import { items, pageCount, pageSize, quizItems, quizProfile, type Answer } from '../src/core/quiz'
 import { archetypeQuality, compareProfiles, mappingQuality, match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
@@ -336,6 +337,24 @@ test('archetype share links are short, retain exact scores, and omit viewer sett
   expect(readSharedProfile(old.toString())).toEqual({ scores: preciseScores })
   expect(readSharedProfile('')).toBeUndefined()
   expect(readSharedProfile('p=broken')?.scores).toBeUndefined()
+})
+
+test('score indicators use unrounded cutoffs and qualify both directions by quality', () => {
+  expect(qualityLevel(39.99)).toBe('low')
+  expect(qualityLevel(40)).toBeUndefined()
+  expect(qualityLevel(69.99)).toBeUndefined()
+  expect(qualityLevel(70)).toBe('high')
+  expect(affinityLevel(lowAffinityThreshold - 0.001)).toBe('low')
+  expect(affinityLevel(lowAffinityThreshold)).toBeUndefined()
+  expect(affinityLevel(highAffinityThreshold - 0.001)).toBeUndefined()
+  expect(affinityLevel(highAffinityThreshold)).toBe('high')
+  expect(matchStatus(100, 39, 'closest')).toBe('lowQuality')
+  expect(matchStatus(100, 69, 'closest')).toBeUndefined()
+  expect(matchStatus(95, 70, 'closest')).toBe('strongMatch')
+  expect(matchStatus(50, 72, 'closest')).toBe('weakFit')
+  expect(matchStatus(5, 70, 'least')).toBe('strongMismatch')
+  expect(matchStatus(5, 39, 'least')).toBe('lowQuality')
+  expect(matchStatus(90, 72, 'least')).toBe('weakMismatch')
 })
 
 test('archetype quality averages inverse tolerances on the native mapping axes', () => {

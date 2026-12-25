@@ -4,6 +4,7 @@ import { defaultHighlightLimit, summaryMatches } from '../core/scoring'
 import type { Profile } from '../core/traits'
 import type { I18n } from '../i18n'
 import { LocalizedName } from './Catalogue'
+import { MatchIndicator } from './MatchIndicator'
 
 export function MatchHighlights({ i, profile, mappings, limit, setLimit, browseHref }: {
   i: I18n; profile: Profile; mappings: Mapping[]
@@ -28,7 +29,10 @@ export function MatchHighlights({ i, profile, mappings, limit, setLimit, browseH
       <ol className="summary-match-list">{highlights[kind].map(entry => <li key={`${entry.mapping.id}/${entry.archetype.id}`}>
         <a href={browseHref(entry.mapping.id, entry.archetype.id)}>
           <span><LocalizedName i={i} text={entry.archetype.name} />
-            <small className="summary-category"><LocalizedName i={i} text={entry.mapping.name} /></small>
+            <small className="summary-category score-with-indicator">
+              <span><LocalizedName i={i} text={entry.mapping.name} /></span>
+              <MatchIndicator i={i} affinity={entry.affinity} quality={entry.quality} direction={kind} />
+            </small>
           </span>
           <span className="match-score">{i.affinity(entry.score)}</span>
         </a>
