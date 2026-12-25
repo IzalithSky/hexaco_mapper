@@ -34,5 +34,6 @@ export function currentProfile(entries: AvailableProfile[], source: ScoreSource,
 
 export function profileLabel(i: I18n, entry: AvailableProfile, withSource = false) {
   const source = i.t(sourceLabels[entry.source])
-  return entry.name ? withSource ? i.t('namedProfileSource', { name: entry.name, source }) : entry.name : source
+  if (!entry.name) return source
+  return withSource && entry.source !== 'saved' ? i.t('namedProfileSource', { name: entry.name, source }) : entry.name
 }

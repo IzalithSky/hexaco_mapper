@@ -3,9 +3,15 @@ import { pageSize, quizItems, type Answer } from '../core/quiz'
 import { mergeQuestion, missingRatings, rateQuestion, scoreQuizDraft, splitQuestion, type QuizDraft } from '../core/situational-quiz'
 import { QuizProfiles } from './QuizProfiles'
 import { byDomain, domains, type Facet, type QuizSource, type Scores } from '../core/traits'
-import type { I18n, Message } from '../i18n'
+import type { I18n } from '../i18n'
 
-const anchors = [1, 2, 3, 4, 5] as const
+const anchors = [
+  { value: 1, number: '-2', label: 'anchor1' },
+  { value: 2, number: '-1', label: 'anchor2' },
+  { value: 3, number: '0', label: 'anchor3' },
+  { value: 4, number: '+1', label: 'anchor4' },
+  { value: 5, number: '+2', label: 'anchor5' },
+] as const
 
 type ChangeDraft = (edit: (draft: QuizDraft) => QuizDraft) => void
 
@@ -13,9 +19,10 @@ function Choices({ i, name, answer, rate }: {
   i: I18n; name: string; answer?: Answer; rate: (value: Answer) => void
 }) {
   return <div className="choices">
-    {anchors.map(value => <label key={value}>
-      <input type="radio" name={name} checked={answer === value} onChange={() => rate(value)} />
-      <span>{i.t(`anchor${value}` as Message)}</span>
+    {anchors.map(({ value, number, label }) => <label key={value} title={i.t(label)}>
+      <input type="radio" name={name} value={value} checked={answer === value}
+        aria-label={`${number} ${i.t(label)}`} onChange={() => rate(value)} />
+      <span aria-hidden="true">{number}</span>
     </label>)}
   </div>
 }
@@ -28,6 +35,7 @@ function Question({ i, draft, item, number, change }: {
   const toggle = useRef<HTMLButtonElement>(null)
   const { id } = item
   const split = draft.splits[id]
+  const modeLabel = i.t(split ? 'answerShared' : 'answerByProfile')
 
   function merge(answer?: Answer) {
     change(current => mergeQuestion(current, id, answer))
@@ -52,24 +60,28 @@ function Question({ i, draft, item, number, change }: {
 
   return <fieldset className="question" id={id} tabIndex={-1}>
     <legend>{number}. {item.text[i.language]}</legend>
-    {draft.profiles.length > 1 && <button type="button" className="question-mode" ref={toggle}
-      aria-expanded={Boolean(split)} aria-controls={`ratings-${id}`} onClick={changeMode}>
-      {i.t(split ? 'answerShared' : 'answerByProfile')}
-    </button>}
-    <div id={`ratings-${id}`}>
-      {split ? draft.profiles.map(profile => <fieldset key={profile.id} className="profile-rating">
-        <legend>{profile.name}</legend>
-        <Choices i={i} name={`${id}-${profile.id}`} answer={split[profile.id]}
-          rate={value => change(current => rateQuestion(current, id, value, profile.id))} />
-      </fieldset>) : <Choices i={i} name={id} answer={draft.answers[id]}
-        rate={value => change(current => rateQuestion(current, id, value))} />}
+    <div className="question-responses">
+      <div className="question-ratings" id={`ratings-${id}`}>
+        {split ? draft.profiles.map(profile => <fieldset key={profile.id} className="profile-rating">
+          <legend>{profile.name}</legend>
+          <Choices i={i} name={`${id}-${profile.id}`} answer={split[profile.id]}
+            rate={value => change(current => rateQuestion(current, id, value, profile.id))} />
+        </fieldset>) : <Choices i={i} name={id} answer={draft.answers[id]}
+          rate={value => change(current => rateQuestion(current, id, value))} />}
+      </div>
+      {draft.profiles.length > 1 && <button type="button" className="question-mode" ref={toggle}
+        aria-label={modeLabel} title={modeLabel} aria-expanded={Boolean(split)} aria-controls={`ratings-${id}`}
+        onClick={changeMode}>
+        {split ? '−' : '+'}
+      </button>}
     </div>
     {split && merging && <div className="merge-rating">
       <label htmlFor={`merge-${id}`}>{i.t('chooseSharedRating')}</label>
       <select id={`merge-${id}`} value={choice ?? ''} onChange={event =>
         setChoice(event.target.value ? Number(event.target.value) as Answer : undefined)}>
         <option value="">{i.t('chooseRating')}</option>
-        {anchors.map(value => <option key={value} value={value}>{i.t(`anchor${value}` as Message)}</option>)}
+        {anchors.map(({ value, number, label }) =>
+          <option key={value} value={value} aria-label={`${number} ${i.t(label)}`}>{number}</option>)}
       </select>
       <div className="actions">
         <button type="button" disabled={choice === undefined} onClick={() => merge(choice)}>{i.t('useSharedRating')}</button>
@@ -106,6 +118,9 @@ export function Quiz({ i, source, draft, change, page, setPage, finish }: {
     <p>{i.t('quizIntro', { count: items.length })}</p>
     <p className="muted">{i.t(source === 'quiz60' ? 'shortQuizNote' : 'translation')} <a href="#/sources/questionnaire">{i.t('sources')}</a></p>
     <QuizProfiles i={i} profiles={draft.profiles} change={change} />
+    <ul className="rating-scale" aria-label={i.t('anchors')}>
+      {anchors.map(({ value, number, label }) => <li key={value}><strong>{number}</strong> {i.t(label)}</li>)}
+    </ul>
     <div className="section-header">
       <span id="quiz-progress">{i.t('progress', { answered, total: items.length })}</span>
       <span>{i.t('page', { index: page + 1, total: pageCount })}</span>
