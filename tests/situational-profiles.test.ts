@@ -1,14 +1,18 @@
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { availableProfiles, currentProfile } from '../src/available-profiles'
 import { newComparisonId, readComparisons, saveComparisons } from '../src/comparisons'
+import { Quiz } from '../src/components/Personality'
 import { cookieNames } from '../src/cookies'
-import { quizItems, quizProfile, type Answer, type Answers } from '../src/core/quiz'
+import { pageSize, quizItems, quizProfile, type Answer, type Answers } from '../src/core/quiz'
 import { profileQuery, profileShareLink, readProfileLink } from '../src/core/share-link'
 import {
   mergeQuestion, missingRatings, profileNameIssue, rateQuestion, removeQuizProfile, scoreQuizDraft, splitQuestion,
   type QuizDraft,
 } from '../src/core/situational-quiz'
 import { type QuizSource } from '../src/core/traits'
+import { translator } from '../src/i18n'
 import { fresh, neutralScores, progressKey, saveProgress, start } from '../src/state'
 
 const work = { id: 'w', name: 'Work' }
@@ -38,6 +42,29 @@ beforeEach(() => {
   vi.stubGlobal('location', new URL(base))
 })
 afterEach(() => vi.unstubAllGlobals())
+
+test.each(['quiz', 'quiz60'] as const)('%s keeps pagination available after every answer is filled in', source => {
+  const items = quizItems[source]
+  const draft: QuizDraft = {
+    profiles: [], splits: {}, answers: Object.fromEntries(items.map(({ id }) => [id, 3])),
+  }
+  const renderPage = (page: number) => renderToStaticMarkup(createElement(Quiz, {
+    i: translator('en'), source, draft, page, change: vi.fn(), setPage: vi.fn(), finish: vi.fn(),
+  }))
+  const first = renderPage(0)
+  expect(first).toContain('>Next</button>')
+  expect(first).toContain('>Finish quiz</button>')
+  expect(first).not.toContain('>Back</button>')
+
+  const middle = renderPage(1)
+  expect(middle).toContain('>Back</button>')
+  expect(middle).toContain('>Next</button>')
+
+  const last = renderPage(Math.ceil(items.length / pageSize) - 1)
+  expect(last).toContain('>Back</button>')
+  expect(last).toContain('>Finish quiz</button>')
+  expect(last).not.toContain('>Next</button>')
+})
 
 test('split ratings are independent, with explicit merging and survivor collapse', () => {
   const initial: QuizDraft = { profiles: [work, friends, alone], splits: {}, answers: { one: 3, two: 4 } }

@@ -131,7 +131,9 @@ export function Quiz({ i, source, draft, change, page, setPage, finish }: {
     <div className="actions">
       {page > 0 && <button onClick={() => go(page - 1)}>{i.t('back')}</button>}
       <button aria-expanded={review} aria-controls="quiz-review" onClick={() => setReview(!review)}>{i.t('review')}</button>
-      {unanswered.length ? page < pageCount - 1 && <button className="primary" onClick={() => go(page + 1)}>{i.t('next')}</button> :
+      {page < pageCount - 1 &&
+        <button className={unanswered.length ? 'primary' : undefined} onClick={() => go(page + 1)}>{i.t('next')}</button>}
+      {!unanswered.length &&
         <button className="primary" onClick={() => {
           const result = scoreQuizDraft(draft, source)
           if (result) finish(result)
