@@ -153,6 +153,9 @@ small { font-size: .875rem; }
 .archetype-scores { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; }
 .sheet-heading { padding-bottom: .55rem; }
 .sheet-heading h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
+.profile-picker { display: grid; gap: .4rem; justify-items: start; max-width: 100%; margin-block: .75rem; }
+.profile-picker select { max-width: 100%; min-width: 0; }
+.comparison-baseline { margin-bottom: 1rem; }
 .comparison-form { display: grid; gap: .5rem; }
 .comparison-form label { color: var(--muted); }
 .comparison-form .actions { margin-block: .3rem; }
@@ -227,6 +230,22 @@ fieldset { min-width: 0; }
 .question legend { padding: 0 .35rem; font-weight: 600; }
 .choices { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem; }
 .choices label { display: flex; align-items: center; gap: .35rem; min-height: 2.75rem; padding: .2rem; font-size: .9rem; cursor: pointer; }
+.quiz-profiles { border-top: 1px solid var(--line); margin-bottom: .85rem; }
+.quiz-profile-list { margin: .5rem 0; padding: 0; list-style: none; }
+.quiz-profile-list li, .quiz-profile-form { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .6rem; }
+.quiz-profile-list li + li { margin-top: .4rem; }
+.quiz-profile-list li > span, .quiz-profile-list button, .profile-rating, .unanswered button {
+  max-width: 100%; overflow-wrap: anywhere;
+}
+.quiz-profile-form input { min-width: 0; max-width: 100%; }
+.quiz-profile-form .error { flex-basis: 100%; margin: 0; }
+.question-mode { margin-block: .2rem .55rem; }
+.profile-rating { padding: .35rem 0 0; margin: .45rem 0; border: 0; border-top: 1px solid var(--line); }
+.profile-rating legend { color: var(--gold); padding-inline-start: 0; }
+.merge-rating { margin-top: .6rem; padding-top: .55rem; border-top: 1px solid var(--line); }
+.merge-rating label { display: block; margin-bottom: .35rem; }
+.merge-rating select { max-width: 100%; }
+.unanswered small { display: block; color: var(--muted); }
 .unanswered { display: grid; gap: .4rem; }
 .manual-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
 .score-group { padding: .35rem .8rem .55rem; margin: 0; border: 1px solid var(--line); border-radius: .3rem; }

@@ -1,18 +1,21 @@
 /// <reference types="vite/client" />
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Catalogue, MappingLabel, matchesHref } from './components/Catalogue'
+import { Catalogue, MappingLabel, matchesHref, selectedCandidate } from './components/Catalogue'
 import { Manual, Quiz } from './components/Personality'
 import { MappingPrompt } from './components/MappingPrompt'
 import { MatchHighlights } from './components/MatchHighlights'
 import { PersonalComparison } from './components/PersonalComparison'
+import { ProfilePicker } from './components/ProfilePicker'
 import { ScoreSummary } from './components/ScoreSummary'
 import { ShareMatches } from './components/ShareMatches'
 import { Sources, projectRepository } from './components/Sources'
 import { localized } from './core/mapping'
-import { defaultHighlightLimit, mappingQuality } from './core/scoring'
+import { defaultHighlightLimit, mappingQuality, rank } from './core/scoring'
 import { profileQuery, readSharedProfile, type SharedProfile } from './core/share-link'
-import type { ScoreSource, Scores } from './core/traits'
+import type { Profile, ScoreSource, Scores } from './core/traits'
+import type { scoreQuizDraft } from './core/situational-quiz'
+import { availableProfiles, currentProfile } from './available-profiles'
 import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
 import { readComparisons, saveComparisons, type ComparisonEntry } from './comparisons'
 import { translator } from './i18n'
@@ -66,6 +69,7 @@ function App() {
   const [resetCount, setResetCount] = useState(0)
   const [cleared, setCleared] = useState(false)
   const [{ page, id, archetype, shared, sourceSection }, setRoute] = useState(route)
+  const [archetypeProfileId, setArchetypeProfileId] = useState<string>()
   const [lastMappingId, setLastMappingId] = useState(() => readCookie(cookieNames.browse) ?? defaultMappingId)
   const [highlightLimit, setHighlightLimit] = useState(defaultHighlightLimit)
   const importGeneration = useRef(0)
@@ -88,16 +92,24 @@ function App() {
     visibleMappings.find(mapping => mapping === previousMapping) ?? visibleMappings[0]
   const missingMapping = id && !requested ? id : undefined
   const hiddenMapping = requested && !visibleMappings.includes(requested) ? requested : undefined
-  const savedScores = shared ? shared.scores : data.scores[data.source]
+  const entries = useMemo(() => availableProfiles(data, comparisons), [data, comparisons])
+  const current = currentProfile(entries, data.source, data.selectedProfileId)
+  const archetypeProfile = entries.find(entry => entry.id === archetypeProfileId) ?? current ?? entries[0]
+  const savedScores = shared?.scores ?? archetypeProfile?.scores
   const values = savedScores ?? neutralScores
-  const activeSource: ScoreSource = shared?.scores ? 'import' : data.source
-  const profile = useMemo(() => ({ source: activeSource, values }), [activeSource, values])
+  const source = archetypeProfile?.source
+  const activeSource = shared?.scores || source === 'saved' ? 'import' : source ?? data.source
+  const profile = useMemo<Profile>(() => ({ source: activeSource, values }), [activeSource, values])
   const sharedQuery = shared?.scores ? `?${profileQuery(shared.scores)}` : ''
   const browseHref = (mappingId?: string, archetypeId?: string) => matchesHref(mappingId, archetypeId) + sharedQuery
   const title = page === 'sources' ? 'sources' : navigation.find(([path]) => path === page)?.[1]
 
   useEffect(() => {
-    const listener = () => setRoute(route())
+    const listener = () => {
+      const next = route()
+      if (next.page !== 'matches' || next.shared) setArchetypeProfileId(undefined)
+      setRoute(next)
+    }
     window.addEventListener('hashchange', listener)
     return () => window.removeEventListener('hashchange', listener)
   }, [])
@@ -143,8 +155,34 @@ function App() {
   }, [data, saving])
 
   function saveScores(source: ScoreSource, scores: Scores) {
-    update(previous => ({ ...previous, source, scores: { ...previous.scores, [source]: scores } }))
+    update(previous => ({ ...previous, source, selectedProfileId: undefined, scores: { ...previous.scores, [source]: scores } }))
     if (source !== 'import') location.hash = '#/scores'
+  }
+
+  function finishQuiz(result: NonNullable<ReturnType<typeof scoreQuizDraft>>) {
+    update(previous => {
+      const scores = { ...previous.scores }
+      if (result.ordinary) scores[quizSource] = result.ordinary
+      else delete scores[quizSource]
+      return {
+        ...previous,
+        source: quizSource,
+        selectedProfileId: result.profiles[0] && `${quizSource}:${result.profiles[0].id}`,
+        scores,
+        situations: {
+          ...previous.situations, [quizSource]: { ...previous.situations[quizSource], profiles: result.profiles },
+        },
+      }
+    })
+    location.hash = '#/scores'
+  }
+
+  function selectArchetypeProfile(profileId: string) {
+    setArchetypeProfileId(profileId)
+    const selected = mapping && selectedCandidate(rank(profile, mapping), mapping.id,
+      mapping === requested ? archetype : undefined)
+    history.replaceState(history.state, '', matchesHref(mapping?.id ?? id, selected?.archetype.id))
+    setRoute(route())
   }
 
   async function importFiles(files: File[]) {
@@ -184,6 +222,7 @@ function App() {
     setSaving(false)
     setStore({ data: fresh(), notices: [] })
     setLastMappingId(defaultMappingId)
+    setArchetypeProfileId(undefined)
     const issue = updateComparisons([])
     setComparisonClearError(Boolean(issue))
     if (shared) location.hash = '#/scores'
@@ -265,24 +304,32 @@ function App() {
         </div>
       </div> :
       page === 'quiz' ? <Quiz key={`${resetCount}-${quizSource}`} i={i} source={quizSource}
-        answers={data[quizDraft.answers]} page={data[quizDraft.page]}
+        draft={{ ...data.situations[quizSource], answers: data[quizDraft.answers] }} page={data[quizDraft.page]}
         setPage={quizPage => update(previous => ({ ...previous, [quizDraft.page]: quizPage }))}
-        setAnswer={(item, value) => update(previous => ({
-          ...previous, [quizDraft.answers]: { ...previous[quizDraft.answers], [item]: value },
-        }))}
-        finish={scores => saveScores(quizSource, scores)} /> :
+        change={edit => update(previous => {
+          const { answers, ...situations } = edit({
+            ...previous.situations[quizSource], answers: previous[quizDraft.answers],
+          })
+          return {
+            ...previous, [quizDraft.answers]: answers,
+            situations: { ...previous.situations, [quizSource]: situations },
+          }
+        })}
+        finish={finishQuiz} /> :
       page === 'manual' ? <Manual key={resetCount} i={i} scores={data.manualDraft}
         update={(axis, value) => update(previous => ({ ...previous, manualDraft: { ...previous.manualDraft, [axis]: value } }))}
         finish={scores => saveScores('manual24', scores)} /> :
-      page === 'scores' ? <ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
-        quizScores={data.scores.quiz} shortQuizScores={data.scores.quiz60} manualScores={data.scores.manual24}
-        select={source => update(previous => ({ ...previous, source }))}
+      page === 'scores' ? <ScoreSummary key={resetCount} i={i} source={data.source} entries={entries} selected={current}
+        select={(source, selectedProfileId) => update(previous => ({ ...previous, source, selectedProfileId }))}
         load={scores => saveScores('import', scores)} /> :
       page === 'sources' ? <Sources i={i} /> :
       page === 'comparison' ? <PersonalComparison key={resetCount} i={i} entries={comparisons}
-        profile={savedScores ? profile : undefined} save={updateComparisons} /> :
+        available={entries} current={current} save={updateComparisons} /> :
       <>
         <h1>{i.t('matches')}</h1>
+        {(shared?.scores || archetypeProfile) && <ProfilePicker i={i} label="archetypeProfile"
+          entries={entries} value={shared?.scores ? 'linked' : archetypeProfile!.id}
+          select={selectArchetypeProfile} linked={Boolean(shared?.scores)} />}
         <p><a href="#/sources/archetypes">{i.t('archetypeMethodLink')}</a></p>
         {shared && <p className="muted">{i.t('sharedProfileInfo')} <a href="#/scores">{i.t('backToMyScores')}</a></p>}
         <details className="panel match-filters">

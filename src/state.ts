@@ -1,6 +1,7 @@
 import { validateMapping, type Issue, type Language, type Mapping } from './core/mapping'
 import { defaults, domainModel, expandDomains, facetModel, type QuizSource, type ScoreSource, type Scores } from './core/traits'
 import { pageSize, quizItems, type Answer, type Answers } from './core/quiz'
+import { profileNameIssue, type QuizSituations } from './core/situational-quiz'
 import { scoresFromList, scoresToList } from './core/score-string'
 import { cookieNames, readPreference } from './cookies'
 import { bundledMappingAliases, bundledMappings } from './data/bundled'
@@ -18,12 +19,15 @@ export type PersonalData = {
   quizPage: number
   shortAnswers: Answers
   shortQuizPage: number
+  situations: Record<QuizSource, QuizSituations>
+  selectedProfileId?: string
   source: ScoreSource
   scores: Partial<Record<ScoreSource, Scores>>
   manualDraft: Scores
 }
 export const fresh = (): PersonalData => ({
   imports: [], hiddenMappings: [], answers: {}, quizPage: 0, shortAnswers: {}, shortQuizPage: 0,
+  situations: { quiz: { profiles: [], splits: {} }, quiz60: { profiles: [], splits: {} } },
   source: 'manual24', scores: {}, manualDraft: { ...neutralScores },
 })
 
@@ -94,6 +98,33 @@ function readQuiz(data: PersonalData, page: unknown, answers: unknown, source: Q
   }
 }
 
+function readSituations(data: PersonalData, value: unknown, source: QuizSource) {
+  const saved = fields(value)
+  if (!Array.isArray(saved.profiles)) return
+  const { profiles, splits } = data.situations[source]
+  const ids = new Set<string>()
+  for (const entry of saved.profiles) {
+    const { id, name, scores } = fields(entry)
+    if (typeof id !== 'string' || !/^[a-z0-9-]+$/.test(id) || ids.has(id) ||
+        typeof name !== 'string' || profileNameIssue(profiles, name)) continue
+    ids.add(id)
+    const result = scoresFromList(facetModel, scores)
+    profiles.push({ id, name, ...(result && { scores: result }) })
+  }
+  if (profiles.length < 2) return
+  const savedSplits = fields(saved.splits)
+  for (const item of quizIds[source]) {
+    if (!Object.hasOwn(savedSplits, item)) continue
+    const ratings = fields(savedSplits[item])
+    splits[item] = Object.fromEntries(profiles.flatMap(({ id }) => {
+      const answer = ratings[id]
+      return typeof answer === 'number' && Number.isInteger(answer) && answer >= 1 && answer <= 5
+        ? [[id, answer as Answer]] : []
+    }))
+    delete data[quizDraftKeys[source].answers][item]
+  }
+}
+
 function readProgress(data: PersonalData) {
   let saved: Record<string, unknown>
   try { saved = fields(JSON.parse(localStorage.getItem(progressKey) ?? 'null')) } catch { return }
@@ -111,6 +142,10 @@ function readProgress(data: PersonalData) {
   }
   if (Array.isArray(saved.quiz)) readQuiz(data, saved.quiz[0], saved.quiz[1])
   if (Array.isArray(saved.quiz60)) readQuiz(data, saved.quiz60[0], saved.quiz60[1], 'quiz60')
+  const situations = fields(saved.situations)
+  readSituations(data, situations.quiz, 'quiz')
+  readSituations(data, situations.quiz60, 'quiz60')
+  if (typeof saved.selectedProfileId === 'string') data.selectedProfileId = saved.selectedProfileId
   if (Array.isArray(saved.scores)) {
     const [mode, domains, facets, source, results, quiz] = saved.scores
     legacyScores(data, mode, domains, facets, source, results, quiz)
@@ -141,12 +176,23 @@ export function saveProgress(data: PersonalData, keepImports = false) {
     const values = data.scores[source]
     return values ? [[source, scoresToList(facetModel, values)]] : []
   }))
+  const situations = Object.fromEntries((['quiz', 'quiz60'] as const).flatMap(source => {
+    const { profiles, splits } = data.situations[source]
+    return profiles.length ? [[source, {
+      profiles: profiles.map(({ id, name, scores }) => ({
+        id, name, scores: scores && scoresToList(facetModel, scores),
+      })),
+      splits,
+    }]] : []
+  }))
+  const hasSituations = Object.keys(situations).length > 0
   const hiddenMappings = data.hiddenMappings.filter(id => bundledMappings.has(id) ||
     (keepImports && data.imports.some(mapping => mapping.id === id)))
   try {
-    if (quiz || quiz60 || hasScores || hiddenMappings.length) {
+    if (quiz || quiz60 || hasScores || hasSituations || hiddenMappings.length) {
       localStorage.setItem(progressKey, JSON.stringify({
-        quiz, quiz60,
+        quiz, quiz60, selectedProfileId: data.selectedProfileId,
+        situations: hasSituations ? situations : undefined,
         scores: hasScores ? { source: data.source, draft: scoresToList(facetModel, data.manualDraft), ...profiles } : undefined,
         hiddenMappings: hiddenMappings.length ? hiddenMappings : undefined,
       }))

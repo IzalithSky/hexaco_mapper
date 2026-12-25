@@ -1,25 +1,27 @@
 import { useState } from 'react'
+import { currentProfile, profileLabel, sourceLabels, type AvailableProfile } from '../available-profiles'
 import { profileShareLink } from '../core/share-link'
 import type { ScoreSource, Scores } from '../core/traits'
-import type { I18n, Message } from '../i18n'
-import { scoreSources } from '../state'
+import type { I18n } from '../i18n'
+import { neutralScores, scoreSources } from '../state'
 import { ScoreChart } from './Chart'
 import { CopyableText } from './CopyableText'
 import { ScoreImport } from './ScoreImport'
 
-const sourceLabels = { quiz: 'fullQuiz', quiz60: 'shortQuiz', manual24: 'manualSource', import: 'importSource' } satisfies Record<ScoreSource, Message>
-
-export function ScoreSummary({ i, source, scores, neutral, quizScores, shortQuizScores, manualScores, select, load }: {
-  i: I18n; source: ScoreSource; scores: Scores; neutral: boolean
-  quizScores?: Scores; shortQuizScores?: Scores; manualScores?: Scores
-  select: (source: ScoreSource) => void; load: (scores: Scores) => void
+export function ScoreSummary({ i, source, entries, selected, select, load }: {
+  i: I18n; source: ScoreSource; entries: AvailableProfile[]; selected?: AvailableProfile
+  select: (source: ScoreSource, id?: string) => void; load: (scores: Scores) => void
 }) {
   const [compare, setCompare] = useState(false)
-  const quizSource = source === 'quiz60' || (source !== 'quiz' && !quizScores && shortQuizScores) ? 'quiz60' : 'quiz'
-  const quizResult = quizSource === 'quiz60' ? shortQuizScores : quizScores
-  const comparison = compare && quizResult && manualScores ? { quizResult, manualScores } : undefined
+  const sourceEntries = entries.filter(entry => entry.source === source)
+  const full = currentProfile(entries, 'quiz')
+  const short = currentProfile(entries, 'quiz60')
+  const quiz = selected?.source === 'quiz' || selected?.source === 'quiz60' ? selected :
+    source === 'quiz60' ? short : source === 'quiz' ? full : full ?? short
+  const manual = currentProfile(entries, 'manual24')
+  const comparison = compare && quiz && manual ? { quiz, manual } : undefined
   const inputPage = source === 'quiz60' ? '#/quiz/short' : source === 'quiz' ? '#/quiz' : '#/manual'
-  const link = neutral ? undefined : profileShareLink(scores, location.href)
+  const link = selected && profileShareLink(selected.scores, location.href)
   return <section className="panel score-summary">
     <h1>{i.t('scoreSummary')}</h1>
     <a href="#/sources">{i.t('sources')}</a>
@@ -30,24 +32,30 @@ export function ScoreSummary({ i, source, scores, neutral, quizScores, shortQuiz
         {i.t(sourceLabels[key])}
       </label>)}
     </fieldset>
+    {selected?.name && <label className="profile-picker">
+      <span>{i.t('quizResultProfile')}</span>
+      <select value={selected.id} onChange={event => select(source, event.target.value)}>
+        {sourceEntries.map(entry => <option key={entry.id} value={entry.id}>{profileLabel(i, entry)}</option>)}
+      </select>
+    </label>}
     {source === 'import' ? <ScoreImport i={i} load={load} /> :
       <a href={inputPage}>{i.t(source === 'manual24' ? 'enter' : 'quiz')}</a>}
     {source === 'quiz60' && <p className="muted">{i.t('shortQuizNote')}</p>}
-    {neutral && <p className="muted">{i.t('neutralScores')}</p>}
+    {!selected && <p className="muted">{i.t('neutralScores')}</p>}
     {link && <>
-      <CopyableText key={link} i={i} label="matchLink" action="copyMatchLink" text={link} />
+      <CopyableText key={selected?.id} i={i} label="matchLink" action="copyMatchLink" text={link} />
       <a className="button" href="#/matches">{i.t('viewMatches')}</a>
     </>}
     <div className="score-comparison">
       <label>
-        <input type="checkbox" checked={Boolean(comparison)} disabled={!quizResult || !manualScores}
+        <input type="checkbox" checked={Boolean(comparison)} disabled={!quiz || !manual}
           onChange={event => setCompare(event.target.checked)} />
         {i.t('compareScores')}
       </label>
-      {(!quizResult || !manualScores) && <p className="muted">{i.t('comparisonNeedsScores')}</p>}
+      {(!quiz || !manual) && <p className="muted">{i.t('comparisonNeedsScores')}</p>}
     </div>
-    <ScoreChart i={i} scores={comparison?.quizResult ?? scores} comparison={comparison && {
-      scores: comparison.manualScores, label: i.t('manualSource'), profileLabel: i.t(sourceLabels[quizSource]),
+    <ScoreChart i={i} scores={comparison?.quiz.scores ?? selected?.scores ?? neutralScores} comparison={comparison && {
+      scores: comparison.manual.scores, label: profileLabel(i, comparison.manual), profileLabel: profileLabel(i, comparison.quiz, true),
       differenceLabel: i.t('manualMinusQuiz'), title: i.t('compareScores'),
     }} />
   </section>

@@ -27,6 +27,13 @@ export function MappingLabel({ i, mapping, quality }: MappingOption & { i: I18n 
 export const matchesHref = (mapping?: string, archetype?: string) =>
   `#/matches${mapping ? `/${encodeURIComponent(mapping)}` : ''}${archetype ? `/${encodeURIComponent(archetype)}` : ''}`
 
+export function selectedCandidate(candidates: ReturnType<typeof rank>, mappingId: string, archetypeId?: string) {
+  return candidates.find(candidate => candidate.archetype.id === archetypeId) ??
+    (mappingId === personalityTypesMappingId && archetypeId ? candidates.find(({ archetype }) =>
+      archetype.id === `${archetypeId}-a` || archetype.id === `${archetypeId}-t`) : undefined) ??
+    candidates[0]
+}
+
 export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, browseHref = matchesHref }: {
   i: I18n; options: MappingOption[]; mapping: Mapping; archetypeId?: string
   profile: Profile; neutral: boolean
@@ -35,10 +42,7 @@ export function Catalogue({ i, options, mapping, archetypeId, profile, neutral, 
   const list = useRef<HTMLOListElement>(null)
   const candidates = useMemo(() => rank(profile, mapping), [profile, mapping])
   const isPersonalityTypesMap = mapping.id === personalityTypesMappingId
-  const selected = candidates.find(candidate => candidate.archetype.id === archetypeId) ??
-    (isPersonalityTypesMap && archetypeId ? candidates.find(({ archetype }) =>
-      archetype.id === `${archetypeId}-a` || archetype.id === `${archetypeId}-t`) : undefined) ??
-    candidates[0]
+  const selected = selectedCandidate(candidates, mapping.id, archetypeId)
   const { archetype } = selected
   const coarse = mapping.model === domainModel
   const traits = coarse ? expandDomains(archetype.traits) : archetype.traits

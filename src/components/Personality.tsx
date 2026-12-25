@@ -1,18 +1,95 @@
-import { useState, type FormEvent } from 'react'
-import { pageSize, quizItems, quizProfile, type Answer, type Answers } from '../core/quiz'
+import { useRef, useState, type FormEvent } from 'react'
+import { pageSize, quizItems, type Answer } from '../core/quiz'
+import { mergeQuestion, missingRatings, rateQuestion, scoreQuizDraft, splitQuestion, type QuizDraft } from '../core/situational-quiz'
+import { QuizProfiles } from './QuizProfiles'
 import { byDomain, domains, type Facet, type QuizSource, type Scores } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 
 const anchors = [1, 2, 3, 4, 5] as const
 
-export function Quiz({ i, source, answers, setAnswer, page, setPage, finish }: {
-  i: I18n; source: QuizSource; answers: Answers; setAnswer: (id: string, value: Answer) => void
-  page: number; setPage: (page: number) => void; finish: (scores: Scores) => void
+type ChangeDraft = (edit: (draft: QuizDraft) => QuizDraft) => void
+
+function Choices({ i, name, answer, rate }: {
+  i: I18n; name: string; answer?: Answer; rate: (value: Answer) => void
+}) {
+  return <div className="choices">
+    {anchors.map(value => <label key={value}>
+      <input type="radio" name={name} checked={answer === value} onChange={() => rate(value)} />
+      <span>{i.t(`anchor${value}` as Message)}</span>
+    </label>)}
+  </div>
+}
+
+function Question({ i, draft, item, number, change }: {
+  i: I18n; draft: QuizDraft; item: (typeof quizItems.quiz)[number]; number: number; change: ChangeDraft
+}) {
+  const [merging, setMerging] = useState(false)
+  const [choice, setChoice] = useState<Answer>()
+  const toggle = useRef<HTMLButtonElement>(null)
+  const { id } = item
+  const split = draft.splits[id]
+
+  function merge(answer?: Answer) {
+    change(current => mergeQuestion(current, id, answer))
+    setMerging(false)
+    toggle.current?.focus()
+  }
+
+  function changeMode() {
+    if (!split) {
+      setMerging(false)
+      change(current => splitQuestion(current, id))
+    } else {
+      const ratings = [...new Set(Object.values(split))]
+      if (ratings.length < 2) merge(ratings[0])
+      else {
+        setChoice(undefined)
+        setMerging(true)
+        requestAnimationFrame(() => document.getElementById(`merge-${id}`)?.focus())
+      }
+    }
+  }
+
+  return <fieldset className="question" id={id} tabIndex={-1}>
+    <legend>{number}. {item.text[i.language]}</legend>
+    {draft.profiles.length > 1 && <button type="button" className="question-mode" ref={toggle}
+      aria-expanded={Boolean(split)} aria-controls={`ratings-${id}`} onClick={changeMode}>
+      {i.t(split ? 'answerShared' : 'answerByProfile')}
+    </button>}
+    <div id={`ratings-${id}`}>
+      {split ? draft.profiles.map(profile => <fieldset key={profile.id} className="profile-rating">
+        <legend>{profile.name}</legend>
+        <Choices i={i} name={`${id}-${profile.id}`} answer={split[profile.id]}
+          rate={value => change(current => rateQuestion(current, id, value, profile.id))} />
+      </fieldset>) : <Choices i={i} name={id} answer={draft.answers[id]}
+        rate={value => change(current => rateQuestion(current, id, value))} />}
+    </div>
+    {split && merging && <div className="merge-rating">
+      <label htmlFor={`merge-${id}`}>{i.t('chooseSharedRating')}</label>
+      <select id={`merge-${id}`} value={choice ?? ''} onChange={event =>
+        setChoice(event.target.value ? Number(event.target.value) as Answer : undefined)}>
+        <option value="">{i.t('chooseRating')}</option>
+        {anchors.map(value => <option key={value} value={value}>{i.t(`anchor${value}` as Message)}</option>)}
+      </select>
+      <div className="actions">
+        <button type="button" disabled={choice === undefined} onClick={() => merge(choice)}>{i.t('useSharedRating')}</button>
+        <button type="button" onClick={() => { setMerging(false); toggle.current?.focus() }}>{i.t('comparisonCancel')}</button>
+      </div>
+    </div>}
+  </fieldset>
+}
+
+export function Quiz({ i, source, draft, change, page, setPage, finish }: {
+  i: I18n; source: QuizSource; draft: QuizDraft; change: ChangeDraft
+  page: number; setPage: (page: number) => void; finish: (result: NonNullable<ReturnType<typeof scoreQuizDraft>>) => void
 }) {
   const [review, setReview] = useState(false)
   const items = quizItems[source]
   const pageCount = Math.ceil(items.length / pageSize)
-  const unanswered = items.flatMap((item, index) => answers[item.id] === undefined ? [{ item, index }] : [])
+  const unanswered = items.flatMap((item, index) => {
+    const missing = missingRatings(draft, item.id)
+    return missing ? [{ item, index, missing }] : []
+  })
   const answered = items.length - unanswered.length
   function go(next: number, id?: string) {
     setPage(next)
@@ -28,35 +105,31 @@ export function Quiz({ i, source, answers, setAnswer, page, setPage, finish }: {
     </nav>
     <p>{i.t('quizIntro', { count: items.length })}</p>
     <p className="muted">{i.t(source === 'quiz60' ? 'shortQuizNote' : 'translation')} <a href="#/sources/questionnaire">{i.t('sources')}</a></p>
+    <QuizProfiles i={i} profiles={draft.profiles} change={change} />
     <div className="section-header">
       <span id="quiz-progress">{i.t('progress', { answered, total: items.length })}</span>
       <span>{i.t('page', { index: page + 1, total: pageCount })}</span>
     </div>
     <progress aria-labelledby="quiz-progress" max={items.length} value={answered} />
     {items.slice(page * pageSize, (page + 1) * pageSize).map((item, index) =>
-      <fieldset key={item.id} className="question" id={item.id} tabIndex={-1}>
-        <legend>{page * pageSize + index + 1}. {item.text[i.language]}</legend>
-        <div className="choices" aria-label={i.t('anchors')}>
-          {anchors.map(value => <label key={value}>
-            <input type="radio" name={item.id} checked={answers[item.id] === value} onChange={() => setAnswer(item.id, value)} />
-            <span>{i.t(`anchor${value}` as Message)}</span>
-          </label>)}
-        </div>
-      </fieldset>)}
+      <Question key={item.id} i={i} item={item} number={page * pageSize + index + 1} draft={draft} change={change} />)}
     <div className="actions">
       {page > 0 && <button onClick={() => go(page - 1)}>{i.t('back')}</button>}
       <button aria-expanded={review} aria-controls="quiz-review" onClick={() => setReview(!review)}>{i.t('review')}</button>
       {unanswered.length ? page < pageCount - 1 && <button className="primary" onClick={() => go(page + 1)}>{i.t('next')}</button> :
         <button className="primary" onClick={() => {
-          const profile = quizProfile(answers, source)
-          if (profile) finish(profile.values)
+          const result = scoreQuizDraft(draft, source)
+          if (result) finish(result)
         }}>{i.t('finish')}</button>}
     </div>
     <section id="quiz-review" hidden={!review}>
       <h2>{i.t('unanswered')}</h2>
-      {unanswered.length ? <ul className="unanswered">{unanswered.map(({ item, index }) =>
+      {unanswered.length ? <ul className="unanswered">{unanswered.map(({ item, index, missing }) =>
         <li key={item.id}><button onClick={() => go(Math.floor(index / pageSize), item.id)}>
           {index + 1}. {item.text[i.language]}
+          {!!missing.length && <small>{i.t('missingProfileRatings', {
+            names: new Intl.ListFormat(i.language).format(missing.map(profile => profile.name)),
+          })}</small>}
         </button></li>)}</ul> : <p>{i.t('allAnswered')}</p>}
     </section>
   </section>
