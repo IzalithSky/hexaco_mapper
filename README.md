@@ -20,7 +20,9 @@ The home page and top bar offer **Quiz**, **Enter score**, **My scores**, and **
 
 **Quiz** and **Enter score** each open directly and send completed scores to **My scores**. Switch between quiz, manual and imported scores there. Select **Imported scores** to paste a match link and choose **Load scores**. **Copy match link** shares the active profile in the same format as **Archetypes**. Older score strings can still be pasted into the import field. Browser storage and preference cookies retain their existing formats and keys.
 
-On **My scores**, enable **Compare quiz and manual scores** to overlay both saved results on the same graph. Hover over a facet's row to see both values and the manual-minus-quiz difference.
+Under **Quiz**, choose the full 240-item quiz or the 60-item short quiz. Both use the same IPIP scoring key and 24 facets. The short quiz uses ten items per domain and two or three per facet. It provides rough facet estimates and is an app-selected subset inspired by the design of the published HEXACO-60. It keeps a separate draft and saved result.
+
+On **My scores**, enable **Compare quiz and manual scores** to overlay the selected quiz result and the manual result on the same graph. Hover over a facet's row to see both values and the manual-minus-quiz difference.
 
 On **Personal comparison**, add people by name and paste their match links. The page plots both profiles and ranks people by similarity, calculated as 100 minus the average absolute gap across the 24 facets. The app saves the list in a browser cookie. **Clear local data** removes those entries.
 

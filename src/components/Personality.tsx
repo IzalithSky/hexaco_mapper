@@ -1,15 +1,17 @@
 import { useState, type FormEvent } from 'react'
-import { items, pageCount, pageSize, quizProfile, type Answer, type Answers } from '../core/quiz'
-import { byDomain, domains, type Facet, type Scores } from '../core/traits'
+import { pageSize, quizItems, quizProfile, type Answer, type Answers } from '../core/quiz'
+import { byDomain, domains, type Facet, type QuizSource, type Scores } from '../core/traits'
 import type { I18n, Message } from '../i18n'
 
 const anchors = [1, 2, 3, 4, 5] as const
 
-export function Quiz({ i, answers, setAnswer, page, setPage, finish }: {
-  i: I18n; answers: Answers; setAnswer: (id: string, value: Answer) => void
+export function Quiz({ i, source, answers, setAnswer, page, setPage, finish }: {
+  i: I18n; source: QuizSource; answers: Answers; setAnswer: (id: string, value: Answer) => void
   page: number; setPage: (page: number) => void; finish: (scores: Scores) => void
 }) {
   const [review, setReview] = useState(false)
+  const items = quizItems[source]
+  const pageCount = Math.ceil(items.length / pageSize)
   const unanswered = items.flatMap((item, index) => answers[item.id] === undefined ? [{ item, index }] : [])
   const answered = items.length - unanswered.length
   function go(next: number, id?: string) {
@@ -18,8 +20,14 @@ export function Quiz({ i, answers, setAnswer, page, setPage, finish }: {
   }
   return <section className="panel quiz">
     <h1 id="quiz-heading" tabIndex={-1}>{i.t('quiz')}</h1>
-    <p>{i.t('quizIntro')}</p>
-    <p className="muted">{i.t('translation')} <a href="#/sources">{i.t('sources')}</a></p>
+    <nav className="actions" aria-label={i.t('quizLength')}>
+      <a className={source === 'quiz' ? 'button primary' : 'button'} aria-current={source === 'quiz' ? 'page' : undefined}
+        href="#/quiz">{i.t('fullQuiz')}</a>
+      <a className={source === 'quiz60' ? 'button primary' : 'button'} aria-current={source === 'quiz60' ? 'page' : undefined}
+        href="#/quiz/short">{i.t('shortQuiz')}</a>
+    </nav>
+    <p>{i.t('quizIntro', { count: items.length })}</p>
+    <p className="muted">{i.t(source === 'quiz60' ? 'shortQuizNote' : 'translation')} <a href="#/sources/questionnaire">{i.t('sources')}</a></p>
     <div className="section-header">
       <span id="quiz-progress">{i.t('progress', { answered, total: items.length })}</span>
       <span>{i.t('page', { index: page + 1, total: pageCount })}</span>
@@ -40,7 +48,7 @@ export function Quiz({ i, answers, setAnswer, page, setPage, finish }: {
       <button aria-expanded={review} aria-controls="quiz-review" onClick={() => setReview(!review)}>{i.t('review')}</button>
       {unanswered.length ? page < pageCount - 1 && <button className="primary" onClick={() => go(page + 1)}>{i.t('next')}</button> :
         <button className="primary" onClick={() => {
-          const profile = quizProfile(answers)
+          const profile = quizProfile(answers, source)
           if (profile) finish(profile.values)
         }}>{i.t('finish')}</button>}
     </div>

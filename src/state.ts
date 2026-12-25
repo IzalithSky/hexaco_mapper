@@ -1,6 +1,6 @@
 import { validateMapping, type Issue, type Language, type Mapping } from './core/mapping'
-import { defaults, domainModel, expandDomains, facetModel, type ScoreSource, type Scores } from './core/traits'
-import { items, pageCount, type Answer, type Answers } from './core/quiz'
+import { defaults, domainModel, expandDomains, facetModel, type QuizSource, type ScoreSource, type Scores } from './core/traits'
+import { pageSize, quizItems, type Answer, type Answers } from './core/quiz'
 import { scoresFromList, scoresToList } from './core/score-string'
 import { cookieNames, readPreference } from './cookies'
 import { bundledMappingAliases, bundledMappings } from './data/bundled'
@@ -8,7 +8,7 @@ import { bundledMappingAliases, bundledMappings } from './data/bundled'
 export const dataKey = 'hexaco-mapper:data:v1'
 export const progressKey = 'hexaco-mapper:progress:v1'
 export const languageKey = 'hexaco-mapper:language'
-export const scoreSources = ['quiz', 'manual24', 'import'] as const satisfies readonly ScoreSource[]
+export const scoreSources = ['quiz', 'quiz60', 'manual24', 'import'] as const satisfies readonly ScoreSource[]
 export const neutralScores = defaults(facetModel)
 
 export type PersonalData = {
@@ -16,12 +16,15 @@ export type PersonalData = {
   hiddenMappings: string[]
   answers: Answers
   quizPage: number
+  shortAnswers: Answers
+  shortQuizPage: number
   source: ScoreSource
   scores: Partial<Record<ScoreSource, Scores>>
   manualDraft: Scores
 }
 export const fresh = (): PersonalData => ({
-  imports: [], hiddenMappings: [], answers: {}, quizPage: 0, source: 'manual24', scores: {}, manualDraft: { ...neutralScores },
+  imports: [], hiddenMappings: [], answers: {}, quizPage: 0, shortAnswers: {}, shortQuizPage: 0,
+  source: 'manual24', scores: {}, manualDraft: { ...neutralScores },
 })
 
 function restoreImports(mappings: Mapping[]): Mapping[] {
@@ -41,7 +44,14 @@ function restoreImports(mappings: Mapping[]): Mapping[] {
 }
 
 // Save answers by sorted instrument ID, independent of display order or language.
-const quizIds = items.map(item => item.id).sort()
+export const quizDraftKeys = {
+  quiz: { page: 'quizPage', answers: 'answers' },
+  quiz60: { page: 'shortQuizPage', answers: 'shortAnswers' },
+} as const
+const quizIds = {
+  quiz: quizItems.quiz.map(item => item.id).sort(),
+  quiz60: quizItems.quiz60.map(item => item.id).sort(),
+}
 
 function fields(value: unknown): Record<string, unknown> {
   return value !== null && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {}
@@ -70,10 +80,14 @@ function legacyScores(data: PersonalData, mode: unknown, domains: unknown, facet
   }
 }
 
-function readQuiz(data: PersonalData, page: unknown, answers: unknown) {
-  if (typeof page === 'number' && Number.isInteger(page) && page >= 0 && page < pageCount) data.quizPage = page
-  if (typeof answers === 'string' && answers.length === quizIds.length && /^[0-5]+$/.test(answers)) {
-    data.answers = Object.fromEntries(quizIds.flatMap((id, index) => {
+function readQuiz(data: PersonalData, page: unknown, answers: unknown, source: QuizSource = 'quiz') {
+  const keys = quizDraftKeys[source]
+  const ids = quizIds[source]
+  if (typeof page === 'number' && Number.isInteger(page) && page >= 0 && page < Math.ceil(ids.length / pageSize)) {
+    data[keys.page] = page
+  }
+  if (typeof answers === 'string' && answers.length === ids.length && /^[0-5]+$/.test(answers)) {
+    data[keys.answers] = Object.fromEntries(ids.flatMap((id, index) => {
       const answer = Number(answers[index]) as Answer | 0
       return answer ? [[id, answer]] : []
     }))
@@ -96,6 +110,7 @@ function readProgress(data: PersonalData) {
     data.hiddenMappings = [...new Set(hidden)]
   }
   if (Array.isArray(saved.quiz)) readQuiz(data, saved.quiz[0], saved.quiz[1])
+  if (Array.isArray(saved.quiz60)) readQuiz(data, saved.quiz60[0], saved.quiz60[1], 'quiz60')
   if (Array.isArray(saved.scores)) {
     const [mode, domains, facets, source, results, quiz] = saved.scores
     legacyScores(data, mode, domains, facets, source, results, quiz)
@@ -112,8 +127,14 @@ function readProgress(data: PersonalData) {
 }
 
 export function saveProgress(data: PersonalData, keepImports = false) {
-  const answers = quizIds.map(id => data.answers[id] ?? 0).join('')
-  const hasQuiz = data.quizPage > 0 || /[1-5]/.test(answers)
+  const draft = (source: QuizSource) => {
+    const keys = quizDraftKeys[source]
+    const page = data[keys.page]
+    const answers = quizIds[source].map(id => data[keys.answers][id] ?? 0).join('')
+    return page > 0 || /[1-5]/.test(answers) ? [page, answers] : undefined
+  }
+  const quiz = draft('quiz')
+  const quiz60 = draft('quiz60')
   const hasScores = data.source !== 'manual24' || Object.keys(data.scores).length > 0 ||
     Object.values(data.manualDraft).some(value => value !== 50)
   const profiles = Object.fromEntries(scoreSources.flatMap(source => {
@@ -123,9 +144,9 @@ export function saveProgress(data: PersonalData, keepImports = false) {
   const hiddenMappings = data.hiddenMappings.filter(id => bundledMappings.has(id) ||
     (keepImports && data.imports.some(mapping => mapping.id === id)))
   try {
-    if (hasQuiz || hasScores || hiddenMappings.length) {
+    if (quiz || quiz60 || hasScores || hiddenMappings.length) {
       localStorage.setItem(progressKey, JSON.stringify({
-        quiz: hasQuiz ? [data.quizPage, answers] : undefined,
+        quiz, quiz60,
         scores: hasScores ? { source: data.source, draft: scoresToList(facetModel, data.manualDraft), ...profiles } : undefined,
         hiddenMappings: hiddenMappings.length ? hiddenMappings : undefined,
       }))
@@ -145,7 +166,7 @@ export function start(): { data: PersonalData; saving: boolean } {
       data.imports = restoreImports(saved.imports)
       saving = true
       const answers = fields(saved.answers)
-      readQuiz(data, saved.quizPage, quizIds.map(id => {
+      readQuiz(data, saved.quizPage, quizIds.quiz.map(id => {
         const value = answers[id]
         return typeof value === 'number' && Number.isInteger(value) && value >= 1 && value <= 5 ? value : 0
       }).join(''))

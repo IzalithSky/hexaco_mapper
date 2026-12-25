@@ -17,7 +17,7 @@ import { cookieNames, readCookie, saveCookie, savePreference } from './cookies'
 import { readComparisons, saveComparisons, type ComparisonEntry } from './comparisons'
 import { translator } from './i18n'
 import { bundledCatalogues, bundledMappingAliases, bundledMappings, defaultMappingId } from './data/bundled'
-import { dataKey, fresh, languageKey, neutralScores, readMapping, saveProgress, start, startLanguage, type ImportResult, type PersonalData } from './state'
+import { dataKey, fresh, languageKey, neutralScores, quizDraftKeys, readMapping, saveProgress, start, startLanguage, type ImportResult, type PersonalData } from './state'
 import { parseTheme, startTheme, themeKey, themeLabels } from './theme'
 import './styles.css'
 import './themes.css'
@@ -37,6 +37,7 @@ function route(): { page: string; id?: string; archetype?: string; shared?: Shar
   if (!path) return { page: 'home' }
   if (path === 'sources') return { page: 'sources', sourceSection: id }
   if (path === 'comparison') return { page: 'comparison' }
+  if (path === 'quiz') return { page: 'quiz', id }
   // Existing catalogue and collection links still open the corresponding page.
   if (path === 'browse' || path === 'results' || path === 'matches') {
     return { page: 'matches', id, archetype, shared: readSharedProfile(query) }
@@ -69,6 +70,8 @@ function App() {
   const [highlightLimit, setHighlightLimit] = useState(defaultHighlightLimit)
   const importGeneration = useRef(0)
   const i = translator(language)
+  const quizSource = page === 'quiz' && id === 'short' ? 'quiz60' : 'quiz'
+  const quizDraft = quizDraftKeys[quizSource]
   const mappings = useMemo(() => [...bundledMappings.values(), ...data.imports], [data.imports])
   const mappingOptions = useMemo(() => mappings
     .map(mapping => ({ mapping, quality: mappingQuality(mapping) }))
@@ -110,7 +113,7 @@ function App() {
     }
     window.scrollTo(0, 0)
     document.querySelector<HTMLElement>('main')?.focus({ preventScroll: true })
-  }, [page, sourceSection])
+  }, [page, sourceSection, quizSource])
   useEffect(() => {
     document.documentElement.lang = language
     document.title = title ? `${i.t(title)} · ${i.t('title')}` : i.t('title')
@@ -261,15 +264,18 @@ function App() {
           {navigation.map(([path, label]) => <a key={path} className="button" href={`#/${path}`}>{i.t(label)}</a>)}
         </div>
       </div> :
-      page === 'quiz' ? <Quiz key={resetCount} i={i} answers={data.answers} page={data.quizPage}
-        setPage={quizPage => update(previous => ({ ...previous, quizPage }))}
-        setAnswer={(item, value) => update(previous => ({ ...previous, answers: { ...previous.answers, [item]: value } }))}
-        finish={scores => saveScores('quiz', scores)} /> :
+      page === 'quiz' ? <Quiz key={`${resetCount}-${quizSource}`} i={i} source={quizSource}
+        answers={data[quizDraft.answers]} page={data[quizDraft.page]}
+        setPage={quizPage => update(previous => ({ ...previous, [quizDraft.page]: quizPage }))}
+        setAnswer={(item, value) => update(previous => ({
+          ...previous, [quizDraft.answers]: { ...previous[quizDraft.answers], [item]: value },
+        }))}
+        finish={scores => saveScores(quizSource, scores)} /> :
       page === 'manual' ? <Manual key={resetCount} i={i} scores={data.manualDraft}
         update={(axis, value) => update(previous => ({ ...previous, manualDraft: { ...previous.manualDraft, [axis]: value } }))}
         finish={scores => saveScores('manual24', scores)} /> :
       page === 'scores' ? <ScoreSummary key={resetCount} i={i} source={data.source} scores={values} neutral={!savedScores}
-        quizScores={data.scores.quiz} manualScores={data.scores.manual24}
+        quizScores={data.scores.quiz} shortQuizScores={data.scores.quiz60} manualScores={data.scores.manual24}
         select={source => update(previous => ({ ...previous, source }))}
         load={scores => saveScores('import', scores)} /> :
       page === 'sources' ? <Sources i={i} /> :

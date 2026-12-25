@@ -10,6 +10,7 @@ const sections: { id: string; heading: Message; body: Message; links: [Message, 
     links: [
       ['sourceKey', 'https://ipip.ori.org/newHEXACO_PI_key.htm'],
       ['ipipPublication', 'https://doi.org/10.1016/j.paid.2006.10.027'],
+      ['hexaco60Paper', 'https://doi.org/10.1080/00223890902935878'],
       ['sourceTable', 'https://ipip.ori.org/newHEXACO_PI_table.htm'],
       ['wordingReview', projectDocs + 'quiz-wording-review.md'],
     ],
@@ -62,6 +63,7 @@ export function Sources({ i }: { i: I18n }) {
     {sections.map(({ id, heading, body, links }) => <section key={id} aria-labelledby={`source-${id}`}>
       <h2 id={`source-${id}`} tabIndex={-1}>{i.t(heading)}</h2>
       <p>{i.t(body)}</p>
+      {id === 'questionnaire' && <p>{i.t('shortQuizMethod')}</p>}
       {id === 'archetypes' && <p>{i.t('qualityMethodText')}</p>}
       <ul>{links.map(([label, url]) => <li key={label}><a href={url}>{i.t(label)}</a></li>)}</ul>
     </section>)}

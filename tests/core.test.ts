@@ -7,7 +7,7 @@ import wow from '../src/data/world-of-warcraft-hexaco.json'
 import lineage from '../src/data/lineage2-kamael-classes-hexaco.json'
 import { localized, validateMapping, type Mapping } from '../src/core/mapping'
 import { mappingPrompt } from '../src/core/mapping-prompt'
-import { items, pageCount, pageSize, quizProfile, type Answer } from '../src/core/quiz'
+import { items, pageCount, pageSize, quizItems, quizProfile, type Answer } from '../src/core/quiz'
 import { archetypeQuality, compareProfiles, mappingQuality, match, rank, summaryMatches } from '../src/core/scoring'
 import { byDomain, defaults, domainModel, domains, facetModel, facets, profileSummary, traitSummary, type Profile } from '../src/core/traits'
 import { bundledMappings, defaultMappingId } from '../src/data/bundled'
@@ -154,6 +154,34 @@ test('quiz scores neutrals, keyed extremes, individual edits and incomplete answ
   }
   delete neutral[items[0].id]
   expect(quizProfile(neutral)).toBeUndefined()
+})
+
+test('short quiz covers all facets and averages by the actual number of keyed answers', () => {
+  const short = quizItems.quiz60
+  expect(short).toHaveLength(60)
+  expect(new Set(short.map(item => item.id)).size).toBe(60)
+  expect(short.every(item => items.includes(item))).toBe(true)
+  for (const domain of domains) {
+    const counts = byDomain[domain].map(facet => short.filter(item => item.facet === facet).length)
+    expect(counts.sort()).toEqual([2, 2, 3, 3])
+  }
+  for (let offset = 0; offset < short.length; offset += pageSize) {
+    expect(new Set(short.slice(offset, offset + pageSize).map(item => item.facet)).size).toBe(pageSize)
+  }
+  const all = (positive: Answer, reverse: Answer) =>
+    Object.fromEntries(short.map(({ id, direction }) => [id, direction === 1 ? positive : reverse]))
+  const neutral = all(3, 3)
+  expect(quizProfile(neutral, 'quiz60')).toEqual({ source: 'quiz60', values: defaults(facetModel) })
+  expect(quizProfile(all(5, 1), 'quiz60')?.values).toEqual(Object.fromEntries(facets.map(facet => [facet, 100])))
+  expect(quizProfile(all(1, 5), 'quiz60')?.values).toEqual(Object.fromEntries(facets.map(facet => [facet, 0])))
+  const adjusted = quizProfile({ ...neutral, 'diligence-07': 5, 'patience-03': 5 }, 'quiz60')!
+  expect(adjusted.values.diligence).toBeCloseTo(100 / 3)
+  expect(adjusted.values.patience).toBe(75)
+  const link = profileShareLink(adjusted.values, 'https://example.test/app/')
+  expect(readProfileLink(link, link)).toEqual(adjusted.values)
+  expect(quizProfile(neutral)).toBeUndefined()
+  delete neutral[short[0].id]
+  expect(quizProfile(neutral, 'quiz60')).toBeUndefined()
 })
 
 test('personal comparison uses absolute facet gaps and is symmetric across profiles', () => {
@@ -415,6 +443,9 @@ test('browser storage preserves independent score sources and mapping tabs and m
     data.answers = Object.fromEntries(items.map((item, index) => [item.id, index % 2 ? 1 : 5]))
     data.quizPage = 19
     data.scores.quiz = quizProfile(data.answers)!.values
+    data.shortAnswers = Object.fromEntries(quizItems.quiz60.map(item => [item.id, 3]))
+    data.shortQuizPage = 4
+    data.scores.quiz60 = quizProfile(data.shortAnswers, 'quiz60')!.values
     data.manualDraft.sincerity = 62.512345678901234
     data.scores.manual24 = detailed.values
     data.scores.import = { ...detailed.values, sincerity: 0, fairness: 100 }
@@ -422,6 +453,9 @@ test('browser storage preserves independent score sources and mapping tabs and m
     data.hiddenMappings = [wow.id]
     expect(saveProgress(data)).toBe(true)
     expect(start()).toEqual({ data, saving: false })
+    data.source = 'quiz60'
+    expect(saveProgress(data)).toBe(true)
+    expect(start().data).toEqual(data)
     expect([...jar.keys()]).toEqual([])
     expect(local.has(progressKey)).toBe(true)
     expect(saveProgress(fresh())).toBe(true)
@@ -439,6 +473,8 @@ test('browser storage preserves independent score sources and mapping tabs and m
     expect(Object.keys(migrated.scores.manual24!)).toHaveLength(24)
     expect(migrated.manualDraft).toMatchObject({ sincerity: 40, modesty: 40, creativity: 90 })
     expect(migrated.scores.quiz).toEqual(defaults(facetModel))
+    expect(migrated.shortAnswers).toEqual({})
+    expect(migrated.scores.quiz60).toBeUndefined()
     expect(migrated.hiddenMappings).toEqual([lineage.id])
     expect(saveProgress(migrated)).toBe(true)
     expect(start().data).toEqual(migrated)

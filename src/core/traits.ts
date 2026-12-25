@@ -19,7 +19,8 @@ export type Model = typeof domainModel | typeof facetModel
 export type Scores = Record<string, number>
 export type Pair = [centre: number, spread: number]
 export type Traits = Record<string, Pair>
-export type ScoreSource = 'quiz' | 'manual24' | 'import'
+export type QuizSource = 'quiz' | 'quiz60'
+export type ScoreSource = QuizSource | 'manual24' | 'import'
 export type Profile = {
   source: ScoreSource | 'manual6'
   values: Scores
